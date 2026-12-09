@@ -133,7 +133,7 @@ def headless():
     try:
         with sync_playwright() as p:
             b = launch(p)
-            for name, size in (("wide", {"width": 1280, "height": 800}), ("narrow", {"width": 390, "height": 760})):
+            for name, size in (("wide", {"width": 1280, "height": 800}), ("narrow", {"width": 390, "height": 664})):
                 app_run(b, url, name, size)
             b.close()
     finally:
@@ -154,6 +154,13 @@ def launch(p):
     return p.chromium.launch()
 
 
+# A phone's screen (the narrow window: 390 x 664, what Safari shows of an iPhone 15) holds the whole page
+def fits(pg, what):
+    over = pg.evaluate("document.documentElement.scrollHeight - window.innerHeight")
+    if pg.viewport_size["width"] < 500:
+        report(over <= 0, what, f"{over}px too tall")
+
+
 def app_run(b, url, name, size):
     ctx = b.new_context(viewport=size, service_workers="block")
     pg = ctx.new_page()
@@ -165,7 +172,23 @@ def app_run(b, url, name, size):
     pg.wait_for_selector("#new")
     tag = f"[{name}] "
     n_texts = pg.evaluate("TEXTBANK.length")
-    report(f"Ulæste tekster: {n_texts} af {n_texts}" in pg.inner_text("body"), tag + "the home screen opens")
+    report(f"{n_texts} ulæste" in pg.inner_text("body"), tag + "the home screen opens")
+    fits(pg, tag + "the home screen fits one screen")
+
+    # the new round's choices, on their own screen
+    pg.click("[data-go='#setup']")
+    pg.wait_for_selector("#start")
+    pg.click(".choice[data-g='variant'][data-v='pacer']")
+    pg.click(".seg [data-v='3']")
+    pg.click(".choice[data-g='genre'][data-v='debate']")
+    report(pg.evaluate("JSON.stringify([settings().variant, settings().filter])") == '["pacer",{"level":"3","genre":"debate"}]'
+           and pg.inner_text(".startbar .sub").startswith("Ulæste tekster: 3 af dit valg"),
+           tag + "the technique, level and kind are chosen on the new round's screen")
+    pg.click(".choice[data-g='variant'][data-v='normal']")
+    pg.click(".seg [data-v='']")
+    pg.click(".choice[data-g='genre'][data-v='']")
+    pg.click(".top .back")
+    pg.wait_for_selector("#new")
 
     # a round with each technique, then a cloze text, a text with a click question and one with an order question
     # (each one not read yet)
@@ -205,6 +228,7 @@ def app_run(b, url, name, size):
     report(pg.is_visible("#cover"), tag + "after a reload the round waits under the cover")
     pg.click("#later")
     pg.wait_for_selector("#cont")
+    fits(pg, tag + "the home screen with a round in progress fits one screen")
     pg.click("#cont")
     pg.wait_for_selector("#round")
     pg.click("#resume")
@@ -227,6 +251,11 @@ def app_run(b, url, name, size):
     pg.evaluate("""() => { for (let i = 0; i < 20 && SR; i++) {
         const x = SR.targets[SR.k]; document.querySelector(`#text .w[data-w="${x.wi}"]`).click(); } }""")
     report(pg.evaluate("store.get('drills', []).length") == 1, tag + "a search drill is played and kept")
+    report("sek. pr. ord" in pg.inner_text(".result .big"), tag + "the drill's result is shown")
+    pg.click(".actions [data-go='#stats']")
+    pg.wait_for_selector("#schart svg")
+    report(pg.locator("#schart circle.dot").count() == 1 and pg.locator("table.tbl td:has-text('Uge')").count() == 2,
+           tag + "the statistics show the drill, and both measures week by week")
 
     # export -> reset -> import -> export
     a = pg.evaluate("JSON.stringify({ r: dataExport().rounds, d: dataExport().drills })")
@@ -237,7 +266,7 @@ def app_run(b, url, name, size):
     report(a == c, tag + "export -> import gives the same data")
 
     pg.evaluate("go('#home')")
-    pg.click(".tile[data-go='#settings']")
+    pg.click(".hero [data-go='#settings']")
     pg.wait_for_selector("#exp")
     report(not errs, tag + "no errors on the page", "; ".join(errs[:5]))
     ctx.close()

@@ -107,25 +107,73 @@ const SCORE = {
       lo = Math.floor(i);
     return s[lo] + (s[Math.ceil(i)] - s[lo]) * (i - lo);
   },
-  // Your normal: the median of the values and their middle half ("typically lo to hi")
-  normal(vals) {
-    const v = vals.filter((x) => x != null).slice(-this.NORMAL_N);
+  // Your normal: the median of the last n values and their middle half ("typically lo to hi")
+  normal(vals, n = this.NORMAL_N) {
+    const v = vals.filter((x) => x != null).slice(-n);
     if (v.length < this.NORMAL_MIN) return null;
     return { med: this.quantile(v, 0.5), lo: this.quantile(v, 0.25), hi: this.quantile(v, 0.75), n: v.length };
   },
-  // How the last NORMAL_N compare with the NORMAL_N before them: "up" only when the new median is above the old
-  // typical range, "down" only when below it; otherwise the change is within what varies anyway
+  // How a newer set of values compares with an older one (all of each): "up" only when the new median is above the
+  // old typical range, "down" only when below it; otherwise the change is within what varies anyway
+  compare(now, before) {
+    const a = this.normal(now, Infinity),
+      b = this.normal(before, Infinity);
+    if (!a || !b) return null;
+    return { now: a, before: b, dir: a.med > b.hi ? "up" : a.med < b.lo ? "down" : "same" };
+  },
+  // The last NORMAL_N against the NORMAL_N before them
   trend(vals) {
     const v = vals.filter((x) => x != null),
       N = this.NORMAL_N;
     if (v.length < N + this.NORMAL_MIN * 2) return null;
-    const now = this.normal(v.slice(-N)),
-      before = this.normal(v.slice(-2 * N, -N));
-    if (!now || !before) return null;
-    return { now, before, dir: now.med > before.hi ? "up" : now.med < before.lo ? "down" : "same" };
+    return this.compare(v.slice(-N), v.slice(-2 * N, -N));
   },
-  // How many of the values v beats
-  place(v, vals) {
-    return vals.filter((x) => x != null && v > x).length;
+  // A time's week (ISO, as Danish calendars number them): { y, w, mon } (mon: the Monday's midnight, in ms)
+  week(t) {
+    const d = new Date(t);
+    d.setHours(0, 0, 0, 0);
+    const mon = new Date(d);
+    mon.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+    d.setDate(d.getDate() + 3 - ((d.getDay() + 6) % 7)); // the week's Thursday decides its year
+    const jan4 = new Date(d.getFullYear(), 0, 4);
+    const w = 1 + Math.round(((d - jan4) / 86400000 - 3 + ((jan4.getDay() + 6) % 7)) / 7);
+    return { y: d.getFullYear(), w, mon: mon.getTime() };
+  },
+  // The rows by week, oldest first: { y, w, mon, rows, vals } (val gives a row's value)
+  weeks(rows, val) {
+    const out = [];
+    for (const r of rows.slice().sort((a, b) => a.start - b.start)) {
+      const k = this.week(r.start);
+      let g = out[out.length - 1];
+      if (!g || g.mon !== k.mon) out.push((g = { ...k, rows: [], vals: [] }));
+      g.rows.push(r);
+      if (val(r) != null) g.vals.push(val(r));
+    }
+    return out;
+  },
+  // The last week with rows against the week before it (null when that week has none, or either has too few)
+  weekCompare(weeks) {
+    const a = weeks[weeks.length - 1],
+      b = weeks[weeks.length - 2];
+    if (!a || !b || Math.round((a.mon - b.mon) / 86400000) !== 7) return null;
+    const c = this.compare(a.vals, b.vals);
+    return c && { ...c, a, b };
+  },
+  // How many of the values v beats (lower: lower is better, as for a time)
+  place(v, vals, lower) {
+    return vals.filter((x) => x != null && (lower ? v < x : v > x)).length;
+  },
+
+  // A search drill: the median time a word took (words where the page was hidden left out), and the wrong taps
+  drill(d) {
+    const ms = d.targets.filter((x) => !x.away).map((x) => x.ms);
+    return {
+      id: d.id,
+      start: d.start,
+      text: TX.get(d.text),
+      med: ms.length ? this.quantile(ms, 0.5) : null,
+      miss: d.targets.reduce((a, x) => a + x.miss, 0),
+      n: d.targets.length,
+    };
   },
 };

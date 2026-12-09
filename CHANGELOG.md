@@ -3,6 +3,32 @@
 Newest first. Each heading is the build: the date of the release and a letter per release that day. The settings show
 the build you have.
 
+## Next build
+
+### Changed
+- **Søg has real statistics,** as effective speed has: a chart of each drill (seconds a word, lower is better) with
+  your normal, the trend (your last 10 against the 10 before), and the median wrong taps. Before, it said only how
+  many drills you had done. After a drill: faster than how many of your 10 drills before it.
+- **Week by week,** for effective speed and for Søg: each week's count, median and typical range (the ISO week, "uge
+  50"), and the last week against the one before it. It says progress only when both weeks have 3 or more and the new
+  median is outside the old week's typical range; otherwise it says the change is within what varies. Weeks, not
+  months: 40 texts last about six weeks at a round a day.
+- **The two speeds are explained** where they are shown: læsetempo is words a minute while reading the text;
+  effektivt tempo is the whole round, times how much you understood.
+
+- **The home screen fits one phone screen:** the round in progress (Fortsæt), a new round with your last choices and
+  one Start button, Søg and Statistik side by side, and Indstillinger as a gear at the top right. The choices have their own screen, **Ny runde** (Vælg ›), in three
+  clear sections: Teknik (each with what it is), Niveau (a row of four), Teksttype (each with what it is); each level
+  and kind says how many unread texts it has.
+- **On a phone, in the browser, the home screen explains how to put the app on the home screen** (iPhone: Del → Føj
+  til hjemmeskærm; Android: the install button, or the menu). Why: it opens full screen, and on an iPhone Safari may
+  clear a website's data after a week without a visit, never a home screen app's. On an iPhone the app keeps its own
+  data apart from Safari, so it says to export first if there are rounds. The ✕ hides it; Settings keeps it.
+
+### Changed (behind the scenes)
+- A drill's score moved into `SCORE` (`SCORE.drill`), with the week grouping and the comparison, so only `SCORE`
+  computes numbers. One chart (`normChart`) draws both measures.
+
 ## 2026-12-09a
 
 The first build.

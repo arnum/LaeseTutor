@@ -36,7 +36,8 @@ Plain scripts, no build step, loaded in order by `web/index.html`; each file own
 | `web/js/record.js` | `REC`: the round's record as it happens (events in time) |
 | `web/js/round.js` | the round screen: the phases, the questions, the techniques, pause |
 | `web/js/review.js`, `stats.js`, `search.js`, `settings.js` | the other screens |
-| `web/js/main.js` | the router (`#home`, `#round`, `#review/<id>`, `#stats`, `#search`, `#settings`) and the home screen |
+| `web/js/main.js` | the router (`#home`, `#setup`, `#round`, `#review/<id>`, `#stats`, `#search`, `#settings`), the home screen (it fits one phone screen) and the new round's choices |
+| `web/js/install.js` | on a phone in the browser: how to put the app on the home screen |
 | `web/sw.js` | the service worker: network first, the cache when offline |
 | `tools/texts.py` | parses and checks the texts and writes the bank |
 | `tools/check.py` | the checks (below) |

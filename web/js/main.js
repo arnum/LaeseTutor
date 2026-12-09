@@ -36,6 +36,7 @@ function route() {
   if (h === "#stats") return statsOpen();
   if (h === "#settings") return settingsOpen();
   if (h === "#search") return searchOpen();
+  if (h === "#setup") return setupOpen();
   homeOpen();
 }
 
@@ -56,9 +57,12 @@ function newRound() {
   if (!roundNew(S.variant)) alert("Der er ingen tekster, der passer til dit valg.");
 }
 
+// The home screen fits one phone screen: the round in progress, a new round with your last choices (they are
+// changed on their own screen, #setup), a tile for Søg and Statistik, and the settings' gear at the top
 function homeOpen() {
   const S = settings(),
-    cur = store.get("current");
+    cur = store.get("current"),
+    busy = !!(cur && TX.get(cur.text));
   const unreadAll = TX.unread().length,
     unread = TX.unread(S.filter).length;
   const firsts = SCORE.firsts(),
@@ -67,40 +71,27 @@ function homeOpen() {
   if (!unreadAll)
     warn = `Alle ${TEXTBANK.length} tekster er læst. Nye runder tæller ikke med i målingen, før der kommer flere tekster.`;
   else if (unreadAll <= TEXT_WARN)
-    warn = `Kun ${unreadAll} ulæste ${unreadAll === 1 ? "tekst" : "tekster"} tilbage. Bed om flere tekster i god tid: en tekst tæller kun med første gang, du læser den.`;
-  const chip = (group, val, label, on) => `<button class="chip${on ? " on" : ""}" data-g="${group}" data-v="${val}">${esc(label)}</button>`;
+    warn = `Kun ${unreadAll} ulæste ${unreadAll === 1 ? "tekst" : "tekster"} tilbage. Bed om flere i god tid: en tekst tæller kun første gang.`;
+  const choice = [VARIANTS[S.variant].name, S.filter.level ? LEVELS[S.filter.level] : "", S.filter.genre ? GENRES[S.filter.genre] : ""]
+    .filter(Boolean)
+    .join(" · ");
   main.innerHTML = `
-  <header class="hero"><img src="icon.svg" alt=""><div><h1>LæseTutor</h1><p class="sub">Øv til læseprøven, fem minutter ad gangen</p></div></header>
-  ${cur && TX.get(cur.text) ? `<section class="card banner"><p>Du har en runde i gang: <b>${esc(TX.get(cur.text).title)}</b></p>
+  <header class="hero"><img src="icon.svg" alt=""><div><h1>LæseTutor</h1><p class="sub">Øv til læseprøven, fem minutter ad gangen</p></div>
+    <button class="btn gear" data-go="#settings" aria-label="Indstillinger" title="Indstillinger">${ICONS.settings}</button></header>
+  ${installHtml()}
+  ${busy ? `<section class="card banner"><p>Du har en runde i gang: <b>${esc(TX.get(cur.text).title)}</b></p>
     <div class="actions left"><button class="btn primary" id="cont">Fortsæt</button><button class="btn" id="drop">Afbryd</button></div></section>` : ""}
   ${warn ? `<section class="card warn"><p>${warn}</p></section>` : ""}
   <section class="card">
-    <h2>Ny runde</h2>
-    <div class="chips" id="variant">${Object.entries(VARIANTS).map(([k, v]) => chip("variant", k, v.name, S.variant === k)).join("")}</div>
-    <p class="sub">${esc(VARIANTS[S.variant].about)}</p>
-    <div class="filters">
-      <div class="chips small">${chip("level", "", "Alle niveauer", !S.filter.level)}${[1, 2, 3].map((l) => chip("level", l, LEVELS[l], +S.filter.level === l)).join("")}</div>
-      <div class="chips small">${chip("genre", "", "Alle typer", !S.filter.genre)}${Object.entries(GENRES).map(([k, v]) => chip("genre", k, v, S.filter.genre === k)).join("")}</div>
-    </div>
-    <button class="btn primary big" id="new">Start</button>
-    <p class="sub">Ulæste tekster: ${unread}${S.filter.level || S.filter.genre ? ` af dit valg (${unreadAll} i alt)` : ` af ${TEXTBANK.length}`}</p>
+    <div class="nrhead"><div><h2>Ny runde</h2><p class="sub">${esc(choice)} · ${unread} ulæste${S.filter.level || S.filter.genre ? ` af ${unreadAll}` : ""}</p></div>
+      <button class="btn" data-go="#setup">Vælg ›</button></div>
+    <button class="btn ${busy ? "" : "primary "}big" id="new">Start</button>
   </section>
   <nav class="tiles">
-    ${tile("#search", "search", "Søg", "Find ord hurtigt i en tekst, du har læst")}
-    ${tile("#stats", "stats", "Statistik", nm ? `Dit normale: <b>${Math.round(nm.med)}</b> ord/min, typisk ${Math.round(nm.lo)}–${Math.round(nm.hi)}` : `Dit normale vises efter ${SCORE.NORMAL_MIN} tekster`)}
-    ${tile("#settings", "settings", "Indstillinger", "Skrift, tempo og dine data")}
+    ${tile("#search", "search", "Søg", "Find ord hurtigt")}
+    ${tile("#stats", "stats", "Statistik", nm ? `Dit normale: <b>${Math.round(nm.med)}</b> ord/min` : "Dine tal og fremskridt")}
   </nav>`;
-  main.querySelectorAll(".chip").forEach(
-    (b) =>
-      (b.onclick = () => {
-        const g = b.dataset.g,
-          v = b.dataset.v;
-        if (g === "variant") S.variant = v;
-        else S.filter[g] = v;
-        saveSettings(S);
-        homeOpen();
-      })
-  );
+  bindInstall(homeOpen);
   $("#new").onclick = newRound;
   if ($("#cont")) $("#cont").onclick = () => go("#round");
   if ($("#drop"))
@@ -110,6 +101,51 @@ function homeOpen() {
       REC.close(false);
       homeOpen();
     };
+}
+
+// The next round's choices, one section each: the technique, the level, the kind of text. Each level and kind says
+// how many unread texts it has (with the other choice as it is). Kept in the settings, so Start on the home screen
+// uses them.
+function setupOpen() {
+  const S = settings(),
+    f = S.filter;
+  const n = (level, genre) => TX.unread({ level, genre }).length;
+  const on = (a, b) => String(a) === String(b);
+  const row = (g, v, label, sub, count, cur) =>
+    `<button class="choice${on(v, cur) ? " on" : ""}" role="radio" aria-checked="${on(v, cur)}" data-g="${g}" data-v="${v}"><span class="cl"><b>${esc(label)}</b>${sub ? `<span>${esc(sub)}</span>` : ""}</span>${count == null ? "" : `<span class="cn">${count} ulæste</span>`}</button>`;
+  const seg = (v, label) =>
+    `<button class="${on(v, f.level) ? "on" : ""}" role="radio" aria-checked="${on(v, f.level)}" data-g="level" data-v="${v}"><b>${esc(label)}</b><span>${n(v, f.genre)} ulæste</span></button>`;
+  main.innerHTML = `${topBar("Ny runde")}
+  <section class="card">
+    <h2>Teknik</h2>
+    <div class="choices" role="radiogroup" aria-label="Teknik">${Object.entries(VARIANTS).map(([k, v]) => row("variant", k, v.name, v.about, null, S.variant)).join("")}</div>
+  </section>
+  <section class="card">
+    <h2>Niveau</h2>
+    <div class="seg" role="radiogroup" aria-label="Niveau">${seg("", "Alle")}${[1, 2, 3].map((l) => seg(l, LEVELS[l])).join("")}</div>
+  </section>
+  <section class="card">
+    <h2>Teksttype</h2>
+    <div class="choices" role="radiogroup" aria-label="Teksttype">${row("genre", "", "Alle typer", "Skiftevis, så du får dem alle", n(f.level, ""), f.genre)}${Object.entries(GENRES)
+      .map(([k, v]) => row("genre", k, v, GENRE_ABOUT[k], n(f.level, k), f.genre))
+      .join("")}</div>
+  </section>
+  <div class="startbar"><button class="btn primary big" id="start">Start</button>
+    <p class="sub">Ulæste tekster: ${n(f.level, f.genre)}${f.level || f.genre ? ` af dit valg (${TX.unread().length} i alt)` : ` af ${TEXTBANK.length}`}</p></div>`;
+  main.querySelectorAll("[data-g]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        const g = b.dataset.g,
+          v = b.dataset.v;
+        if (g === "variant") S.variant = v;
+        else S.filter[g] = v;
+        saveSettings(S);
+        const y = window.scrollY;
+        setupOpen();
+        window.scrollTo(0, y);
+      })
+  );
+  $("#start").onclick = newRound;
 }
 
 window.addEventListener("hashchange", route);

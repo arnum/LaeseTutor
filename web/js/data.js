@@ -5,7 +5,9 @@
 // (score.js), so the scoring can change later and the whole history is scored again.
 const DATA_KEYS = {
   dataV: { about: "the version of the stored data (DATA_V)" },
-  settings: { about: "the settings on this device: font size, technique, filters, the pacer's and the overview's speed" },
+  settings: {
+    about: "the settings on this device: font size, technique, filters, the pacer's and the overview's speed, the home screen guide hidden",
+  },
   rounds: { exp: "rounds", reset: true, about: "every round: the text, its rev, the technique and the events" },
   drills: { exp: "drills", reset: true, about: "every search drill: the words to find, the time and the misses" },
   current: { reset: true, about: "the round in progress, so it can go on after a break or a reload" },

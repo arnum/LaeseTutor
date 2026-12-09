@@ -17,6 +17,9 @@ end. Per search drill: each word, its time, the wrong taps, and whether the page
   texts of one level, once there are 20 or more first readings.
 - **The trend: last 10 against the 10 before.** "Up" only when the new median is above the old 75 % point. It needs 16
   first readings to say anything. Check: how often it says "up" or "down" when nothing changed (shuffle the order).
+- **Week against week.** The verdict needs 3 values in each of the two weeks, and the new median outside the old
+  week's middle half. With 3 to 5 values a week the middle half is wide, so it will mostly say "uændret". Check: how
+  many values a week there are, and whether a rolling window (the last 7 days against the 7 before) says more.
 - **The levels are not comparable.** Effective speed on a hard text is lower; your normal mixes the levels unless
   filtered. Options: a normal per level, or a factor per level (from your own medians per level) so all count on one
   scale. Check: the median per level once each has 5 first readings.

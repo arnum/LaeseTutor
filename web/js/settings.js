@@ -37,7 +37,9 @@ function settingsOpen() {
     </div>
     <p class="sub" id="msg"></p>
   </section>
+  ${installHtml(true)}
   <section class="card"><p class="sub">LæseTutor · udgave ${APP_BUILD} · ${TEXTBANK.length} tekster</p></section>`;
+  bindInstall(settingsOpen);
   $("#fonts").onclick = (e) => {
     const b = e.target.closest(".chip");
     if (!b) return;

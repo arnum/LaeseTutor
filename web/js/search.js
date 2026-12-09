@@ -91,24 +91,32 @@ function flash(el, how) {
   setTimeout(() => el.classList.remove(how), 450);
 }
 
-// A drill's score: the median time a word took (words where the page was hidden left out), and the wrong taps
-function drillScore(d) {
-  const ms = d.targets.filter((x) => !x.away).map((x) => x.ms);
-  return { med: ms.length ? SCORE.quantile(ms, 0.5) : null, miss: d.targets.reduce((a, x) => a + x.miss, 0), n: d.targets.length };
-}
-
+// How the drill went (SCORE.drill), and where it lies among your drills before it
 function searchResult(d) {
-  const s = drillScore(d);
-  const before = store.get("drills", []).filter((x) => x.id !== d.id).map((x) => drillScore(x).med);
+  const s = SCORE.drill(d);
+  const before = store
+    .get("drills", [])
+    .filter((x) => x.id !== d.id)
+    .map((x) => SCORE.drill(x))
+    .sort((a, b) => a.start - b.start)
+    .map((x) => x.med)
+    .filter((x) => x != null)
+    .slice(-SCORE.NORMAL_N);
   const nm = SCORE.normal(before);
-  const sec = (ms) => (ms / 1000).toLocaleString("da-DK", { maximumFractionDigits: 1 });
+  const sec = (ms) => r1(ms == null ? null : ms / 1000);
+  let place;
+  if (s.med == null) place = "Siden var skjult under hele øvelsen, så den tæller ikke med.";
+  else if (before.length < SCORE.NORMAL_MIN)
+    place = `Når du har lavet ${SCORE.NORMAL_MIN} øvelser, kan du se, hvordan en øvelse ligger i forhold til dine andre.`;
+  else place = `Hurtigere end ${SCORE.place(s.med, before, true)} af dine ${before.length} øvelser før denne.`;
   main.innerHTML = `${topBar("Søg")}
   <section class="card result">
     <p class="big">${sec(s.med)} sek. pr. ord</p>
-    <p class="sub">${s.n} ord · ${s.miss} forkerte tryk</p>
-    ${nm ? `<p class="place">Dit normale: ${sec(nm.med)} sek. pr. ord, typisk ${sec(nm.lo)}–${sec(nm.hi)}.</p>` : ""}
+    <p class="sub">${s.n} ord · ${s.miss} forkerte tryk${s.text ? ` · ${esc(s.text.title)}` : ""}</p>
+    <p class="place">${place}</p>
+    ${nm ? `<p class="sub">Dit normale: ${sec(nm.med)} sek. pr. ord, typisk ${sec(nm.lo)}–${sec(nm.hi)}.</p>` : ""}
   </section>
-  <div class="actions"><button class="btn primary" id="again">Igen</button><button class="btn" id="home">Forsiden</button></div>`;
+  <div class="actions"><button class="btn primary" id="again">Igen</button><button class="btn" data-go="#stats">Statistik</button><button class="btn" id="home">Forsiden</button></div>`;
   $("#again").onclick = () => (location.hash === "#search" ? searchOpen() : go("#search"));
   $("#home").onclick = () => go("#home");
 }

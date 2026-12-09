@@ -69,6 +69,7 @@ function reviewOpen(id) {
       ${cloze ? "" : `<div><b>${fmt(s.wpmRead)}</b><span>Læsetempo, ord/min</span></div>`}
       <div><b>${fmt(s.eff)}</b><span>Effektivt tempo, ord/min</span></div>
     </div>
+    <p class="sub">${cloze ? "" : "Læsetempo: mens du læste teksten. "}Effektivt tempo: hele runden, ganget med hvor meget du forstod.</p>
     <p class="place">${place}</p>
     ${r.rev !== t.rev ? `<p class="sub">Teksten er rettet, siden runden blev læst.</p>` : ""}
   </section>
