@@ -167,16 +167,20 @@ def app_run(b, url, name, size):
     n_texts = pg.evaluate("TEXTBANK.length")
     report(f"Ulæste tekster: {n_texts} af {n_texts}" in pg.inner_text("body"), tag + "the home screen opens")
 
-    # a round with each technique, a cloze text, and a text with a click and an order question (each one not read yet)
+    # a round with each technique, then a cloze text, a text with a click question and one with an order question
+    # (each one not read yet)
     unseen = "TEXTBANK.find((t) => !TX.seen().has(t.id) && %s)"
-    plan = [("normal", None), ("qfirst", None), ("skim", None), ("pacer", None),
-            ("normal", "t.genre === 'cloze'"),
-            ("normal", "t.qs.some((q) => q.kind === 'click') && t.qs.some((q) => q.kind === 'order')")]
-    for variant, want in plan:
+    plan = [("normal", None, ""), ("qfirst", None, ""), ("skim", None, ""), ("pacer", None, ""),
+            ("normal", "t.genre === 'cloze'", "a cloze text"),
+            ("normal", "t.qs.some((q) => q.kind === 'click')", "a click question"),
+            ("normal", "t.qs.some((q) => q.kind === 'order')", "an order question")]
+    played = 0
+    for variant, want, what in plan:
         tid = pg.evaluate("(%s || {}).id" % (unseen % want)) if want else None
         if want and not tid:
-            report(False, tag + f"a text with {want} to play")
+            report(False, tag + f"an unread text with {what} to play")
             continue
+        played += 1
         pg.evaluate(f"roundNew({json.dumps(variant)}, {json.dumps(tid)})")
         pg.wait_for_selector("#round")
         end = pg.evaluate(PLAY)
@@ -187,7 +191,7 @@ def app_run(b, url, name, size):
         report(ok, tag + f"a {variant} round{' on ' + tid if tid else ''} is played to the review", end)
     n = pg.evaluate("store.get('rounds', []).length")
     firsts = pg.evaluate("SCORE.firsts().length")
-    report(n == len(plan) and firsts == len(plan), tag + "each round is kept, each a first reading", f"{n} rounds, {firsts} firsts")
+    report(n == played and firsts == played, tag + "each round is kept, each a first reading", f"{played} played, {n} rounds, {firsts} firsts")
     times = pg.evaluate("store.get('rounds', []).map((r) => SCORE.times(r).active)")
     report(all(t > 0 for t in times), tag + "each round has its time", str(times))
 
@@ -214,7 +218,8 @@ def app_run(b, url, name, size):
     pg.wait_for_selector(".tiles")
     pg.click(".tile[data-go='#stats']")
     pg.wait_for_selector("#chart svg")
-    report(pg.locator("#chart circle.dot").count() == len(plan) + 1, tag + "the statistics show each first reading")
+    dots = pg.locator("#chart circle.dot").count()
+    report(dots == played + 1, tag + "the statistics show each first reading", f"{dots} dots for {played + 1} rounds")
     pg.click(".top .back")
     pg.wait_for_selector(".tile[data-go='#search']")
     pg.click(".tile[data-go='#search']")
