@@ -1,0 +1,84 @@
+title: Er e-sport overhovedet sport?
+genre: debate
+level: 3
+---
+Klumme af Lars Bøgh, idrætslærer
+
+Hver gang jeg nævner e-sport på lærerværelset, deler rummet sig i to lejre. Den ene lejr himler med øjnene: Sport handler om sved, muskler og frisk luft, ikke om at sidde stille foran en skærm. Den anden lejr peger på de fyldte arenaer, de professionelle hold og de præmiesummer, som de fleste fodboldspillere kun kan drømme om.
+
+Selv har jeg længe hørt til den første lejr. Men jo mere jeg har undersøgt sagen, desto mindre sikker er jeg blevet.
+
+Lad os begynde med det fysiske. Det er korrekt, at en e-sportsudøver ikke løber ti kilometer i løbet af en kamp. Men skydning og bueskydning er olympiske discipliner, og de kræver heller ikke kondition. Det, de kræver, er præcision, reaktionsevne og koncentration under pres – og det er præcis de egenskaber, en dygtig gamer træner. Professionelle spillere kan foretage flere hundrede præcise handlinger i minuttet.
+
+Dernæst det mentale. Topspillere træner taktik, analyserer modstandernes kampe og arbejder med sportspsykologer. Mange af de bedste hold har i dag også faste træningsprogrammer med løb og styrke, fordi en sund krop giver en skarpere hjerne.
+
+Når det er sagt, er der et argument, jeg ikke kan afvise: Bag de fleste e-sportsturneringer står de virksomheder, som ejer spillene. De kan ændre reglerne fra den ene dag til den anden, hvis det gavner salget. Det minder mere om underholdningsindustri end om en forening, hvor medlemmerne selv bestemmer.
+
+Måske er spørgsmålet derfor forkert stillet. I stedet for at diskutere, om e-sport er sport, burde vi spørge, hvad vi vil have ud af det. For mange unge er det det sted, hvor de oplever fællesskab, disciplin og glæden ved at blive bedre. Det er værd at tage alvorligt, uanset hvad vi kalder det.
+---
+1 text | Hvem har skrevet teksten?
+- En professionel gamer
++ En idrætslærer
+- En sportsjournalist
+- En elev
+@ Klumme af Lars Bøgh, idrætslærer
+
+2 find | Hvad mener den ene lejr, at sport handler om?
++ Sved, muskler og frisk luft
+- Præmiesummer og arenaer
+- Taktik og koncentration
+- Fællesskab og disciplin
+@ Sport handler om sved, muskler og frisk luft
+
+3 combine | Hvorfor nævner forfatteren skydning og bueskydning?
++ For at vise, at nogle anerkendte sportsgrene heller ikke kræver kondition
+- For at foreslå, at gamere skal skifte til skydning
+- For at sige, at de er mere populære end e-sport
+- For at vise, at de er farlige
+@ Men skydning og bueskydning er olympiske discipliner, og de kræver heller ikke kondition.
+
+4 find | Hvilke egenskaber træner en dygtig gamer ifølge teksten?
+- Kondition og styrke
++ Præcision, reaktionsevne og koncentration under pres
+- Hurtighed og udholdenhed
+- Smidighed og balance
+@ præcision, reaktionsevne og koncentration under pres
+
+5 combine | Hvorfor træner mange e-sportshold også løb og styrke?
++ Fordi en sund krop giver en skarpere hjerne
+- Fordi reglerne kræver det
+- Fordi de vil skifte til fodbold
+- Fordi sportspsykologerne vil have det
+@ fordi en sund krop giver en skarpere hjerne
+
+6 interpret | Hvordan har forfatterens holdning udviklet sig?
++ Han var skeptisk, men er blevet mere i tvivl.
+- Han var begejstret, men er blevet skeptisk.
+- Han har hele tiden ment, at e-sport er sport.
+- Han har ingen holdning til spørgsmålet.
+@ Selv har jeg længe hørt til den første lejr. Men jo mere jeg har undersøgt sagen, desto mindre sikker er jeg blevet.
+
+7 combine | Hvilket argument imod e-sport kan forfatteren ikke afvise?
++ At virksomhederne bag spillene kan ændre reglerne for at sælge mere
+- At gamere ikke bevæger sig
+- At der ikke er nogen tilskuere
+- At præmiesummerne er for små
+@ Bag de fleste e-sportsturneringer står de virksomheder, som ejer spillene.
+@ De kan ændre reglerne fra den ene dag til den anden, hvis det gavner salget.
+
+8 word | Hvad betyder det, at lærerværelset "deler sig i to lejre"?
++ Lærerne bliver delt i to grupper med hver sin mening.
+- Lærerne tager på lejrtur.
+- Lærerværelset bliver bygget om.
+- Lærerne holder pause på skift.
+@ deler rummet sig i to lejre
+
+9 word | "himler med øjnene" – hvad viser det?
++ At man synes, noget er dumt eller irriterende
+- At man er træt
+- At man er overrasket og glad
+- At man ikke kan se ordentligt
+@ Den ene lejr himler med øjnene
+
+10 interpret click | Klik på den sætning, hvor forfatteren foreslår at stille et andet spørgsmål i stedet.
+@ burde vi spørge, hvad vi vil have ud af det

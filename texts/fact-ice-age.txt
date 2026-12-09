@@ -1,0 +1,89 @@
+title: Landskabet, isen lavede
+genre: fact
+level: 3
+---
+Står man på en bakke i Østjylland og kigger ud over landskabet, ser man spor af noget, der skete for mere end 15.000 år siden. Dengang var store dele af Danmark dækket af is, der mange steder var over en kilometer tyk. Næsten alt, hvad vi i dag kalder dansk natur, er formet af den is.
+
+## Gletsjere fra nord og øst
+
+Under den sidste istid gled enorme gletsjere ind over Danmark fra Norge og Sverige og senere fra Østersøen. Isen skubbede sten, grus og ler foran sig og under sig, og da den smeltede, blev materialet efterladt i bunker og bakker. Det kaldes moræne. Mange af de store sten, man finder på marker og strande, er slæbt hertil fra Skandinavien. De kaldes vandreblokke.
+
+Isen nåede imidlertid aldrig ud over hele landet. Den standsede ved en grænse, der løber ned gennem Midtjylland, og som geologerne kalder hovedopholdslinjen. Det forklarer en af Danmarks tydeligste forskelle.
+
+## To slags landskab
+
+Øst for linjen er landskabet bakket, fordi isen har efterladt sine morænebunker dér. Vest for linjen er det fladt. Her løb smeltevandet ud fra isen i brede floder og aflejrede sand og grus i store, flade sletter. Sandet er næringsfattigt, og derfor var det vestjyske land i århundreder svært at dyrke. Heden bredte sig, og først med moderne gødning og vanding blev mange af hedeområderne til marker.
+
+## Spor i dag
+
+Isens efterladenskaber har haft betydning langt ud over landskabets udseende. Smeltevandet gravede dale, som mange af nutidens søer og åer ligger i. Og leret i den østdanske moræne er frugtbart, hvilket er en del af forklaringen på, at de største landbrug og byer historisk opstod i den østlige del af landet.
+---
+1 find | Hvor tyk var isen mange steder?
+- Omkring 10 meter
+- Omkring 100 meter
++ Over en kilometer
+- Over ti kilometer
+@ der mange steder var over en kilometer tyk
+
+2 word | Hvad er "vandreblokke"?
++ Store sten, som isen har slæbt hertil fra Skandinavien
+- Bakker, der flytter sig
+- Stier for vandrere på heden
+- Isstykker, der flyder i havet
+@ De kaldes vandreblokke.
+
+3 find | Hvad kaldes grænsen, hvor isen standsede?
+- Smeltevandslinjen
++ Hovedopholdslinjen
+- Morænegrænsen
+- Hedelinjen
+@ som geologerne kalder hovedopholdslinjen
+
+4 combine | Hvorfor er Vestjylland fladt?
++ Isen nåede ikke derud, og smeltevandet lagde sand og grus i flade sletter.
+- Vinden har blæst bakkerne væk.
+- Isen var tykkest i vest og pressede landet fladt.
+- Havet har dækket området indtil for nylig.
+@ Isen nåede imidlertid aldrig ud over hele landet.
+@ Her løb smeltevandet ud fra isen i brede floder og aflejrede sand og grus i store, flade sletter.
+
+5 combine | Hvorfor var det vestjyske land længe svært at dyrke?
+- Der lå for mange vandreblokke.
++ Smeltevandet havde lagt næringsfattigt sand.
+- Det var dækket af is indtil for 200 år siden.
+- Der var for mange søer.
+@ aflejrede sand og grus i store, flade sletter
+@ Sandet er næringsfattigt
+
+6 word | Hvad betyder "aflejrede" i teksten?
+- Gravede væk
++ Lagde fra sig
+- Frøs til is
+- Skyllede ud i havet
+@ aflejrede sand og grus
+
+7 interpret | Hvad vil forfatteren opnå med den første sætning?
++ Få læseren til at se landskabet som et spor fra fortiden
+- Anbefale en vandretur i Østjylland
+- Bevise, at bakkerne er nye
+- Beskrive udsigten fra et bestemt hus
+
+8 find | Hvad skete der med mange hedeområder, da man fik moderne gødning og vanding?
+- De blev til skov.
++ De blev til marker.
+- De blev til søer.
+- De blev fredet.
+@ blev mange af hedeområderne til marker
+
+9 interpret | Hvilken sammenhæng peger det sidste afsnit på?
++ At jorden fra istiden har påvirket, hvor folk har bosat sig
+- At byerne ligger, hvor isen var tyndest
+- At søerne er gravet af landmænd
+- At Vestjylland altid har haft flest indbyggere
+@ hvilket er en del af forklaringen på, at de største landbrug og byer historisk opstod i den østlige del af landet
+
+10 text | Hvad er tekstens emne?
+- Klimaforandringer i fremtiden
++ Hvordan istiden har formet Danmarks landskab
+- Livet for mennesker under istiden
+- Hvordan man finder vandreblokke

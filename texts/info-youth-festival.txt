@@ -1,0 +1,101 @@
+title: Ungdomsfestival på Havnen
+genre: info
+level: 3
+---
+Til sommer bliver havneområdet igen omdannet til festivalplads, når Ungdomsfestivalen for tredje år i træk slår dørene op for unge mellem 13 og 17 år. Festivalen er arrangeret af kommunens ungdomsskole i samarbejde med en gruppe frivillige unge, som har stået for alt fra valg af musik til indretning af pladsen.
+
+## Program fredag
+
+- 17.00 Pladsen åbner
+- 18.00 Lokale skolebands på Lillescenen
+- 20.00 Rapperen Kaja på Storescenen
+- 22.30 Festivalen lukker
+
+## Program lørdag
+
+- 12.00 Pladsen åbner – workshops i graffiti, dj og dans
+- 15.00 Talentkonkurrence på Lillescenen
+- 19.00 Bandet Nordlys på Storescenen
+- 21.00 Hovednavnet afsløres på Storescenen
+- 23.00 Festivalen lukker
+
+## Billetter
+
+Et partoutarmbånd til begge dage koster 250 kr. Endagsbilletter koster 150 kr. og kan kun købes, hvis der er flere tilbage efter den 1. juni. Workshopperne er inkluderet i prisen, men har et begrænset antal pladser, så tilmelding sker ved indgangen efter først-til-mølle-princippet.
+
+## Sikkerhed og regler
+
+Festivalen er røgfri og alkoholfri. Personer, der er påvirkede, bliver bortvist uden refusion af billetten. Der er tasketjek ved indgangen, og medbragte drikkevarer skal være i lukkede plastikflasker.
+
+Forældre er velkomne til at hente deres børn, men har ikke adgang til selve festivalpladsen. I stedet er der indrettet en forældrecafé ved indgangen, hvor man kan vente.
+
+Har du spørgsmål under festivalen, så kig efter de frivillige i gule veste. Førstehjælpsteltet ligger ved siden af Lillescenen og er bemandet med sygeplejersker under hele festivalen.
+---
+1 find | Hvem kan deltage i festivalen?
++ Unge mellem 13 og 17 år
+- Alle over 13 år
+- Unge mellem 15 og 18 år
+- Familier med børn
+@ for unge mellem 13 og 17 år
+
+2 find | Hvornår spiller rapperen Kaja?
+- Lørdag kl. 19.00
++ Fredag kl. 20.00
+- Fredag kl. 18.00
+- Lørdag kl. 21.00
+@ 20.00 Rapperen Kaja på Storescenen
+
+3 combine | Hvor mange timer er pladsen åben om lørdagen?
+- 6 timer
+- 9 timer
++ 11 timer
+- 13 timer
+@ 12.00 Pladsen åbner
+@ 23.00 Festivalen lukker
+
+4 combine | Hvor meget sparer man ved at købe et partoutarmbånd frem for to endagsbilletter?
+- Ingenting
++ 50 kr.
+- 100 kr.
+- 150 kr.
+@ Et partoutarmbånd til begge dage koster 250 kr. Endagsbilletter koster 150 kr.
+
+5 word | Hvad betyder "først-til-mølle-princippet"?
++ Dem, der kommer først, får pladserne.
+- Man skal møde op ved møllen.
+- Pladserne bliver trukket lod om.
+- De ældste får plads først.
+@ efter først-til-mølle-princippet
+
+6 word | Hvad betyder "uden refusion af billetten"?
+- Man får en ny billet.
++ Man får ikke pengene for billetten tilbage.
+- Man skal betale billetten igen.
+- Billetten bliver flyttet til næste år.
+@ bliver bortvist uden refusion af billetten
+
+7 interpret | Hvorfor kan endagsbilletter først købes efter den 1. juni, hvis der er flere tilbage?
++ Arrangørerne vil først sælge så mange armbånd til begge dage som muligt.
+- Festivalen varer kun én dag før juni.
+- Programmet bliver først lavet i juni.
+- Endagsbilletter er dyrere end armbånd.
+
+8 find | Hvor kan forældre vente under festivalen?
+- På festivalpladsen ved Lillescenen
++ I forældrecaféen ved indgangen
+- I førstehjælpsteltet
+- Ved Storescenen
+@ indrettet en forældrecafé ved indgangen
+
+9 interpret | Hvorfor nævner teksten, at unge frivillige har stået for alt fra musik til indretning?
++ For at vise, at festivalen er lavet af unge for unge
+- For at undskylde, hvis noget går galt
+- For at forklare, hvorfor billetterne er dyre
+- For at sige, at de voksne ikke har hjulpet
+@ en gruppe frivillige unge, som har stået for alt fra valg af musik til indretning af pladsen
+
+10 text | Hvilken slags tekst er det?
+- En anmeldelse af sidste års festival
++ Et program og praktisk information til gæsterne
+- En nyhedsartikel om en ulykke
+- Et debatindlæg om festivaler

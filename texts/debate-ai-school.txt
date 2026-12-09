@@ -1,0 +1,84 @@
+title: Kunstig intelligens i skolen – snyd eller hjælp?
+genre: debate
+level: 3
+---
+Kronik af Helle Vang, dansklærer og censor
+
+Da lommeregneren kom ind i skolerne i 1970'erne, var mange lærere bekymrede. Ville eleverne glemme at regne? Halvtreds år senere står vi i samme situation, blot med et langt kraftigere værktøj. Programmer med kunstig intelligens kan på få sekunder skrive en stil, opsummere en roman og løse en fysikopgave. Spørgsmålet er ikke længere, om eleverne bruger dem. Det gør de. Spørgsmålet er, hvordan skolen skal forholde sig til det.
+
+Et forbud er fristende, men urealistisk. Programmerne findes på enhver telefon, og det er umuligt at kontrollere, hvad eleverne laver derhjemme. Et forbud vil kun ramme de ærlige.
+
+Omvendt kan vi ikke lade som ingenting. Når en elev afleverer en tekst, som en maskine har skrevet, har eleven ikke lært at skrive. Skrivning er ikke kun en måde at vise, hvad man ved. Det er en måde at tænke på. Den, der aldrig selv har kæmpet med at formulere en tanke, har heller aldrig rigtig tænkt den til ende.
+
+Jeg foreslår derfor en tredje vej. Den vigtigste skrivning skal foregå i skolen, hvor læreren kan følge processen. Til gengæld skal eleverne lære at bruge programmerne kritisk: til at få forklaret et begreb, til at få modspil på deres argumenter eller til at finde fejl i en tekst, de selv har skrevet. Og de skal lære, at programmerne tager fejl – ofte med stor selvsikkerhed.
+
+Lommeregneren gjorde ikke eleverne dårligere til matematik, fordi skolen lærte dem, hvornår den var nyttig, og hvornår de selv skulle regne. Den samme dømmekraft skal vi nu lære dem i forhold til kunstig intelligens. Det er ikke en trussel mod skolen. Det er en ny opgave for den.
+---
+1 text | Hvem har skrevet teksten?
++ En dansklærer
+- En elev
+- En programmør
+- En matematiklærer
+@ Kronik af Helle Vang, dansklærer og censor
+
+2 find | Hvornår kom lommeregneren ind i skolerne?
+- I 1950'erne
++ I 1970'erne
+- I 1990'erne
+- For ti år siden
+@ Da lommeregneren kom ind i skolerne i 1970'erne
+
+3 combine | Hvorfor mener forfatteren, at et forbud ikke virker?
++ Programmerne er overalt, man kan ikke kontrollere eleverne derhjemme, og kun de ærlige rammes.
+- Eleverne vil ikke respektere lærerne.
+- Det er ulovligt at forbyde programmer.
+- Programmerne er for dyre at forbyde.
+@ Programmerne findes på enhver telefon, og det er umuligt at kontrollere, hvad eleverne laver derhjemme. Et forbud vil kun ramme de ærlige.
+
+4 interpret | Hvad mener forfatteren med, at skrivning "er en måde at tænke på"?
++ Man bliver klogere på sine egne tanker, når man selv skal formulere dem.
+- Man skal tænke, før man skriver.
+- Det er lettere at tænke end at skrive.
+- Gode tænkere skriver altid pænt.
+@ Det er en måde at tænke på.
+
+5 find | Hvor skal den vigtigste skrivning ifølge forfatteren foregå?
+- Derhjemme
++ I skolen
+- På biblioteket
+- I programmerne
+@ Den vigtigste skrivning skal foregå i skolen
+
+6 combine | Hvilke måder at bruge programmerne på foreslår forfatteren?
++ At få forklaret begreber, få modspil og finde fejl i egne tekster
+- At skrive stile og opsummere romaner
+- At løse fysikopgaver og snyde til prøver
+- At oversætte tekster og lave lektier
+@ til at få forklaret et begreb, til at få modspil på deres argumenter eller til at finde fejl i en tekst, de selv har skrevet
+
+7 word | Hvad betyder "modspil" i teksten?
++ Modargumenter, der udfordrer ens egne
+- Et spil mod computeren
+- Musik i baggrunden
+- Hjælp til at stave
+@ til at få modspil på deres argumenter
+
+8 interpret | Hvorfor sammenligner forfatteren med lommeregneren?
++ For at vise, at skolen før har lært eleverne at bruge et nyt værktøj fornuftigt
+- For at sige, at lommeregneren var farligere
+- For at foreslå et forbud mod lommeregnere
+- For at vise, at matematik er vigtigere end dansk
+@ Lommeregneren gjorde ikke eleverne dårligere til matematik
+
+9 word | Hvad betyder "dømmekraft"?
++ Evnen til at vurdere, hvad der er rigtigt at gøre
+- Retten til at straffe nogen
+- Evnen til at regne hurtigt
+- En regel fra skolen
+@ Den samme dømmekraft skal vi nu lære dem
+
+10 text | Hvordan er teksten bygget op?
++ Et historisk eksempel, to løsninger, der afvises, og forfatterens eget forslag
+- En historie om en elev, der snyder
+- En liste med regler for brug af programmer
+- Et interview med en elev og en lærer

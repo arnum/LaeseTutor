@@ -1,0 +1,92 @@
+title: Hvor bliver plastikken af?
+genre: fact
+level: 2
+---
+Hvert år havner flere millioner tons plastik i verdens have. Noget af det kan man se: flasker, poser og fiskenet, der skyller op på strandene. Men det meste forsvinder fra overfladen. Forskere har længe undret sig over, hvor det bliver af.
+
+## Ikke en ø, men en suppe
+
+En del af plastikken samler sig i store områder midt i oceanerne, hvor havstrømmene løber i ring. Det mest kendte område ligger i Stillehavet mellem Californien og Hawaii. Det bliver ofte kaldt en ø af affald, men det er misvisende. Man kan ikke gå på den. Det meste er små stykker, der flyder spredt i vandet som en slags suppe.
+
+Alligevel kan forskerne kun finde en lille del af den plastik, som de regner med er havnet i havet. Resten må være et andet sted.
+
+## Plastik forsvinder ikke – den bliver mindre
+
+Plastik nedbrydes ikke som et æbleskrog. Sol, salt og bølger får den i stedet til at smuldre til mindre og mindre stykker. Til sidst bliver stykkerne så små, at man ikke kan se dem med det blotte øje. Det kaldes mikroplast. Mikroplast synker, og den er fundet både i sand på havbunden, i is fra Arktis og i maven på fisk, muslinger og fugle.
+
+Det er her, problemet bliver vores eget. Når vi spiser fisk og skaldyr, kan vi også få mikroplast i os. Forskerne ved endnu ikke præcist, hvad det betyder for vores helbred.
+
+## Hvad kan man gøre?
+
+Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre affaldssystemer, især i de lande, hvor meget affald i dag ender direkte i floderne. Men også i Danmark kan man gøre en forskel: Mindre engangsplastik og bedre sortering betyder, at mindre plastik ender i naturen.
+---
+1 find | Hvor ligger det mest kendte område med plastik i havet?
+- I Atlanterhavet ved Grønland
++ I Stillehavet mellem Californien og Hawaii
+- I Østersøen
+- Ved Arktis
+@ Det mest kendte område ligger i Stillehavet mellem Californien og Hawaii.
+
+2 combine | Hvorfor er det misvisende at kalde området en ø af affald?
++ Det meste er små stykker, der flyder spredt i vandet.
+- Området er meget mindre, end man tror.
+- Affaldet ligger på havbunden.
+- Der er kun fiskenet og ingen flasker.
+@ Man kan ikke gå på den.
+@ Det meste er små stykker, der flyder spredt i vandet som en slags suppe.
+
+3 find | Hvad får ifølge teksten plastik til at smuldre?
+- Bakterier og fisk
++ Sol, salt og bølger
+- Kulde og is
+- Kemikalier fra fabrikker
+@ Sol, salt og bølger får den i stedet til at smuldre
+
+4 word | Hvad betyder "med det blotte øje"?
+- Med lukkede øjne
++ Uden lup eller mikroskop
+- Kun i dagslys
+- Med ét øje
+@ så små, at man ikke kan se dem med det blotte øje
+
+5 find | Hvor er mikroplast fundet ifølge teksten?
++ I sand på havbunden, i is fra Arktis og i dyr
+- Kun i fisk fra Stillehavet
+- I drikkevand fra danske vandværker
+- I regnvand og skyer
+@ den er fundet både i sand på havbunden, i is fra Arktis og i maven på fisk, muslinger og fugle
+
+6 combine | Hvordan kan mikroplast ende i mennesker?
+- Gennem luften ved stranden
++ Gennem fisk og skaldyr, som har fået den i sig
+- Gennem huden, når man bader
+- Det kan den ikke
+@ i maven på fisk, muslinger og fugle
+@ Når vi spiser fisk og skaldyr, kan vi også få mikroplast i os.
+
+7 interpret | Hvorfor skriver forfatteren "Det er her, problemet bliver vores eget"?
+- For at sige, at det er danskernes skyld
++ For at vise, at plastikken også kan ramme mennesker
+- For at sige, at problemet er løst
+- For at skifte til et helt andet emne
+@ Det er her, problemet bliver vores eget.
+
+8 word | "Det bliver ofte kaldt en ø af affald, men det er misvisende." Hvad betyder "misvisende"?
+- Forkert stavet
++ Giver et forkert billede
+- Meget præcist
+- Svært at udtale
+@ men det er misvisende
+
+9 interpret | Hvorfor sammenligner forfatteren plastik med et æbleskrog?
+- Fordi æbleskrog også ender i havet
++ For at vise, at plastik ikke forsvinder, som naturligt affald gør
+- For at vise, at plastik er lavet af planter
+- Fordi begge dele flyder
+@ Plastik nedbrydes ikke som et æbleskrog.
+
+10 text | Hvilken slags tekst er det?
+- En novelle om en tur på stranden
++ En fagtekst, der forklarer et problem
+- En reklame for affaldssortering
+- Et læserbrev fra en fisker

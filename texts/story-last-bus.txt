@@ -1,0 +1,101 @@
+title: Den sidste bus
+genre: story
+level: 1
+---
+Mikkel kiggede på telefonen. 22.47. Den sidste bus hjem gik 22.50, og stoppestedet lå på den anden side af byen. Han havde lovet sin mor at tage den. Han havde lovet det to gange.
+
+– Du kan bare sove her, sagde Jonas og smed endnu en pose chips på sofaen. Filmen er ikke engang halvvejs.
+
+Mikkel rystede på hovedet, greb sin jakke og løb.
+
+Gaderne var våde efter regnen. Han løb forbi bageren, der for længst var lukket, forbi skolen, hvor der kun var lys i pedellens vindue, og ned ad bakken mod torvet. Hans lunger brændte. Da han drejede om hjørnet, så han de røde baglygter forsvinde ned ad hovedgaden.
+
+Han stod stille og pustede. Det var ikke særlig koldt, men han frøs alligevel. Han kunne ringe til sin mor. Hun ville komme og hente ham, men hun ville også sige det der med tillid. Han hadede det der med tillid.
+
+Så hørte han en motor bag sig. En lille, gammel bil holdt ind til siden, og ruden blev rullet ned. Det var pedellen, Erik, med en termokande på passagersædet og en hund på bagsædet.
+
+– Er det ikke dig, der bor ude ved Engvej? spurgte han.
+
+Mikkel nikkede.
+
+– Hop ind. Jeg skal samme vej.
+
+Hunden slikkede ham i øret hele vejen hjem. Da Mikkel låste sig ind, var klokken 23.20. Hans mor sad i køkkenet med en kop te.
+
+– Kom du med bussen? spurgte hun.
+
+Mikkel tøvede et øjeblik.
+
+– Nej, sagde han. Jeg missede den. Men jeg kom hjem alligevel.
+
+Hun så på ham længe. Så smilede hun.
+---
+1 find | Hvornår gik den sidste bus?
+- 22.47
++ 22.50
+- 23.20
+- 23.00
+@ Den sidste bus hjem gik 22.50
+
+2 find | Hvad lavede Mikkel og Jonas, før Mikkel løb?
++ De så en film.
+- De spillede computer.
+- De lavede lektier.
+- De spiste aftensmad.
+@ Filmen er ikke engang halvvejs.
+
+3 combine | Hvorfor løb Mikkel i stedet for at sove hos Jonas?
++ Han havde lovet sin mor at tage bussen.
+- Jonas ville ikke have ham til at sove der.
+- Han kunne ikke lide filmen.
+- Han skulle tidligt op.
+@ Han havde lovet sin mor at tage den. Han havde lovet det to gange.
+
+4 word | "bageren, der for længst var lukket". Hvad betyder "for længst"?
++ For lang tid siden
+- For altid
+- Lige nu
+- Snart
+@ der for længst var lukket
+
+5 interpret | Hvad fortæller det, at Mikkel "frøs alligevel", selv om det ikke var koldt?
++ At han var nervøs og ked af situationen
+- At han havde glemt sin jakke
+- At han var ved at blive syg
+- At det begyndte at sne
+@ Det var ikke særlig koldt, men han frøs alligevel.
+
+6 interpret | Hvorfor ringer Mikkel ikke til sin mor?
++ Han vil ikke høre hende tale om tillid.
+- Hans telefon er løbet tør for strøm.
+- Han ved, at hun sover.
+- Han har ikke hendes nummer.
+@ Han hadede det der med tillid.
+
+7 find | Hvem samler Mikkel op?
+- Jonas' far
++ Pedellen Erik
+- Buschaufføren
+- Hans mor
+@ Det var pedellen, Erik
+
+8 combine | Hvorfor kender pedellen sikkert Mikkel?
++ Han arbejder på den skole, Mikkel går på.
+- Han er Mikkels nabo.
+- Han er Jonas' far.
+- Han kører bussen om dagen.
+@ forbi skolen, hvor der kun var lys i pedellens vindue
+@ Det var pedellen, Erik
+
+9 interpret | Hvorfor smiler moren til sidst?
++ Fordi Mikkel fortæller sandheden, selv om han kunne have løjet
+- Fordi hun er glad for, at bussen kom til tiden
+- Fordi hun ikke har lagt mærke til, hvad klokken er
+- Fordi hun synes, det er sjovt, at han løb
+@ Nej, sagde han. Jeg missede den.
+
+10 text | Hvad handler fortællingen især om?
++ Ærlighed og tillid mellem en søn og hans mor
+- Hvordan man når en bus
+- Et venskab mellem to drenge
+- En hund, der finder vej hjem

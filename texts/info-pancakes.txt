@@ -1,0 +1,102 @@
+title: Tynde pandekager
+genre: info
+level: 1
+---
+Pandekager er nemme at lave, og de fleste har allerede det, der skal bruges, i køleskabet. Denne opskrift giver omkring 12 tynde pandekager.
+
+## Du skal bruge
+
+- 3 æg
+- 3 dl hvedemel
+- 5 dl mælk
+- 1 spsk. sukker
+- 1 knivspids salt
+- 2 spsk. smeltet smør og lidt ekstra til panden
+
+## Sådan gør du
+
+Pisk æg, sukker og salt sammen i en skål. Kom melet i, og pisk det sammen med halvdelen af mælken, til dejen er helt jævn uden klumper. Pisk derefter resten af mælken og det smeltede smør i.
+
+Lad dejen hvile i 30 minutter. Så bliver pandekagerne mere smidige og går ikke så let i stykker.
+
+Varm en pande op ved middel varme, og smelt en lille klat smør på den. Hæld cirka en halv dl dej på panden, og vip panden, så dejen fordeler sig i et tyndt lag. Bag pandekagen, til kanten bliver lysebrun og løsner sig, cirka et minut. Vend den med en paletkniv, og bag den anden side i et halvt minut.
+
+Læg de færdige pandekager på en tallerken under et rent viskestykke, så de holder sig varme.
+
+## Gode råd
+
+Hvis den første pandekage mislykkes, så tag det roligt. Det sker for alle, fordi panden ikke er varm nok endnu. Hvis dejen er for tyk, kan du tynde den ud med lidt mere mælk.
+
+Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem som aftensmad, kan du fylde dem med for eksempel spinat og ost.
+---
+1 find | Hvor mange pandekager giver opskriften?
+- Omkring 4
+- Omkring 8
++ Omkring 12
+- Omkring 20
+@ Denne opskrift giver omkring 12 tynde pandekager.
+
+2 find | Hvor meget mælk skal der i dejen i alt?
+- 3 dl
++ 5 dl
+- 2,5 dl
+- 1 liter
+@ 5 dl mælk
+
+3 find order | Sæt trinnene i den rigtige rækkefølge.
+= Pisk æg, sukker og salt sammen.
+= Pisk melet i med halvdelen af mælken.
+= Pisk resten af mælken og smørret i.
+= Lad dejen hvile i 30 minutter.
+= Bag pandekagerne på panden.
+@ Pisk æg, sukker og salt sammen i en skål.
+
+4 find | Hvorfor skal dejen hvile?
++ Så pandekagerne bliver mere smidige og ikke går så let i stykker
+- Så dejen bliver tykkere
+- Så smørret kan nå at smelte
+- Så panden kan nå at blive varm
+@ Så bliver pandekagerne mere smidige og går ikke så let i stykker.
+
+5 combine | Hvor meget mælk skal i dejen sammen med melet?
+- 1 dl
++ 2,5 dl
+- 3 dl
+- 5 dl
+@ pisk det sammen med halvdelen af mælken
+@ 5 dl mælk
+
+6 word | Hvad betyder "smidige"?
+- Sprøde
++ Bløde og lette at bøje
+- Søde
+- Tykke
+@ mere smidige
+
+7 combine | Hvor mange æg skal du bruge, hvis du vil lave omkring 24 pandekager?
++ 6
+- 3
+- 4
+- 12
+@ Denne opskrift giver omkring 12 tynde pandekager.
+@ 3 æg
+
+8 word | Hvad er en "paletkniv"?
++ En flad, bred kniv til at vende med
+- En kniv til at skære frugt med
+- En pensel til smør
+- En stor ske
+@ Vend den med en paletkniv
+
+9 interpret | Hvorfor skriver forfatteren "tag det roligt"?
++ For at berolige læseren, så de ikke giver op
+- For at sige, at man skal bage langsomt
+- For at advare mod en varm pande
+- For at sige, at man skal smide den første pandekage ud
+@ Hvis den første pandekage mislykkes, så tag det roligt.
+
+10 text | Hvordan er opskriften bygget op?
++ Først ingredienserne, så fremgangsmåden og til sidst gode råd
+- Først gode råd og så ingredienserne
+- Som en historie om en familie, der laver mad
+- Kun som en liste uden forklaringer

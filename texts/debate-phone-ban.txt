@@ -1,0 +1,81 @@
+title: Mobilen i skabet har gjort os gladere
+genre: debate
+level: 1
+---
+Af Ida Holm, elev i 9.b
+
+I år har vores skole indført et nyt system. Når vi kommer om morgenen, lægger vi mobilen i et skab i klassen. Vi får den først igen, når skoledagen er slut. Mange af os var sure i starten. Nu, efter et halvt år, vil jeg sige det højt: Det er det bedste, der er sket for min klasse.
+
+Før sad vi i frikvartererne med hver vores skærm. Vi var sammen, men vi snakkede ikke. Nu spiller vi kort, går en tur eller bare snakker. Jeg har lært to klassekammerater at kende, som jeg næsten aldrig havde talt med før.
+
+Også i timerne er der sket noget. Før kunne jeg ikke læse en side uden at kigge på mobilen. Den vibrerede hele tiden. Nu kan jeg koncentrere mig meget længere, og jeg tror, det kan ses på mine karakterer.
+
+Nogle siger, at forældre skal kunne få fat i deres børn. Det er rigtigt. Men de kan bare ringe til skolens kontor, sådan som man gjorde før i tiden. Andre siger, at vi skal lære at styre mobilen selv. Det er jeg enig i. Men det er lettere at lære, når man har oplevet, hvordan det er at være uden.
+
+Jeg ved godt, at ikke alle er enige med mig. Men jeg håber, at flere skoler vil prøve det. Giv det et halvt år. Det gjorde vi, og ingen i min klasse vil tilbage.
+---
+1 text | Hvilken slags tekst er det?
++ Et læserbrev
+- En nyhedsartikel
+- En novelle
+- En vejledning
+
+2 find | Hvornår får eleverne mobilen igen?
+- I frikvarteret
+- Efter frokost
++ Når skoledagen er slut
+- Om fredagen
+@ Vi får den først igen, når skoledagen er slut.
+
+3 find | Hvor længe har skolen brugt systemet, da Ida skriver?
+- En uge
+- En måned
++ Et halvt år
+- Et år
+@ Nu, efter et halvt år, vil jeg sige det højt
+
+4 combine | Hvilke to forbedringer fortæller Ida om?
++ De snakker mere sammen i frikvartererne og koncentrerer sig bedre i timerne.
+- De får længere frikvarterer og færre lektier.
+- Forældrene ringer mindre, og lærerne er gladere.
+- De spiller flere spil og læser flere bøger.
+@ Nu spiller vi kort, går en tur eller bare snakker.
+@ Nu kan jeg koncentrere mig meget længere
+
+5 combine | Hvad svarer Ida dem, der siger, at forældre skal kunne få fat i deres børn?
++ Forældrene kan ringe til skolens kontor.
+- Forældrene kan skrive en sms i frikvarteret.
+- Forældrene behøver ikke at få fat i deres børn.
+- Eleverne kan låne en mobil hos læreren.
+@ Men de kan bare ringe til skolens kontor, sådan som man gjorde før i tiden.
+
+6 interpret | "Vi var sammen, men vi snakkede ikke." Hvad mener Ida?
++ De var det samme sted, men ikke i kontakt med hinanden.
+- De var kærester.
+- De sad på samme bænk og hviskede.
+- De gik i samme klasse.
+@ Vi var sammen, men vi snakkede ikke.
+
+7 interpret | Hvordan har Idas holdning til systemet ændret sig?
++ Hun var sur i starten, men nu er hun glad for det.
+- Hun var glad i starten, men nu er hun træt af det.
+- Hun har hele tiden været imod det.
+- Hun har hele tiden været ligeglad.
+@ Mange af os var sure i starten.
+
+8 word | Hvad betyder "koncentrere sig"?
+- At slappe af
++ At holde tankerne samlet om én ting
+- At snakke med andre
+- At skrive hurtigt
+@ Nu kan jeg koncentrere mig meget længere
+
+9 interpret | Hvorfor skriver Ida "Jeg ved godt, at ikke alle er enige med mig"?
++ For at vise, at hun har tænkt over modargumenterne, så hun virker mere troværdig
+- For at sige, at hun har skiftet mening
+- For at gøre grin med dem, der er uenige
+- For at slutte uden en konklusion
+@ Jeg ved godt, at ikke alle er enige med mig.
+
+10 text click | Klik på den sætning, der siger, hvad Ida vil overbevise læseren om.
+@ Det er det bedste, der er sket for min klasse.

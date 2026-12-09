@@ -1,0 +1,93 @@
+title: Gratis cykelværksted for unge
+genre: info
+level: 1
+---
+Er din kæde hoppet af? Er bremserne slidte, eller har du punkteret? Så kom forbi Cykelstedet. Her kan du reparere din cykel gratis – og lære at gøre det selv.
+
+## Hvor og hvornår?
+
+Cykelstedet ligger i kælderen under Ungdomshuset på Skolevej 12. Indgangen er på bagsiden af huset ved cykelstativerne.
+
+Vi har åbent tirsdag og torsdag fra kl. 15 til 18 i skoleårets uger. I sommerferien holder vi lukket.
+
+## Sådan foregår det
+
+Værkstedet er for unge mellem 12 og 18 år. Du behøver ikke at melde dig til. Du møder bare op med din cykel.
+
+Vi har alt det værktøj, du skal bruge, og der er altid to frivillige mekanikere til stede. De hjælper dig i gang og viser, hvordan du gør. Men det er dig, der skal skrue. Sådan lærer du det bedst, og næste gang kan du klare det hjemme.
+
+## Hvad koster det?
+
+Det er gratis at låne værktøj og at få hjælp. Har du brug for nye dele, som slanger, bremseklodser eller lygter, kan du købe dem hos os til indkøbspris. Det betyder, at vi ikke tjener noget på dem. Du kan betale med MobilePay.
+
+## Vil du være frivillig?
+
+Er du over 16 år og glad for at skrue på cykler? Så kan du blive frivillig hjælper. Du får en gratis cykelhjelm og en tur i Tivoli med de andre frivillige hvert år. Spørg efter Mette, når du kommer forbi.
+---
+1 find | Hvor ligger Cykelstedet?
+- På første sal i Ungdomshuset
++ I kælderen under Ungdomshuset
+- Ved siden af skolen
+- I en container på parkeringspladsen
+@ Cykelstedet ligger i kælderen under Ungdomshuset på Skolevej 12.
+
+2 find | Hvornår har værkstedet åbent?
++ Tirsdag og torsdag fra kl. 15 til 18
+- Hver dag fra kl. 15 til 18
+- Mandag og onsdag fra kl. 15 til 18
+- Tirsdag og torsdag fra kl. 12 til 15
+@ Vi har åbent tirsdag og torsdag fra kl. 15 til 18 i skoleårets uger.
+
+3 combine | Kan du få hjælp til din cykel en tirsdag i slutningen af juli?
+- Ja, fra kl. 15 til 18
+- Ja, men kun hvis du melder dig til
++ Nej, for der er lukket i sommerferien
+- Nej, for der er kun åbent om torsdagen
+@ I sommerferien holder vi lukket.
+
+4 find | Hvad skal du gøre for at komme på værkstedet?
+- Melde dig til på nettet
+- Betale for et medlemskab
++ Bare møde op med din cykel
+- Ringe og bestille tid
+@ Du møder bare op med din cykel.
+
+5 combine | Hvem af disse må bruge værkstedet?
++ En 14-årig med en punkteret cykel
+- En 20-årig, der skal have nye bremser
+- En 10-årig med en ødelagt lygte
+- En voksen, der vil låne værktøj med hjem
+@ Værkstedet er for unge mellem 12 og 18 år.
+
+6 find | Hvorfor skal du selv skrue på din cykel?
++ Så du lærer det og kan klare det selv næste gang
+- Fordi mekanikerne ikke har tid
+- Fordi der ikke er nok værktøj
+- Fordi det er billigere for værkstedet
+@ Sådan lærer du det bedst, og næste gang kan du klare det hjemme.
+
+7 word | Hvad betyder "indkøbspris" her?
++ Den pris, værkstedet selv har betalt for delene
+- En særlig pris for frivillige
+- Prisen i en almindelig cykelbutik
+- En pris, der er højere end normalt
+@ Det betyder, at vi ikke tjener noget på dem.
+
+8 word | Hvad betyder det at have "punkteret"?
+- At kæden er hoppet af
++ At der er hul i slangen, så luften er gået ud
+- At bremserne er slidte
+- At lygten ikke virker
+@ eller har du punkteret
+
+9 interpret | Hvorfor begynder teksten med tre spørgsmål?
++ For at få læseren til at tænke på sine egne problemer med cyklen
+- Fordi forfatteren ikke ved, hvad der er galt med cyklen
+- For at teste, om læseren kan reparere en cykel
+- Fordi der skal svares på dem i en konkurrence
+
+10 text | Hvad er tekstens formål?
++ At få unge til at bruge værkstedet og fortælle, hvordan det foregår
+- At sælge nye cykler
+- At klage over cykler, der står i vejen
+- At forklare, hvordan man skifter en slange

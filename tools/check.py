@@ -1,0 +1,245 @@
+"""The checks that keep LaeseTutor sound. Run before a build; the deploy runs them too.
+
+    python3 tools/check.py            everything: the static checks and a headless run of the app (under a minute)
+    python3 tools/check.py --static   the static checks only (seconds, no browser)
+
+Static:
+  - the texts: every text parses and checks out, and the bank (web/js/textbank.js) is up to date (tools/texts.py)
+  - the scripts: every script in web/js is loaded by index.html and every script index.html loads exists; each parses
+    (node --check, when node is there)
+  - the stored data: every key the code stores is in the data registry (DATA_KEYS in web/js/data.js), and only
+    data.js touches localStorage
+  - the build: APP_BUILD is a date and a letter (2026-12-09a)
+Headless (Playwright for Python, and Chrome or Edge; on Windows: pip install playwright): in a wide and a narrow window, a round with each technique and a cloze
+text is read and answered to the end, a round is paused and continued after a reload, the review and the statistics
+open, a search drill is played, and export -> reset -> import -> export gives the same data. No one's own data is
+needed: the run makes its own.
+Exit code 1 if anything fails.
+"""
+import json, os, re, shutil, socket, subprocess, sys, time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WEB = os.path.join(ROOT, "web")
+JS = os.path.join(WEB, "js")
+FAILS = []
+
+
+def report(ok, what, detail=""):
+    print(("ok    " if ok else "FAIL  ") + what + (": " + detail if detail and not ok else ""))
+    if not ok:
+        FAILS.append(what)
+
+
+def run(*cmd):
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", env=env)
+    return r.returncode, (r.stdout + r.stderr).strip()
+
+
+# ---------------------------------------------------------------- static
+def check_texts():
+    code, out = run(sys.executable, "tools/texts.py", "--check")
+    errs = [l for l in out.split("\n") if l.startswith("ERROR")]
+    report(code == 0, "the texts and the bank", "\n".join(errs)[:800])
+
+
+def check_scripts():
+    html = open(os.path.join(WEB, "index.html"), encoding="utf-8").read()
+    loaded = re.findall(r'<script src="js/([\w.]+)"', html)
+    files = sorted(f for f in os.listdir(JS) if f.endswith(".js"))
+    missing = [f for f in loaded if f not in files]
+    unloaded = [f for f in files if f not in loaded]
+    report(not missing and not unloaded, "index.html loads every script", f"missing {missing}, not loaded {unloaded}")
+    node = shutil.which("node")
+    if not node:
+        print("skip  the scripts parse (node is not installed here; the deploy checks it)")
+        return
+    bad = []
+    for f in files:
+        code, out = run(node, "--check", os.path.join(JS, f))
+        if code:
+            bad.append(f + ": " + out.split("\n")[-1])
+    report(not bad, "the scripts parse", "; ".join(bad))
+
+
+def check_data():
+    src = open(os.path.join(JS, "data.js"), encoding="utf-8").read()
+    block = re.search(r"const DATA_KEYS = \{(.*?)\n\};", src, re.S).group(1)
+    keys = set(re.findall(r"^\s+(\w+): \{", block, re.M))
+    used, touch = set(), []
+    for f in os.listdir(JS):
+        if not f.endswith(".js") or f == "textbank.js":
+            continue
+        s = open(os.path.join(JS, f), encoding="utf-8").read()
+        used |= set(re.findall(r"store\.(?:get|set|del)\(\"(\w+)\"", s))
+        if f != "data.js" and "localStorage" in s:
+            touch.append(f)
+    report(used <= keys, "every stored key is in DATA_KEYS", f"not listed: {sorted(used - keys)}")
+    report(not touch, "only data.js touches localStorage", ", ".join(touch))
+
+
+def check_build():
+    s = open(os.path.join(JS, "build.js"), encoding="utf-8").read()
+    report(bool(re.search(r'APP_BUILD = "\d{4}-\d\d-\d\d[a-z]"', s)), "APP_BUILD is a date and a letter")
+
+
+# ---------------------------------------------------------------- headless
+def free_port():
+    s = socket.socket()
+    s.bind(("127.0.0.1", 0))
+    p = s.getsockname()[1]
+    s.close()
+    return p
+
+
+# Plays the round on screen to the end, through the page as a reader would: the first option, the items in the order
+# shown, a sentence, each gap's first choice
+PLAY = """async () => {
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const click = (el) => el && el.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+  for (let step = 0; step < 60 && location.hash === "#round"; step++) {
+    await wait(30);
+    const act = document.querySelector("#act");
+    if (RS.phase === "qlist" || (RS.phase === "read" && RS.t.genre !== "cloze")) { click(act); continue; }
+    if (RS.phase === "read") {
+      for (const g of document.querySelectorAll("#text .gap")) {
+        click(g); await wait(10);
+        click(document.querySelector(".gapmenu button")); await wait(10);
+      }
+      click(document.querySelector("#act")); continue;
+    }
+    const q = RS.t.qs[RS.qi];
+    if (q.kind === "mc") click(document.querySelector("#qpane .opt"));
+    else if (q.kind === "order") for (let i = 0; i < q.items.length; i++) click(document.querySelectorAll("#qpane .opt:not(.sel)")[0]);
+    else if (q.kind === "click") click(document.querySelector("#text .s"));
+    await wait(10);
+    click(document.querySelector("#act"));
+  }
+  return location.hash;
+}"""
+
+
+def headless():
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        report(False, "headless run", "needs Playwright for Python (pip install playwright)")
+        return
+    port = free_port()
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", str(port), "--directory", WEB],
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(0.8)
+    url = f"http://127.0.0.1:{port}/index.html"
+    try:
+        with sync_playwright() as p:
+            b = launch(p)
+            for name, size in (("wide", {"width": 1280, "height": 800}), ("narrow", {"width": 390, "height": 760})):
+                app_run(b, url, name, size)
+            b.close()
+    finally:
+        srv.terminate()
+
+
+# The browser: $CHROME, else the runner's Chrome (/usr/bin/google-chrome), else the Chrome or Edge installed (Windows),
+# else Playwright's own (python -m playwright install chromium)
+def launch(p):
+    chrome = os.environ.get("CHROME") or ("/usr/bin/google-chrome" if os.path.exists("/usr/bin/google-chrome") else None)
+    if chrome:
+        return p.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
+    for channel in ("chrome", "msedge"):
+        try:
+            return p.chromium.launch(channel=channel)
+        except Exception:
+            pass
+    return p.chromium.launch()
+
+
+def app_run(b, url, name, size):
+    ctx = b.new_context(viewport=size, service_workers="block")
+    pg = ctx.new_page()
+    errs = []
+    pg.on("pageerror", lambda e: errs.append(str(e)))
+    pg.on("console", lambda m: m.type == "error" and errs.append(m.text))
+    pg.on("dialog", lambda d: d.accept())
+    pg.goto(url)
+    pg.wait_for_selector("#new")
+    tag = f"[{name}] "
+    n_texts = pg.evaluate("TEXTBANK.length")
+    report(f"Ulæste tekster: {n_texts} af {n_texts}" in pg.inner_text("body"), tag + "the home screen opens")
+
+    # a round with each technique, a cloze text, and a text with a click and an order question (each one not read yet)
+    unseen = "TEXTBANK.find((t) => !TX.seen().has(t.id) && %s)"
+    plan = [("normal", None), ("qfirst", None), ("skim", None), ("pacer", None),
+            ("normal", "t.genre === 'cloze'"),
+            ("normal", "t.qs.some((q) => q.kind === 'click') && t.qs.some((q) => q.kind === 'order')")]
+    for variant, want in plan:
+        tid = pg.evaluate("(%s || {}).id" % (unseen % want)) if want else None
+        if want and not tid:
+            report(False, tag + f"a text with {want} to play")
+            continue
+        pg.evaluate(f"roundNew({json.dumps(variant)}, {json.dumps(tid)})")
+        pg.wait_for_selector("#round")
+        end = pg.evaluate(PLAY)
+        ok = end.startswith("#review/")
+        if ok:
+            pg.wait_for_selector(".result .big")
+            ok = "rigtige" in pg.inner_text(".result .big")
+        report(ok, tag + f"a {variant} round{' on ' + tid if tid else ''} is played to the review", end)
+    n = pg.evaluate("store.get('rounds', []).length")
+    firsts = pg.evaluate("SCORE.firsts().length")
+    report(n == len(plan) and firsts == len(plan), tag + "each round is kept, each a first reading", f"{n} rounds, {firsts} firsts")
+    times = pg.evaluate("store.get('rounds', []).map((r) => SCORE.times(r).active)")
+    report(all(t > 0 for t in times), tag + "each round has its time", str(times))
+
+    # pause, reload, go on
+    pg.evaluate("roundNew('normal')")
+    pg.wait_for_selector("#round")
+    pg.click("#rpause")
+    report(pg.is_visible("#cover"), tag + "the pause covers the text")
+    pg.reload()
+    pg.wait_for_selector("#round")
+    report(pg.is_visible("#cover"), tag + "after a reload the round waits under the cover")
+    pg.click("#later")
+    pg.wait_for_selector("#cont")
+    pg.click("#cont")
+    pg.wait_for_selector("#round")
+    pg.click("#resume")
+    end = pg.evaluate(PLAY)
+    report(end.startswith("#review/"), tag + "the continued round is played to the end", end)
+    ev = pg.evaluate("store.get('rounds', []).slice(-1)[0].ev.map((e) => e[1])")
+    report("p" in ev and "r" in ev, tag + "the pause is in the record", " ".join(ev))
+
+    # statistics, the search drill
+    pg.evaluate("go('#stats')")
+    pg.wait_for_selector("#chart svg")
+    report(pg.locator("#chart circle.dot").count() == len(plan) + 1, tag + "the statistics show each first reading")
+    pg.evaluate("go('#search')")
+    pg.wait_for_selector("#target")
+    pg.evaluate("""() => { for (let i = 0; i < 20 && SR; i++) {
+        const x = SR.targets[SR.k]; document.querySelector(`#text .w[data-w="${x.wi}"]`).click(); } }""")
+    report(pg.evaluate("store.get('drills', []).length") == 1, tag + "a search drill is played and kept")
+
+    # export -> reset -> import -> export
+    a = pg.evaluate("JSON.stringify({ r: dataExport().rounds, d: dataExport().drills })")
+    pg.evaluate("dataReset()")
+    report(pg.evaluate("store.get('rounds', []).length") == 0, tag + "reset empties the statistics")
+    pg.evaluate(f"dataImport({{ app: 'LaeseTutor', dataV: DATA_V, rounds: JSON.parse({json.dumps(a)}).r, drills: JSON.parse({json.dumps(a)}).d }})")
+    c = pg.evaluate("JSON.stringify({ r: dataExport().rounds, d: dataExport().drills })")
+    report(a == c, tag + "export -> import gives the same data")
+
+    pg.evaluate("go('#settings')")
+    pg.wait_for_selector("#exp")
+    report(not errs, tag + "no errors on the page", "; ".join(errs[:5]))
+    ctx.close()
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    check_texts()
+    check_scripts()
+    check_data()
+    check_build()
+    if "--static" not in sys.argv:
+        headless()
+    print(f"\n{len(FAILS)} failed" if FAILS else "\nall checks pass")
+    sys.exit(1 if FAILS else 0)

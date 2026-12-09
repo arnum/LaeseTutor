@@ -1,0 +1,36 @@
+# Tuning
+
+The scoring is a first guess. Every round is stored as raw events (see README, "The record"), and every number is
+computed by `SCORE` in `web/js/score.js`, so each question below can be settled later from an export, and the whole
+history is scored again. To look at the data: Indstillinger → Eksportér, and put the file in `exports/`.
+
+## What is stored per round
+The text (id and `rev`), the technique and its speed, the layout (split or tabs), the font size, the screen size, and
+the events: each phase's start, each question shown (with its options' order on screen), each answer and change of
+answer, each question left, the text shown or hidden while answering (narrow screens), scrolling (at most once a
+second), pauses, the page hidden, time lost to a reload, the pacer's speed, the overview's time running out, and the
+end. Per search drill: each word, its time, the wrong taps, and whether the page was hidden meanwhile.
+
+## Open questions
+- **Your normal: 10 rounds, the middle half.** Is 10 the right window (the noise between texts against how fast real
+  progress shows)? Is the middle half (25–75 %) the right "typically"? Check: the spread of effective speed between
+  texts of one level, once there are 20 or more first readings.
+- **The trend: last 10 against the 10 before.** "Up" only when the new median is above the old 75 % point. It needs 16
+  first readings to say anything. Check: how often it says "up" or "down" when nothing changed (shuffle the order).
+- **The levels are not comparable.** Effective speed on a hard text is lower; your normal mixes the levels unless
+  filtered. Options: a normal per level, or a factor per level (from your own medians per level) so all count on one
+  scale. Check: the median per level once each has 5 first readings.
+- **The guessing correction for click and order.** A click question's chance is 1 in the number of sentences and an
+  order question's 1 in n!, which is near nothing; a reader who gets the first and last right has understood more than
+  nothing. Options: partial credit for order (pairs in the right order).
+- **Effective speed = words a minute × understanding.** Understanding below the chance level counts as 0, so a fast
+  round with guessed answers scores 0. Is the product the right blend? Check: the rounds where the two pull apart
+  (fast and few right, slow and all right).
+- **The time counts the answering.** Effective speed uses the whole active time (reading and answering), as the test
+  does; læsetempo the reading only. With Spørgsmål først, the time with the questions before the text counts as
+  answering. Check: the share of time in each phase per technique.
+- **Text length.** The texts are 206 to 302 words; longer texts may give a steadier number. Check: the spread of
+  effective speed against the number of words.
+- **The search drill.** The median seconds per word: is a word found by chance (where you happened to look) too
+  noisy? The targets are long words, names and numbers that occur once; numbers may be found faster. Check: time per
+  kind of word.

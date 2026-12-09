@@ -1,0 +1,95 @@
+title: Lån e-bøger og lydbøger i Bogkassen
+genre: info
+level: 2
+---
+Med appen Bogkassen kan du låne e-bøger og lydbøger gratis fra dit bibliotek. Du kan læse og lytte på mobilen, tabletten eller computeren – også når du ikke har internet.
+
+## Kom i gang
+
+- Hent appen Bogkassen der, hvor du plejer at hente apps.
+- Vælg dit bibliotek på listen.
+- Log ind med dit cpr-nummer og den firecifrede pinkode, du bruger på biblioteket. Har du ikke en pinkode, kan du få en ved skranken.
+- Søg efter en titel, eller kig i temaerne på forsiden.
+- Tryk på "Lån". Bogen bliver hentet ned på din enhed.
+
+## Regler for lån
+
+Du kan have op til fem e-bøger og fem lydbøger lånt på samme tid. Et lån varer 30 dage. Når tiden er gået, forsvinder bogen automatisk fra appen, så du kan aldrig få en bøde for at aflevere for sent.
+
+Populære bøger kan være udlånt. Så kan du reservere dem. Du får en besked, når det er din tur, og så har du 48 timer til at låne bogen, før den går videre til den næste i køen.
+
+Hver måned kan du højst låne 15 bøger i alt. Grænsen er sat, fordi biblioteket betaler forlaget for hvert eneste lån.
+
+## Hvis noget går galt
+
+Kan du ikke logge ind, så tjek først, at du har valgt det rigtige bibliotek. Hjælper det ikke, kan du skrive til dit bibliotek via kontaktformularen i appen. Biblioteket svarer inden for to hverdage.
+---
+1 find | Hvad koster det at låne bøger i Bogkassen?
++ Ingenting
+- 30 kr. om måneden
+- Det afhænger af bogen
+- 5 kr. pr. lån
+@ gratis fra dit bibliotek
+
+2 find order | Sæt trinnene i den rigtige rækkefølge.
+= Hent appen.
+= Vælg dit bibliotek.
+= Log ind.
+= Søg efter en bog.
+= Tryk på "Lån".
+@ Hent appen Bogkassen
+
+3 find | Hvad gør man, hvis man ikke har en pinkode?
+- Bruger sit cpr-nummer to gange
++ Får en ved skranken på biblioteket
+- Laver selv en i appen
+- Skriver til forlaget
+@ Har du ikke en pinkode, kan du få en ved skranken.
+
+4 combine | Hvor mange bøger kan man højst have lånt på samme tid?
+- 5
++ 10
+- 15
+- 30
+@ Du kan have op til fem e-bøger og fem lydbøger lånt på samme tid.
+
+5 combine | Du får besked om en reserveret bog mandag kl. 10. Hvornår skal du senest låne den?
+- Mandag kl. 22
+- Tirsdag kl. 10
++ Onsdag kl. 10
+- Fredag kl. 10
+@ så har du 48 timer til at låne bogen
+
+6 word | Hvad betyder det at "reservere" en bog?
++ At stille sig i kø til den
+- At købe den
+- At aflevere den tidligt
+- At give den en anmeldelse
+@ Så kan du reservere dem.
+
+7 interpret | Hvorfor forklarer teksten, at biblioteket betaler for hvert lån?
++ Så læseren forstår, at grænsen på 15 bøger har en grund
+- For at få læseren til at betale noget
+- For at klage over forlagene
+- For at vise, at e-bøger er bedre end papirbøger
+@ Grænsen er sat, fordi biblioteket betaler forlaget for hvert eneste lån.
+
+8 word | Hvad er en "enhed" i teksten?
+- En del af en bog
++ En mobil, tablet eller computer
+- Et bibliotek
+- En måned
+@ Bogen bliver hentet ned på din enhed.
+
+9 find | Hvad skal du gøre først, hvis du ikke kan logge ind?
+- Skrive til biblioteket
++ Tjekke, at du har valgt det rigtige bibliotek
+- Hente appen igen
+- Vente to hverdage
+@ så tjek først, at du har valgt det rigtige bibliotek
+
+10 text | Hvilken slags tekst er det?
++ En vejledning
+- En reklame for et forlag
+- En boganmeldelse
+- Et læserbrev

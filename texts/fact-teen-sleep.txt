@@ -1,0 +1,85 @@
+title: Hvorfor er teenagere trætte om morgenen?
+genre: fact
+level: 2
+---
+Mange forældre kender billedet: Klokken er halv syv, vækkeuret ringer, og teenageren i huset ligner en, der ikke har sovet i en uge. Det er let at tro, at det handler om dovenskab eller for meget skærm. Men forskere peger på en anden forklaring, som ligger i kroppen selv.
+
+## Et ur, der går for sent
+
+Alle mennesker har et indre ur, der styrer, hvornår vi bliver trætte, og hvornår vi vågner. Uret styres blandt andet af hormonet melatonin, som kroppen udskiller, når det bliver mørkt. Melatonin gør os søvnige. Hos børn begynder udskillelsen tidligt på aftenen, men i puberteten rykker den sig. En typisk teenager begynder først at producere melatonin en til to timer senere end et barn. Derfor føler mange unge sig friske klokken elleve om aftenen, selv om de ved, at de burde sove.
+
+Problemet er, at skoledagen ikke rykker sig med. Når uret siger, at man skal sove til klokken otte, men vækkeuret ringer klokken halv syv, mangler man søvn hver eneste hverdag. Forskere kalder det social jetlag, fordi kroppen hele tiden lever i en anden tidszone end kalenderen.
+
+## Skærmen gør det værre
+
+Skærme er ikke årsagen, men de forstærker problemet. Lyset fra en mobiltelefon kan forsinke melatoninen yderligere, og spændende indhold holder hjernen vågen. Den, der scroller i sengen, skubber altså et ur, der i forvejen går for sent.
+
+## Hvad kan man gøre?
+
+Unge har brug for otte til ti timers søvn. Nogle skoler i udlandet har forsøgt at starte en time senere om morgenen, og flere af forsøgene viste, at eleverne sov mere og fik bedre karakterer. Man kan også selv hjælpe uret på vej: dagslys om morgenen, faste sengetider og telefonen uden for soveværelset gør det lettere at falde i søvn i tide.
+---
+1 find | Hvad gør hormonet melatonin ifølge teksten?
+- Det gør os friske om morgenen.
++ Det gør os søvnige.
+- Det gør os sultne om aftenen.
+- Det beskytter øjnene mod skærmlys.
+@ Melatonin gør os søvnige.
+
+2 find | Hvor meget senere begynder en typisk teenager at producere melatonin end et barn?
+- En halv time senere
++ En til to timer senere
+- Tre timer senere
+- Det står ikke i teksten
+@ en til to timer senere end et barn
+
+3 word | Hvad betyder "social jetlag" i teksten?
+- At man er træt efter en lang flyrejse
+- At man har for mange venner at følge med i
++ At kroppens døgnrytme ikke passer til hverdagens tider
+- At man sover dårligt, fordi man er bekymret
+@ fordi kroppen hele tiden lever i en anden tidszone end kalenderen
+
+4 combine | Hvorfor mangler mange teenagere søvn på hverdage?
++ De bliver trætte sent, men skal tidligt op til skole.
+- De bruger mobilen, fordi de keder sig.
+- De sover for længe i weekenden.
+- Skolen starter senere end før.
+@ i puberteten rykker den sig
+@ men vækkeuret ringer klokken halv syv
+
+5 find | Hvor mange timers søvn har unge brug for ifølge teksten?
+- Seks til syv timer
+- Syv til otte timer
++ Otte til ti timer
+- Mindst elleve timer
+@ Unge har brug for otte til ti timers søvn.
+
+6 combine | Hvilken rolle spiller skærme ifølge teksten?
+- De er hovedårsagen til, at unge er trætte.
++ De gør et problem, der i forvejen findes, større.
+- De har ingen betydning for søvnen.
+- De hjælper unge med at falde til ro.
+@ Skærme er ikke årsagen, men de forstærker problemet.
+
+7 interpret | Hvorfor begynder teksten med billedet af vækkeuret klokken halv syv?
+- For at vise, at forældre står for tidligt op
++ For at starte med en situation, som mange læsere kender
+- For at forklare, hvordan et vækkeur virker
+- For at bevise, at teenagere er dovne
+@ Mange forældre kender billedet
+
+8 text click | Klik på den sætning, der viser, at teksten vil gøre op med en udbredt opfattelse.
+@ Men forskere peger på en anden forklaring
+
+9 word | "Den, der scroller i sengen, skubber altså et ur, der i forvejen går for sent." Hvad betyder "i forvejen" her?
+- Om morgenen
++ Allerede
+- Langsomt
+- Til sidst
+@ der i forvejen går for sent
+
+10 text | Hvad er tekstens hovedformål?
+- At sælge et nyt vækkeur
+- At fortælle en personlig historie om søvn
++ At forklare, hvorfor unge sover for lidt, og hvad man kan gøre
+- At kritisere skoler, der starter for sent

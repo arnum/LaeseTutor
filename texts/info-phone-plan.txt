@@ -1,0 +1,91 @@
+title: Sådan vælger du mobilabonnement
+genre: info
+level: 3
+---
+Når du skal have dit første mobilabonnement, kan det være svært at gennemskue tilbuddene. Selskaberne konkurrerer på data, pris og ekstra fordele, og det billigste abonnement er ikke nødvendigvis det, der passer bedst til dig. Her er en gennemgang af, hvad du bør være opmærksom på.
+
+## Hvor meget data bruger du?
+
+Det vigtigste er, hvor meget data du bruger om måneden. Det kan du se under indstillinger på din telefon. Streamer du video eller musik, når du ikke er på wifi, går der hurtigt mange gigabyte. Ser du kun beskeder og sociale medier, er et lille forbrug ofte nok.
+
+## Tre eksempler
+
+- Mini: 10 GB data, fri tale. 79 kr. om måneden.
+- Medium: 50 GB data, fri tale, musiktjeneste inkluderet. 149 kr. om måneden de første seks måneder, derefter 199 kr.
+- Maks: Fri data, fri tale. 249 kr. om måneden. Kræver binding i seks måneder.
+
+## Pas på de små tal
+
+Læg mærke til, om prisen kun gælder i en periode. En lav introduktionspris kan stige markant, når kampagnen udløber. Undersøg også, om der er binding, altså en periode, hvor du ikke kan opsige abonnementet. Er du under 18 år, skal dine forældre som regel underskrive aftalen.
+
+Et abonnement med en gratis musiktjeneste kan virke attraktivt, men det er kun en fordel, hvis du ellers ville have betalt for tjenesten. Regn den samlede pris for et år ud, og sammenlign med, hvad du reelt får.
+
+## Når du rejser
+
+Inden for EU kan du som udgangspunkt bruge din telefon, som du gør derhjemme. Uden for EU kan det derimod blive meget dyrt. Slå data fra, eller køb en rejsepakke, inden du tager af sted.
+---
+1 find | Hvor kan du se, hvor meget data du bruger?
+- På selskabets hjemmeside
++ Under indstillinger på telefonen
+- På regningen fra sidste år
+- I musiktjenesten
+@ Det kan du se under indstillinger på din telefon.
+
+2 find | Hvilket af abonnementerne har fri data?
+- Mini
+- Medium
++ Maks
+- Ingen af dem
+@ Maks: Fri data, fri tale.
+
+3 combine | Hvad koster Medium i alt det første år?
+- 1.788 kr.
++ 2.088 kr.
+- 2.388 kr.
+- 1.494 kr.
+@ 149 kr. om måneden de første seks måneder, derefter 199 kr.
+
+4 combine | Hvad skal du mindst betale i alt, hvis du vælger Maks?
++ 1.494 kr.
+- 249 kr.
+- 2.988 kr.
+- 1.194 kr.
+@ 249 kr. om måneden. Kræver binding i seks måneder.
+
+5 word | Hvad betyder "binding"?
++ En periode, hvor man ikke kan opsige abonnementet
+- En rabat for unge
+- At abonnementet kun virker i Danmark
+- En ekstra pris for data
+@ altså en periode, hvor du ikke kan opsige abonnementet
+
+6 word | Hvad er en "introduktionspris"?
+- Prisen for at oprette sig som kunde
++ En lav pris i starten, som senere stiger
+- Prisen for en ny telefon
+- En pris, der kun gælder i udlandet
+@ En lav introduktionspris kan stige markant, når kampagnen udløber.
+
+7 interpret | Hvad mener teksten om den gratis musiktjeneste?
++ Den er kun en fordel, hvis man ellers ville have betalt for den.
+- Den er altid en god grund til at vælge Medium.
+- Den er et trick, man skal holde sig fra.
+- Den gør Medium billigere end Mini.
+@ men det er kun en fordel, hvis du ellers ville have betalt for tjenesten
+
+8 interpret | Hvem passer Mini bedst til?
++ En, der mest bruger beskeder og sociale medier uden for wifi
+- En, der streamer video i bussen hver dag
+- En, der ofte rejser uden for EU
+- En, der gerne vil have musik med
+@ Ser du kun beskeder og sociale medier, er et lille forbrug ofte nok.
+
+9 find | Hvad bør du gøre, før du rejser uden for EU?
+- Opsige dit abonnement
++ Slå data fra eller købe en rejsepakke
+- Skifte til Maks
+- Ingenting, telefonen virker som derhjemme
+@ Slå data fra, eller køb en rejsepakke, inden du tager af sted.
+
+10 text click | Klik på den sætning, der er tekstens vigtigste råd om at sammenligne tilbud.
+@ Regn den samlede pris for et år ud

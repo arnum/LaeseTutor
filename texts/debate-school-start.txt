@@ -1,0 +1,86 @@
+title: Leder: Lad de store elever møde klokken ni
+genre: debate
+level: 2
+---
+Hver morgen klokken otte sidder tusindvis af teenagere i landets klasselokaler og forsøger at holde øjnene åbne. Det er ikke, fordi de er dovne. Det er, fordi deres krop er indstillet på et andet tidspunkt.
+
+Søvnforskere har i årevis peget på, at unges indre ur går senere end børns og voksnes. En 15-årig bliver typisk først træt sent på aftenen og har stadig brug for omkring ni timers søvn. Regnestykket går ikke op, når vækkeuret ringer kvart over seks.
+
+Derfor bør kommunen gøre som flere skoler i udlandet og lade de ældste klasser møde klokken ni. Erfaringerne derfra er lovende: Eleverne sover mere, kommer sjældnere for sent og er mere opmærksomme i timerne.
+
+Modstanderne har gode argumenter, og dem skal man tage alvorligt. Nogle forældre skal tidligt på arbejde og vil gerne følges med deres børn. Skolebusserne kører efter faste planer. Og hvis skoledagen slutter en time senere, bliver der mindre tid til fritidsjob og sport.
+
+Men ingen af problemerne er uløselige. Skolen kan holde åbent fra klokken otte for dem, der har brug for det, så man kan læse eller spise morgenmad. Busplaner kan laves om. Og en time senere fyraften er en lav pris for elever, der faktisk er vågne, mens de er i skole.
+
+Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan vi se, om erfaringerne fra udlandet holder i Danmark. Det koster ikke meget at prøve – men det kan koste meget at lade være.
+---
+1 text | Teksten er en leder. Hvad er en leder?
++ En artikel, hvor avisen selv siger sin mening
+- En nyhed om en skoleleder
+- Et brev fra en læser
+- En reportage fra en skole
+
+2 find | Hvor mange timers søvn har en 15-årig brug for ifølge teksten?
+- Omkring syv
+- Omkring otte
++ Omkring ni
+- Omkring elleve
+@ har stadig brug for omkring ni timers søvn
+
+3 combine | Hvorfor "går regnestykket ikke op"?
++ Unge bliver trætte sent, men skal tidligt op, så de får for lidt søvn.
+- Eleverne kan ikke regne om morgenen.
+- Skolen har ikke råd til at starte senere.
+- Busserne kører for sent.
+@ En 15-årig bliver typisk først træt sent på aftenen og har stadig brug for omkring ni timers søvn.
+@ Regnestykket går ikke op, når vækkeuret ringer kvart over seks.
+
+4 find | Hvilke erfaringer har man fra skoler i udlandet?
++ Eleverne sover mere og er mere opmærksomme.
+- Eleverne får dårligere karakterer.
+- Forældrene er blevet mere tilfredse.
+- Skolerne har sparet penge.
+@ Eleverne sover mere, kommer sjældnere for sent og er mere opmærksomme i timerne.
+
+5 combine | Hvilket modargument svarer avisen på med, at skolen kan åbne klokken otte?
++ At nogle forældre skal tidligt på arbejde og vil følges med deres børn
+- At skolebusserne kører efter faste planer
+- At der bliver mindre tid til fritidsjob
+- At eleverne er dovne
+@ Nogle forældre skal tidligt på arbejde og vil gerne følges med deres børn.
+@ Skolen kan holde åbent fra klokken otte for dem, der har brug for det
+
+6 word | Hvad betyder "uløselige"?
++ Umulige at løse
+- Lette at løse
+- Dyre
+- Nye
+@ Men ingen af problemerne er uløselige.
+
+7 interpret | Hvorfor skriver avisen, at modstanderne har gode argumenter?
++ For at virke fair og gøre sin egen konklusion mere overbevisende
+- Fordi avisen er enig med modstanderne
+- For at gøre grin med modstanderne
+- Fordi avisen ikke har nogen holdning
+@ Modstanderne har gode argumenter, og dem skal man tage alvorligt.
+
+8 find | Hvad foreslår avisen konkret?
+- At alle skoler starter klokken ni fra næste uge
++ Et forsøg på to skoler i et år
+- At skolebusserne bliver afskaffet
+- At eleverne får lov at sove i timerne
+@ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år.
+
+9 interpret | Hvad mener avisen med den sidste sætning?
++ At det er mere risikabelt ikke at gøre noget end at prøve
+- At forsøget bliver meget dyrt
+- At kommunen skal spare penge
+- At eleverne selv skal betale for forsøget
+@ Det koster ikke meget at prøve – men det kan koste meget at lade være.
+
+10 word | "Det er, fordi deres krop er indstillet på et andet tidspunkt." Hvad betyder "indstillet på" her?
++ Sat til at fungere efter
+- Uenig i
+- Træt af
+- Bange for
+@ deres krop er indstillet på et andet tidspunkt

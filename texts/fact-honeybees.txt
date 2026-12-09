@@ -1,0 +1,89 @@
+title: Bierne og blomsterne
+genre: fact
+level: 1
+---
+Når du spiser et æble, kan du takke en bi. De fleste frugttræer kan nemlig ikke lave frugt, uden at et insekt hjælper dem. Det kaldes bestøvning, og honningbien er en af de vigtigste hjælpere.
+
+## Sådan foregår det
+
+En blomst har et fint, gult pulver, som hedder pollen. For at en blomst kan blive til en frugt, skal den have pollen fra en anden blomst af samme slags. Men blomster kan ikke flytte sig. Derfor lokker de insekter til med farver, duft og sød nektar. Når bien kravler rundt i blomsten for at drikke nektar, sætter pollen sig fast i dens hår. Ved den næste blomst falder noget af det af. Så er blomsten bestøvet.
+
+## Et samfund i kassen
+
+Honningbier lever i store samfund. Om sommeren kan der bo op til 50.000 bier i én bistade. Der er kun én dronning, og hun lægger alle æggene. De fleste andre bier er arbejdere. De samler nektar, passer larverne og holder boet rent. Af nektaren laver bierne honning, som er deres mad om vinteren.
+
+Bierne kan også tale sammen på en særlig måde. Når en bi har fundet mange blomster, flyver den hjem og laver en dans. Dansens retning og fart fortæller de andre bier, hvor maden er.
+
+## Bierne har det svært
+
+I mange lande er der færre vilde bier end før. Der er flere grunde. Mange marker har kun én slags afgrøde, så der er ikke blomster hele sommeren. Nogle sprøjtemidler skader bierne. Og haver med kortklippet græs giver ingen mad.
+
+Du kan selv hjælpe. Lad et hjørne af haven gro vildt, eller så blomster, som bierne kan lide. Så får både bierne og æbletræerne en bedre sommer.
+---
+1 find | Hvad kaldes det fine, gule pulver i blomsten?
+- Nektar
++ Pollen
+- Honning
+- Voks
+@ et fint, gult pulver, som hedder pollen
+
+2 find | Hvor mange bier kan der bo i én bistade om sommeren?
+- Op til 5.000
+- Op til 15.000
++ Op til 50.000
+- Over 100.000
+@ op til 50.000 bier i én bistade
+
+3 combine | Hvordan kommer pollen fra én blomst over til en anden?
++ Det sætter sig i biens hår og falder af ved den næste blomst.
+- Blomsterne bøjer sig ind mod hinanden.
+- Bierne bærer det hjem til dronningen.
+- Vinden blæser det ind i bistaden.
+@ sætter pollen sig fast i dens hår
+@ Ved den næste blomst falder noget af det af.
+
+4 find | Hvem lægger æggene i bistaden?
+- Arbejderne
++ Dronningen
+- Alle bierne skiftes
+- Larverne
+@ hun lægger alle æggene
+
+5 word | "Derfor lokker de insekter til med farver, duft og sød nektar." Hvad betyder "lokker" her?
+- Skræmmer
++ Får til at komme
+- Holder fast
+- Fodrer
+@ Derfor lokker de insekter til
+
+6 find | Hvad fortæller biens dans de andre bier?
+- Hvor mange bier der er i boet
+- At dronningen er syg
++ Hvor maden er
+- At vinteren kommer
+@ hvor maden er
+
+7 combine | Hvad bruger bierne nektaren til?
++ De drikker den og laver honning af den til vinteren.
+- De bygger boet af den.
+- De giver den til blomsterne som tak.
+- De bruger den til at vise vej.
+@ for at drikke nektar
+@ Af nektaren laver bierne honning, som er deres mad om vinteren.
+
+8 interpret | Hvorfor begynder teksten med et æble?
+- Fordi bier spiser æbler
++ For at vise, at bierne betyder noget for den mad, vi spiser
+- For at forklare, hvordan man planter et æbletræ
+- Fordi æbler er den eneste frugt, bier bestøver
+@ Når du spiser et æble, kan du takke en bi.
+
+9 word | "Haver med kortklippet græs giver ingen mad." Hvad er "kortklippet" græs?
++ Græs, der er slået, så det er lavt
+- Græs, der er visnet
+- Græs med mange blomster
+- Kunstigt græs
+@ Og haver med kortklippet græs giver ingen mad.
+
+10 text click | Klik på den sætning, hvor teksten begynder at give læseren gode råd.
+@ Du kan selv hjælpe.

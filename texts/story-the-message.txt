@@ -1,0 +1,91 @@
+title: Beskeden
+genre: story
+level: 3
+---
+Klokken 23.14 skrev Asta beskeden. Den var kort: "Undskyld for i dag. Jeg mente det ikke." Hun læste den igen, slettede "Jeg mente det ikke" og skrev "Det var dumt sagt" i stedet. Så slettede hun det hele.
+
+Det var startet med noget småt. Mathilde havde fortalt i kantinen, at hun skulle til casting til en reklamefilm, og alle havde været begejstrede. Alle undtagen Asta, som uden at tænke sig om sagde, at de sikkert bare skulle bruge nogen, der kunne stå stille i baggrunden. Hun havde ment det som en joke. Ingen grinede. Mathilde rejste sig og gik.
+
+Asta vidste godt, hvorfor hun havde sagt det. Hun havde selv søgt ind på teaterlinjen sidste år og var ikke blevet optaget. Hun havde ikke fortalt nogen om det, heller ikke Mathilde. Når hun tænkte på det, mærkede hun en snært af noget, hun ikke kunne lide at kalde misundelse.
+
+Hun skrev beskeden igen. "Undskyld. Det var ondt sagt, og det handlede om mig, ikke om dig." Det var sandt. Det var næsten for sandt. Hendes tommelfinger svævede over send-knappen.
+
+Hvad nu hvis Mathilde ikke svarede? Hvad nu hvis hun svarede, at det var fint, på den der kolde måde, man skriver "fint" på, når intet er fint?
+
+Klokken 23.31 trykkede hun send.
+
+De tre prikker dukkede op med det samme. De forsvandt. De kom igen. Asta lagde telefonen med skærmen nedad på dynen og stirrede op i loftet.
+
+Da den vibrerede, gik der nogle sekunder, før hun turde vende den.
+
+"Tak," stod der. "Fortæl mig om det i morgen?"
+---
+1 find | Hvornår begyndte Asta at skrive beskeden?
++ 23.14
+- 23.31
+- Om morgenen
+- I kantinen
+@ Klokken 23.14 skrev Asta beskeden.
+
+2 combine | Hvor lang tid gik der, fra Asta begyndte at skrive, til hun sendte beskeden?
+- 3 minutter
++ 17 minutter
+- 31 minutter
+- En time
+@ Klokken 23.14 skrev Asta beskeden.
+@ Klokken 23.31 trykkede hun send.
+
+3 find | Hvad skulle Mathilde?
+- Til teaterprøve
++ Til casting til en reklamefilm
+- Til optagelsesprøve på teaterlinjen
+- Til fødselsdag
+@ hun skulle til casting til en reklamefilm
+
+4 interpret | Hvordan blev Astas "joke" opfattet?
++ Som ond, så ingen grinede.
+- Alle syntes, den var sjov.
+- Ingen hørte den.
+- Mathilde grinede højest.
+@ Ingen grinede. Mathilde rejste sig og gik.
+
+5 combine | Hvorfor sagde Asta det, hun sagde?
++ Hun var selv blevet afvist på teaterlinjen og var misundelig.
+- Hun synes ikke, Mathilde er god til at spille skuespil.
+- Hun ville selv gerne være med i reklamefilmen.
+- Hun var sur over noget, Mathilde havde sagt.
+@ Hun havde selv søgt ind på teaterlinjen sidste år og var ikke blevet optaget.
+@ mærkede hun en snært af noget, hun ikke kunne lide at kalde misundelse
+
+6 word | Hvad er "en snært" af noget?
++ En lille, skarp følelse af det
+- En stor portion
+- En lang samtale
+- En hemmelighed
+@ en snært af noget
+
+7 interpret | Hvad betyder det, at beskeden var "næsten for sandt"?
++ Den viste mere af Astas egne følelser, end hun havde lyst til.
+- Den indeholdt for mange fakta.
+- Den var for lang.
+- Den var ikke helt sand.
+@ Det var næsten for sandt.
+
+8 interpret | Hvad er Asta bange for, når hun tænker på ordet "fint"?
++ At Mathilde svarer høfligt, men stadig er sur
+- At Mathilde bliver glad
+- At Mathilde fortæller det til alle
+- At beskeden ikke bliver sendt
+@ på den der kolde måde, man skriver "fint" på, når intet er fint
+
+9 text | Hvorfor nævner fortællingen præcise klokkeslæt?
++ For at vise, hvor længe Asta tøver, før hun tør sende
+- For at vise, at Asta skal tidligt i seng
+- Fordi historien foregår på en skole
+- For at vise, hvornår castingen er
+
+10 interpret | Hvad viser Mathildes svar?
++ At hun tager imod undskyldningen og gerne vil forstå Asta
+- At hun stadig er meget vred
+- At hun er ligeglad
+- At hun ikke har læst beskeden

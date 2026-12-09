@@ -1,0 +1,13 @@
+title: Et net uden centrum
+genre: cloze
+level: 3
+---
+Internettet er i dag så {{selvfølgeligt|sjældent|stille}}, at det er svært at forestille sig en verden uden. Men det er kun lidt over halvtreds år siden, at de første computere blev {{forbundet|forbudt|fordoblet}} med hinanden i et netværk.
+
+Det skete i USA i 1969. Projektet hed ARPANET og blev betalt af det amerikanske forsvar. Tanken var at skabe et net uden et centrum, så kommunikationen kunne {{fortsætte|forsvinde|forsinke}}, selv hvis en del af nettet blev ødelagt. Data blev derfor delt op i små pakker, som hver for sig kunne finde vej gennem nettet og blive samlet igen hos {{modtageren|afsenderen|fjenden}}.
+
+I de første år var nettet forbeholdt forskere og militæret. Det var først i begyndelsen af 1990'erne, at almindelige mennesker for alvor fik {{adgang|afsked|afstand}}. Den afgørende opfindelse var World Wide Web, som den britiske forsker Tim Berners-Lee udviklede på forskningscentret CERN i Schweiz. Med links og hjemmesider blev internettet pludselig noget, man kunne {{navigere|nedlægge|nægte}} i uden at være ekspert.
+
+Siden er udviklingen gået {{eksplosivt|forsigtigt|baglæns}}. I dag bruger over halvdelen af verdens befolkning internettet, og mange unge kan ikke huske en tid, hvor man ikke var online. Alligevel har store dele af verden stadig ikke en stabil forbindelse, og {{forskellen|ligheden|enigheden}} mellem dem, der har adgang, og dem, der ikke har, kaldes den digitale kløft.
+
+Ironisk nok er nettet, der blev bygget til at være uden centrum, i dag {{domineret|ignoreret|opfundet}} af få meget store virksomheder. Det har fået nogle til at spørge, om den oprindelige idé om et frit og {{decentralt|lukket|privat}} net er ved at gå tabt.

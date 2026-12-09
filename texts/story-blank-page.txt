@@ -1,0 +1,87 @@
+title: Den låste dør
+genre: story
+level: 2
+---
+Ahmed havde læst hele weekenden. Han kunne de ti vigtigste årstal udenad og havde lavet flashcards med alle begreberne. Alligevel skete det, da læreren vendte opgavearket om: Hans hoved blev helt tomt.
+
+Første spørgsmål handlede om industrialiseringen. Han kendte ordet. Han vidste, at han kendte det. Men det var, som om svaret lå bag en dør, der var låst. Han læste spørgsmålet igen. Og igen. Uret over tavlen sagde, at der var gået fem minutter.
+
+Ved bordet ved siden af skrev Laura, så blyanten knasede. Hun var allerede på side to. Ahmed mærkede sveden i håndfladerne. Han tænkte på sin far, der havde sagt, at det her var vigtigt. Han tænkte på, at han ville dumpe. Han tænkte på alt andet end industrialiseringen.
+
+Så kom han i tanke om noget, hans dansklærer havde sagt før sommerferien: Når du sidder fast, så spring over. Hjernen arbejder videre i baggrunden.
+
+Han tog en dyb indånding og vendte siden. Spørgsmål fire handlede om Grundloven i 1849. Det vidste han. Han skrev tre linjer, så fem, så en hel side. Da han kom tilbage til det første spørgsmål, var døren ikke længere låst. Damplokomotiver, fabrikker, folk der flyttede fra landet til byerne – det hele væltede ud.
+
+Han nåede ikke at svare på det sidste spørgsmål. Men da han afleverede, var han ikke bange længere. Han var bare træt, på den gode måde.
+
+På vej ud spurgte Laura, hvordan det var gået.
+
+– Det gik, sagde han. Det gik faktisk.
+---
+1 find | Hvordan havde Ahmed forberedt sig?
++ Han havde lært årstal udenad og lavet flashcards.
+- Han havde læst gamle prøver.
+- Han havde læst sammen med Laura.
+- Han havde slet ikke forberedt sig.
+@ Han kunne de ti vigtigste årstal udenad og havde lavet flashcards med alle begreberne.
+
+2 combine | Hvilket fag er prøven sandsynligvis i?
++ Historie
+- Dansk
+- Matematik
+- Fysik
+@ Første spørgsmål handlede om industrialiseringen.
+@ Spørgsmål fire handlede om Grundloven i 1849.
+
+3 interpret | Hvad betyder billedet af "en dør, der var låst"?
++ At Ahmed vidste svaret, men ikke kunne komme i tanke om det
+- At klasselokalets dør var låst
+- At læreren ikke ville lukke ham ud
+- At spørgsmålet var forkert stillet
+@ Men det var, som om svaret lå bag en dør, der var låst.
+
+4 find | Hvor lang tid var der gået, da Ahmed kiggede på uret?
+- Et minut
++ Fem minutter
+- Ti minutter
+- En halv time
+@ Uret over tavlen sagde, at der var gået fem minutter.
+
+5 interpret | Hvorfor nævner fortællingen, at Lauras blyant knasede?
++ Det gør Ahmed endnu mere nervøs, fordi hun skriver løs, mens han sidder fast.
+- Det viser, at Laura har en dårlig blyant.
+- Det forstyrrer læreren.
+- Det viser, at Laura snyder.
+@ Ved bordet ved siden af skrev Laura, så blyanten knasede.
+
+6 find | Hvilket råd hjælper Ahmed?
++ At springe over, når man sidder fast
+- At læse spørgsmålet højt
+- At spørge læreren om hjælp
+- At skrive alt, hvad man kan huske
+@ Når du sidder fast, så spring over.
+
+7 combine | Hvorfor kan Ahmed pludselig svare på det første spørgsmål til sidst?
++ Hjernen har arbejdet videre i baggrunden, mens han svarede på noget andet.
+- Laura hviskede svaret til ham.
+- Han kiggede i sine flashcards.
+- Læreren gav ham et hint.
+@ Hjernen arbejder videre i baggrunden.
+@ Da han kom tilbage til det første spørgsmål, var døren ikke længere låst.
+
+8 word | Hvad betyder det, at det hele "væltede ud"?
++ At han pludselig kunne skrive meget og hurtigt
+- At han tabte sine papirer
+- At han blev dårlig
+- At han begyndte at græde
+@ det hele væltede ud
+
+9 word | Hvad betyder "træt, på den gode måde"?
++ Træt efter at have gjort sit bedste
+- Så træt, at han faldt i søvn
+- Træt af skolen
+- Træt, fordi han havde sovet dårligt
+@ Han var bare træt, på den gode måde.
+
+10 text click | Klik på den sætning, hvor vendepunktet i fortællingen begynder.
+@ Han tog en dyb indånding og vendte siden.

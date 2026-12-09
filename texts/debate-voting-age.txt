@@ -1,0 +1,83 @@
+title: Giv 16-årige stemmeret
+genre: debate
+level: 3
+---
+Af Amira Haddad, formand for elevrådet på Bakkeskolen
+
+Når politikerne taler om fremtiden, taler de om os. Det handler om klimaet, vi skal leve med, uddannelserne, vi skal tage, og den gæld, vi skal betale tilbage. Alligevel har vi ingen stemme, når beslutningerne bliver truffet. Det er på tide at sænke valgretsalderen til 16 år – i hvert fald til kommunalvalg.
+
+Det mest almindelige modargument er, at 16-årige ikke er modne nok. Men modenhed følger ikke en fødselsdato. Der findes 16-årige, der følger nøje med i politik, og 50-årige, der aldrig har læst et partiprogram. Vi kræver ikke, at voksne består en prøve, før de får lov at stemme. Hvorfor skal unge så bevise noget først?
+
+Et andet argument er, at unge bare stemmer som deres forældre. Undersøgelser fra lande, hvor 16-årige allerede har stemmeret, tegner et andet billede. I Østrig har 16-årige kunnet stemme siden 2007, og forskere har ikke fundet tegn på, at de unge vælger anderledes end andre førstegangsvælgere, når det gælder deres evne til at stemme efter egne holdninger.
+
+Der er desuden et praktisk argument. Som 16-årig bor de fleste stadig hjemme og går i skole. Det er et godt tidspunkt at stemme første gang, fordi man kan få hjælp og tale om valget i timerne. Som 18-årig er mange flyttet hjemmefra eller i gang med en ny uddannelse, og det første valg risikerer at drukne. Forskning tyder på, at dem, der stemmer første gang, de har mulighed for det, oftere bliver ved med at stemme resten af livet.
+
+Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller ikke. Men demokrati handler ikke om at stemme klogt. Det handler om, at de, der skal leve med beslutningerne, også får lov til at være med til at træffe dem.
+---
+1 find | Hvilket valg vil forfatteren især give 16-årige stemmeret til?
+- Folketingsvalg
++ Kommunalvalg
+- Valg til EU-Parlamentet
+- Elevrådsvalg
+@ i hvert fald til kommunalvalg
+
+2 text | Hvem er afsenderen?
++ En elevrådsformand
+- En politiker
+- En forsker fra Østrig
+- En lærer
+@ formand for elevrådet
+
+3 find | Hvornår fik 16-årige i Østrig stemmeret?
+- I 1997
++ I 2007
+- I 2017
+- Det står ikke i teksten
+@ siden 2007
+
+4 combine | Hvordan svarer forfatteren på, at 16-årige ikke er modne nok?
++ Modenhed følger ikke alder, og voksne skal heller ikke bevise noget.
+- Hun er enig og vil lave en prøve for unge.
+- Hun siger, at 16-årige er mere modne end voksne.
+- Hun svarer ikke på argumentet.
+@ Men modenhed følger ikke en fødselsdato.
+@ Vi kræver ikke, at voksne består en prøve, før de får lov at stemme.
+
+5 combine | Hvorfor er 16 år ifølge forfatteren et godt tidspunkt at stemme første gang?
++ De fleste bor hjemme og går i skole, så de kan få hjælp og snakke om valget.
+- 16-årige har mere fritid end 18-årige.
+- 16-årige ved mere om politik end voksne.
+- Man skal stemme, før man får sin første gæld.
+@ Som 16-årig bor de fleste stadig hjemme og går i skole.
+@ Det er et godt tidspunkt at stemme første gang, fordi man kan få hjælp og tale om valget i timerne.
+
+6 word | Hvad betyder det, at det første valg "risikerer at drukne"?
++ At det kan blive glemt blandt alt det andet nye
+- At valget bliver aflyst på grund af regn
+- At de unge stemmer forkert
+- At valget bliver for dyrt
+@ og det første valg risikerer at drukne
+
+7 interpret | Hvorfor stiller forfatteren spørgsmålet "Hvorfor skal unge så bevise noget først?"
++ For at få læseren til selv at se, at kravet virker urimeligt
+- Fordi hun ikke kender svaret
+- For at bede politikerne om en prøve
+- For at vise, at hun er i tvivl
+@ Hvorfor skal unge så bevise noget først?
+
+8 word | Hvad er en "førstegangsvælger"?
++ En person, der stemmer for første gang
+- En person, der vinder et valg
+- Den første, der stemmer på valgdagen
+- En politiker, der stiller op for første gang
+@ førstegangsvælgere
+
+9 interpret | Hvad er forfatterens syn på demokrati i sidste afsnit?
++ At de, der skal leve med beslutningerne, skal være med til at træffe dem
+- At kun kloge mennesker bør stemme
+- At unge stemmer klogere end voksne
+- At demokrati er for svært for unge
+@ Det handler om, at de, der skal leve med beslutningerne, også får lov til at være med til at træffe dem.
+
+10 text click | Klik på den sætning, der er forfatterens påstand.
+@ Det er på tide at sænke valgretsalderen til 16 år

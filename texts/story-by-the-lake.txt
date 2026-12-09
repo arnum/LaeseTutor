@@ -1,0 +1,93 @@
+title: Ved søen
+genre: story
+level: 3
+---
+Far vækkede mig klokken fem. Det havde han ikke gjort i tre år, ikke siden jeg sagde, at jeg var for gammel til at fiske. Nu stod han i døråbningen med to stænger og spurgte, om jeg ville med. Hans stemme var mere usikker, end jeg huskede den.
+
+Jeg sagde ja, uden helt at vide hvorfor.
+
+Søen lå stille, da vi kom. Tågen hang lavt over vandet, og den eneste lyd var åreslagene, når far roede os ud til det sted, han altid havde kaldt sit. Han satte madding på krogen for mig, som om jeg stadig var otte. Jeg lod ham gøre det.
+
+Vi sagde ingenting i lang tid. Det havde vi aldrig gjort før. Dengang havde jeg snakket uafbrudt, om skolen, om fodbold, om alt det, jeg ville være, når jeg blev stor. Far havde nikket og sagt "nå" og "jamen dog", og jeg havde troet, at han ikke hørte efter.
+
+Ved syvtiden fik jeg bid. En aborre, ikke særlig stor. Far hjalp mig med at få den ind i båden og tog krogen ud med de samme rolige bevægelser, som jeg kunne huske fra dengang.
+
+– Du holdt stangen rigtigt, sagde han. Det har du ikke glemt.
+
+Så kiggede han ud over vandet og sagde, at mor og han havde talt om at flytte. Ikke fra hinanden. Bare fra byen. Han havde fået et arbejde i Aarhus. Han ville høre, hvad jeg tænkte, før de besluttede noget.
+
+Jeg forstod pludselig, hvorfor vi var her. Ikke for fiskenes skyld.
+
+Jeg sagde, at jeg ikke vidste det. Det var sandt. Han nikkede og sagde "jamen dog", og denne gang vidste jeg, at han hørte efter.
+
+Vi roede hjem med én aborre og et spørgsmål, som ingen af os havde svaret på. Alligevel er det den bedste fisketur, jeg kan huske.
+---
+1 find | Hvornår vækkede faren fortælleren?
+- Klokken syv
++ Klokken fem
+- Klokken seks
+- Ved midnat
+@ Far vækkede mig klokken fem.
+
+2 find | Hvor længe er det siden, de sidst har fisket sammen?
+- Et år
++ Tre år
+- Fem år
+- Siden fortælleren var otte
+@ Det havde han ikke gjort i tre år
+
+3 interpret | Hvad viser det, at farens stemme var "mere usikker" end før?
++ At han var nervøs for, hvordan fortælleren ville reagere
+- At han var syg
+- At han var vred
+- At han var søvnig
+@ Hans stemme var mere usikker, end jeg huskede den.
+
+4 interpret | Hvorfor lader fortælleren faren sætte madding på krogen?
++ For at lade faren være far som i gamle dage
+- Fordi fortælleren ikke kan finde ud af det
+- Fordi maddingen er farlig at røre ved
+- Fordi fortælleren er bange for orme
+@ Jeg lod ham gøre det.
+
+5 combine | Hvordan har fortællerens syn på farens "jamen dog" ændret sig?
++ Før troede fortælleren, at faren ikke lyttede; nu ved fortælleren, at han gør.
+- Før var det sjovt; nu er det irriterende.
+- Faren siger det ikke længere.
+- Fortælleren har aldrig lagt mærke til det.
+@ og jeg havde troet, at han ikke hørte efter
+@ og denne gang vidste jeg, at han hørte efter
+
+6 text | Hvordan er fortællingen fortalt?
++ Af en jeg-fortæller, der ser tilbage på en bestemt morgen
+- Af faren
+- Af moren, der var hjemme
+- Af en fortæller, der ved, hvad alle tænker
+
+7 combine | Hvorfor havde faren i virkeligheden taget fortælleren med på fisketur?
++ Han ville tale om, at familien måske skulle flytte.
+- Han ville lære fortælleren at fiske.
+- Han skulle bruge hjælp til at ro.
+- Han ville fortælle, at forældrene skulle skilles.
+@ Han ville høre, hvad jeg tænkte, før de besluttede noget.
+@ Ikke for fiskenes skyld.
+
+8 word | Hvad betyder "uafbrudt"?
++ Uden pause
+- Højt
+- Langsomt
+- Sjældent
+@ Dengang havde jeg snakket uafbrudt
+
+9 word | Hvad er "madding"?
++ Noget, man sætter på krogen for at lokke fisk til
+- En slags fiskestang
+- Mad til madpakken
+- En lille båd
+@ Han satte madding på krogen for mig
+
+10 interpret | Hvorfor er det "den bedste fisketur", selv om spørgsmålet ikke blev besvaret?
++ Fordi far og barn kom tættere på hinanden
+- Fordi de fangede mange fisk
+- Fordi de besluttede ikke at flytte
+- Fordi vejret var godt

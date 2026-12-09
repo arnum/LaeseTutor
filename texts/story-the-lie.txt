@@ -1,0 +1,99 @@
+title: Løgnen
+genre: story
+level: 2
+---
+Det startede som en lille løgn. Da de andre i klassen fortalte om deres sommerferie, sagde Viktor, at han havde været i Florida. Han havde været hos sin moster i Vejle.
+
+Det var bare en sætning. Han havde ikke planlagt den. Men alle kiggede på ham, og Frederik, som skulle til New York med sin far i efterårsferien, sagde: – Fedt, var du i Disney World? Og Viktor sagde ja.
+
+Om aftenen googlede han Florida. Han lærte, at der var alligatorer i sumpene, og at det regnede næsten hver eftermiddag om sommeren. Han lærte navnene på forlystelserne. Næste dag kunne han fortælle om dem, som om han havde siddet i dem.
+
+Det mærkelige var, at det blev lettere. Hver gang nogen spurgte, havde han flere detaljer. Han fortalte om en alligator, der havde ligget lige ved siden af en parkeringsplads. Om en tordenbyge så voldsom, at de måtte søge ly i en tankstation ved forlystelsesparken. Folk lyttede. Det havde de ikke gjort før.
+
+Men det blev også tungere. Han kunne ikke invitere nogen hjem, for så ville de se, at der ikke var nogen souvenirs. Han blev nervøs, hver gang hans mor talte med andre forældre.
+
+En dag i december kom Frederik hen til ham i frikvarteret.
+
+– Min fætter bor i Orlando, sagde han. Han siger, at der ikke er nogen tankstation ved den park, du snakkede om.
+
+Viktor mærkede, hvordan det blev varmt i ansigtet. Han kunne fortsætte. Han kunne sige, at Frederiks fætter tog fejl. Han havde svaret klar.
+
+I stedet hørte han sig selv sige:
+
+– Jeg har aldrig været i Florida.
+
+Frederik så på ham et øjeblik. Så trak han på skuldrene.
+
+– Jeg har heller aldrig været i New York, sagde han. Vi aflyste. Min far mistede sit job.
+
+De stod lidt. Så begyndte de begge at grine.
+---
+1 find | Hvor havde Viktor i virkeligheden holdt sommerferie?
+- I Florida
++ Hos sin moster i Vejle
+- I New York
+- Derhjemme
+@ Han havde været hos sin moster i Vejle.
+
+2 combine | Hvorfor sagde Viktor ja til, at han havde været i Disney World?
++ Alle kiggede på ham, og han havde allerede sagt Florida.
+- Han havde faktisk været der.
+- Frederik havde bedt ham om at lyve.
+- Han ville gøre Frederik misundelig.
+@ Han havde ikke planlagt den. Men alle kiggede på ham
+
+3 find | Hvordan fandt Viktor ud af noget om Florida?
++ Han googlede det.
+- Han spurgte sin moster.
+- Han lånte en bog.
+- Han så en film.
+@ Om aftenen googlede han Florida.
+
+4 interpret | Hvorfor blev det "lettere" at lyve?
++ Han havde flere detaljer, og folk lyttede til ham.
+- Han glemte, at det var løgn.
+- Ingen spurgte mere.
+- Hans mor hjalp ham.
+@ Hver gang nogen spurgte, havde han flere detaljer.
+
+5 word | Hvad betyder det at "søge ly"?
++ At finde et sted, hvor man er i sikkerhed for vejret
+- At lede efter nogen
+- At blive våd
+- At køre hurtigt væk
+@ at de måtte søge ly i en tankstation
+
+6 interpret | Hvad viser det, at Viktor blev nervøs, når hans mor talte med andre forældre?
++ Han var bange for, at løgnen ville blive opdaget.
+- Han skammede sig over sin mor.
+- Han ville ikke have, at hun fik venner.
+- Han var bange for, at de skulle flytte.
+@ Han blev nervøs, hver gang hans mor talte med andre forældre.
+
+7 word | "Men det blev også tungere." Hvad betyder "tungere" her?
++ Sværere at bære på
+- Mere at slæbe på i tasken
+- Kedeligere
+- Mere spændende
+@ Men det blev også tungere.
+
+8 combine | Hvordan afslører Frederik, at historien ikke passer?
++ Hans fætter siger, at der ikke er nogen tankstation ved parken.
+- Han har selv været i Florida.
+- Han har set Viktor i Vejle.
+- Han har talt med Viktors mor.
+@ en tordenbyge så voldsom, at de måtte søge ly i en tankstation ved forlystelsesparken
+@ Han siger, at der ikke er nogen tankstation ved den park, du snakkede om.
+
+9 interpret | Hvorfor fortæller Frederik, at han heller aldrig har været i New York?
++ Han vil være lige så ærlig, som Viktor lige har været.
+- Han vil gøre grin med Viktor.
+- Han vil have Viktor til at føle sig skyldig.
+- Han har glemt, at han var der.
+@ Jeg har heller aldrig været i New York, sagde han.
+
+10 text | Hvad er fortællingens tema?
++ Hvordan en løgn vokser, og hvor befriende det kan være at sige sandheden
+- Hvordan man planlægger en rejse til Florida
+- Hvorfor alligatorer er farlige
+- Hvordan man får nye venner i en ny klasse

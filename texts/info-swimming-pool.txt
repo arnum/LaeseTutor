@@ -1,0 +1,107 @@
+title: Velkommen i Søbadet
+genre: info
+level: 1
+---
+Søbadet er byens svømmehal med et 25-meter-bassin, et varmtvandsbassin og en vandrutsjebane. Her er en oversigt over åbningstider, priser og regler.
+
+## Åbningstider
+
+- Mandag til fredag: 6.30–21.00
+- Lørdag: 8.00–17.00
+- Søndag: 9.00–16.00
+- Vandrutsjebanen er kun åben lørdag og søndag fra kl. 11.
+
+Billetsalget lukker en halv time før svømmehallen.
+
+## Priser
+
+- Voksne: 50 kr.
+- Børn og unge under 18 år: 25 kr.
+- Familiebillet (2 voksne og op til 3 børn): 120 kr.
+- Klippekort med 10 klip: 400 kr. for voksne og 200 kr. for børn og unge.
+
+## Regler i Søbadet
+
+Alle skal gå i bad uden badetøj og vaske sig med sæbe, før de går i vandet. Det holder vandet rent, så vi kan bruge mindre klor.
+
+Børn under 10 år skal have en voksen med, som er i vandet sammen med dem. Børn under 7 år skal have en voksen med, der kan nå dem med en arm.
+
+Det er ikke tilladt at løbe på kanten eller at hoppe i fra siden af det dybe bassin. Spring fra vippen må kun ske, når livredderen har åbnet springbassinet.
+
+Mad og drikke skal nydes i cafeen. Glas er ikke tilladt i hallen.
+
+## Gode råd
+
+Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på 20 kr. Glemte ting bliver gemt i en måned. Spørg i billetsalget, hvis du har mistet noget.
+---
+1 find | Hvornår åbner Søbadet om lørdagen?
+- Kl. 6.30
++ Kl. 8.00
+- Kl. 9.00
+- Kl. 11.00
+@ Lørdag: 8.00–17.00
+
+2 find | Hvad koster det for en 15-årig at komme i svømmehallen?
+- 50 kr.
++ 25 kr.
+- 20 kr.
+- 40 kr.
+@ Børn og unge under 18 år: 25 kr.
+
+3 combine | En familie med to voksne og to børn køber familiebillet. Hvor meget sparer de i forhold til enkeltbilletter?
++ 30 kr.
+- 20 kr.
+- 50 kr.
+- Ingenting
+@ Voksne: 50 kr.
+@ Børn og unge under 18 år: 25 kr.
+@ Familiebillet (2 voksne og op til 3 børn): 120 kr.
+
+4 combine | Hvornår kan man senest købe billet en søndag?
+- Kl. 16.00
++ Kl. 15.30
+- Kl. 15.00
+- Kl. 17.00
+@ Søndag: 9.00–16.00
+@ Billetsalget lukker en halv time før svømmehallen.
+
+5 find | Hvornår kan man prøve vandrutsjebanen?
++ Lørdag og søndag fra kl. 11
+- Hver dag fra kl. 11
+- Kun om søndagen
+- Mandag til fredag
+@ Vandrutsjebanen er kun åben lørdag og søndag fra kl. 11.
+
+6 find | Hvorfor skal man vaske sig, før man går i vandet?
++ Så vandet holdes rent, og der skal bruges mindre klor
+- Så man ikke fryser i vandet
+- Fordi livredderen skal kunne se en
+- Fordi sæbe gør det lettere at svømme
+@ Det holder vandet rent, så vi kan bruge mindre klor.
+
+7 combine | En far kommer med sin datter på 8 år. Hvad siger reglerne?
++ Han skal være i vandet sammen med hende.
+- Han skal hele tiden kunne nå hende med en arm.
+- Hun må svømme alene.
+- Hun må kun være i varmtvandsbassinet.
+@ Børn under 10 år skal have en voksen med, som er i vandet sammen med dem.
+
+8 word | Hvad er et "depositum"?
+- Et gebyr, man ikke får tilbage
++ Et beløb, man får tilbage, når man afleverer det, man har lånt
+- En rabat for børn
+- En bøde for at miste noget
+@ mod et depositum på 20 kr.
+
+9 interpret | Hvorfor er glas sandsynligvis forbudt i hallen?
++ Skår fra knust glas er farlige, når folk går med bare fødder.
+- Glas gør vandet beskidt.
+- Cafeen vil sælge flere plastikflasker.
+- Glas kan ikke tåle klor.
+@ Glas er ikke tilladt i hallen.
+
+10 text | Hvem er teksten skrevet til?
++ Gæster, der skal i svømmehallen
+- Livredderne i svømmehallen
+- Politikere, der bestemmer priserne
+- Folk, der vil bygge en svømmehal

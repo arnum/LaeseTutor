@@ -1,0 +1,88 @@
+title: Hvorfor ved din feed, hvad du kan lide?
+genre: fact
+level: 3
+---
+Når du åbner en app med korte videoer, ser du sjældent det samme som din sidemakker. Det, der dukker op, er udvalgt til netop dig af en algoritme – et sæt regler, som en computer følger for at løse en opgave. Opgaven er i dette tilfælde enkel at formulere, men svær at løse: Få brugeren til at blive så længe som muligt.
+
+## Alt bliver målt
+
+Algoritmen registrerer langt mere end det, du aktivt liker eller deler. Den måler, hvor længe du ser en video, om du ser den igen, om du scroller hurtigt videre, og hvornår på døgnet du er aktiv. Hver lille handling er et signal. Ud fra millioner af den slags signaler fra andre brugere beregner systemet, hvilke videoer der med størst sandsynlighed vil fastholde netop dig.
+
+Det betyder, at du kan få mere af noget, du aldrig bevidst har valgt. Har du blot tøvet et par sekunder ved en video om et bestemt emne, kan algoritmen tolke det som interesse.
+
+## Boblen
+
+Kritikere peger på, at systemet kan lukke brugeren inde i en boble, hvor man især møder indhold, der bekræfter det, man i forvejen mener eller frygter. Indhold, der vækker stærke følelser som vrede eller forargelse, får ofte mange reaktioner – og bliver derfor vist til endnu flere. Undersøgelser tyder på, at det kan forstærke uenighed i samfundet, selv om forskerne ikke er enige om, hvor stor effekten er.
+
+## Hvem bestemmer?
+
+Virksomhederne bag appsene har en økonomisk interesse i din opmærksomhed, fordi tid i appen betyder flere reklamer. Derfor kalder nogle forskere opmærksomhed for internettets valuta. I EU er der indført regler, som blandt andet skal give brugerne mulighed for at vælge en feed, der ikke bygger på personlig profilering.
+
+Man kan også selv tage styringen tilbage: søge aktivt efter det, man vil se, rydde sin historik eller sætte en tidsgrænse.
+---
+1 word | Hvad er en algoritme ifølge teksten?
++ Et sæt regler, som en computer følger for at løse en opgave
+- En app med korte videoer
+- En person, der vælger videoer ud
+- En reklame, der følger brugeren
+@ et sæt regler, som en computer følger for at løse en opgave
+
+2 find | Hvad er algoritmens opgave i den slags apps?
+- At vise de nyeste videoer først
++ At få brugeren til at blive så længe som muligt
+- At vise det, ens venner deler
+- At beskytte brugeren mod reklamer
+@ Få brugeren til at blive så længe som muligt.
+
+3 find | Hvilket af disse signaler måler algoritmen ifølge teksten?
+- Hvad du siger højt, mens du ser
++ Hvor længe du ser en video
+- Hvilke bøger du læser
+- Hvem du sidder ved siden af
+@ Den måler, hvor længe du ser en video
+
+4 combine | Hvordan kan man få mere af et emne, man aldrig selv har valgt?
++ Man har tøvet ved en video om emnet, og det bliver tolket som interesse.
+- Ens venner har bestemt det for en.
+- Reklamerne vælger emnet.
+- Man har slået historikken fra.
+@ Det betyder, at du kan få mere af noget, du aldrig bevidst har valgt.
+@ Har du blot tøvet et par sekunder ved en video om et bestemt emne, kan algoritmen tolke det som interesse.
+
+5 combine | Hvorfor bliver indhold, der gør folk vrede, vist til mange?
++ Det får mange reaktioner, og derfor viser systemet det til flere.
+- Virksomhederne er selv vrede.
+- EU kræver, at det bliver vist.
+- Brugerne søger aktivt efter det.
+@ får ofte mange reaktioner – og bliver derfor vist til endnu flere
+
+6 word | Hvad betyder "forargelse"?
+- Glæde
++ Vrede over noget, man synes er forkert
+- Kedsomhed
+- Overraskelse
+@ vrede eller forargelse
+
+7 interpret | Hvad mener forskerne med, at opmærksomhed er "internettets valuta"?
++ Ens tid i appen er det, virksomhederne tjener penge på.
+- Man kan betale med likes i butikker.
+- Forskerne får penge for at se videoer.
+- Internettet har sine egne mønter.
+@ Derfor kalder nogle forskere opmærksomhed for internettets valuta.
+
+8 interpret | Hvad siger teksten om, hvorvidt algoritmerne skaber uenighed i samfundet?
+- At det er bevist, at de gør det
+- At de slet ikke gør det
++ At det kan ske, men at forskerne er uenige om hvor meget
+- Teksten siger ikke noget om det
+@ selv om forskerne ikke er enige om, hvor stor effekten er
+
+9 find | Hvad skal EU's regler blandt andet give brugerne mulighed for?
+- At slette appen gratis
++ At vælge en feed, der ikke bygger på personlig profilering
+- At se færre reklamer
+- At tjene penge på deres videoer
+@ at vælge en feed, der ikke bygger på personlig profilering
+
+10 text click | Klik på den sætning, hvor teksten går fra at forklare til at give læseren råd.
+@ Man kan også selv tage styringen tilbage

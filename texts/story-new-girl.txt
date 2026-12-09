@@ -1,0 +1,103 @@
+title: Den nye pige
+genre: story
+level: 1
+---
+Den nye pige hed Nour. Hun kom en mandag i februar, midt i en matematiktime, og stod i døren med sin jakke på, som om hun ikke var sikker på, at hun ville blive.
+
+– Du kan sætte dig ved Emma, sagde læreren.
+
+Emma flyttede sin taske. Hun sagde hej. Nour sagde hej tilbage, men lavere end en hvisken. Resten af timen kiggede hun ned i sin bog.
+
+I frikvarteret stod Nour ved hegnet alene. Emma så hende fra fodboldbanen. Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse. Hvordan hun havde talt de dage, hvor ingen sagde noget til hende. Det var blevet til elleve.
+
+– Skal du ikke med? råbte Malthe. Vi mangler én.
+
+Emma kiggede på Malthe og så på hegnet. Så gik hun over til Nour.
+
+– Kan du spille fodbold? spurgte hun.
+
+Nour trak på skuldrene.
+
+– Lidt, sagde hun. Jeg spillede på et hold, hvor jeg boede før.
+
+– Så kom. Vi mangler én.
+
+Nour var ikke lidt god. Hun var den bedste på banen. Da frikvarteret var slut, havde ingen scoret flere mål end hende, og Malthe ville have hende på sit hold næste dag.
+
+Da skolen var slut, gik Emma og Nour samme vej hjem. Det viste sig, at de boede tre opgange fra hinanden.
+
+– Tak, sagde Nour, da de skiltes.
+
+– For hvad? spurgte Emma.
+
+Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
+---
+1 find | Hvornår kom Nour til klassen?
++ En mandag i februar
+- En fredag i august
+- Efter sommerferien
+- En tirsdag i maj
+@ Hun kom en mandag i februar
+
+2 text | Hvis tanker og minder får læseren at kende?
++ Emmas
+- Nours
+- Malthes
+- Lærerens
+@ Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse.
+
+3 interpret | Hvad viser det, at Nour stod i døren "med sin jakke på"?
++ At hun var usikker og måske ikke havde lyst til at være der
+- At det var koldt i klassen
+- At hun skulle hjem igen med det samme
+- At hun havde glemt at hænge den op
+@ som om hun ikke var sikker på, at hun ville blive
+
+4 combine | Hvorfor går Emma over til Nour?
++ Hun husker, hvordan det var selv at være ny.
+- Læreren har bedt hende om det.
+- Hun gider ikke spille fodbold med Malthe.
+- Nour har spurgt, om hun må være med.
+@ Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse.
+
+5 combine | Hvor mange dage gik der, før nogen talte med Emma, da hun var ny?
+- Fire
+- Syv
++ Elleve
+- Ingen
+@ Hvordan hun havde talt de dage, hvor ingen sagde noget til hende. Det var blevet til elleve.
+
+6 word | Hvad betyder det, at Nour "trak på skuldrene"?
++ Hun viste, at hun var usikker eller ikke ville gøre noget stort ud af det.
+- Hun havde ondt i ryggen.
+- Hun var vred.
+- Hun gjorde sig klar til at løbe.
+@ Nour trak på skuldrene.
+
+7 interpret | Hvorfor siger Nour, at hun kan spille "lidt"?
++ Hun er beskeden og vil ikke prale.
+- Hun er ikke særlig god.
+- Hun har ikke lyst til at spille.
+- Hun har aldrig spillet før.
+@ Nour var ikke lidt god.
+
+8 find | Hvor bor pigerne i forhold til hinanden?
+- I samme opgang
++ Tre opgange fra hinanden
+- I hver sin ende af byen
+- Tre gader fra hinanden
+@ de boede tre opgange fra hinanden
+
+9 interpret | Hvad takker Nour for til sidst?
++ At Emma tog sig af hende og fik hende med i fællesskabet
+- At Emma lånte hende en blyant
+- At Emma fulgte hende helt hjem
+- At Emma lod hende vinde
+@ Tak, sagde Nour, da de skiltes.
+
+10 word | Hvad betyder det, at pigerne "skiltes"?
+- De blev uvenner.
++ De gik hver til sit.
+- De holdt hinanden i hånden.
+- De lavede en aftale.
+@ da de skiltes

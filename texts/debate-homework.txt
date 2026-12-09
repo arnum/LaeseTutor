@@ -1,0 +1,88 @@
+title: Lad lektierne blive i skolen
+genre: debate
+level: 2
+---
+Af Morten Lind, far til to skolebørn
+
+Klokken er halv ni om aftenen. Min datter sidder ved køkkenbordet med en matematikopgave, hun ikke forstår, og jeg sidder ved siden af og forstår den heller ikke. Vi ender begge i dårligt humør. Kender du billedet? Så er du ikke alene.
+
+Lektier er en af de mest selvfølgelige ting i skolen. Men det er ikke det samme som, at de er en god idé. Forskningen i lektier er faktisk overraskende uklar. For de mindste elever tyder meget på, at lektier næsten ingen effekt har på, hvor meget de lærer. For de ældste elever kan der være en effekt, men kun hvis opgaverne er gode og ikke for mange.
+
+Det største problem er dog et andet: Lektier gør forskellen mellem eleverne større. Nogle børn har forældre, der har tid, overskud og viden til at hjælpe. Andre har ikke. Når en del af læringen flyttes hjem, bliver det i højere grad forældrenes baggrund, der afgør, hvordan det går.
+
+Tilhængerne af lektier siger, at eleverne skal lære at arbejde selvstændigt og tage ansvar. Det er jeg enig i. Men det kan de lære lige så godt i skolen, med en lærer i nærheden, hvis det går galt. Mange skoler har allerede lektiecafé. Hvorfor ikke gøre det til en fast del af skoledagen for alle?
+
+Fritiden er også vigtig. Børn skal have tid til sport, venner, kedsomhed og søvn. Det er ikke spildtid. Det er dér, de bliver til hele mennesker.
+
+Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
+---
+1 text | Hvad er forfatterens hovedpåstand?
++ Lektierne skal laves i skolen i stedet for derhjemme.
+- Børn skal have flere lektier.
+- Matematik er for svært for forældre.
+- Lektiecaféerne skal lukkes.
+@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
+
+2 find | Hvad siger forskningen ifølge forfatteren om lektier til de mindste elever?
++ De har næsten ingen effekt.
+- De har en stor effekt.
+- De gør eleverne mere selvstændige.
+- Der findes ingen forskning om dem.
+@ For de mindste elever tyder meget på, at lektier næsten ingen effekt har på, hvor meget de lærer.
+
+3 find | Hvornår kan lektier have en effekt for de ældste elever?
+- Altid
++ Hvis opgaverne er gode og ikke for mange
+- Kun i matematik
+- Hvis forældrene hjælper
+@ men kun hvis opgaverne er gode og ikke for mange
+
+4 combine | Hvorfor gør lektier ifølge forfatteren forskellen mellem eleverne større?
++ Nogle forældre kan hjælpe derhjemme, og andre kan ikke.
+- Nogle elever laver ikke deres lektier.
+- Lærerne giver forskellige elever forskellige lektier.
+- De dygtige elever får flere lektier.
+@ Lektier gør forskellen mellem eleverne større.
+@ Nogle børn har forældre, der har tid, overskud og viden til at hjælpe. Andre har ikke.
+
+5 combine | Hvordan svarer forfatteren på argumentet om, at eleverne skal lære at arbejde selvstændigt?
++ Han er enig, men mener, at det kan læres lige så godt i skolen.
+- Han er uenig og mener, at børn ikke skal være selvstændige.
+- Han mener, at forældrene skal lære dem det.
+- Han svarer ikke på det.
+@ Det er jeg enig i. Men det kan de lære lige så godt i skolen
+
+6 interpret | Hvorfor begynder teksten med scenen ved køkkenbordet?
++ For at få læseren til at genkende problemet fra sit eget liv
+- For at vise, at forfatteren er dårlig til matematik
+- For at fortælle, hvad familien laver om aftenen
+- For at klage over datterens lærer
+@ Kender du billedet? Så er du ikke alene.
+
+7 word | "Lektier er en af de mest selvfølgelige ting i skolen." Hvad betyder "selvfølgelige" her?
++ Noget, som alle bare regner med
+- Noget, der er forbudt
+- Noget, der er nyt
+- Noget, der er svært
+@ Lektier er en af de mest selvfølgelige ting i skolen.
+
+8 word | Hvad betyder "overskud" i teksten?
+- Penge, der er tilbage
++ Energi og kræfter til mere
+- For mange lektier
+- Et godt resultat
+@ der har tid, overskud og viden til at hjælpe
+
+9 interpret | Hvad mener forfatteren med, at fritid "ikke er spildtid"?
++ At tid uden skolearbejde også er vigtig for børns udvikling
+- At børn skal bruge fritiden på lektier
+- At sport er vigtigere end skole
+- At kedsomhed er farligt
+@ Det er ikke spildtid.
+
+10 text | Hvem har skrevet teksten?
++ En forælder
+- En elev
+- En lærer
+- En forsker
+@ Af Morten Lind, far til to skolebørn

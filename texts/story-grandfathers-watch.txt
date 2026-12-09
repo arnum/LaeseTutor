@@ -1,0 +1,93 @@
+title: Morfars ur
+genre: story
+level: 2
+---
+Det var Sofie, der fandt uret. Det lå i en skotøjsæske øverst i morfars klædeskab, pakket ind i et lommetørklæde med hans initialer. Et gammelt lommeur med et låg, der sprang op, når man trykkede på knappen. Viserne stod stille på ti minutter over fire.
+
+– Det må du godt få, sagde mormor, da Sofie viste hende det. Han ville have været glad for, at det blev dig.
+
+Sofie havde ikke grædt til begravelsen. Alle de andre havde, selv hendes far, som aldrig græd. Hun havde siddet på kirkebænken og kigget på kisten og tænkt, at det ikke føltes rigtigt. Det var, som om morfar bare var gået ud for at fodre fuglene og snart ville komme tilbage.
+
+Om aftenen sad hun på sin seng og drejede på den lille krone på siden af uret. Det knirkede. Så begyndte det at tikke. Hun holdt det op til øret. Lyden var den samme som den, hun kunne huske fra hans vestelomme, når hun som lille sad på hans skød og fik læst historier.
+
+Hun stillede viserne efter sin telefon. 21.32.
+
+Næste morgen var uret gået i stå igen. Det havde kun kørt i nogle timer. Sofie satte sig på sengekanten med det i hånden, og så kom det. Først som en klump i halsen og derefter som noget, hun ikke kunne holde tilbage. Hun græd, til hendes mor bankede på døren.
+
+– Sofie? Er du okay?
+
+Hun nikkede, selv om moren ikke kunne se det. Så tørrede hun øjnene, åbnede døren og holdt uret frem.
+
+– Kan man få det lavet? spurgte hun. Jeg vil gerne have, at det går.
+
+Moren så på uret og derefter på sin datter. Så lagde hun armene om hende.
+
+– Ja, sagde hun. Det kan man godt.
+---
+1 find | Hvor fandt Sofie uret?
++ I en skotøjsæske i morfars klædeskab
+- I morfars vestelomme
+- I en skuffe i køkkenet
+- Hos urmageren
+@ Det lå i en skotøjsæske øverst i morfars klædeskab
+
+2 find | Hvad viste uret, da Sofie fandt det?
+- 21.32
++ Ti minutter over fire
+- Halv seks
+- Kvart over ti
+@ Viserne stod stille på ti minutter over fire.
+
+3 word | Hvad er "initialer"?
++ Forbogstaverne i et navn
+- Et mønster
+- En dato
+- Et kælenavn
+@ pakket ind i et lommetørklæde med hans initialer
+
+4 combine | Hvorfor græd Sofie ikke til begravelsen?
++ Det føltes ikke rigtigt, at morfar var død.
+- Hun var vred på sin morfar.
+- Hun ville være stærk for sin far.
+- Hun havde allerede grædt meget før.
+@ tænkt, at det ikke føltes rigtigt. Det var, som om morfar bare var gået ud for at fodre fuglene og snart ville komme tilbage.
+
+5 interpret | Hvorfor betyder lyden af uret så meget for Sofie?
++ Den minder hende om at sidde hos morfar som lille.
+- Hun kan godt lide gamle ure.
+- Den hjælper hende med at falde i søvn.
+- Hun er bange for, at uret er i stykker.
+@ Lyden var den samme som den, hun kunne huske fra hans vestelomme
+
+6 interpret | Hvorfor begynder Sofie at græde, da uret er gået i stå igen?
++ Det får hende til at forstå, at morfar ikke kommer tilbage.
+- Hun er bange for, at mormor bliver vred.
+- Hun er træt, fordi hun har sovet dårligt.
+- Hun tror, hun har ødelagt uret.
+
+7 word | Hvad betyder "en klump i halsen"?
++ En følelse af, at man er ved at græde
+- At man har ondt i halsen
+- At man har slugt noget
+- At man er sulten
+@ Først som en klump i halsen
+
+8 find order | Sæt begivenhederne i den rækkefølge, de sker.
+= Sofie finder uret i klædeskabet.
+= Mormor siger, at Sofie må få uret.
+= Sofie trækker uret op, og det tikker.
+= Uret går i stå igen.
+= Sofie spørger, om uret kan blive lavet.
+@ Det var Sofie, der fandt uret.
+
+9 interpret | Hvad kan ønsket om at få uret lavet være et tegn på?
++ At Sofie vil holde minderne om morfar levende
+- At Sofie vil sælge uret
+- At Sofie ikke kan lide sin telefon
+- At Sofie er vred på sin mor
+
+10 text | Hvilken slags tekst er det?
++ En novelle
+- En nyhed
+- En vejledning
+- Et læserbrev

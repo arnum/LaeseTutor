@@ -1,0 +1,88 @@
+title: Vikingernes skibe
+genre: fact
+level: 2
+---
+Vikingetiden varede fra omkring år 800 til 1050. I de år sejlede skandinaviske vikinger til England, Irland, Frankrig og helt til Middelhavet. Nogle nåede endda over Atlanterhavet til Nordamerika. Det kunne de kun, fordi de byggede nogle af tidens bedste skibe.
+
+## Bygget til at være lette
+
+Vikingeskibene var klinkbyggede. Det betyder, at bordene – de lange planker i siden – lå lidt over hinanden som tagsten og blev naglet sammen. Det gjorde skibet både stærkt og let. Skroget kunne bøje sig lidt i bølgerne i stedet for at knække.
+
+Skibene stak heller ikke ret dybt. Derfor kunne vikingerne sejle langt op ad floderne og trække skibet helt op på en strand. Det var en stor fordel ved overraskende angreb, men også for handelsfolk, der ville frem til markederne inde i landet.
+
+## Mange slags skibe
+
+Ikke alle vikingeskibe var krigsskibe. Langskibene var smalle og hurtige og kunne både sejles og ros af mange mand. Knarrerne var bredere og tungere. De blev brugt til at fragte varer som tømmer, pelse og salt, og de havde kun få mands besætning.
+
+Meget af vores viden kommer fra fem skibe, der blev fundet i Roskilde Fjord. Omkring år 1070 var de blevet sænket med vilje for at spærre sejlrenden ind til Roskilde. I 1962 blev de gravet ud. I dag kan man se dem på Vikingeskibsmuseet i Roskilde, hvor man også bygger kopier efter de gamle metoder.
+
+## Hvad kopierne har lært os
+
+Kopierne bliver sejlet på rigtige togter. I 2007 sejlede en kopi af et stort langskib fra Roskilde til Dublin i Irland. Turen viste, at skibet var hurtigt, men også at livet om bord var hårdt: Besætningen var våd og kold i ugevis.
+---
+1 find | Hvornår var vikingetiden ifølge teksten?
+- Fra år 500 til 800
++ Fra omkring år 800 til 1050
+- Fra år 1050 til 1200
+- Fra år 1070 til 1962
+@ Vikingetiden varede fra omkring år 800 til 1050.
+
+2 word | Hvad betyder det, at skibene var "klinkbyggede"?
++ Plankerne lå lidt over hinanden og var naglet sammen.
+- Skibene var bygget af sten.
+- Skibene havde to master.
+- Plankerne lå kant mod kant uden søm.
+@ lå lidt over hinanden som tagsten og blev naglet sammen
+
+3 combine | Hvad var forskellen på et langskib og en knarr?
++ Langskibet var smalt og hurtigt, knarren bred og beregnet til varer.
+- Langskibet blev brugt til handel, knarren til krig.
+- Knarren havde flest folk om bord.
+- Langskibet kunne kun ros, knarren kun sejles.
+@ Langskibene var smalle og hurtige
+@ Knarrerne var bredere og tungere.
+
+4 find | Hvorfor blev de fem skibe i Roskilde Fjord sænket?
+- De var blevet for gamle.
+- De sank i en storm.
++ De skulle spærre sejlrenden ind til Roskilde.
+- De blev sænket af fjender.
+@ var de blevet sænket med vilje for at spærre sejlrenden ind til Roskilde
+
+5 find | Hvornår blev skibene gravet ud?
+- I 1070
+- I 1907
++ I 1962
+- I 2007
+@ I 1962 blev de gravet ud.
+
+6 combine | Omtrent hvor længe lå skibene i fjorden, før de blev gravet ud?
+- Omkring 200 år
+- Omkring 500 år
++ Næsten 900 år
+- Over 1.000 år
+@ Omkring år 1070 var de blevet sænket med vilje
+@ I 1962 blev de gravet ud.
+
+7 word | "Kopierne bliver sejlet på rigtige togter." Hvad betyder "togter" her?
+- Kapsejladser
++ Lange sørejser
+- Udstillinger
+- Prøveture i havnen
+@ Kopierne bliver sejlet på rigtige togter.
+
+8 interpret | Hvorfor bygger museet kopier efter de gamle metoder?
+- For at sælge dem til turister
++ For at finde ud af, hvordan skibene virkede i virkeligheden
+- Fordi de gamle skibe er gået i stykker
+- For at kunne bruge dem i krig
+
+9 interpret | Hvad kan man slutte om en knarr ud fra teksten?
+- Den havde mange mænd til at ro.
++ Der var mere plads til last end til mennesker.
+- Den blev brugt til overraskende angreb.
+- Den kunne kun sejle på floder.
+@ De blev brugt til at fragte varer som tømmer, pelse og salt, og de havde kun få mands besætning.
+
+10 text click | Klik på den sætning, der forklarer, hvorfor vikingerne kunne nå så langt.
+@ Det kunne de kun, fordi de byggede nogle af tidens bedste skibe.

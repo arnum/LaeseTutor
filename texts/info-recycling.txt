@@ -1,0 +1,98 @@
+title: Sådan sorterer du dit affald
+genre: info
+level: 2
+---
+Fra i år skal alle husstande i kommunen sortere deres affald i ti forskellige typer. Det lyder af meget, men det bliver hurtigt en vane. Når affaldet er sorteret rigtigt, kan meget af det genanvendes, så det bliver til nye ting i stedet for at blive brændt.
+
+## Spandene ved huset
+
+Ved hvert hus står der tre spande, som hver har to rum:
+
+- Spand 1: madaffald og restaffald
+- Spand 2: papir og pap
+- Spand 3: glas og metal
+
+Plast og mad- og drikkekartoner afleveres i fælles containere ved indkøbscentret. Farligt affald, for eksempel batterier og maling, samt tøj og andre tekstiler kan afleveres på genbrugspladsen.
+
+## Typiske fejl
+
+Pizzabakker med madrester må ikke komme i papspanden, fordi fedtet ødelægger papfibrene. De skal i restaffald. Det samme gælder brugte servietter og køkkenrulle.
+
+Madaffald skal pakkes i de grønne poser, som kommunen deler ud. Almindelige plastikposer kan ikke komme med i anlægget, der laver madaffaldet om til biogas og gødning.
+
+Glas og metal skal være tomt, men det behøver ikke at være skyllet. Et hurtigt skrab med en ske er nok. Låg af metal fra syltetøjsglas skal skrues af og lægges i samme rum.
+
+## Hvornår bliver der tømt?
+
+Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. Er en spand fyldt før tid, kan du bestille en ekstra tømning for 50 kr. på kommunens hjemmeside.
+---
+1 find | Hvor mange typer affald skal husstandene sortere i?
+- Tre
+- Seks
++ Ti
+- Tolv
+@ i ti forskellige typer
+
+2 find | Hvor skal plast afleveres?
+- I spand 1
+- I spand 2
++ I fælles containere ved indkøbscentret
+- På genbrugspladsen
+@ Plast og mad- og drikkekartoner afleveres i fælles containere ved indkøbscentret.
+
+3 combine | Du har en pizzabakke med fedt og ost på. Hvor skal den hen?
++ I spand 1
+- I spand 2
+- I spand 3
+- I containeren ved indkøbscentret
+@ Spand 1: madaffald og restaffald
+@ De skal i restaffald.
+
+4 combine | Hvor skal et tomt syltetøjsglas med metallåg hen?
+- Glasset i spand 3 og låget i spand 1
++ Både glas og låg i spand 3
+- Det hele i spand 2
+- På genbrugspladsen
+@ Spand 3: glas og metal
+@ Låg af metal fra syltetøjsglas skal skrues af og lægges i samme rum.
+
+5 find | Hvad bliver madaffaldet lavet om til?
+- Nyt plastik
++ Biogas og gødning
+- Papir
+- Dyrefoder
+@ biogas og gødning
+
+6 word | Hvad betyder "genanvendes"?
++ Bruges igen til at lave nye ting
+- Brændes af
+- Gemmes på et lager
+- Sendes til udlandet
+@ kan meget af det genanvendes, så det bliver til nye ting
+
+7 interpret | Hvorfor forklarer teksten, hvorfor pizzabakker ikke må komme i papspanden?
++ Det er lettere at huske en regel, når man forstår grunden.
+- For at klage over pizzeriaerne
+- Fordi pizzabakker er farligt affald
+- For at få folk til at spise mindre pizza
+@ fordi fedtet ødelægger papfibrene
+
+8 find | Hvor ofte bliver spand 2 tømt?
+- Hver uge
+- Hver anden uge
++ Hver fjerde uge
+- Kun når man bestiller det
+@ Spand 2 og 3 bliver tømt hver fjerde uge.
+
+9 word | "Det lyder af meget, men det bliver hurtigt en vane." Hvad er "en vane"?
+- Noget, man glemmer
++ Noget, man gør uden at tænke over det
+- En regel fra kommunen
+- Noget, der koster penge
+@ det bliver hurtigt en vane
+
+10 text | Hvem har sandsynligvis skrevet teksten?
++ Kommunen
+- Et pizzeria
+- En elev i 9. klasse
+- Et firma, der sælger skraldespande

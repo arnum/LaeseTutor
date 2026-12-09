@@ -1,0 +1,84 @@
+title: Tøj er ikke en engangsvare
+genre: debate
+level: 2
+---
+Af Sara Mikkelsen, 17 år
+
+Jeg har en veninde, der aldrig tager det samme tøj på til fester. Hun er ikke rig. Hun køber bare billigt: en top til 59 kroner, et par bukser til 99. Når festen er overstået, ryger tøjet bagerst i skabet eller direkte i skraldespanden. Hun er ikke den eneste. Hun er normalen.
+
+Vi køber langt mere tøj end vores bedsteforældre gjorde, og vi bruger det i kortere tid. Men billigt tøj er kun billigt for os. Prisen bliver betalt et andet sted. Det tager tusindvis af liter vand at dyrke bomulden til én T-shirt. Farvningen forurener floder i de lande, hvor tøjet bliver syet. Og syerskerne får ofte en løn, man ikke kan leve af.
+
+Nogle vil sige, at det er tøjfirmaernes ansvar og ikke mit. Det er rigtigt, at firmaerne skal stilles til ansvar. Men firmaerne producerer det, vi køber. Så længe vi køber, fortsætter de.
+
+Jeg foreslår ikke, at vi skal gå i sæk og aske. Jeg elsker selv tøj. Men vi kan købe mindre og bedre. Vi kan bytte med venner, købe brugt og reparere det, der går i stykker. Min klasse holdt et byttemarked i sidste måned. Over 200 stykker tøj fik nye ejere, og det kostede ikke en krone.
+
+Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hvem har egentlig betalt for den?
+---
+1 find | Hvad gør Saras veninde med tøjet efter festen?
++ Lægger det bagerst i skabet eller smider det ud
+- Sælger det videre
+- Giver det til sin bedstemor
+- Tager det på igen til næste fest
+@ ryger tøjet bagerst i skabet eller direkte i skraldespanden
+
+2 word | Hvad mener Sara med, at veninden er "normalen"?
++ At mange gør ligesom hende
+- At hun ser helt almindelig ud
+- At hun har en sund holdning
+- At hun er den eneste, der gør det
+@ Hun er ikke den eneste. Hun er normalen.
+
+3 combine | Hvem betaler ifølge Sara den rigtige pris for billigt tøj?
++ Naturen og syerskerne i de lande, hvor tøjet bliver lavet
+- Saras veninde
+- Tøjfirmaerne
+- Bedsteforældrene
+@ Farvningen forurener floder i de lande, hvor tøjet bliver syet. Og syerskerne får ofte en løn, man ikke kan leve af.
+
+4 find | Hvad bruges der tusindvis af liter vand til?
+- At vaske en T-shirt
++ At dyrke bomulden til én T-shirt
+- At farve en top
+- At sy et par bukser
+@ Det tager tusindvis af liter vand at dyrke bomulden til én T-shirt.
+
+5 combine | Hvordan svarer Sara på, at det er firmaernes ansvar?
++ Hun er delvis enig, men siger, at firmaerne laver det, folk køber.
+- Hun er helt uenig og siger, at firmaerne ingen skyld har.
+- Hun siger, at det er politikernes ansvar.
+- Hun svarer ikke på det.
+@ Det er rigtigt, at firmaerne skal stilles til ansvar. Men firmaerne producerer det, vi køber.
+
+6 word | Hvad betyder udtrykket "gå i sæk og aske"?
++ Vise anger ved at leve fattigt og trist
+- Gå med tøj af gamle sække
+- Brænde sit gamle tøj
+- Handle i genbrugsbutikker
+@ Jeg foreslår ikke, at vi skal gå i sæk og aske.
+
+7 interpret | Hvorfor skriver Sara "Jeg elsker selv tøj"?
++ For at vise, at hun ikke er imod tøj, så flere har lyst til at lytte til hende
+- For at fortælle om sin egen stil
+- For at indrømme, at hun selv køber alt for meget
+- For at reklamere for et tøjmærke
+@ Jeg elsker selv tøj.
+
+8 find | Hvad skete der ved byttemarkedet?
+- Klassen tjente 200 kroner.
++ Over 200 stykker tøj fik nye ejere.
+- Der kom over 200 gæster.
+- Det blev aflyst.
+@ Over 200 stykker tøj fik nye ejere
+
+9 interpret | Hvorfor slutter teksten med et spørgsmål?
++ For at få læseren til at tænke over sit eget forbrug
+- Fordi Sara ikke kender svaret
+- For at starte en konkurrence
+- For at vise, at tøj er for dyrt
+@ Hvem har egentlig betalt for den?
+
+10 text | Hvordan er teksten bygget op?
++ Et eksempel, argumenter, et modargument, forslag og en opfordring til sidst
+- En historie fra start til slut uden argumenter
+- En liste med fakta om tøjproduktion
+- Et interview med en syerske
