@@ -1,0 +1,109 @@
+title: Kantinens menu
+genre: info
+level: 1
+---
+Kantinen på Vestskolen har åbent hver dag fra klokken 9.30 til 13.00. Vi laver al maden fra bunden, og vi bruger økologiske råvarer, når vi kan. Maden bliver lavet af vores to kokke og af elever fra 9. klasse, som har madkundskab som valgfag. Her er menuen for uge 42.
+
+## Mandag
+
+Pastasalat med kylling og pesto, 32 kr. Vegetar: pastasalat med bagte grøntsager, 30 kr. Indeholder gluten og nødder (pesto).
+
+## Tirsdag
+
+Kyllingewrap med salat og dressing, 35 kr. Vegetar: wrap med falafel, 35 kr. Indeholder gluten og mælk.
+
+## Onsdag
+
+Tomatsuppe med brød, 25 kr. Indeholder gluten. Suppen er vegansk.
+
+## Torsdag
+
+Lasagne med salat, 38 kr. Vegetar: grøntsagslasagne, 38 kr. Indeholder gluten, mælk og æg.
+
+## Fredag
+
+Fredagsbuffet: Vælg tre ting fra disken, 40 kr. Frugt er altid gratis om fredagen.
+
+## Hver dag
+
+- Fuldkornsbolle med ost, 15 kr.
+- Frugt, 5 kr.
+- Vand er gratis. Tag din egen flaske med.
+
+## Betaling og allergi
+
+Du betaler med dit elevkort eller med MobilePay. Vi tager ikke imod kontanter.
+
+Har du en allergi, så sig det til os ved disken, før du bestiller. Vi kan som regel lave en ret uden det, du ikke tåler, hvis du giver besked dagen før.
+
+Har du ønsker til menuen? Læg en seddel i den grønne kasse ved udgangen. Hver måned vælger vi en elevret fra kassen.
+---
+1 find | Hvornår har kantinen åbent?
++ Fra klokken 9.30 til 13.00
+- Fra klokken 8.00 til 13.00
+- Fra klokken 9.30 til 15.00
+- Kun i frokostpausen
+@ fra klokken 9.30 til 13.00
+
+2 find | Hvad koster tomatsuppen?
+- 15 kr.
++ 25 kr.
+- 30 kr.
+- 38 kr.
+@ Tomatsuppe med brød, 25 kr.
+
+3 combine | Hvilken dag er retten vegansk?
+- Mandag
+- Tirsdag
++ Onsdag
+- Torsdag
+@ Suppen er vegansk.
+
+4 combine | Hvilken dag skal man passe på, hvis man ikke tåler nødder?
++ Mandag
+- Tirsdag
+- Onsdag
+- Torsdag
+@ Indeholder gluten og nødder (pesto).
+
+5 find | Hvad koster fredagsbuffeten?
+- 35 kr.
++ 40 kr.
+- 38 kr.
+- Den er gratis.
+@ Vælg tre ting fra disken, 40 kr.
+
+6 combine | Hvad koster en fuldkornsbolle med ost og et stykke frugt om tirsdagen?
+- 15 kr.
++ 20 kr.
+- 40 kr.
+- 35 kr.
+@ Fuldkornsbolle med ost, 15 kr.
+@ Frugt, 5 kr.
+
+7 find | Hvordan kan man ikke betale?
+- Med elevkort
+- Med MobilePay
++ Med kontanter
+- Med telefonen
+@ Vi tager ikke imod kontanter.
+
+8 word | Hvad betyder det at lave mad "fra bunden"?
++ At lave den selv af råvarer i stedet for at købe den færdig
+- At lave den i en stor gryde
+- At lave den om morgenen
+- At lave den uden kød
+@ Vi laver al maden fra bunden
+
+9 interpret | Hvorfor skal man helst give besked dagen før om en allergi?
++ Så kantinen kan nå at lave en ret uden det, man ikke tåler
+- Så kantinen kan tage ekstra betaling
+- Fordi kantinen er lukket om morgenen
+- Fordi allergier er forbudt i kantinen
+@ hvis du giver besked dagen før
+
+10 text | Hvad er formålet med teksten?
++ At informere eleverne om mad, priser og regler i kantinen
+- At få eleverne til at spise mere frugt
+- At fortælle om økologi
+- At få eleverne til at lave mad selv

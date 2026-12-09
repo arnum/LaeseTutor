@@ -151,18 +151,23 @@ def parse(path):
     nums = []
     for chunk in re.split(r"\n\s*\n", qsrc.strip()) if qsrc.strip() else []:
         lines = [l.rstrip() for l in chunk.strip().split("\n") if l.strip()]
-        m = re.match(r"^(\d+)\s+(\w+)(?:\s+(\w+))?\s*\|\s*(.+)$", lines[0])
+        m = re.match(r"^(\d+)\s+(\w+)((?:\s+\w+)*)\s*\|\s*(.+)$", lines[0])
         if not m:
-            errs.append(f"question line not 'N category [kind] | question': {lines[0]!r}")
+            errs.append(f"question line not 'N category [kind] [outside] | question': {lines[0]!r}")
             continue
-        n, cat, kind, stem = int(m.group(1)), m.group(2), m.group(3) or "mc", m.group(4).strip()
+        n, cat, words, stem = int(m.group(1)), m.group(2), m.group(3).split(), m.group(4).strip()
+        outside = "outside" in words
+        words = [w for w in words if w != "outside"]
+        kind = words[0] if words else "mc"
         nums.append(n)
         tag = f"question {n}"
         if cat not in CATS:
             errs.append(f"{tag}: category {cat!r} is not one of {CATS}")
-        if kind not in KINDS:
-            errs.append(f"{tag}: kind {kind!r} is not one of {KINDS}")
+        if kind not in KINDS or len(words) > 1:
+            errs.append(f"{tag}: kind {' '.join(words)!r} is not one of {KINDS} (and 'outside')")
         q = {"cat": cat, "kind": kind, "q": stem}
+        if outside:
+            q["outside"] = 1  # needs knowledge from outside the text: left out unless the settings say otherwise
         opts, ok, ev, items = [], [], [], []
         for l in lines[1:]:
             mark, val = l[:1], l[1:].strip()
@@ -224,7 +229,8 @@ def parse(path):
         raise TextError(f"{tid}:\n  " + "\n  ".join(errs))
     return {
         "id": tid,
-        "rev": hashlib.sha1(raw.encode("utf-8")).hexdigest()[:8],
+        # the outside mark changes neither the text nor its questions, so it leaves the rev alone
+        "rev": hashlib.sha1(re.sub(r"(?m)^(\d+ \w+(?: \w+)?) outside \|", r"\1 |", raw).encode("utf-8")).hexdigest()[:8],
         "title": meta["title"],
         "genre": meta["genre"],
         "level": int(meta["level"]),
@@ -270,7 +276,8 @@ def main():
             for q in t["qs"]:
                 cats[q["cat"]] = cats.get(q["cat"], 0) + 1
             print(f"{t['id']:<28} {t['genre']:<7} {t['level']}  {t['words']:>4} words  LIX {t['lix']:>2}  "
-                  + " ".join(f"{c}:{cats.get(c, 0)}" for c in CATS))
+                  + " ".join(f"{c}:{cats.get(c, 0)}" for c in CATS)
+                  + (f"  outside:{sum(1 for q in t['qs'] if q.get('outside'))}" if any(q.get("outside") for q in t["qs"]) else ""))
     want = bank_js(texts)
     have = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
     if "--check" in sys.argv:

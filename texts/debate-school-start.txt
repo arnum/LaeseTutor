@@ -14,7 +14,7 @@ Men ingen af problemerne er uløselige. Skolen kan holde åbent fra klokken otte
 
 Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan vi se, om erfaringerne fra udlandet holder i Danmark. Det koster ikke meget at prøve – men det kan koste meget at lade være.
 ---
-1 text | Teksten er en leder. Hvad er en leder?
+1 text outside | Teksten er en leder. Hvad er en leder?
 + En artikel, hvor avisen selv siger sin mening
 - En nyhed om en skoleleder
 - Et brev fra en læser

@@ -19,11 +19,12 @@ function statsOpen() {
 
   // understanding per category: your last 30 questions of each kind, first readings only
   const cats = {};
-  for (const s of all)
+  for (const s of all) {
+    const r = rounds.find((x) => x.id === s.id);
     s.text.qs.forEach((q, i) => {
-      const r = rounds.find((x) => x.id === s.id);
-      (cats[q.cat] = cats[q.cat] || []).push(SCORE.right(q, r.ans[i]));
+      if (SCORE.asked(r, i)) (cats[q.cat] = cats[q.cat] || []).push(SCORE.right(q, r.ans[i]));
     });
+  }
   const catRows = Object.keys(CATS)
     .filter((c) => cats[c])
     .map((c) => {

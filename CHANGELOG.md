@@ -5,6 +5,17 @@ the build you have.
 
 ## Next build
 
+### Added
+- **40 new texts, 80 in all** (802 questions): 9 factual texts, 9 information, 8 debate, 8 stories and 6 cloze
+  texts; 10 easy, 14 middle and 16 hard, so there are more hard ones to grow into. 15 have a click question, 9 an
+  order question. Why: 40 texts last about six weeks at a round a day.
+- **Som i prøven,** a choice on the new round's screen (Spørgsmål): the round asks only the kinds of questions the
+  test asks, and leaves out clicking in the text, what a word means, and the 10 questions that need knowledge from
+  outside the text (what a "leder" or a "klumme" is, and the like). A cloze text's gaps stay; each text keeps 6 to 9
+  questions. Off by default. The round keeps which questions it left out, and is scored on the ones it asked; the
+  review says how many were left out. The stored data is now version 2 (older rounds need no change; an older app
+  will not import the new ones).
+
 ### Changed
 - **Søg has real statistics,** as effective speed has: a chart of each drill (seconds a word, lower is better) with
   your normal, the trend (your last 10 against the 10 before), and the median wrong taps. Before, it said only how
@@ -12,7 +23,7 @@ the build you have.
 - **Week by week,** for effective speed and for Søg: each week's count, median and typical range (the ISO week, "uge
   50"), and the last week against the one before it. It says progress only when both weeks have 3 or more and the new
   median is outside the old week's typical range; otherwise it says the change is within what varies. Weeks, not
-  months: 40 texts last about six weeks at a round a day.
+  months: a month is too long to wait for a verdict.
 - **The two speeds are explained** where they are shown: læsetempo is words a minute while reading the text;
   effektivt tempo is the whole round, times how much you understood.
 
@@ -28,6 +39,8 @@ the build you have.
 ### Changed (behind the scenes)
 - A drill's score moved into `SCORE` (`SCORE.drill`), with the week grouping and the comparison, so only `SCORE`
   computes numbers. One chart (`normChart`) draws both measures.
+- The check works out how many unread texts the new round's screen should show, instead of expecting a fixed number,
+  so it holds when texts are added.
 
 ## 2026-12-09a
 

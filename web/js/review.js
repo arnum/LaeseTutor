@@ -22,7 +22,7 @@ function reviewOpen(id) {
 
   const qsHtml = t.qs
     .map((q, i) => {
-      if (q.kind === "gap") return "";
+      if (q.kind === "gap" || !SCORE.asked(r, i)) return "";
       const a = r.ans[i],
         ok = SCORE.right(q, a);
       let mine = "—",
@@ -71,6 +71,7 @@ function reviewOpen(id) {
     </div>
     <p class="sub">${cloze ? "" : "Læsetempo: mens du læste teksten. "}Effektivt tempo: hele runden, ganget med hvor meget du forstod.</p>
     <p class="place">${place}</p>
+    ${(r.skip || []).length ? `<p class="sub">Som i prøven: ${r.skip.length} spørgsmål var ikke med (klik i teksten, ordforklaring eller viden uden for teksten).</p>` : ""}
     ${r.rev !== t.rev ? `<p class="sub">Teksten er rettet, siden runden blev læst.</p>` : ""}
   </section>
   ${qsHtml ? `<section class="card"><h2>Spørgsmålene</h2><ol class="rev">${qsHtml}</ol></section>` : ""}

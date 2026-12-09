@@ -1,0 +1,90 @@
+title: Når medicinen holder op med at virke
+genre: fact
+level: 3
+---
+I 1928 kom den skotske forsker Alexander Fleming hjem fra ferie og opdagede, at der var groet skimmelsvamp på en af hans glasskåle med bakterier. Rundt om svampen var bakterierne døde. Svampen udskilte et stof, der kunne dræbe dem. Stoffet fik navnet penicillin, og det blev det første antibiotikum.
+
+## En revolution
+
+Før antibiotika kunne en lille rift i fingeren eller en lungebetændelse være dødelig. Med penicillin og de mange antibiotika, der fulgte, blev infektioner, som før havde kostet millioner af liv, pludselig til noget, man kunne behandle med en pillekur. Antibiotika gjorde det også muligt at lave store operationer, fordi man kunne forebygge betændelse.
+
+## Bakterierne slår igen
+
+Allerede da Fleming fik Nobelprisen i 1945, advarede han om et problem: Bakterierne kan blive modstandsdygtige, eller resistente, som det hedder. Det sker gennem naturlig udvælgelse. Når man behandler en infektion med antibiotika, dør de fleste bakterier. Men hvis blot nogle få tilfældigvis kan tåle medicinen, overlever de og formerer sig. Til sidst består hele bestanden af resistente bakterier, og medicinen virker ikke længere.
+
+Jo mere antibiotika der bruges, desto hurtigere sker det. Derfor er det et problem, når antibiotika bliver brugt mod forkølelse og influenza. De skyldes nemlig virus, og antibiotika virker kun mod bakterier. Mange steder i verden bruges der desuden store mængder antibiotika til husdyr.
+
+## Hvad kan man gøre?
+
+Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler mod folkesundheden. Løsningen er dels at bruge antibiotika mindre og mere præcist, dels at udvikle nye typer. Det sidste er dog dyrt og tager mange år, og der er kommet få nye antibiotika på markedet de seneste årtier.
+---
+1 find | Hvad opdagede Fleming på sin glasskål?
++ At bakterierne omkring en skimmelsvamp var døde
+- At bakterierne var vokset meget
+- At der var kommet virus på skålen
+- At skålen var gået i stykker
+@ Rundt om svampen var bakterierne døde.
+
+2 word | Hvad betyder det, at svampen "udskilte" et stof?
++ Den sendte et stof ud fra sig.
+- Den spiste et stof.
+- Den blev dræbt af et stof.
+- Den skjulte et stof.
+@ Svampen udskilte et stof
+
+3 combine | Hvorfor kaldes antibiotika en revolution?
++ Infektioner, der før var dødelige, kunne nu behandles.
+- Fleming fik Nobelprisen for dem.
+- De virker både mod bakterier og virus.
+- De blev opdaget ved et tilfælde.
+@ Før antibiotika kunne en lille rift i fingeren eller en lungebetændelse være dødelig.
+@ pludselig til noget, man kunne behandle med en pillekur
+
+4 find | Hvad gjorde antibiotika også muligt?
+- At kurere forkølelse
++ At lave store operationer
+- At undgå at blive syg
+- At fjerne virus fra kroppen
+@ Antibiotika gjorde det også muligt at lave store operationer
+
+5 word | Hvad betyder "resistente" i teksten?
++ I stand til at tåle medicinen
+- Syge
+- Døde
+- Meget små
+@ modstandsdygtige, eller resistente
+
+6 find order | Sæt trinnene i den rækkefølge, resistens opstår.
+= Man behandler en infektion med antibiotika.
+= De fleste bakterier dør.
+= Nogle få bakterier tåler medicinen og overlever.
+= De overlevende bakterier formerer sig.
+= Medicinen virker ikke længere.
+@ Når man behandler en infektion med antibiotika, dør de fleste bakterier.
+
+7 combine | Hvorfor er det et problem at bruge antibiotika mod influenza?
++ Influenza skyldes virus, så medicinen hjælper ikke, men øger risikoen for resistens.
+- Antibiotika gør influenza værre.
+- Influenza skyldes bakterier, der allerede er resistente.
+- Antibiotika er for dyrt til almindelig sygdom.
+@ Jo mere antibiotika der bruges, desto hurtigere sker det.
+@ De skyldes nemlig virus, og antibiotika virker kun mod bakterier.
+
+8 interpret | Hvorfor nævner teksten, at Fleming advarede allerede i 1945?
++ For at vise, at problemet har været kendt i lang tid
+- For at vise, at Fleming ikke stolede på sin egen opdagelse
+- For at forklare, hvorfor han fik Nobelprisen
+- For at vise, at problemet blev løst i 1945
+
+9 interpret | Hvorfor er det ikke nok bare at udvikle nye antibiotika?
++ Det er dyrt og tager lang tid, og der kommer få nye.
+- Nye antibiotika er farligere end de gamle.
+- WHO har forbudt nye antibiotika.
+- Bakterierne kan ikke blive resistente over for nye typer.
+@ Det sidste er dog dyrt og tager mange år
+
+10 text outside | Hvilken slags tekst er det?
++ En fagtekst, der forklarer et problem
+- En reklame for medicin
+- En novelle om en forsker
+- Et læserbrev med en holdning

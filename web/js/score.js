@@ -46,6 +46,11 @@ const SCORE = {
     return { active, read, running: run, phase };
   },
 
+  // Whether question i was asked in the round (a round may leave some out: "Som i prøven")
+  asked(r, i) {
+    return !(r.skip || []).includes(i);
+  },
+
   // One round, scored
   round(r) {
     const t = TX.get(r.text);
@@ -53,8 +58,11 @@ const SCORE = {
     const qs = t.qs,
       cats = {};
     let right = 0,
-      chance = 0;
+      chance = 0,
+      n = 0;
     qs.forEach((q, i) => {
+      if (!this.asked(r, i)) return;
+      n++;
       const ok = this.right(q, r.ans[i]);
       right += ok;
       chance += this.chance(t, q);
@@ -62,8 +70,7 @@ const SCORE = {
       c[0] += ok;
       c[1]++;
     });
-    const tm = this.times(r),
-      n = qs.length;
+    const tm = this.times(r);
     const comp = (right - chance) / (n - chance); // understanding: 1 all right, 0 what guessing gives
     const wpmRound = tm.active > 0 ? t.words / (tm.active / 60000) : null;
     const wpmRead = t.genre !== "cloze" && tm.read > 0 ? t.words / (tm.read / 60000) : null;

@@ -72,7 +72,7 @@ function homeOpen() {
     warn = `Alle ${TEXTBANK.length} tekster er læst. Nye runder tæller ikke med i målingen, før der kommer flere tekster.`;
   else if (unreadAll <= TEXT_WARN)
     warn = `Kun ${unreadAll} ulæste ${unreadAll === 1 ? "tekst" : "tekster"} tilbage. Bed om flere i god tid: en tekst tæller kun første gang.`;
-  const choice = [VARIANTS[S.variant].name, S.filter.level ? LEVELS[S.filter.level] : "", S.filter.genre ? GENRES[S.filter.genre] : ""]
+  const choice = [VARIANTS[S.variant].name, S.filter.level ? LEVELS[S.filter.level] : "", S.filter.genre ? GENRES[S.filter.genre] : "", S.testOnly ? "Som i prøven" : ""]
     .filter(Boolean)
     .join(" · ");
   main.innerHTML = `
@@ -130,6 +130,17 @@ function setupOpen() {
       .map(([k, v]) => row("genre", k, v, GENRE_ABOUT[k], n(f.level, k), f.genre))
       .join("")}</div>
   </section>
+  <section class="card">
+    <h2>Spørgsmål</h2>
+    <div class="choices" role="radiogroup" aria-label="Spørgsmål">${row("test", "", "Alle spørgsmål", "Også klik i teksten, ordforklaringer og spørgsmål, der kræver viden uden for teksten", null, S.testOnly ? "1" : "")}${row(
+      "test",
+      "1",
+      "Som i prøven",
+      "Kun spørgsmål, som teksten selv svarer på. Hullerne i en lukket tekst er med.",
+      null,
+      S.testOnly ? "1" : ""
+    )}</div>
+  </section>
   <div class="startbar"><button class="btn primary big" id="start">Start</button>
     <p class="sub">Ulæste tekster: ${n(f.level, f.genre)}${f.level || f.genre ? ` af dit valg (${TX.unread().length} i alt)` : ` af ${TEXTBANK.length}`}</p></div>`;
   main.querySelectorAll("[data-g]").forEach(
@@ -138,6 +149,7 @@ function setupOpen() {
         const g = b.dataset.g,
           v = b.dataset.v;
         if (g === "variant") S.variant = v;
+        else if (g === "test") S.testOnly = v === "1";
         else S.filter[g] = v;
         saveSettings(S);
         const y = window.scrollY;

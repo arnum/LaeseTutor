@@ -42,7 +42,7 @@ The text. Paragraphs are separated by a blank line.
 - **Genres:** `fact` (fagtekst: articles, explanations), `info` (information: leaflets, rules, guides, programmes),
   `debate` (debat: letters to the editor, columns, editorials), `story` (fortælling: short stories, extracts), `cloze`
   (lukket tekst).
-- **A question** is a line `N category [kind] | the question`, numbered from 1, then its lines:
+- **A question** is a line `N category [kind] [outside] | the question`, numbered from 1, then its lines:
   - `+` the right option, `-` a wrong one (a multiple-choice question has 3 or 4 options, one right);
   - `@` where the answer is: an exact piece of the text, inside one paragraph. Required for find, combine and word
     questions (combine may have several); the review quotes it.
@@ -51,6 +51,10 @@ The text. Paragraphs are separated by a blank line.
   the lines: why, attitude, mood, what is meant), `word` (a word or phrase as it is used here), `text` (the text as a
   whole: its kind, sender, purpose, structure).
 - **Kinds:** `mc` (the default), `click` (tap the sentence; one `@`, found in exactly one sentence), `order`.
+- **`outside`** marks a question that needs knowledge from outside the text (what a "leder" or a "klumme" is, a
+  text's kind by name). "Som i prøven" leaves it out, with click questions and word questions (not the cloze gaps),
+  which the test does not ask either. The mark does not change the text's `rev`. Prefer a question the text answers;
+  each text keeps at least 6 questions the test would ask.
 - **A cloze text** (`genre: cloze`) has gaps in the text, `{{right|wrong|wrong}}` (3 or 4 options, the right one first;
   the app shuffles them), 8 or more. Each gap is a question of its own (category word). It may have questions after
   the gaps too.
@@ -58,7 +62,7 @@ The text. Paragraphs are separated by a blank line.
 ## Writing a text
 
 - Original texts only: never a real exam text or a copy of a published one.
-- 200 to 350 words (the first 40 are 206 to 302) and about 10 questions, so a round takes about five minutes; the tool warns outside 200 to 450. A cloze text: 10 to 12 gaps.
+- 200 to 350 words (the 80 so far are 204 to 317) and about 10 questions, so a round takes about five minutes; the tool warns outside 200 to 450. A cloze text: 10 to 12 gaps.
 - A mix like the exam's: about 3 find, 2 combine, 2 interpret, 2 word and 1 text; stories lean to interpret,
   information texts to find. About half the texts have one click question; some have an order question.
 - Wrong options are plausible: they use words from the text, or are true of the text but do not answer the

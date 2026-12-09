@@ -1,0 +1,94 @@
+title: Bliv frivillig lektiehjælper
+genre: info
+level: 3
+---
+Lektiecaféen i Nørrebyen er drevet af frivillige og har hjulpet børn og unge med lektierne i over ti år. Hver uge kommer omkring 60 elever fra 3. til 10. klasse. Mange af dem har ikke nogen derhjemme, der kan hjælpe med dansk, matematik eller engelsk. Vi mangler flere frivillige, og måske er det dig, vi leder efter.
+
+## Hvad laver en lektiehjælper?
+
+Som lektiehjælper sidder du sammen med en eller to elever og hjælper dem med det, de arbejder med. Du skal ikke undervise eller kunne svaret på alt. Det vigtigste er, at du lytter, stiller spørgsmål og hjælper eleven med selv at finde vej. Mange frivillige fortæller, at de lærer lige så meget som eleverne.
+
+## Hvem kan blive frivillig?
+
+Du skal være mindst 16 år. Går du selv i skole, kan du hjælpe de yngste elever fra 3. til 6. klasse. Er du over 18 år, kan du også hjælpe de ældre. Du behøver ikke at være god til alle fag, men du skal være god til mindst ét.
+
+Fordi du skal arbejde med børn, skal vi indhente en børneattest, før du starter. Det er et krav i loven, og vi gør det for alle. Det koster ikke noget, og du skal blot give os lov via et link.
+
+## Hvor meget tid skal du bruge?
+
+Lektiecaféen har åbent mandag og onsdag fra klokken 15 til 17.30. Vi beder dig om at komme mindst én dag om ugen i mindst et halvt år. Det er vigtigt, fordi eleverne bliver tryggere, når de møder de samme voksne.
+
+## Hvad får du ud af det?
+
+Du får et introduktionskursus på tre timer, et fællesskab med andre frivillige og en udtalelse, som du kan bruge, når du søger job eller uddannelse. Og så får du en god fornemmelse af at gøre en forskel.
+
+Lyder det som noget for dig? Kom til et uforpligtende informationsmøde den første mandag i hver måned klokken 17.30.
+---
+1 find | Hvor mange elever kommer i lektiecaféen hver uge?
+- Omkring 10
+- Omkring 16
++ Omkring 60
+- Omkring 100
+@ Hver uge kommer omkring 60 elever
+
+2 interpret | Hvorfor er lektiecaféen vigtig for mange af eleverne?
++ De har ikke nogen derhjemme, der kan hjælpe dem.
+- De har ikke lov til at lave lektier hjemme.
+- Skolen har ingen lærere.
+- De kan ikke lide deres lærere.
+@ Mange af dem har ikke nogen derhjemme, der kan hjælpe med dansk, matematik eller engelsk.
+
+3 find | Hvad er det vigtigste for en lektiehjælper ifølge teksten?
++ At lytte, stille spørgsmål og hjælpe eleven med selv at finde vej
+- At kunne svaret på alt
+- At undervise hele klassen
+- At være god til alle fag
+@ Det vigtigste er, at du lytter, stiller spørgsmål og hjælper eleven med selv at finde vej.
+
+4 combine | Hvilke elever kan en frivillig på 17 år hjælpe?
++ Elever fra 3. til 6. klasse
+- Alle elever fra 3. til 10. klasse
+- Kun elever i 10. klasse
+- Ingen, man skal være 18 år
+@ Går du selv i skole, kan du hjælpe de yngste elever fra 3. til 6. klasse. Er du over 18 år, kan du også hjælpe de ældre.
+
+5 word outside | Hvad er en "børneattest"?
++ Et papir, der viser, om man er dømt for seksuelle overgreb mod børn
+- Et bevis på, at man har børn
+- En udtalelse fra en lærer
+- Et kursus i at arbejde med børn
+@ skal vi indhente en børneattest
+
+6 combine | Hvorfor skal alle frivillige have en børneattest?
++ De skal arbejde med børn, og det er et krav i loven.
+- Lektiecaféen har haft problemer før.
+- Det koster penge at være frivillig.
+- Eleverne har bedt om det.
+@ Fordi du skal arbejde med børn, skal vi indhente en børneattest, før du starter. Det er et krav i loven
+
+7 find | Hvor længe skal man mindst være frivillig?
+- En måned
++ Et halvt år
+- Et år
+- Ti år
+@ i mindst et halvt år
+
+8 interpret | Hvorfor ønsker lektiecaféen, at de frivillige kommer fast?
++ Eleverne bliver tryggere, når de møder de samme voksne.
+- Det er lettere for lederen at lave en plan.
+- Kurset er dyrt.
+- Ellers får de frivillige ikke en udtalelse.
+@ eleverne bliver tryggere, når de møder de samme voksne
+
+9 word | Hvad betyder "uforpligtende"?
++ At man ikke lover noget ved at komme
+- At man skal betale
+- At det er obligatorisk
+- At det er hemmeligt
+@ et uforpligtende informationsmøde
+
+10 text | Hvad er formålet med teksten?
++ At få flere til at melde sig som frivillige
+- At fortælle om elevernes karakterer
+- At kritisere skolerne
+- At forklare reglerne for børneattester

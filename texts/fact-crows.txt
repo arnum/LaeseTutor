@@ -1,0 +1,89 @@
+title: Kragens kloge hoved
+genre: fact
+level: 1
+---
+Mange tænker på krager som larmende fugle, der roder i skraldespande. Men forskere har fundet ud af, at krager hører til de klogeste dyr på jorden.
+
+## Krager bruger redskaber
+
+På øen Ny Kaledonien i Stillehavet lever en krage, der laver sine egne redskaber. Den bøjer små kviste til kroge og bruger dem til at fiske larver ud af hullerne i træstammer. Ungerne lærer det ved at se på de voksne. Det tager dem op til et år at blive gode til det.
+
+## Krager husker ansigter
+
+I en undersøgelse i USA gik forskere rundt med en bestemt maske, mens de fangede nogle krager og satte en ring om deres ben. Bagefter slap de fuglene fri igen. I årevis efter skreg kragerne af personer, der bar den samme maske. De havde altså husket ansigtet. Endnu mere overraskende var det, at unge krager, som aldrig selv var blevet fanget, også skreg af masken. De havde lært af de andre.
+
+## Krager tænker fremad
+
+Ravne, som er en slags krager, kan planlægge. I et forsøg lærte ravne at bruge en lille sten til at åbne en kasse med mad. Dagen efter kunne de vælge mellem flere ting, og de fleste valgte stenen. De vidste altså, at de skulle bruge den senere.
+
+## Hvorfor er de så kloge?
+
+Kragens hjerne er lille, men den er tæt pakket med nerveceller. Krager lever desuden i grupper, hvor de skal holde styr på venner og fjender. Det kræver en god hukommelse.
+
+Så næste gang en krage kigger på dig fra et tag, så husk, at den måske kigger tilbage og husker dig.
+---
+1 find | Hvad bruger krager på Ny Kaledonien deres kroge til?
+- At bygge rede
++ At fiske larver ud af træstammer
+- At åbne skraldespande
+- At fange fisk i havet
+@ bruger dem til at fiske larver ud af hullerne i træstammer
+
+2 find | Hvordan lærer ungerne at lave redskaber?
++ Ved at se på de voksne
+- Ved at prøve sig frem alene
+- Ved at se på mennesker
+- Det er medfødt
+@ Ungerne lærer det ved at se på de voksne.
+
+3 word | Hvad betyder "i årevis"?
+- I et enkelt år
++ I mange år
+- Hvert år på samme tid
+- For mange år siden
+@ I årevis efter skreg kragerne
+
+4 combine | Hvad viser det, at unge krager også skreg af masken?
++ At krager kan lære af hinanden, hvem der er farlig
+- At de unge krager selv var blevet fanget
+- At krager bliver bange for alle masker
+- At forskerne havde fanget for mange krager
+@ unge krager, som aldrig selv var blevet fanget, også skreg af masken. De havde lært af de andre.
+
+5 find | Hvad brugte ravnene stenen til?
+- At knuse nødder
+- At kaste efter andre ravne
++ At åbne en kasse med mad
+- At bygge rede
+@ til at åbne en kasse med mad
+
+6 interpret | Hvorfor valgte ravnene stenen dagen efter?
++ De regnede med, at de skulle bruge den til at få mad.
+- Stenen var den eneste ting, de kunne bære.
+- Forskerne havde lært dem at vælge sten.
+- De kunne godt lide stenens farve.
+@ De vidste altså, at de skulle bruge den senere.
+
+7 combine | Hvilke to forklaringer giver teksten på, at krager er kloge?
++ Hjernen er tæt pakket med nerveceller, og de lever i grupper.
+- Hjernen er stor, og de lever alene.
+- De bruger redskaber, og de flyver langt.
+- De spiser larver, og de lever længe.
+@ Kragens hjerne er lille, men den er tæt pakket med nerveceller.
+@ Krager lever desuden i grupper, hvor de skal holde styr på venner og fjender.
+
+8 word | "tæt pakket med nerveceller". Hvad betyder "tæt pakket" her?
+- Pakket ind i noget
++ Fyldt med mange på lidt plads
+- Svær at åbne
+- Meget tung
+@ tæt pakket med nerveceller
+
+9 text click | Klik på den sætning, der fortæller, hvad mange mennesker tror om krager.
+@ Mange tænker på krager som larmende fugle
+
+10 text | Hvordan er teksten bygget op?
++ Med en indledning, afsnit med hver sin overskrift og en afslutning
+- Som en fortælling om en bestemt krage
+- Som et brev til en forsker
+- Som en liste med regler

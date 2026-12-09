@@ -4,9 +4,9 @@ Open work only. Each item says what is missing today and what it should become. 
 [TUNING.md](TUNING.md).
 
 ## Texts
-- **More texts.** There are 40 (12 easy, 16 middle, 12 hard; 10 factual, 8 information, 8 debate, 9 stories, 5 cloze). Each counts once,
-  so at a round a day they last about six weeks. The home screen warns at 10 unread. Aim for 80 or more, with more
-  cloze texts and more hard ones as the reader improves.
+- **More texts.** There are 80 (22 easy, 30 middle, 28 hard; 19 factual, 17 information, 16 debate, 17 stories,
+  11 cloze). Each counts once, so at a round a day they last about eleven weeks. The home screen warns at 10 unread.
+  The next batch: more cloze texts (the fewest) and easy debates (only 3).
 
 ## Rounds
 - **No way back.** Questions are answered in order, and an answer can only be changed before "Næste". In the test you

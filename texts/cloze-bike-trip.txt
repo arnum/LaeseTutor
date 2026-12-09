@@ -1,0 +1,15 @@
+title: På cykel til stranden
+genre: cloze
+level: 1
+---
+En varm lørdag i juli besluttede Emil og hans bedste ven, Noah, at cykle til stranden. Den {{ligger|løber|spiser}} 25 kilometer fra byen, og ingen af dem havde cyklet så {{langt|højt|tungt}} før.
+
+De pakkede en taske med madpakker, vand og {{badetøj|vintersko|lektier}}. Emils far tjekkede, at der var luft i dækkene, og at bremserne {{virkede|sov|sang}}. Han sagde, at de skulle ringe, når de var nået frem.
+
+De første kilometer gik let. Vejen gik ned ad bakke, og vinden kom {{bagfra|indefra|nedefra}}. Men efter en time begyndte det at gå op ad bakke, og solen bagte. Noah fik ondt i benene og ville holde {{pause|fri|fødselsdag}}. De satte sig i skyggen under et træ og spiste deres madpakker.
+
+Da de kom videre, gik det {{galt|godt|hjem}}. Emil kørte over et glasskår, og hans forhjul blev fladt. De havde ikke noget lappegrej med. Heldigvis kom en ældre dame forbi i bil. Hun havde en {{pumpe|kage|guitar}} og lappegrej i bagagerummet, og hun hjalp dem med at lappe dækket.
+
+Klokken tre nåede de endelig frem. De smed cyklerne i {{sandet|træet|vandet}} og løb direkte ud i bølgerne. Vandet var koldt, men det var lige meget.
+
+Om aftenen hentede Emils far dem i bil. De var for {{trætte|vågne|glade}} til at cykle hjem. Men på vej hjem lovede de hinanden, at de ville gøre det igen næste sommer, og denne gang med lappegrej.

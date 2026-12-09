@@ -1,0 +1,96 @@
+title: Sukker i flasken
+genre: fact
+level: 1
+---
+En halv liter sodavand smager af sommer og fest. Men den indeholder også meget sukker. I en almindelig cola på en halv liter er der cirka 53 gram sukker. Det svarer til omkring 13 sukkerknalder.
+
+## Hvor meget er for meget?
+
+Verdenssundhedsorganisationen WHO anbefaler, at højst ti procent af den energi, vi får fra maden, kommer fra tilsat sukker. For en teenager svarer det til cirka 50 gram om dagen. Det bedste er at holde sig under det halve. Én flaske sodavand kan altså være nok til en hel dags sukker.
+
+## Hvorfor er sukker i drikke særligt slemt?
+
+Når man spiser en kage, bliver man mæt. Men sukker i drikke mætter næsten ikke. Man får derfor mange kalorier uden at spise mindre af noget andet. Samtidig skyller sukkeret rundt om tænderne. Bakterierne i munden lever af sukker og laver syre, som angriber tandemaljen.
+
+## Hvad med light-sodavand?
+
+Light-sodavand er sødet med sødestoffer i stedet for sukker. De giver næsten ingen kalorier. Men drikken er stadig sur, og syren kan skade tænderne, hvis man drikker den hele dagen.
+
+## Gode råd
+
+- Drik vand, når du er tørstig. Det er gratis og slukker tørsten bedst.
+- Gem sodavanden til weekenden eller en fest.
+- Drik den til et måltid i stedet for at sidde og nippe til den i timevis.
+- Køb en lille flaske i stedet for en stor.
+
+Det handler ikke om aldrig at drikke sodavand. Det handler om at vide, hvad man drikker.
+---
+1 find | Hvor meget sukker er der i en halv liter cola?
+- Cirka 13 gram
+- Cirka 35 gram
++ Cirka 53 gram
+- Cirka 50 gram
+@ cirka 53 gram sukker
+
+2 find | Hvor meget sukker om dagen svarer WHO's grænse til for en teenager?
++ Cirka 50 gram
+- Cirka 10 gram
+- Cirka 25 gram
+- Cirka 100 gram
+@ For en teenager svarer det til cirka 50 gram om dagen.
+
+3 combine | Hvorfor kan én flaske cola være nok til en hel dag?
++ Flasken indeholder omtrent lige så meget sukker, som man højst bør få på en dag.
+- Flasken indeholder mere vand, end man skal drikke på en dag.
+- Man bliver mæt af en flaske i mange timer.
+- WHO siger, at man kun må drikke én flaske om dagen.
+@ cirka 53 gram sukker
+@ For en teenager svarer det til cirka 50 gram om dagen.
+
+4 find | Hvorfor er sukker i drikke værre end sukker i kage?
+- Det smager sødere.
++ Det mætter næsten ikke.
+- Det indeholder flere bakterier.
+- Det giver færre kalorier.
+@ Men sukker i drikke mætter næsten ikke.
+
+5 word | Hvad er "tandemaljen"?
++ Det hårde lag yderst på tænderne
+- Tandkødet
+- En slags bakterie
+- Tandpasta
+@ som angriber tandemaljen
+
+6 find | Hvad er light-sodavand sødet med?
+- Honning
++ Sødestoffer
+- Frugtsaft
+- Mindre sukker
+@ Light-sodavand er sødet med sødestoffer i stedet for sukker.
+
+7 combine | Hvorfor kan light-sodavand stadig skade tænderne?
++ Fordi drikken er sur
+- Fordi den indeholder meget sukker
+- Fordi den giver mange kalorier
+- Fordi bakterierne lever af sødestofferne
+@ Men drikken er stadig sur, og syren kan skade tænderne
+
+8 word | Hvad betyder det at "nippe til" en drik?
++ At drikke lidt ad gangen
+- At drikke den meget hurtigt
+- At blande den med vand
+- At hælde den ud
+@ at sidde og nippe til den i timevis
+
+9 interpret | Hvad er tekstens hovedbudskab?
+- Man skal aldrig drikke sodavand.
++ Man skal vide, hvor meget sukker der er, og drikke sodavand med måde.
+- Light-sodavand er sundt.
+- Vand smager bedre end sodavand.
+@ Det handler ikke om aldrig at drikke sodavand.
+
+10 text | Hvad er formålet med punkterne til sidst?
++ At give læseren konkrete råd
+- At opsummere forskningen
+- At reklamere for en bestemt sodavand
+- At fortælle en historie

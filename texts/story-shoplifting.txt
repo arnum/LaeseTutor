@@ -1,0 +1,97 @@
+title: Læbestiften
+genre: story
+level: 3
+---
+Det var Liv, der foreslog, at vi skulle ind i butikken. Vi havde ikke tænkt os at købe noget. Vi havde tyve kroner tilsammen og en halv time, før bussen kørte.
+
+Inde under det hvide lys gik vi langsomt langs hylderne med makeup. Liv prøvede en læbestift på håndryggen, holdt den op mod lyset og lagde den tilbage. Så tog hun en anden. Jeg kiggede på neglelak og tænkte ikke på noget.
+
+Det var først ude på fortovet, at jeg så det. Liv åbnede sin hånd et kort øjeblik, og der lå den. En læbestift, mørkerød, stadig med prismærket på.
+
+– Liv, sagde jeg.
+
+– Slap af, sagde hun og lo. De har tusindvis af dem. De opdager det aldrig.
+
+Jeg sagde ikke mere. Vi gik hen til stoppestedet, og Liv snakkede om alt muligt andet, som om intet var sket. Jeg nikkede de rigtige steder. Indeni kørte det rundt. Jeg tænkte på ekspedienten, en ung fyr med træt blik, som havde sagt hej, da vi kom ind. Jeg tænkte på, om der var kameraer. Jeg tænkte på, at jeg havde stået lige ved siden af.
+
+Det værste var, at en del af mig var imponeret. Liv var modig på en måde, jeg aldrig havde været. Hun gjorde bare ting. Og en anden del af mig var vred på hende, fordi hun havde trukket mig med ind i det uden at spørge.
+
+Bussen kom. Vi satte os på bagsædet, og Liv tog læbestiften frem og smurte den på i ruden.
+
+– Den klæder mig, ikke? sagde hun.
+
+Jeg kiggede på hendes spejlbillede i det mørke glas. Det var Liv, som jeg havde kendt, siden vi var seks. Og alligevel kunne jeg ikke helt genkende hende.
+
+– Jo, sagde jeg. Den klæder dig.
+
+Jeg har tænkt på det svar mange gange siden.
+---
+1 find | Hvor mange penge havde de to tilsammen?
++ Tyve kroner
+- Ti kroner
+- Halvtreds kroner
+- Ingen
+@ Vi havde tyve kroner tilsammen
+
+2 find | Hvornår opdagede fortælleren, hvad Liv havde gjort?
+- Inde i butikken
++ Ude på fortovet
+- I bussen
+- Ved stoppestedet
+@ Det var først ude på fortovet, at jeg så det.
+
+3 combine | Hvordan forsvarer Liv sig?
++ Butikken har så mange, at den aldrig opdager det.
+- Hun siger, at hun har betalt for den.
+- Hun siger, at fortælleren har stjålet den.
+- Hun siger, at den var gratis.
+@ De har tusindvis af dem. De opdager det aldrig.
+
+4 interpret | Hvad viser det, at fortælleren "nikkede de rigtige steder"?
++ At fortælleren lader, som om alt er normalt, selv om tankerne er et helt andet sted
+- At fortælleren er enig med Liv
+- At fortælleren er træt
+- At fortælleren lytter meget opmærksomt
+@ Jeg nikkede de rigtige steder.
+
+5 word | Hvad betyder det, at det "kørte rundt" indeni?
++ At tankerne og følelserne var i uro
+- At fortælleren var køresyg
+- At fortælleren skulle med bussen
+- At fortælleren var glad
+@ Indeni kørte det rundt.
+
+6 combine | Hvilke to modsatte følelser har fortælleren over for Liv?
++ Fortælleren er både imponeret og vred.
+- Fortælleren er både glad og træt.
+- Fortælleren er både bange og jaloux.
+- Fortælleren er både skuffet og ligeglad.
+@ Det værste var, at en del af mig var imponeret.
+@ Og en anden del af mig var vred på hende
+
+7 interpret | Hvorfor tænker fortælleren på ekspedienten?
++ Fortælleren tænker på, at tyveriet går ud over et rigtigt menneske.
+- Fortælleren er forelsket i ekspedienten.
+- Ekspedienten har set det hele.
+- Fortælleren vil købe neglelak.
+@ Jeg tænkte på ekspedienten, en ung fyr med træt blik
+
+8 interpret | Hvad betyder det, at fortælleren "ikke helt kunne genkende" Liv?
++ At Liv har vist en side, fortælleren ikke kendte
+- At Liv har ændret frisure
+- At det var mørkt i bussen
+- At læbestiften gjorde hende grim
+@ Og alligevel kunne jeg ikke helt genkende hende.
+
+9 interpret | Hvorfor tænker fortælleren mange gange på sit svar bagefter?
++ Fortælleren fortryder at have sagt det, Liv ville høre, i stedet for det, fortælleren mente.
+- Fortælleren synes, svaret var morsomt.
+- Fortælleren har glemt, hvad der blev sagt.
+- Fortælleren er stolt af at have været ærlig.
+@ Jeg har tænkt på det svar mange gange siden.
+
+10 text | Hvordan er fortællingen fortalt?
++ Af en jeg-fortæller, der ser tilbage på det, der skete
+- Af Liv
+- Af ekspedienten
+- Af en fortæller, der ved, hvad alle tænker

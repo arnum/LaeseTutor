@@ -1,0 +1,85 @@
+title: Hajen, der måske blev født under Christian 4.
+genre: fact
+level: 2
+---
+I det iskolde vand omkring Grønland svømmer et dyr, som kan blive ældre end noget andet hvirveldyr på jorden. Det er grønlandshajen.
+
+Grønlandshajen bliver over fem meter lang, men den bevæger sig utroligt langsomt. Den svømmer med en fart på under en kilometer i timen, og den vokser kun omkring en centimeter om året. Den lever på dybt vand, hvor temperaturen ofte er under fire grader, og det er netop kulden, der gør, at alt i dens krop går så langsomt.
+
+## Svaret lå i øjnene
+
+I mange år kunne ingen sige, hvor gamle hajerne blev. Hajer har ingen knogler med årringe, som man kan tælle. I 2016 fandt en gruppe forskere, ledet af danske Julius Nielsen, en løsning. De undersøgte øjelinsen, som begynder at dannes, før hajen bliver født, og som ikke ændrer sig senere. Ved at måle et bestemt stof i linsen kunne de beregne, hvornår hajen var født.
+
+Resultatet overraskede alle. Den ældste haj i undersøgelsen var mindst 272 år gammel og måske helt op til omkring 400 år. Den kan altså have været ung, mens Christian 4. var konge i Danmark. Forskerne mener også, at hajerne først kan få unger, når de er omkring 150 år.
+
+## Et sårbart liv
+
+Netop fordi hajerne vokser så langsomt, er de sårbare. Mange grønlandshajer bliver fanget ved et uheld i fiskernes net. Når det tager 150 år at blive voksen, kan en bestand ikke hurtigt komme sig, hvis for mange dør.
+
+Grønlandshajens kød er i øvrigt giftigt, når det er frisk. På Island laver man det alligevel om til en spise ved at lade det gære i flere måneder.
+---
+1 find | Hvor hurtigt svømmer grønlandshajen?
++ Under en kilometer i timen
+- Omkring fem kilometer i timen
+- En centimeter i timen
+- Fire kilometer i timen
+@ Den svømmer med en fart på under en kilometer i timen
+
+2 find | Hvad er grunden til, at alt i hajens krop går langsomt?
+- Den er meget stor.
++ Kulden i vandet
+- Den spiser for lidt.
+- Den er meget gammel.
+@ det er netop kulden, der gør, at alt i dens krop går så langsomt
+
+3 combine | Hvorfor var det svært at finde ud af, hvor gamle hajerne blev?
++ De har ingen knogler med årringe, som man kan tælle.
+- De lever for dybt til, at man kan fange dem.
+- Forskerne måtte ikke undersøge dem.
+- De vokser for hurtigt.
+@ Hajer har ingen knogler med årringe, som man kan tælle.
+
+4 combine | Hvorfor kunne øjelinsen vise hajens alder?
++ Den dannes, før hajen bliver født, og ændrer sig ikke senere.
+- Den vokser en centimeter om året.
+- Den har årringe ligesom et træ.
+- Den bliver mørkere, jo ældre hajen er.
+@ som begynder at dannes, før hajen bliver født, og som ikke ændrer sig senere
+
+5 find | Hvor gammel var den ældste haj mindst?
+- 150 år
++ 272 år
+- 400 år
+- 2016 år
+@ mindst 272 år gammel
+
+6 word | Hvad betyder "sårbare" her?
++ Let at skade, så de har svært ved at klare sig
+- Syge og sårede
+- Farlige for mennesker
+- Sjældne at se
+@ er de sårbare
+
+7 combine | Hvorfor kan en bestand af grønlandshajer ikke hurtigt komme sig?
++ Hajerne skal være omkring 150 år, før de kan få unger.
+- Hajerne bliver spist af andre dyr.
+- Vandet bliver varmere.
+- Hajerne lever kun i 272 år.
+@ når de er omkring 150 år
+@ Når det tager 150 år at blive voksen, kan en bestand ikke hurtigt komme sig
+
+8 word | Hvad betyder det at lade kød "gære"?
++ At lade det ændre sig langsomt over tid, så det bliver spiseligt
+- At koge det
+- At fryse det
+- At smide det ud
+@ ved at lade det gære i flere måneder
+
+9 interpret | Hvorfor nævner teksten Christian 4.?
++ For at gøre det let at forstå, hvor gammel hajen kan være
+- Fordi Christian 4. fangede grønlandshajer
+- Fordi hajen blev opdaget i hans tid
+- Fordi forskerne er fra hans slægt
+
+10 text click | Klik på den sætning, der fortæller, hvornår og af hvem gåden blev løst.
+@ I 2016 fandt en gruppe forskere

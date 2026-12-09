@@ -1,0 +1,83 @@
+title: Skoleuniform? Nej tak
+genre: debate
+level: 2
+---
+Af Jonas Holm, 9.c
+
+På vores skole er der kommet en debat om skoleuniformer. Skolebestyrelsen overvejer at indføre en fælles trøje med skolens logo, som alle elever skal have på. Tanken er sikkert god, men jeg er imod, og jeg vil forklare hvorfor.
+
+Tilhængerne siger, at uniformer mindsker mobning, fordi ingen kan se, hvem der har dyrt tøj. Det lyder logisk, men jeg tror ikke på det. Mobning handler ikke om tøj. Den, der vil mobbe, finder bare noget andet at mobbe med: skoene, tasken, telefonen eller håret. Problemet forsvinder ikke, fordi vi får samme trøje på. Det flytter bare et andet sted hen.
+
+Et andet argument er, at uniformer giver sammenhold. Men sammenhold kommer af det, vi laver sammen, ikke af det, vi har på. Vi fik mere sammenhold i klassen af vores lejrskole end af noget, vi nogensinde har haft på.
+
+For mig handler det om noget vigtigt: Tøj er en måde at vise, hvem man er. Når man er 15, er man ved at finde ud af det. Nogle går i sort, andre i farver, nogle går op i mode, andre er ligeglade. Det er helt i orden. Skolen siger altid, at vi skal være os selv og respektere hinandens forskelle. Så giver det ingen mening at gøre os ens udenpå.
+
+Endelig er der prisen. En trøje koster 350 kroner, og man skal have mindst to. For nogle familier er det mange penge oveni alt det andet tøj.
+
+Jeg foreslår, at bestyrelsen spørger eleverne, før de bestemmer noget. Vi er trods alt dem, der skal gå med uniformerne.
+---
+1 find | Hvad overvejer skolebestyrelsen?
++ At indføre en fælles trøje med skolens logo
+- At forbyde dyrt tøj
+- At lave en lejrskole
+- At lade eleverne bestemme over tøjet
+@ Skolebestyrelsen overvejer at indføre en fælles trøje med skolens logo
+
+2 find | Hvad er Jonas' holdning?
+- Han er for uniformer.
++ Han er imod uniformer.
+- Han er ligeglad.
+- Han vil have uniformer, men kun til de yngste.
+@ men jeg er imod
+
+3 combine | Hvorfor tror Jonas ikke på, at uniformer mindsker mobning?
++ Den, der vil mobbe, finder bare noget andet at mobbe med.
+- Der er ingen mobning på hans skole.
+- Uniformerne er for grimme.
+- Lærerne tager sig af mobningen.
+@ Den, der vil mobbe, finder bare noget andet at mobbe med
+
+4 word | Hvad er "tilhængerne"?
++ Dem, der er for forslaget
+- Dem, der er imod forslaget
+- Dem, der laver uniformerne
+- Dem, der bliver mobbet
+@ Tilhængerne siger
+
+5 combine | Hvad giver ifølge Jonas sammenhold?
++ Det, man laver sammen, som en lejrskole
+- At man har det samme tøj på
+- At man er i samme skolebestyrelse
+- At man har dyrt tøj
+@ sammenhold kommer af det, vi laver sammen, ikke af det, vi har på
+
+6 interpret | Hvordan bruger Jonas skolens egne ord imod uniformerne?
++ Skolen siger, at eleverne skal være sig selv, men uniformer gør dem ens.
+- Skolen siger, at mobning er forbudt.
+- Skolen siger, at tøj er dyrt.
+- Skolen siger, at eleverne skal have logo på.
+@ Skolen siger altid, at vi skal være os selv og respektere hinandens forskelle. Så giver det ingen mening at gøre os ens udenpå.
+
+7 find | Hvad koster en trøje?
+- 150 kroner
++ 350 kroner
+- 700 kroner
+- 15 kroner
+@ En trøje koster 350 kroner
+
+8 combine | Hvor meget skal en familie mindst betale for uniformer til ét barn?
+- 350 kroner
++ 700 kroner
+- 1.050 kroner
+- 175 kroner
+@ En trøje koster 350 kroner, og man skal have mindst to.
+
+9 word | Hvad betyder "oveni" i "mange penge oveni alt det andet tøj"?
++ Ud over
+- I stedet for
+- Inden i
+- Mindre end
+@ oveni alt det andet tøj
+
+10 text click | Klik på den sætning, hvor Jonas kommer med et forslag.
+@ Jeg foreslår, at bestyrelsen spørger eleverne

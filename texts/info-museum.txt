@@ -1,0 +1,105 @@
+title: Velkommen til Naturmuseet
+genre: info
+level: 2
+---
+Naturmuseet i Vejbæk fortæller historien om livet på jorden, fra de første encellede organismer til nutidens dyr og planter. Museet ligger i Parkgade 12, fem minutters gang fra banegården.
+
+## Åbningstider
+
+Tirsdag til søndag kl. 10–17. Torsdag er der åbent til kl. 21. Mandag er museet lukket, undtagen i skolernes sommerferie, hvor der er åbent alle dage.
+
+## Priser
+
+- Voksne: 120 kr.
+- Studerende og pensionister: 90 kr.
+- Børn og unge under 18 år: gratis
+- Grupper på over 10 personer: 100 kr. pr. voksen
+
+Billetten gælder hele dagen, så du kan gå ud og spise og komme ind igen.
+
+## Særudstilling: Dinosaurernes sidste dag
+
+Fra den 1. marts til den 31. oktober kan du opleve særudstillingen om asteroiden, der ramte jorden for 66 millioner år siden. Her kan du røre ved en ægte meteorit og se et skelet af en Tyrannosaurus i fuld størrelse. Særudstillingen koster 40 kr. ekstra for voksne, men er stadig gratis for børn og unge.
+
+## Skoleklasser
+
+Skoleklasser kommer gratis ind, også i særudstillingen. Klassen skal bestilles på forhånd og senest to uger før besøget. Vi tilbyder også forløb med en af vores formidlere. De varer en time og koster 600 kr. pr. klasse.
+
+## Regler
+
+Det er ikke tilladt at spise og drikke i udstillingerne. Du må gerne fotografere, men uden blitz, da lyset kan skade de gamle genstande. Store tasker skal i et skab i garderoben. Skabene kræver en tikrone, som du får igen.
+
+## Café og butik
+
+Museets café i stueetagen serverer frokost, kage og kaffe. I butikken kan du købe bøger, fossiler og legetøj.
+---
+1 find | Hvilken dag er museet normalt lukket?
++ Mandag
+- Tirsdag
+- Torsdag
+- Søndag
+@ Mandag er museet lukket
+
+2 find | Hvornår har museet åbent om aftenen?
+- Tirsdag
++ Torsdag
+- Lørdag
+- Hver dag
+@ Torsdag er der åbent til kl. 21.
+
+3 combine | Hvad koster det for to voksne og et barn på 10 år at se både museet og særudstillingen?
+- 240 kr.
++ 320 kr.
+- 360 kr.
+- 280 kr.
+@ Voksne: 120 kr.
+@ Særudstillingen koster 40 kr. ekstra for voksne, men er stadig gratis for børn og unge.
+
+4 find | Hvornår kan man se særudstillingen?
+- Hele året
++ Fra den 1. marts til den 31. oktober
+- Kun i sommerferien
+- Kun om torsdagen
+@ Fra den 1. marts til den 31. oktober
+
+5 find | Hvad handler særudstillingen om?
++ Asteroiden, der ramte jorden for 66 millioner år siden
+- De første encellede organismer
+- Fossiler fra Danmark
+- Dyr, der lever i dag
+@ særudstillingen om asteroiden, der ramte jorden for 66 millioner år siden
+
+6 combine | Hvad koster det for en skoleklasse at komme på et forløb med en formidler?
++ 600 kr.
+- 600 kr. plus entré for hver elev
+- 40 kr. pr. elev
+- Det er gratis.
+@ Skoleklasser kommer gratis ind, også i særudstillingen.
+@ De varer en time og koster 600 kr. pr. klasse.
+
+7 word | Hvad er en "formidler" på et museum?
++ En person, der fortæller og forklarer om udstillingerne
+- En person, der passer på genstandene om natten
+- En person, der sælger billetter
+- En person, der laver mad i caféen
+@ Vi tilbyder også forløb med en af vores formidlere.
+
+8 combine | Hvorfor må man ikke bruge blitz?
++ Lyset kan skade de gamle genstande.
+- Det forstyrrer de andre gæster.
+- Det er dyrt at fotografere.
+- Billederne bliver for lyse.
+@ da lyset kan skade de gamle genstande
+
+9 interpret | Hvorfor kræver skabene en tikrone, "som du får igen"?
++ Så man låser skabet, men ikke betaler for det
+- Fordi museet tjener penge på skabene
+- Fordi skabene er gamle
+- Fordi tasker skal betale entré
+@ Skabene kræver en tikrone, som du får igen.
+
+10 text | Hvem er teksten først og fremmest skrevet til?
++ Folk, der overvejer at besøge museet
+- Forskere, der arbejder på museet
+- Folk, der vil sælge fossiler
+- Elever, der skal skrive opgave om dinosaurer

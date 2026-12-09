@@ -1,0 +1,87 @@
+title: Zoo er en del af løsningen
+genre: debate
+level: 2
+---
+Af Mette Lund, biolog
+
+Hvert år hører jeg det samme spørgsmål: Er det ikke synd for dyrene at være i zoo? Det er et godt spørgsmål, og det fortjener et ærligt svar. Mit svar er, at moderne zoologiske haver gør mere godt end skade, både for dyrene og for naturen.
+
+Lad mig begynde med det, kritikerne har ret i. For bare 50 år siden levede mange dyr i små, triste bure, og det var ikke i orden. Nogle steder i verden ser det stadig sådan ud. Og der er dyr, som næsten ikke kan trives i fangenskab, for eksempel hvaler og store rovfugle, der flyver over enorme områder.
+
+Men de fleste danske zoologiske haver har ændret sig. Dyrene bor i store anlæg, der ligner deres naturlige levested, og de får opgaver, så de ikke keder sig. Mange arter lever længere i zoo end i naturen.
+
+Endnu vigtigere er arbejdet med at redde truede arter. Zoologiske haver i hele verden samarbejder om avlsprogrammer, så de truede dyr ikke bliver for nært beslægtede. Nogle arter fandtes slet ikke længere i naturen, men er blevet sat ud igen takket være zoo. Det gælder for eksempel den arabiske oryx, en antilope, som blev udryddet i naturen i 1970'erne.
+
+Endelig er der læring. En skoleklasse, der står ansigt til ansigt med en tiger, glemmer det aldrig. Mange af de biologer, jeg arbejder med, fik interessen for dyr i en zoologisk have som børn. Man passer bedre på det, man kender og holder af.
+
+Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen for at bevare verdens dyr.
+---
+1 find | Hvem har skrevet indlægget?
++ En biolog
+- En dyrepasser
+- En elev
+- En politiker
+@ Af Mette Lund, biolog
+
+2 find | Hvad er Mettes holdning til zoologiske haver?
++ De gør mere godt end skade.
+- De bør lukkes.
+- De er kun gode for børn.
+- De er værre end for 50 år siden.
+@ moderne zoologiske haver gør mere godt end skade
+
+3 interpret | Hvorfor indrømmer Mette først, at kritikerne har ret i noget?
++ Det gør hende mere troværdig, fordi hun viser, at hun har tænkt over modargumenterne.
+- Hun har skiftet mening undervejs.
+- Hun vil egentlig have zoo lukket.
+- Hun er enig med kritikerne i det hele.
+@ Lad mig begynde med det, kritikerne har ret i.
+
+4 find | Hvilke dyr kan ifølge Mette næsten ikke trives i fangenskab?
++ Hvaler og store rovfugle
+- Tigre og antiloper
+- Alle dyr i zoo
+- Truede arter
+@ for eksempel hvaler og store rovfugle
+
+5 word | Hvad betyder "trives"?
++ Have det godt
+- Leve længe
+- Få unger
+- Være vilde
+@ som næsten ikke kan trives i fangenskab
+
+6 combine | Hvad er formålet med avlsprogrammerne?
++ At redde truede arter og undgå, at dyrene bliver for nært beslægtede
+- At lave flere dyr til at sælge
+- At gøre dyrene tammere
+- At gøre dyrene større
+@ samarbejder om avlsprogrammer, så de truede dyr ikke bliver for nært beslægtede
+
+7 find | Hvad er en arabisk oryx?
+- En slags tiger
++ En antilope
+- En rovfugl
+- En hval
+@ den arabiske oryx, en antilope
+
+8 combine | Hvad viser eksemplet med oryxen?
++ At zoo kan hjælpe en art tilbage i naturen, efter at den er udryddet der
+- At zoo udrydder dyr
+- At antiloper ikke kan leve i zoo
+- At alle dyr lever længere i zoo
+@ Nogle arter fandtes slet ikke længere i naturen, men er blevet sat ud igen takket være zoo.
+@ som blev udryddet i naturen i 1970'erne
+
+9 interpret | Hvad mener Mette med "Man passer bedre på det, man kender og holder af"?
++ At folk, der har mødt dyrene, får lyst til at beskytte dem
+- At dyrepasserne kender dyrene godt
+- At man kun skal passe på sine egne kæledyr
+- At dyrene passer på hinanden
+@ Man passer bedre på det, man kender og holder af.
+
+10 text | Hvordan er indlægget bygget op?
++ Holdning, modargumenter, egne argumenter og en afslutning
+- En historie om en bestemt tiger
+- En liste med regler for zoo
+- Spørgsmål og svar fra læserne

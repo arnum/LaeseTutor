@@ -1,0 +1,97 @@
+title: Sommerjob i Jordbærlandet
+genre: info
+level: 2
+---
+Vil du tjene dine egne penge i sommerferien? Jordbærlandet ved Hjortebro søger 40 unge til at plukke jordbær fra den 23. juni til den 1. august.
+
+## Hvem kan søge?
+
+Du skal være fyldt 13 år, når sæsonen starter. Du behøver ingen erfaring, men du skal kunne arbejde selvstændigt og tåle at være udendørs i al slags vejr. Er du under 15 år, skal en af dine forældre skrive under på din kontrakt.
+
+## Arbejdstid
+
+Plukningen foregår om morgenen, mens bærrene er kølige. Du arbejder fra klokken 6.30 til 11.30 med en pause på 20 minutter. Er du under 15 år, slutter din dag dog klokken 10.30. Vi arbejder mandag til lørdag. Du vælger selv, hvor mange dage om ugen du vil arbejde, men det skal være mindst tre.
+
+## Løn
+
+Du får løn efter, hvor meget du plukker. Prisen er 6 kroner pr. kilo for de første 20 kilo om dagen og 8 kroner pr. kilo for resten. En erfaren plukker kan nå over 40 kilo på en morgen. Lønnen bliver sat ind på din bankkonto hver anden fredag.
+
+## Det skal du have med
+
+- Tøj, der må blive beskidt, og regntøj
+- Gummistøvler eller gamle sko
+- Solcreme og en kasket
+- Madpakke og noget at drikke
+
+Vi har toiletter og et telt, hvor du kan holde pause i ly for vejret.
+
+## Sådan søger du
+
+Send en kort ansøgning på jordbaerlandet.dk senest den 15. maj. Skriv, hvor gammel du er, og hvilke uger du kan arbejde. Vi holder et informationsmøde for alle nye plukkere og deres forældre lørdag den 7. juni klokken 10.
+---
+1 find | Hvor mange unge søger Jordbærlandet?
+- 20
++ 40
+- 13
+- 15
+@ søger 40 unge
+
+2 find | Hvor gammel skal man mindst være?
+- 12 år
++ 13 år
+- 15 år
+- 16 år
+@ Du skal være fyldt 13 år
+
+3 combine | Hvor længe arbejder en på 14 år om dagen, før pausen er trukket fra?
+- 5 timer
++ 4 timer
+- 3 timer
+- 6 timer
+@ Du arbejder fra klokken 6.30 til 11.30
+@ Er du under 15 år, slutter din dag dog klokken 10.30.
+
+4 interpret | Hvorfor plukker man om morgenen?
++ Bærrene er kølige på det tidspunkt.
+- De unge skal i skole om eftermiddagen.
+- Butikkerne åbner om eftermiddagen.
+- Det er forbudt at arbejde om eftermiddagen.
+@ mens bærrene er kølige
+
+5 find | Hvor mange dage om ugen skal man mindst arbejde?
+- En
+- To
++ Tre
+- Seks
+@ det skal være mindst tre
+
+6 combine | Hvor meget tjener man, hvis man plukker 30 kilo på en dag?
+- 180 kroner
++ 200 kroner
+- 240 kroner
+- 160 kroner
+@ Prisen er 6 kroner pr. kilo for de første 20 kilo om dagen og 8 kroner pr. kilo for resten.
+
+7 word | Hvad betyder "i ly for vejret"?
++ Beskyttet mod regn og vind
+- Ude i solen
+- Midt i marken
+- I godt vejr
+@ i ly for vejret
+
+8 find | Hvornår er sidste frist for at søge?
+- Den 7. juni
++ Den 15. maj
+- Den 23. juni
+- Den 1. august
+@ senest den 15. maj
+
+9 word | Hvad betyder det at arbejde "selvstændigt"?
++ At kunne klare arbejdet uden at nogen hele tiden fortæller, hvad man skal
+- At have sin egen virksomhed
+- At arbejde alene på en mark
+- At bestemme sin egen løn
+@ du skal kunne arbejde selvstændigt
+
+10 text click | Klik på den sætning, der fortæller, hvad man skal skrive i sin ansøgning.
+@ Skriv, hvor gammel du er, og hvilke uger du kan arbejde.

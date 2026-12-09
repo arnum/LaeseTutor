@@ -6,13 +6,13 @@
 const DATA_KEYS = {
   dataV: { about: "the version of the stored data (DATA_V)" },
   settings: {
-    about: "the settings on this device: font size, technique, filters, the pacer's and the overview's speed, the home screen guide hidden",
+    about: "the settings on this device: font size, technique, filters, the pacer's and the overview's speed, the home screen guide hidden, Som i prøven",
   },
-  rounds: { exp: "rounds", reset: true, about: "every round: the text, its rev, the technique and the events" },
+  rounds: { exp: "rounds", reset: true, about: "every round: the text, its rev, the technique, the questions left out and the events" },
   drills: { exp: "drills", reset: true, about: "every search drill: the words to find, the time and the misses" },
   current: { reset: true, about: "the round in progress, so it can go on after a break or a reload" },
 };
-const DATA_V = 1;
+const DATA_V = 2;
 
 // Everything is wrapped in try/catch: where storage is turned off, the app only remembers in memory.
 const MEM = {};
@@ -46,10 +46,11 @@ const store = {
   },
 };
 
-// The steps from older versions of the data, run at start (none yet: DATA_V 1 is the first)
+// The steps from older versions of the data, run at start
+//   2: a round may have skip, the questions it left out ("Som i prøven"). A round without it asked them all, so
+//      nothing changes in the stored rounds; the version only stops an older app from importing the new rounds.
 function dataUpgrade() {
   const v = store.get("dataV", DATA_V);
-  // if (v < 2) { ... }
   store.set("dataV", DATA_V);
   return v;
 }

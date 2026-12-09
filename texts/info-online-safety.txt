@@ -1,0 +1,97 @@
+title: Pas på din profil
+genre: info
+level: 2
+---
+Din profil på de sociale medier er en del af dit liv. Den indeholder billeder, beskeder og oplysninger om, hvem du er, og hvem du kender. Derfor er den også værd at beskytte. Her er fem gode råd.
+
+## 1. Brug en stærk adgangskode
+
+En stærk adgangskode er lang. Det er bedre at bruge en hel sætning, som du kan huske, end et kort ord med tal og tegn. Brug aldrig den samme adgangskode til flere tjenester. Hvis én tjeneste bliver hacket, kan de andre ellers også blive det.
+
+## 2. Slå totrinsbekræftelse til
+
+Med totrinsbekræftelse skal du både bruge din adgangskode og en kode, du får på din telefon, når du logger ind på en ny enhed. Selv hvis nogen kender din adgangskode, kan de så ikke komme ind.
+
+## 3. Tjek, hvem der kan se dine opslag
+
+Gå ind i indstillingerne, og vælg, om alle eller kun dine venner kan se, hvad du deler. Tjek også, om din placering bliver vist, når du lægger billeder op.
+
+## 4. Tænk, før du deler
+
+Det, du lægger på nettet, kan blive gemt og delt videre, også selv om du sletter det. Spørg dig selv: Ville jeg være okay med, at min lærer eller en fremtidig arbejdsgiver så det? Del heller ikke billeder af andre uden at spørge dem først.
+
+## 5. Klik ikke på mærkelige links
+
+Svindlere sender beskeder, der ligner noget fra en ven eller en kendt virksomhed. De vil have dig til at klikke på et link og skrive din adgangskode. Er en besked mærkelig eller presserende, så spørg afsenderen på en anden måde, før du klikker.
+
+Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til en voksen, du stoler på.
+---
+1 find | Hvad er det vigtigste ved en stærk adgangskode ifølge teksten?
++ At den er lang
+- At den har mange tal
+- At den er let at gætte
+- At den bliver skiftet hver dag
+@ En stærk adgangskode er lang.
+
+2 combine | Hvorfor skal man ikke bruge samme adgangskode flere steder?
++ Hvis én tjeneste bliver hacket, kan de andre også blive det.
+- Man kan ikke huske så mange koder.
+- Tjenesterne tillader det ikke.
+- Det gør adgangskoden kortere.
+@ Hvis én tjeneste bliver hacket, kan de andre ellers også blive det.
+
+3 word | Hvad er "totrinsbekræftelse"?
++ At man skal bruge både sin adgangskode og en kode på telefonen
+- At man skal logge ind to gange om dagen
+- At to venner skal godkende en profil
+- At man har to adgangskoder
+@ Med totrinsbekræftelse skal du både bruge din adgangskode og en kode, du får på din telefon
+
+4 combine | Hvorfor hjælper totrinsbekræftelse, hvis nogen kender ens adgangskode?
++ De mangler stadig koden fra ens telefon.
+- Adgangskoden bliver skiftet automatisk.
+- Profilen bliver slettet.
+- De kan kun se ens venners opslag.
+@ Selv hvis nogen kender din adgangskode, kan de så ikke komme ind.
+
+5 find | Hvad skal man tjekke, når man lægger billeder op?
+- Om billedet er skarpt
++ Om ens placering bliver vist
+- Om ens venner er online
+- Om billedet har mange likes
+@ om din placering bliver vist
+
+6 interpret | Hvorfor nævner teksten en lærer eller en fremtidig arbejdsgiver?
++ For at få læseren til at tænke på, at opslag kan blive set af andre senere
+- Fordi lærere holder øje med elevernes profiler
+- Fordi arbejdsgivere ejer de sociale medier
+- For at sige, at man ikke må dele noget
+@ Ville jeg være okay med, at min lærer eller en fremtidig arbejdsgiver så det?
+
+7 word | Hvad betyder "presserende"?
++ At noget skal gøres meget hurtigt
+- At noget er sjovt
+- At noget er langt
+- At noget er hemmeligt
+@ Er en besked mærkelig eller presserende
+
+8 find | Hvad vil svindlerne have dig til?
++ At klikke på et link og skrive din adgangskode
+- At købe noget i en butik
+- At slette din profil
+- At lægge billeder op
+@ De vil have dig til at klikke på et link og skrive din adgangskode.
+
+9 find order | Sæt rådene i den rækkefølge, de står i teksten.
+= Brug en stærk adgangskode.
+= Slå totrinsbekræftelse til.
+= Tjek, hvem der kan se dine opslag.
+= Tænk, før du deler.
+= Klik ikke på mærkelige links.
+@ Brug en stærk adgangskode
+
+10 text | Hvordan er teksten bygget op?
++ En kort indledning, fem nummererede råd og et sidste råd
+- En fortælling om en, der blev hacket
+- En diskussion for og imod sociale medier
+- En liste med regler fra en skole

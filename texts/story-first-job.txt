@@ -1,0 +1,91 @@
+title: Første arbejdsdag
+genre: story
+level: 2
+---
+Vækkeuret ringede klokken 5.15. Det var første gang i mit liv, jeg havde stået op, før det var lyst, uden at skulle med et fly. Jeg havde fået job som avisbud, og i dag var min første tur.
+
+Bundtet af aviser lå på trappen, da jeg kom ud. De var tungere, end jeg havde regnet med, og der var flere af dem. På sedlen stod der 63 adresser. Jeg læssede dem i cykeltaskerne og kørte af sted ud i det grå mørke.
+
+Det gik langsomt. Jeg cyklede forkert to gange og måtte vende om. På Kastanievej fandt jeg ikke nummer 14, før jeg opdagede, at postkassen sad bag en hæk. En hund gøede ad mig gennem et vindue, så jeg tabte to aviser i en vandpyt. Klokken 6.30 skulle alle aviser være leveret. Klokken 6.25 havde jeg stadig elleve tilbage.
+
+Ved det sidste hus stod en gammel mand ude i sin indkørsel i morgenkåbe. Han så på sit ur, da jeg kom, og jeg ventede, at han ville skælde ud.
+
+– Du er ny, sagde han i stedet.
+
+– Ja. Undskyld, at den er sen.
+
+– Den forrige kom altid kvart over seks, sagde han. Jeg står her hver morgen og venter. Det er det første, jeg taler med nogen om hele dagen.
+
+Han tog avisen og nikkede.
+
+– Vi ses i morgen, sagde han.
+
+Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og jeg var mere træt, end jeg nogensinde havde været efter en skoledag. Men hele vejen hjem tænkte jeg på manden i morgenkåben, og på at jeg næste gang skulle være der kvart over seks.
+---
+1 find | Hvornår ringede vækkeuret?
++ Klokken 5.15
+- Klokken 6.15
+- Klokken 6.30
+- Klokken 5.45
+@ Vækkeuret ringede klokken 5.15.
+
+2 find | Hvor mange adresser skulle fortælleren levere til?
+- 14
++ 63
+- 85
+- 11
+@ På sedlen stod der 63 adresser.
+
+3 find order | Sæt uheldene i den rækkefølge, de sker.
+= Fortælleren cykler forkert to gange.
+= Fortælleren kan ikke finde nummer 14.
+= En hund gør, og to aviser falder i en vandpyt.
+@ Jeg cyklede forkert to gange og måtte vende om.
+
+4 combine | Hvor mange minutter var der tilbage, da fortælleren stadig havde elleve aviser?
++ Fem minutter
+- Elleve minutter
+- Femten minutter
+- Tredive minutter
+@ Klokken 6.30 skulle alle aviser være leveret. Klokken 6.25 havde jeg stadig elleve tilbage.
+
+5 interpret | Hvad forventede fortælleren, da den gamle mand kiggede på sit ur?
++ At han ville skælde ud
+- At han ville give drikkepenge
+- At han ville spørge om vej
+- At han ville klage til avisen
+@ jeg ventede, at han ville skælde ud
+
+6 word | Hvad er en "morgenkåbe"?
++ En slags lang, blød frakke, man har på hjemme om morgenen
+- En regnfrakke
+- En arbejdsuniform
+- En dyne
+@ stod en gammel mand ude i sin indkørsel i morgenkåbe
+
+7 interpret | Hvorfor betyder avisbuddet så meget for den gamle mand?
++ Det er det første, han taler med nogen om hele dagen, så han er nok ensom.
+- Han skal læse nyhederne, før han går på arbejde.
+- Han vil sikre sig, at avisen ikke bliver stjålet.
+- Han er chef for avisbuddene.
+@ Det er det første, jeg taler med nogen om hele dagen.
+
+8 find | Hvor meget tjente fortælleren den første dag?
+- 63 kroner
++ 85 kroner
+- 14 kroner
+- 615 kroner
+@ Jeg havde tjent 85 kroner
+
+9 combine | Hvad har fortælleren besluttet sig for til sidst?
++ At være ved den gamle mand kvart over seks næste gang
+- At sige jobbet op
+- At købe nye sko
+- At tage en anden rute
+@ og på at jeg næste gang skulle være der kvart over seks
+
+10 text | Hvad handler fortællingen især om?
++ At et lille job kan betyde meget for et andet menneske
+- Hvordan man finder vej i en by
+- At det er hårdt at stå tidligt op
+- Hvordan man passer på aviser i regnvejr

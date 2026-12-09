@@ -182,7 +182,8 @@ def app_run(b, url, name, size):
     pg.click(".seg [data-v='3']")
     pg.click(".choice[data-g='genre'][data-v='debate']")
     report(pg.evaluate("JSON.stringify([settings().variant, settings().filter])") == '["pacer",{"level":"3","genre":"debate"}]'
-           and pg.inner_text(".startbar .sub").startswith("Ulæste tekster: 3 af dit valg"),
+           and pg.inner_text(".startbar .sub").startswith(
+               "Ulæste tekster: %d af dit valg" % pg.evaluate("TX.unread({level: '3', genre: 'debate'}).length")),
            tag + "the technique, level and kind are chosen on the new round's screen")
     pg.click(".choice[data-g='variant'][data-v='normal']")
     pg.click(".seg [data-v='']")
@@ -212,6 +213,34 @@ def app_run(b, url, name, size):
             pg.wait_for_selector(".result .big")
             ok = "rigtige" in pg.inner_text(".result .big")
         report(ok, tag + f"a {variant} round{' on ' + tid if tid else ''} is played to the review", end)
+    # "Som i prøven", chosen on the new round's screen: the round leaves out the questions the test does not ask,
+    # keeps which, and is scored on the rest
+    pg.click("#home")
+    pg.wait_for_selector("#new")
+    pg.click("[data-go='#setup']")
+    pg.wait_for_selector("#start")
+    pg.click(".choice[data-g='test'][data-v='1']")
+    tid = pg.evaluate("(%s || {}).id" % (unseen % "t.qs.some((q) => q.outside)"))
+    only = pg.evaluate("settings().testOnly")
+    pg.click(".top .back")
+    pg.wait_for_selector("#new")
+    report(only is True and "Som i prøven" in pg.inner_text(".nrhead"),
+           tag + "Som i prøven is chosen on the new round's screen and shown on the home screen")
+    if tid:
+        played += 1
+        pg.evaluate(f"roundNew('normal', {json.dumps(tid)})")
+        pg.wait_for_selector("#round")
+        end = pg.evaluate(PLAY)
+        r = pg.evaluate("""(() => { const r = store.get('rounds', []).slice(-1)[0], t = TX.get(r.text), s = SCORE.round(r);
+            const want = t.qs.map((q, i) => (TX.notInTest(q) ? i : -1)).filter((i) => i >= 0);
+            const asked = t.qs.filter((q, i) => !want.includes(i)).length;
+            return { ok: JSON.stringify(r.skip) === JSON.stringify(want) && want.length > 0 && s.n === asked,
+                     skip: r.skip, n: s.n, asked }; })()""")
+        report(end.startswith("#review/") and r["ok"], tag + f"a Som i prøven round on {tid} leaves out the questions the test does not ask", str(r))
+    else:
+        report(False, tag + "an unread text with an outside question to play")
+    pg.evaluate("(() => { const S = settings(); S.testOnly = false; saveSettings(S); })()")
+
     n = pg.evaluate("store.get('rounds', []).length")
     firsts = pg.evaluate("SCORE.firsts().length")
     report(n == played and firsts == played, tag + "each round is kept, each a first reading", f"{played} played, {n} rounds, {firsts} firsts")

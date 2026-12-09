@@ -1,0 +1,97 @@
+title: Prøvespillet
+genre: story
+level: 2
+---
+Der var fire minutter til, jeg skulle på. Jeg sad på en stol i gangen uden for musiksalen med guitaren på skødet og prøvede at få fingrene til at holde op med at ryste.
+
+Bandet hed Nordlys og var skolens bedste. De søgte en ny guitarist, og jeg havde øvet mig på deres sang hver aften i tre uger. Jeg kunne spille den i søvne. Det vil sige, det kunne jeg i går.
+
+Gennem døren hørte jeg den før mig spille. Han hed Oscar og gik i 9. klasse. Han var god. Han var så god, at jeg overvejede at rejse mig og gå hjem.
+
+Så åbnede døren, og Oscar kom ud. Han smilede til mig, ikke på en overlegen måde, men venligt.
+
+– De er søde, sagde han. Bare rolig.
+
+Inde i salen sad tre fra bandet bag et bord. Sangeren, Laila, nikkede til mig.
+
+– Bare start, når du er klar.
+
+Jeg satte fingrene på strengene. De første akkorder gik fint. Så kom omkvædet, og min hjerne blev hvid. Jeg spillede forkert. Jeg stoppede.
+
+Der var helt stille. Jeg mærkede, hvordan det brændte i kinderne. Jeg kunne gå nu. Det ville være let.
+
+– Må jeg starte forfra? spurgte jeg.
+
+– Selvfølgelig, sagde Laila.
+
+Jeg lukkede øjnene. Jeg tænkte ikke på bandet eller på Oscar. Jeg tænkte på mit værelse og alle de aftener, hvor sangen bare havde været min. Og så spillede jeg den. Hele vejen igennem.
+
+Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
+
+– Vi har hørt mange spille den rigtigt i dag. Du er den første, der har spillet den, som om du mente det.
+---
+1 find | Hvor længe havde fortælleren øvet sig?
++ Hver aften i tre uger
+- Hver dag i et år
+- Hele weekenden
+- Kun dagen før
+@ hver aften i tre uger
+
+2 interpret | Hvad ligger der i "Det vil sige, det kunne jeg i går"?
++ At nervøsiteten får fortælleren til at tvivle på, om det kan lade sig gøre nu
+- At fortælleren har glemt sangen
+- At fortælleren kun øvede sig i går
+- At sangen er blevet ændret
+@ Det vil sige, det kunne jeg i går.
+
+3 find | Hvem spillede før fortælleren?
++ Oscar fra 9. klasse
+- Laila
+- Et andet band
+- Fortællerens lærer
+@ Han hed Oscar og gik i 9. klasse.
+
+4 word | Hvad betyder "overlegen"?
++ At man viser, at man føler sig bedre end andre
+- At man er meget venlig
+- At man er nervøs
+- At man er træt
+@ ikke på en overlegen måde
+
+5 combine | Hvorfor overvejede fortælleren at gå hjem?
++ Oscar var så god, at fortælleren mistede modet.
+- Fortælleren var syg.
+- Bandet var ikke søde.
+- Guitaren var i stykker.
+@ Han var så god, at jeg overvejede at rejse mig og gå hjem.
+
+6 word | Hvad betyder det, at "hjernen blev hvid"?
++ At fortælleren pludselig ikke kunne huske noget
+- At fortælleren fik hovedpine
+- At fortælleren blev glad
+- At lyset gik
+@ min hjerne blev hvid
+
+7 interpret | Hvad er vendepunktet i fortællingen?
++ Da fortælleren spørger, om det er muligt at starte forfra, i stedet for at gå
+- Da Oscar kommer ud af salen
+- Da fortælleren sætter sig på stolen
+- Da Laila nikker
+@ Må jeg starte forfra?
+
+8 combine | Hvad hjælper fortælleren til at spille sangen helt igennem?
++ At tænke på sit værelse og de aftener, hvor sangen var fortællerens egen
+- At se på bandet
+- At tænke på Oscar
+- At spille hurtigere
+@ Jeg tænkte på mit værelse og alle de aftener, hvor sangen bare havde været min.
+
+9 interpret | Hvad mener Laila med, at fortælleren spillede, "som om du mente det"?
++ At fortælleren spillede med følelse, ikke bare rigtigt
+- At fortælleren spillede meget højt
+- At fortælleren spillede uden fejl
+- At fortælleren havde skrevet sangen
+@ Du er den første, der har spillet den, som om du mente det.
+
+10 text click | Klik på den sætning, der viser, at Oscar ikke ser fortælleren som en konkurrent, han skal slå.
+@ De er søde, sagde han.

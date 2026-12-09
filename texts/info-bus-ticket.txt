@@ -1,0 +1,98 @@
+title: Sådan kører du med bus i Vejbæk
+genre: info
+level: 1
+---
+Med Vejbæk Trafik kan du komme rundt i hele kommunen. Her kan du læse, hvordan du køber billet, og hvad det koster.
+
+## Køb billet i appen
+
+Den nemmeste måde er appen VejbækRejs. Hent den gratis, opret en profil, og vælg, hvor du skal hen. Billetten ligger klar i appen, og du skal vise den til chaufføren, når du stiger på. Husk, at billetten skal være købt, før bussen kører. Du kan også betale med kort i automaten ved de store stoppesteder.
+
+## Priser
+
+Kommunen er delt op i zoner. Prisen afhænger af, hvor mange zoner du kører igennem.
+
+- 2 zoner: 24 kroner
+- 3 zoner: 30 kroner
+- 4 zoner eller flere: 36 kroner
+
+Børn under 16 år betaler halv pris. Børn under 12 år kører gratis sammen med en voksen. En billet gælder i 1 time og 30 minutter, og du må gerne skifte bus inden for den tid.
+
+## Ungdomskort
+
+Går du i skole og kører tit, kan et ungdomskort betale sig. Det koster 395 kroner om måneden, og så kan du køre så meget, du vil, i hele kommunen.
+
+## Hvis du glemmer billetten
+
+Der er kontrol i busserne. Hvis du ikke har en gyldig billet, skal du betale en kontrolafgift på 750 kroner. Er du under 15 år, er afgiften 375 kroner.
+
+## Cykler og hunde
+
+Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på hverdage. Små hunde i en taske kører gratis.
+---
+1 find | Hvad hedder appen, man kan købe billet i?
+- Vejbæk Trafik
++ VejbækRejs
+- Ungdomskort
+- Rejsekortet
+@ Den nemmeste måde er appen VejbækRejs.
+
+2 find | Hvornår skal billetten være købt?
++ Før bussen kører
+- Når man står af
+- Inden for en time
+- Når chaufføren spørger
+@ Husk, at billetten skal være købt, før bussen kører.
+
+3 find | Hvad koster en billet til 3 zoner for en voksen?
+- 24 kroner
++ 30 kroner
+- 36 kroner
+- 15 kroner
+@ 3 zoner: 30 kroner
+
+4 combine | Hvad koster en billet til 4 zoner for en på 14 år?
+- 36 kroner
++ 18 kroner
+- 24 kroner
+- Den er gratis
+@ 4 zoner eller flere: 36 kroner
+@ Børn under 16 år betaler halv pris.
+
+5 find | Hvor længe gælder en billet?
+- 1 time
++ 1 time og 30 minutter
+- Hele dagen
+- 30 minutter
+@ En billet gælder i 1 time og 30 minutter
+
+6 word | Hvad betyder det, at et ungdomskort kan "betale sig"?
++ At man sparer penge ved at købe det
+- At man selv skal betale for det
+- At det er gratis
+- At man får penge tilbage, hvis man ikke bruger det
+@ kan et ungdomskort betale sig
+
+7 combine | Hvor stor er kontrolafgiften for en på 16 år uden billet?
++ 750 kroner
+- 375 kroner
+- 395 kroner
+- 36 kroner
+@ skal du betale en kontrolafgift på 750 kroner. Er du under 15 år, er afgiften 375 kroner.
+
+8 word | Hvad betyder "gyldig" billet?
++ En billet, der gælder lige nu
+- En billet, der er gratis
+- En billet, der er købt i appen
+- En billet til flere zoner
+@ Hvis du ikke har en gyldig billet
+
+9 find | Hvornår må man ikke tage cyklen med?
+- I weekenden
++ Mellem klokken 7 og 9 på hverdage
+- Efter klokken 21
+- Når det regner
+@ men ikke mellem klokken 7 og 9 på hverdage
+
+10 text click | Klik på den sætning, der fortæller, hvad teksten handler om.
+@ Her kan du læse, hvordan du køber billet, og hvad det koster.

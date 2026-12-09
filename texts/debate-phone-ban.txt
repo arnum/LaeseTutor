@@ -14,7 +14,7 @@ Nogle siger, at forældre skal kunne få fat i deres børn. Det er rigtigt. Men 
 
 Jeg ved godt, at ikke alle er enige med mig. Men jeg håber, at flere skoler vil prøve det. Giv det et halvt år. Det gjorde vi, og ingen i min klasse vil tilbage.
 ---
-1 text | Hvilken slags tekst er det?
+1 text outside | Hvilken slags tekst er det?
 + Et læserbrev
 - En nyhedsartikel
 - En novelle

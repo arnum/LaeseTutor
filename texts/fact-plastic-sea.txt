@@ -85,7 +85,7 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 - Fordi begge dele flyder
 @ Plastik nedbrydes ikke som et æbleskrog.
 
-10 text | Hvilken slags tekst er det?
+10 text outside | Hvilken slags tekst er det?
 - En novelle om en tur på stranden
 + En fagtekst, der forklarer et problem
 - En reklame for affaldssortering

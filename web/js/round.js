@@ -20,7 +20,10 @@ function shuffled(n) {
   }
   return a;
 }
-const firstQuestion = (t) => t.qs.findIndex((q) => q.kind !== "gap");
+// The questions asked in the round, after the gaps (a round may leave some out: "Som i prøven")
+const askedQs = (t, r = REC.cur) => t.qs.map((q, i) => i).filter((i) => t.qs[i].kind !== "gap" && SCORE.asked(r, i));
+const firstQuestion = (t, r = REC.cur) => (askedQs(t, r)[0] ?? -1);
+const nextQuestion = (t, i, r = REC.cur) => (askedQs(t, r).find((j) => j > i) ?? -1);
 const gapCount = (t) => t.qs.filter((q) => q.kind === "gap").length;
 
 // A new round on the next text (or the text given)
@@ -48,7 +51,7 @@ function roundOpen() {
     qi = firstQuestion(t);
   for (const [, c, i] of r.ev) {
     if (c === "qlist" || c === "read" || c === "qs") phase = c;
-    if (c === "n") qi = i + 1;
+    if (c === "n") qi = nextQuestion(t, i, r);
   }
   RS = { t, phase, qi, picks: [], showText: false, lay: layoutNow(), timers: [] };
   const a = r.ans[qi];
@@ -146,7 +149,7 @@ function roundShow() {
 }
 
 function stemsHtml(t, lead) {
-  const qs = t.qs.filter((q) => q.kind !== "gap");
+  const qs = askedQs(t).map((i) => t.qs[i]);
   return `<p class="hint">${esc(lead)}</p><ol class="stems">${qs.map((q) => `<li>${esc(q.q)}</li>`).join("")}</ol>`;
 }
 
@@ -167,8 +170,9 @@ function questionShow() {
     r = REC.cur,
     i = RS.qi,
     q = t.qs[i];
-  const n = t.qs.length - gapCount(t),
-    k = i - gapCount(t) + 1;
+  const list = askedQs(t, r),
+    n = list.length,
+    k = list.indexOf(i) + 1;
   // the order on screen is kept with the record, so it is the same after a reload
   if (q.kind === "mc" || q.kind === "order") {
     if (!r.ord[i]) r.ord[i] = shuffled(q.kind === "mc" ? q.opts.length : q.items.length);
@@ -203,7 +207,7 @@ function questionShow() {
   document.querySelectorAll("#text .s.chosen").forEach((s) => s.classList.remove("chosen"));
   if (q.kind === "click" && r.ans[i] != null) $(`#text .s[data-s="${r.ans[i]}"]`).classList.add("chosen");
 
-  const last = i === t.qs.length - 1,
+  const last = nextQuestion(t, i, r) < 0,
     answered = r.ans[i] != null;
   const textBtn =
     RS.lay === "tabs" && q.kind !== "click"
@@ -223,7 +227,7 @@ function questionShow() {
     }
     REC.ev("n", i);
     if (last) return roundEnd();
-    RS.qi++;
+    RS.qi = nextQuestion(t, i, r);
     RS.picks = [];
     roundShow();
     $("#qpane").scrollTop = 0;

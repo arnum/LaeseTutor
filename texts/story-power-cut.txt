@@ -1,0 +1,96 @@
+title: Da lyset gik
+genre: story
+level: 2
+---
+Det skete en tirsdag aften i november, midt i et afsnit af den serie, vi alle fire så sammen. Skærmen blev sort, køleskabet holdt op med at brumme, og hele huset blev så stille, at jeg kunne høre regnen mod ruden.
+
+– Strømsvigt, sagde far ud i mørket. Det er hele vejen. Naboerne er også mørke.
+
+Min lillesøster, Ida, begyndte straks at klynke. Mor fandt nogle stearinlys i skuffen, og snart sad vi i stuen i et gult, flakkende lys. Jeg tjekkede min telefon. Batteriet var på 12 procent, og der var intet internet. Jeg lagde den fra mig, irriteret.
+
+I starten vidste ingen af os, hvad vi skulle gøre. Det var, som om vi havde glemt, hvordan man er sammen uden en skærm. Så hentede far et gammelt spil kort fra reolen.
+
+– Har I nogensinde spillet olsen? spurgte han.
+
+Det havde vi ikke. Far forklarede reglerne, og mor snød så åbenlyst, at Ida grinede, så hun fik hikke. Senere fortalte mor om dengang, hun var barn og boede på en gård, hvor strømmen gik hver vinter. Hun havde aldrig fortalt det før. Jeg havde aldrig spurgt.
+
+Klokken halv elleve kom strømmen tilbage. Lyset i loftet tændte med et smæld, fjernsynet startede igen midt i afsnittet, og køleskabet begyndte at brumme. Vi kiggede på hinanden.
+
+– Nå, sagde far. Skal vi se resten?
+
+Ingen svarede med det samme. Så rejste Ida sig og slukkede for fjernsynet.
+
+– Én runde mere, sagde hun.
+
+Vi spillede til efter midnat, selv om det var en skoledag.
+---
+1 find | Hvornår gik strømmen?
++ En tirsdag aften i november
+- En søndag morgen i november
+- En tirsdag aften i december
+- En lørdag aften i oktober
+@ Det skete en tirsdag aften i november
+
+2 find | Hvordan kunne far se, at det ikke kun var deres hus?
+- Han ringede til elselskabet.
++ Naboerne var også mørke.
+- Han hørte det i radioen.
+- Gadelygterne var slukket.
+@ Naboerne er også mørke.
+
+3 find | Hvor meget strøm havde fortællerens telefon?
+- 2 procent
++ 12 procent
+- 20 procent
+- 50 procent
+@ Batteriet var på 12 procent
+
+4 interpret | Hvad mener fortælleren med, at de "havde glemt, hvordan man er sammen uden en skærm"?
++ At familien plejer at være sammen om skærmen i stedet for om hinanden
+- At de aldrig er sammen
+- At de ikke kan lide hinanden
+- At de ikke har noget spil
+@ Det var, som om vi havde glemt, hvordan man er sammen uden en skærm.
+
+5 word | Hvad betyder "åbenlyst"?
++ Så alle kunne se det
+- I hemmelighed
+- Ved et uheld
+- Langsomt
+@ mor snød så åbenlyst
+
+6 combine | Hvad fik fortælleren at vide om mor under strømsvigtet?
++ At hun var vokset op på en gård, hvor strømmen gik hver vinter
+- At hun var god til at snyde i kort
+- At hun var bange for mørke
+- At hun havde boet i en anden by
+@ Senere fortalte mor om dengang, hun var barn og boede på en gård, hvor strømmen gik hver vinter.
+
+7 interpret | Hvad ligger der i sætningerne "Hun havde aldrig fortalt det før. Jeg havde aldrig spurgt."?
++ At fortælleren indser, at de ikke har talt rigtigt sammen før
+- At mor holder hemmeligheder
+- At fortælleren ikke er interesseret i mor
+- At historien ikke er sand
+@ Hun havde aldrig fortalt det før. Jeg havde aldrig spurgt.
+
+8 find order | Sæt begivenhederne i den rækkefølge, de sker.
+= Skærmen bliver sort.
+= Mor finder stearinlys.
+= Far henter et spil kort.
+= Mor fortæller om gården.
+= Strømmen kommer tilbage.
+= Ida slukker for fjernsynet.
+@ Skærmen blev sort
+
+9 interpret | Hvorfor slukker Ida for fjernsynet til sidst?
++ Hun vil hellere fortsætte med at være sammen om spillet.
+- Hun er træt af serien.
+- Hun er bange for, at strømmen går igen.
+- Hun skal i seng.
+@ Så rejste Ida sig og slukkede for fjernsynet.
+
+10 text | Hvad er fortællingens tema?
++ At familien finder hinanden, da skærmene forsvinder
+- At strømsvigt er farlige
+- At man skal have stearinlys i huset
+- At kortspil er bedre end tv

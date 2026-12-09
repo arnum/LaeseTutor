@@ -1,0 +1,90 @@
+title: Vilkår for brug af Klippr
+genre: info
+level: 3
+---
+Klippr er en app, hvor du kan dele korte videoer med dine venner og følgere. Når du opretter en profil, accepterer du disse vilkår. Læs dem derfor grundigt. Her er et kort overblik over de vigtigste punkter.
+
+## Alder
+
+Du skal være mindst 13 år for at oprette en profil. Er du mellem 13 og 15 år, bliver din profil automatisk privat, og kun personer, du har godkendt, kan sende dig beskeder. Du kan ikke selv ændre det, før du fylder 16.
+
+## Dit indhold
+
+Du ejer stadig de videoer, du lægger op. Men når du deler dem på Klippr, giver du os ret til at vise, gemme og kopiere dem, så længe de ligger i appen. Vi må også bruge offentlige videoer i reklamer for Klippr, medmindre du har slået det fra i indstillingerne. Sletter du en video, fjerner vi den inden for 30 dage. Kopier, som andre brugere har gemt eller delt, kan vi dog ikke fjerne.
+
+## Dine oplysninger
+
+Vi indsamler oplysninger om, hvilke videoer du ser, hvor længe, og hvad du synes om. Det bruger vi til at vælge, hvilke videoer og reklamer du får vist. Vi sælger ikke dine oplysninger, men vi deler dem med de virksomheder, der hjælper os med at drive appen. Du kan til enhver tid bede om at få en kopi af de oplysninger, vi har om dig.
+
+## Regler
+
+Du må ikke lægge videoer op, der viser vold, mobning eller andre personer uden deres tilladelse. Du må heller ikke bruge musik eller film, som du ikke har rettighederne til. Overtræder du reglerne, kan vi fjerne videoen eller lukke din profil uden varsel.
+
+## Ændringer
+
+Vi kan ændre vilkårene. Ved større ændringer giver vi dig besked i appen mindst 14 dage før.
+---
+1 find | Hvor gammel skal man være for at oprette en profil?
+- 12 år
++ 13 år
+- 15 år
+- 16 år
+@ Du skal være mindst 13 år for at oprette en profil.
+
+2 combine | Hvem kan sende beskeder til en bruger på 14 år?
++ Kun personer, brugeren har godkendt
+- Alle brugere af Klippr
+- Kun brugere under 16 år
+- Ingen, før brugeren fylder 16
+@ kun personer, du har godkendt, kan sende dig beskeder
+
+3 word | Hvad betyder det, at du "accepterer" vilkårene?
++ At du siger ja til at følge dem
+- At du har læst dem højt
+- At du kan ændre dem
+- At du får penge for dem
+@ accepterer du disse vilkår
+
+4 combine | Hvad må Klippr gøre med dine offentlige videoer, hvis du ikke ændrer noget i indstillingerne?
++ Bruge dem i reklamer for Klippr
+- Sælge dem til andre virksomheder
+- Eje dem for altid
+- Slette dem efter 30 dage
+@ Vi må også bruge offentlige videoer i reklamer for Klippr, medmindre du har slået det fra i indstillingerne.
+
+5 interpret | Hvorfor kan en slettet video stadig findes på nettet?
++ Andre brugere kan have gemt eller delt kopier af den.
+- Klippr gemmer alle videoer for altid.
+- Det tager over et år at slette en video.
+- Videoer kan ikke slettes på Klippr.
+@ Kopier, som andre brugere har gemt eller delt, kan vi dog ikke fjerne.
+
+6 find | Hvad bruger Klippr oplysningerne om, hvad du ser, til?
++ At vælge, hvilke videoer og reklamer du får vist
+- At sælge dem til andre
+- At finde ud af, hvor du bor
+- At lave nye regler
+@ Det bruger vi til at vælge, hvilke videoer og reklamer du får vist.
+
+7 word | Hvad betyder "uden varsel"?
++ Uden at give besked først
+- Uden at det koster noget
+- Uden grund
+- Uden at spørge forældrene
+@ lukke din profil uden varsel
+
+8 find | Hvor lang tid før en større ændring af vilkårene får man besked?
+- 30 dage
++ Mindst 14 dage
+- 16 dage
+- Man får ikke besked.
+@ mindst 14 dage før
+
+9 interpret | Hvad er der grund til at være kritisk over for i vilkårene?
++ At appen samler mange oplysninger om, hvad man ser og kan lide
+- At man skal være 13 år
+- At man ikke må mobbe andre
+- At man kan få en kopi af sine oplysninger
+
+10 text click | Klik på den sætning, der siger, at du stadig har ejerskab over dine videoer.
+@ Du ejer stadig de videoer, du lægger op.

@@ -11,6 +11,7 @@
 //   pace wpm            the pacer's speed is changed;  skimEnd: the overview's time ran out
 //   lay split|tabs      the layout changed (the screen turned or resized)
 //   end
+// skip: the questions left out of the round ("Som i prøven"), by index; a round without it asked them all.
 const REC = {
   cur: null,
   start(text, variant, fresh) {
@@ -28,6 +29,7 @@ const REC = {
       layout: layoutNow(),
       font: S.font,
       screen: [window.innerWidth, window.innerHeight],
+      skip: S.testOnly ? text.qs.map((q, i) => (TX.notInTest(q) ? i : -1)).filter((i) => i >= 0) : [],
       ev: [],
       ans: {},
       ord: {},

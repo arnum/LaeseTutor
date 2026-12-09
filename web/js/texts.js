@@ -31,6 +31,12 @@ const TX = {
     if (c) s.add(c.text);
     return s;
   },
+  // A question the real test does not ask (as the user knows the test): a click in the text, what a word means (a
+  // cloze text's gaps stay), and one that needs knowledge from outside the text (marked "outside" in its file).
+  // "Som i prøven" leaves them out of a round; the round keeps which ones it left out.
+  notInTest(q) {
+    return !!q.outside || q.kind === "click" || (q.cat === "word" && q.kind !== "gap");
+  },
   fits(t, f) {
     return (!f || !f.genre || t.genre === f.genre) && (!f || !f.level || t.level === +f.level);
   },

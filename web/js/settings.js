@@ -1,6 +1,6 @@
 // ---------- Settings: the font size, the speeds of the techniques, and the data (export, import, reset)
 const FONTS = [0.92, 1, 1.12, 1.26]; // the text's size, times the normal
-const DEFAULTS = { font: 1, variant: "normal", filter: { level: "", genre: "" }, pacerWpm: 200, skimWpm: 400 };
+const DEFAULTS = { font: 1, variant: "normal", filter: { level: "", genre: "" }, pacerWpm: 200, skimWpm: 400, testOnly: false };
 
 function settings() {
   const s = store.get("settings", {});

@@ -1,0 +1,86 @@
+title: Det lille dyr, der ikke vil dø
+genre: fact
+level: 2
+---
+Hvis du tager en klump mos fra et tag og lægger den i vand, er der en god chance for, at du med et mikroskop kan finde et af verdens sejeste dyr: bjørnedyret.
+
+Bjørnedyr er sjældent mere end en halv millimeter lange. De har otte korte ben med små kløer og en tyk krop, så de minder lidt om en lille bjørn. Deraf navnet. Der findes over tusind arter, og de lever overalt: i mos, i havet, på bjerge og i isen på Antarktis.
+
+## Mester i at overleve
+
+Det særlige ved bjørnedyr er, at de kan klare forhold, der ville slå næsten alle andre dyr ihjel. Når mosset tørrer ud, trækker bjørnedyret benene ind og ruller sig sammen til en lille tønde. Det mister næsten alt sit vand, og stofskiftet går næsten i stå. I den tilstand kan det overleve i årevis. Når det igen bliver vådt, folder det sig ud og kravler videre, som om intet var hændt.
+
+Som en tørret tønde kan bjørnedyret tåle kulde ned til næsten minus 273 grader, som er det koldeste, der findes. Det kan også tåle varme over 100 grader i kort tid og mange gange mere radioaktiv stråling end et menneske.
+
+## En tur i rummet
+
+I 2007 sendte forskere tørrede bjørnedyr med en satellit ud i rummet. Her var de udsat for rummets kulde, lufttomhed og stråling fra solen i ti dage. Da de kom tilbage til jorden og fik vand, vågnede mange af dem op igen. Nogle fik endda unger bagefter.
+
+Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskytter deres celler, kan man måske en dag bruge det til at opbevare medicin uden køleskab.
+---
+1 find | Hvor lange er bjørnedyr sjældent mere end?
+- En millimeter
++ En halv millimeter
+- En centimeter
+- Fem millimeter
+@ sjældent mere end en halv millimeter lange
+
+2 find | Hvor kan man finde bjørnedyr ifølge teksten?
++ I mos, i havet, på bjerge og i isen
+- Kun i mos på tage
+- Kun i rummet
+- Kun i varme lande
+@ i mos, i havet, på bjerge og i isen på Antarktis
+
+3 combine | Hvorfor hedder dyret bjørnedyr?
++ Det minder om en lille bjørn med sine korte ben og tykke krop.
+- Det lever de samme steder som bjørne.
+- Det blev opdaget af en forsker, der hed Bjørn.
+- Det er lige så stærkt som en bjørn.
+@ så de minder lidt om en lille bjørn. Deraf navnet.
+
+4 find order | Sæt det, der sker, når mosset tørrer ud, i rækkefølge.
+= Bjørnedyret trækker benene ind.
+= Det ruller sig sammen til en tønde.
+= Det mister næsten alt sit vand.
+= Det bliver vådt igen og folder sig ud.
+@ Når mosset tørrer ud, trækker bjørnedyret benene ind
+
+5 word | Hvad betyder "stofskiftet går næsten i stå"?
++ At kroppens processer næsten stopper
+- At dyret skifter hud
+- At dyret holder op med at spise for altid
+- At dyret dør
+@ stofskiftet går næsten i stå
+
+6 find | Hvor koldt kan et tørret bjørnedyr tåle?
+- Minus 100 grader
+- Minus 73 grader
++ Næsten minus 273 grader
+- Minus 2007 grader
+@ kulde ned til næsten minus 273 grader
+
+7 combine | Hvad viste forsøget i rummet?
++ Mange bjørnedyr overlevede ti dage i rummet og vågnede igen.
+- Bjørnedyr kan leve i rummet uden at blive tørret.
+- Alle bjørnedyrene døde af strålingen.
+- Bjørnedyr kan kun overleve i rummet i en dag.
+@ i ti dage
+@ vågnede mange af dem op igen
+
+8 word | Hvad betyder "lufttomhed"?
++ At der ikke er nogen luft
+- At luften er meget kold
+- At luften er giftig
+- At det blæser meget
+@ lufttomhed
+
+9 interpret | Hvorfor er forskerne interesserede i bjørnedyr?
++ De kan måske lære noget, der kan bruges til at opbevare medicin.
+- De vil bruge bjørnedyr som mad i rummet.
+- De vil udrydde bjørnedyrene.
+- De vil gøre bjørnedyrene større.
+@ kan man måske en dag bruge det til at opbevare medicin uden køleskab
+
+10 text click | Klik på den sætning, der fortæller, hvordan du selv kan finde et bjørnedyr.
+@ Hvis du tager en klump mos fra et tag og lægger den i vand

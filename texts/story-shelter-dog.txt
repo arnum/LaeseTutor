@@ -1,0 +1,98 @@
+title: Hunden i det sidste bur
+genre: story
+level: 1
+---
+Vi havde talt om at få en hund i to år. Nu stod vi endelig i internatet, mor, far og mig, og jeg havde allerede besluttet mig. Jeg ville have en hvalp. En lille, blød en, der kunne sove i min seng.
+
+Der var mange hunde. De gøede og hoppede op ad gitteret, da vi gik forbi. En lille terrier logrede så meget, at hele kroppen rystede. Jeg pegede på den.
+
+– Den er allerede reserveret, sagde damen, der viste os rundt. Hun hed Bente og havde hundehår på hele trøjen.
+
+I det sidste bur lå en stor, grå hund med hovedet på poterne. Den gøede ikke. Den kiggede bare på os med brune øjne.
+
+– Det er Balder, sagde Bente. Han er otte år. Hans ejer døde i foråret. Han har været her længst af dem alle.
+
+– Hvorfor vil ingen have ham? spurgte jeg.
+
+– Folk vil helst have unge hunde, sagde Bente og trak på skuldrene.
+
+Jeg gik videre, men jeg kunne ikke lade være med at kigge tilbage. Balder havde rejst sig. Han stod helt stille ved gitteret og fulgte mig med øjnene.
+
+Jeg gik tilbage og satte mig på hug. Han stak næsen ud mellem tremmerne og snusede til min hånd. Så slikkede han den, én gang, forsigtigt, som om han spurgte om lov.
+
+– Mor, sagde jeg. Kan vi ikke få ham?
+
+Mor så på far. Far så på mig.
+
+– Han er ikke nogen hvalp, sagde far.
+
+– Nej, sagde jeg. Men han har brug for os.
+
+Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved siden af den, og hver gang jeg rakte hånden ud, var han der.
+---
+1 find | Hvad ville fortælleren have, da familien kom til internatet?
++ En hvalp
+- En terrier
+- En gammel hund
+- En kat
+@ Jeg ville have en hvalp.
+
+2 find | Hvorfor kunne familien ikke få terrieren?
+- Den var for lille.
++ Den var allerede reserveret.
+- Den bed.
+- Den var syg.
+@ Den er allerede reserveret
+
+3 combine | Hvordan er Balder anderledes end de andre hunde?
++ Han gør ikke og hopper ikke, han ligger bare og kigger.
+- Han logrer mere end de andre.
+- Han er mindre end de andre.
+- Han er den yngste.
+@ De gøede og hoppede op ad gitteret, da vi gik forbi.
+@ Den gøede ikke. Den kiggede bare på os med brune øjne.
+
+4 find | Hvorfor er Balder på internatet?
++ Hans ejer døde i foråret.
+- Han er løbet hjemmefra.
+- Han har bidt nogen.
+- Han blev fundet på gaden.
+@ Hans ejer døde i foråret.
+
+5 interpret | Hvad fortæller det, at fortælleren "ikke kunne lade være med at kigge tilbage"?
++ At fortælleren allerede er begyndt at holde af Balder
+- At fortælleren er bange for Balder
+- At fortælleren leder efter sine forældre
+- At fortælleren vil se terrieren igen
+@ Jeg gik videre, men jeg kunne ikke lade være med at kigge tilbage.
+
+6 word | Hvad betyder det at sætte sig "på hug"?
++ At sætte sig ned med bøjede knæ tæt ved jorden
+- At sætte sig på en stol
+- At lægge sig ned
+- At stå på tæer
+@ satte mig på hug
+
+7 interpret | Hvad betyder det, at Balder slikkede hånden "som om han spurgte om lov"?
++ At han var forsigtig og høflig, som om han ikke turde regne med noget
+- At han var sulten
+- At han ville bide
+- At han var træt
+@ som om han spurgte om lov
+
+8 interpret | Hvad har fortælleren forstået, når der bliver sagt "Men han har brug for os"?
++ At det ikke kun handler om, hvad man selv ønsker sig
+- At gamle hunde er bedre end hvalpe
+- At hvalpe er for dyre
+- At Balder er den sødeste hund
+@ Men han har brug for os.
+
+9 combine | Hvorfor sov Balder ikke i fortællerens seng?
++ Han var for stor.
+- Han ville ikke.
+- Forældrene havde forbudt det.
+- Han var bange for sengen.
+@ Han var for stor.
+
+10 text click | Klik på den sætning, der viser, at Balder og fortælleren allerede er knyttet til hinanden.
+@ hver gang jeg rakte hånden ud, var han der

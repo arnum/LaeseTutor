@@ -1,0 +1,94 @@
+title: Mormor og den nye telefon
+genre: story
+level: 1
+---
+Mormor havde fået en ny telefon i fødselsdagsgave. Den lå på køkkenbordet mellem os, sort og blank, og mormor kiggede på den, som om den kunne bide.
+
+– Jeg kunne godt lide min gamle, sagde hun. Den havde knapper.
+
+– Den her er meget smartere, sagde jeg. Du kan sende billeder og se, hvem der ringer.
+
+Jeg viste hende, hvordan man låste den op. Hun trykkede for hårdt. Så for blødt. Så kom hun til at tage et billede af sin egen næse. Hun begyndte at grine, og så grinede jeg også.
+
+– Jeg er for gammel til det her, sagde hun.
+
+– Nej, du er ej, sagde jeg. Det tog også mig lang tid at lære det.
+
+Det var ikke helt sandt. Jeg havde lært det på en eftermiddag. Men det var heller ikke helt løgn. Jeg kunne huske, hvordan mormor havde lært mig at strikke, da jeg var otte. Jeg havde tabt masker hele tiden, og hun havde aldrig været utålmodig. Hun havde bare sagt: "Igen." Så nu sagde jeg det samme.
+
+– Igen, mormor.
+
+Vi øvede hele eftermiddagen. Hvordan man ringer. Hvordan man skriver en besked. Hvordan man gør skriften større, så man kan læse den uden briller.
+
+Om aftenen, da jeg var kommet hjem, summede min telefon. Det var en besked fra mormor. Det var et billede af hendes kat, lidt skævt og lidt uskarpt. Under stod der: "tak for idag min skat. igen i morgen?"
+
+Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået hele ugen.
+---
+1 find | Hvorfor havde mormor fået en ny telefon?
++ Hun havde fået den i fødselsdagsgave.
+- Hendes gamle var gået i stykker.
+- Hun havde købt den selv.
+- Hun havde vundet den.
+@ Mormor havde fået en ny telefon i fødselsdagsgave.
+
+2 interpret | Hvad viser det, at mormor kiggede på telefonen, "som om den kunne bide"?
++ At hun var usikker på og lidt bange for den nye telefon
+- At telefonen var gået i stykker
+- At hun ikke kunne se den
+- At hun var vred på fortælleren
+@ som om den kunne bide
+
+3 find | Hvad kunne mormor godt lide ved sin gamle telefon?
++ At den havde knapper
+- At den var stor
+- At den kunne tage billeder
+- At den var ny
+@ Den havde knapper.
+
+4 find | Hvad tog mormor ved et uheld et billede af?
+- Sin kat
++ Sin egen næse
+- Fortælleren
+- Køkkenbordet
+@ kom hun til at tage et billede af sin egen næse
+
+5 combine | Hvorfor var det ikke helt sandt, at det havde taget fortælleren lang tid?
++ Fortælleren havde lært det på en eftermiddag.
+- Fortælleren kunne slet ikke finde ud af telefonen.
+- Fortælleren havde aldrig haft en telefon.
+- Fortælleren havde lært det af mormor.
+@ Det tog også mig lang tid at lære det.
+@ Jeg havde lært det på en eftermiddag.
+
+6 combine | Hvor har fortælleren ordet "Igen" fra?
++ Fra mormor, da hun lærte fortælleren at strikke
+- Fra en lærer i skolen
+- Fra telefonens vejledning
+- Fra fortællerens mor
+@ Hun havde bare sagt: "Igen."
+
+7 word | Hvad betyder "utålmodig"?
++ At man ikke kan vente og hurtigt bliver irriteret
+- At man er meget rolig
+- At man er træt
+- At man er glad
+@ hun havde aldrig været utålmodig
+
+8 interpret | Hvorfor er der små fejl i mormors besked?
++ Hun er ikke vant til at skrive på en telefon endnu.
+- Hun kan ikke stave.
+- Hun skrev i en fart, fordi hun var vred.
+- Katten trykkede på telefonen.
+@ tak for idag min skat. igen i morgen?
+
+9 interpret | Hvorfor er beskeden det fineste, fortælleren har fået hele ugen?
++ Den viser, at mormor har lært noget og gerne vil være sammen med fortælleren igen.
+- Billedet af katten er meget flot.
+- Fortælleren får sjældent beskeder.
+- Mormor har sendt penge med.
+
+10 text | Hvad handler fortællingen om?
++ At to generationer lærer hinanden noget med tålmodighed
+- Hvordan man bruger en smartphone
+- En kat, der bliver fotograferet
+- En fødselsdag, der går galt

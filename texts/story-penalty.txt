@@ -1,0 +1,93 @@
+title: Elleve meter
+genre: story
+level: 3
+---
+Afstanden fra straffesparkspletten til målet er elleve meter. Det har jeg vidst, siden jeg var seks. Men jeg har aldrig før tænkt på, hvor langt elleve meter er, når hele tribunen holder vejret.
+
+Stillingen er 2-2. Det er semifinalen i ungdomsrækken, og der er straffesparkskonkurrence. Fire har sparket for os. Tre har scoret. Nu er det min tur, og hvis jeg brænder, er vi ude.
+
+Jeg lægger bolden. Jeg retter på den, selv om den ligger fint. Det giver mig tre sekunder mere. Målmanden hopper fra side til side på stregen og laver sig stor. Han er et hoved højere end mig.
+
+Træneren sagde i pausen, at man skal bestemme sig og ikke skifte. Venstre hjørne, lavt. Det er det, jeg har øvet. Hundrede gange på træningsbanen, i haven, op ad garagen derhjemme.
+
+Jeg tager fire skridt tilbage. Dommeren fløjter.
+
+I samme øjeblik ser jeg min far på tribunen. Han står op, med hænderne foldet foran munden, som om han beder. Og pludselig tænker jeg på alt det, han har ofret. Kørslen til træning hver tirsdag og torsdag. Weekenderne. Det nye par støvler, som han sagde var en gave, men som jeg ved, han ikke havde råd til.
+
+Jeg løber an. Venstre hjørne, lavt. Men i det sidste skridt tvivler jeg, og foden drejer en anelse.
+
+Bolden flyver mod højre. Målmanden har kastet sig til venstre.
+
+Den rammer indersiden af stolpen, og et sekund, der varer en evighed, ved ingen, hvor den vil gå hen. Så ruller den ind over stregen.
+
+Larmen fra tribunen er som en bølge. Holdkammeraterne kaster sig over mig. Men jeg kigger kun efter én person. Far står stadig med hænderne foran munden. Først nu ser jeg, at han græder.
+
+Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at han også ved det, og at det er lige meget for ham.
+---
+1 find | Hvad er stillingen, da fortælleren skal sparke?
++ 2-2
+- 1-1
+- 3-2
+- 0-0
+@ Stillingen er 2-2.
+
+2 combine | Hvad sker der, hvis fortælleren brænder?
++ Holdet er ude af turneringen.
+- Kampen går i forlænget spilletid.
+- Fortælleren får et nyt forsøg.
+- Det andet hold skal sparke igen.
+@ hvis jeg brænder, er vi ude
+
+3 interpret | Hvorfor retter fortælleren på bolden, selv om den ligger fint?
++ For at vinde lidt tid, fordi fortælleren er nervøs
+- Fordi dommeren beder om det
+- Fordi bolden er flad
+- For at irritere målmanden
+@ Det giver mig tre sekunder mere.
+
+4 find | Hvad havde træneren sagt i pausen?
++ At man skal bestemme sig og ikke skifte
+- At man skal sparke hårdt midt på
+- At man skal se målmanden i øjnene
+- At man skal sparke mod højre
+@ Træneren sagde i pausen, at man skal bestemme sig og ikke skifte.
+
+5 combine | Hvad får fortælleren til at tvivle i sidste øjeblik?
++ Synet af faren og tanken om alt det, han har ofret
+- At målmanden er meget høj
+- At dommeren fløjter for tidligt
+- At holdkammeraterne råber
+@ I samme øjeblik ser jeg min far på tribunen.
+@ Og pludselig tænker jeg på alt det, han har ofret.
+
+6 word | Hvad betyder det, at faren har "ofret" noget?
++ At han har givet afkald på tid og penge for fortællerens skyld
+- At han har mistet noget
+- At han har vundet noget
+- At han har lovet noget
+@ alt det, han har ofret
+
+7 combine | Hvorfor scorede fortælleren alligevel?
++ Bolden gik til højre, mens målmanden kastede sig til venstre, og den ramte stolpen og gik ind.
+- Fortælleren sparkede i venstre hjørne som planlagt.
+- Målmanden gled i græsset.
+- Dommeren dømte mål, selv om bolden ikke var inde.
+@ Bolden flyver mod højre. Målmanden har kastet sig til venstre.
+@ Så ruller den ind over stregen.
+
+8 word | Hvad betyder "en anelse"?
++ En lille smule
+- Meget
+- En følelse
+- En fejl
+@ foden drejer en anelse
+
+9 interpret | Hvad betyder det, at det er "lige meget" for faren, om målet var held?
++ For ham betyder det mest, at fortælleren stod der og turde.
+- Han så ikke målet.
+- Han interesserer sig ikke for fodbold.
+- Han er skuffet over sparket.
+@ og at det er lige meget for ham
+
+10 text click | Klik på den sætning, der viser, hvor lang tid der føles at gå, mens bolden rammer stolpen.
+@ et sekund, der varer en evighed

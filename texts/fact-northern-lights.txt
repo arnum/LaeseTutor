@@ -1,0 +1,90 @@
+title: Når himlen danser
+genre: fact
+level: 2
+---
+En kold vinternat i Nordnorge kan himlen pludselig blive fyldt med grønne bølger af lys, der flytter sig som gardiner i vinden. Det er nordlys, og det er et af naturens smukkeste syn. Men hvad er det egentlig, man ser?
+
+## Det starter på solen
+
+Solen sender hele tiden en strøm af små, elektrisk ladede partikler ud i rummet. Strømmen kaldes solvinden. Når partiklerne når Jorden, bliver de fleste holdt væk af Jordens magnetfelt, som virker som et usynligt skjold. Men omkring de magnetiske poler kan nogle af partiklerne trænge ind i atmosfæren.
+
+## Farverne kommer fra luften
+
+Højt oppe, mellem 100 og 300 kilometer over jorden, støder partiklerne ind i luftens atomer og molekyler. Ved sammenstødet bliver der sendt lys ud. Farven afhænger af, hvad partiklerne rammer. Ilt giver det grønne lys, som er det mest almindelige, og meget højt oppe også rødt lys. Kvælstof kan give blå og lilla nuancer.
+
+## Hvor og hvornår?
+
+Nordlys ses oftest i et bælte omkring polerne, for eksempel i Nordnorge, på Island og i Grønland. På den sydlige halvkugle findes det samme fænomen, og der hedder det sydlys.
+
+Solen har perioder med mere og mindre uro, i en cyklus på omkring 11 år. Når solen er urolig, kan der komme kraftige solstorme. Så kan nordlyset ses langt længere mod syd, også i Danmark. Det skete blandt andet i maj 2024, hvor mange danskere fik nordlys at se over deres egen have.
+
+Vil du selv se nordlys, så find et mørkt sted væk fra byens lys, og hold øje med prognoserne for solstorme.
+---
+1 find | Hvad hedder strømmen af partikler fra solen?
+- Nordlyset
++ Solvinden
+- Magnetfeltet
+- Solstormen
+@ Strømmen kaldes solvinden.
+
+2 word | Teksten kalder Jordens magnetfelt "et usynligt skjold". Hvad menes der?
++ At det beskytter Jorden, selv om man ikke kan se det
+- At det er lavet af metal
+- At det kun findes om natten
+- At det skjuler nordlyset
+@ som virker som et usynligt skjold
+
+3 find | Hvor højt oppe opstår nordlyset?
+- 10 til 30 kilometer over jorden
++ 100 til 300 kilometer over jorden
+- Over 1.000 kilometer over jorden
+- Lige over skyerne
+@ mellem 100 og 300 kilometer over jorden
+
+4 find | Hvad giver det grønne lys?
++ Ilt
+- Kvælstof
+- Solen selv
+- Magnetfeltet
+@ Ilt giver det grønne lys
+
+5 find order | Sæt trinnene i den rækkefølge, de sker.
+= Solen sender ladede partikler ud.
+= Partiklerne når Jorden.
+= Nogle partikler trænger ind ved polerne.
+= Partiklerne støder ind i luftens atomer.
+= Der bliver sendt lys ud.
+@ Solen sender hele tiden en strøm af små, elektrisk ladede partikler ud i rummet.
+
+6 word | Hvad er "nuancer"?
++ Forskellige udgaver af en farve
+- Lyde
+- Former
+- Bevægelser
+@ blå og lilla nuancer
+
+7 combine | Hvorfor kunne man se nordlys i Danmark i maj 2024?
++ Der var en kraftig solstorm, så lyset kunne ses længere mod syd.
+- Det var en meget mørk og kold nat.
+- Jordens magnetfelt var forsvundet.
+- Det sker hvert 11. år på samme dag.
+@ Så kan nordlyset ses langt længere mod syd, også i Danmark. Det skete blandt andet i maj 2024
+
+8 find | Hvad hedder fænomenet på den sydlige halvkugle?
+- Nordlys
++ Sydlys
+- Solvind
+- Solstorm
+@ der hedder det sydlys
+
+9 interpret | Hvorfor beskriver teksten nordlyset som "gardiner i vinden" i starten?
++ For at give læseren et billede af, hvordan det ser ud
+- For at forklare, hvordan nordlys opstår
+- Fordi nordlys kun ses, når det blæser
+- Fordi nordlys ligner rigtige gardiner
+
+10 text | Hvad gør teksten til sidst?
++ Den giver læseren et råd.
+- Den stiller et spørgsmål.
+- Den fortæller en historie.
+- Den gentager indledningen.

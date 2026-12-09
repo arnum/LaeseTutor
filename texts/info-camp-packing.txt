@@ -1,0 +1,108 @@
+title: Lejrskole i Skagen
+genre: info
+level: 1
+---
+Kære elever og forældre i 7.b
+
+Nu nærmer lejrskolen sig. Vi skal bo på Vandrerhjemmet Grenen fra mandag den 15. september til fredag den 19. september. Her er det vigtigste, I skal vide.
+
+## Afgang og hjemkomst
+
+Vi mødes ved skolens hovedindgang mandag klokken 7.30. Bussen kører præcis klokken 7.45, så kom i god tid. Vi er hjemme igen fredag omkring klokken 16.
+
+## Det skal du have med
+
+- Sovepose eller dyne og pude
+- Lagen og håndklæde
+- Tøj til fem dage, også varmt tøj og regntøj
+- Gummistøvler og et par gode sko til at gå i
+- Toiletsager og eventuel medicin
+- Madpakke og drikkedunk til mandag
+- En lille taske til ture
+
+## Det skal du ikke have med
+
+Slik, chips og sodavand skal blive hjemme. Vi sørger for mad og frugt. Mobiltelefoner må gerne komme med, men de bliver samlet ind om aftenen klokken 21.30 og delt ud igen efter morgenmaden.
+
+## Lommepenge
+
+Du må højst have 150 kroner med. Der bliver mulighed for at købe is og en souvenir.
+
+## Medicin og allergi
+
+Skal dit barn have medicin, eller har det en allergi, så skriv til os senest den 1. september. Medicin afleveres til en lærer ved afgang i en pose med navn på.
+
+Vi glæder os til en god uge med frisk luft, strand og fællesskab.
+
+Mange hilsner
+Line og Kasper
+---
+1 find | Hvor skal klassen bo?
++ På Vandrerhjemmet Grenen
+- På en campingplads
+- Hos Line og Kasper
+- På et hotel ved stranden
+@ Vi skal bo på Vandrerhjemmet Grenen
+
+2 find | Hvornår kører bussen?
+- Klokken 7.30
++ Klokken 7.45
+- Klokken 16
+- Klokken 21.30
+@ Bussen kører præcis klokken 7.45
+
+3 combine | Hvor mange nætter skal klassen sove på lejrskole?
+- Tre
++ Fire
+- Fem
+- Seks
+@ fra mandag den 15. september til fredag den 19. september
+
+4 find | Hvad skal man have med til mandag?
++ Madpakke og drikkedunk
+- Slik og sodavand
+- Penge til frokost
+- En lille taske med frugt
+@ Madpakke og drikkedunk til mandag
+
+5 find | Hvor mange lommepenge må man højst have med?
+- 100 kroner
++ 150 kroner
+- 200 kroner
+- 50 kroner
+@ Du må højst have 150 kroner med.
+
+6 combine | Hvornår har eleverne ikke deres mobiltelefon?
++ Fra klokken 21.30 om aftenen til efter morgenmaden
+- Hele ugen
+- Kun i bussen
+- Om dagen, når de er på tur
+@ de bliver samlet ind om aftenen klokken 21.30 og delt ud igen efter morgenmaden
+
+7 interpret | Hvorfor skal slik og sodavand blive hjemme?
++ Skolen sørger selv for maden.
+- Det er forbudt at spise slik i Skagen.
+- Lærerne vil spise det selv.
+- Der er ikke plads i bussen.
+@ Vi sørger for mad og frugt.
+
+8 find | Hvornår skal forældrene senest skrive om medicin og allergi?
+- Den 15. september
++ Den 1. september
+- Ved afgang
+- Den 19. september
+@ senest den 1. september
+
+9 word | Hvad er en "souvenir"?
++ En ting, man køber for at huske en tur
+- En slags is
+- En lille taske
+- En billet til bussen
+@ købe is og en souvenir
+
+10 text | Hvem er brevet skrevet til?
++ Eleverne i 7.b og deres forældre
+- Vandrerhjemmet
+- Buschaufføren
+- Skolens ledelse
+@ Kære elever og forældre i 7.b

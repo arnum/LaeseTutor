@@ -86,7 +86,7 @@ Moren så på uret og derefter på sin datter. Så lagde hun armene om hende.
 - At Sofie ikke kan lide sin telefon
 - At Sofie er vred på sin mor
 
-10 text | Hvilken slags tekst er det?
+10 text outside | Hvilken slags tekst er det?
 + En novelle
 - En nyhed
 - En vejledning

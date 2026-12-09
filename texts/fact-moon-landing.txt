@@ -1,0 +1,85 @@
+title: Fodspor på Månen
+genre: fact
+level: 2
+---
+Den 20. juli 1969 sad omkring 600 millioner mennesker foran deres fjernsyn. På de grynede billeder kunne de se en mand i hvid dragt klatre ned ad en stige og sætte foden på Månen. Manden hed Neil Armstrong, og han sagde de berømte ord: "Det er et lille skridt for et menneske, men et kæmpe spring for menneskeheden."
+
+## Kapløbet
+
+Månelandingen var afslutningen på et kapløb mellem USA og Sovjetunionen. I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden, og i 1961 blev en sovjetisk kosmonaut det første menneske i rummet. USA's præsident John F. Kennedy lovede derfor samme år, at amerikanerne ville lande et menneske på Månen, før årtiet var omme.
+
+## Rejsen
+
+Rumskibet Apollo 11 blev sendt op med verdens største raket. Turen til Månen tog omkring tre døgn. Tre astronauter var med. Mens Armstrong og Buzz Aldrin landede, blev den tredje, Michael Collins, i rumskibet, der kredsede om Månen. De to astronauter var ude på overfladen i cirka to en halv time. De samlede sten, tog billeder og satte et amerikansk flag op.
+
+## Sporene er der endnu
+
+På Månen er der ingen luft og derfor heller ingen vind eller regn. De fodspor, astronauterne efterlod, er der sandsynligvis stadig, og de kan blive liggende i millioner af år.
+
+Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. Men nu planlægger USA og andre lande at sende mennesker tilbage, og denne gang er målet at bygge en station, hvor man kan bo i længere tid.
+---
+1 find | Hvornår landede de første mennesker på Månen?
+- Den 20. juli 1961
++ Den 20. juli 1969
+- I 1957
+- I 1972
+@ Den 20. juli 1969
+
+2 find | Hvor mange mennesker så med i fjernsynet?
+- Omkring 6 millioner
+- Omkring 60 millioner
++ Omkring 600 millioner
+- Omkring 6 milliarder
+@ omkring 600 millioner mennesker
+
+3 word | Hvad betyder "grynede" billeder?
++ Utydelige billeder med mange små prikker
+- Farvestrålende billeder
+- Billeder taget om natten
+- Billeder i slowmotion
+@ På de grynede billeder
+
+4 combine | Hvorfor lovede Kennedy at lande et menneske på Månen?
++ Sovjetunionen var kommet først med både en satellit og et menneske i rummet.
+- Han ville selv rejse til Månen.
+- Sovjetunionen havde allerede landet på Månen.
+- Forskerne havde fundet guld på Månen.
+@ I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden, og i 1961 blev en sovjetisk kosmonaut det første menneske i rummet.
+
+5 word | Hvad betyder "før årtiet var omme"?
++ Før de ti år var gået
+- Før året var slut
+- Før han døde
+- Før raketten var bygget
+@ før årtiet var omme
+
+6 find | Hvad lavede Michael Collins, mens de andre var på Månen?
+- Han tog billeder på overfladen.
++ Han blev i rumskibet, der kredsede om Månen.
+- Han ventede på Jorden.
+- Han satte flaget op.
+@ blev den tredje, Michael Collins, i rumskibet, der kredsede om Månen
+
+7 find | Hvor længe var astronauterne ude på overfladen?
+- Cirka tre døgn
++ Cirka to en halv time
+- Cirka en halv time
+- Cirka ti timer
+@ i cirka to en halv time
+
+8 combine | Hvorfor er fodsporene der sandsynligvis stadig?
++ Der er ingen vind eller regn, der kan fjerne dem.
+- Astronauterne har beskyttet dem.
+- Månen er lavet af hård sten.
+- Andre astronauter har gjort dem dybere.
+@ På Månen er der ingen luft og derfor heller ingen vind eller regn.
+
+9 interpret | Hvad mente Armstrong med "et kæmpe spring for menneskeheden"?
++ At det var en stor begivenhed for alle mennesker, ikke kun for ham
+- At han hoppede meget højt på Månen
+- At USA havde vundet over alle andre lande
+- At Månen var et farligt sted
+@ men et kæmpe spring for menneskeheden
+
+10 text click | Klik på den sætning, der fortæller, hvad landene planlægger nu.
+@ Men nu planlægger USA og andre lande at sende mennesker tilbage

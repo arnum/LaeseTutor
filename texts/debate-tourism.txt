@@ -1,0 +1,87 @@
+title: Når byen bliver en kulisse
+genre: debate
+level: 3
+---
+Klumme af Anders Kjær, rejseskribent
+
+Jeg har levet af at rejse i tyve år, og jeg har elsket hver eneste tur. Derfor er det med en vis skam, at jeg skriver dette: Vi turister er ved at ødelægge de steder, vi elsker.
+
+Tag Venedig. Byen har omkring 50.000 fastboende i den gamle bydel, men på en travl dag kan der komme flere turister end beboere. Lejlighederne bliver lavet om til ferieboliger, fordi det kan betale sig bedre end at leje ud til familier. Bageren bliver til en souvenirbutik. Til sidst er der ikke en by tilbage, kun en kulisse, som turisterne går rundt i og fotograferer hinanden foran.
+
+Det samme sker i Barcelona, Dubrovnik og Amsterdam. Lokale demonstrerer med skilte, hvor der står "Tourists go home". Det er ikke, fordi de hader os. Det er, fordi de ikke længere har råd til at bo i deres egen by.
+
+Nogle siger, at turismen skaber arbejdspladser og penge, og det gør den. Men pengene havner ofte hos store hotelkæder og udlejningsplatforme, mens de lokale må betale for støjen, affaldet og de stigende huslejer. Og arbejdspladserne er tit dårligt betalte og forsvinder, når sæsonen slutter.
+
+Hvad kan vi gøre? Byerne kan begrænse antallet af ferieboliger og krydstogtskibe, og nogle steder er man allerede begyndt at tage entré for at komme ind i den gamle bydel. Men vi kan også selv gøre noget. Rejs uden for sæsonen. Bliv længere tid samme sted i stedet for at nå fem byer på en uge. Bo hos lokale, spis, hvor de spiser, og vælg den by, ingen har hørt om, frem for den, alle har set på sociale medier.
+
+Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster andre.
+---
+1 find | Hvad er skribentens arbejde?
++ Rejseskribent
+- Borgmester i Venedig
+- Hotelejer
+- Turistguide
+@ Klumme af Anders Kjær, rejseskribent
+
+2 interpret | Hvorfor skriver Anders, at han skriver "med en vis skam"?
++ Fordi han selv er en af de turister, han kritiserer
+- Fordi han har gjort noget ulovligt
+- Fordi han ikke kan lide at rejse
+- Fordi hans tekst er dårligt skrevet
+@ Derfor er det med en vis skam, at jeg skriver dette
+
+3 find | Hvor mange fastboende har den gamle bydel i Venedig omkring?
+- 5.000
++ 50.000
+- 500.000
+- 20.000
+@ omkring 50.000 fastboende i den gamle bydel
+
+4 word | Hvad betyder "kulisse" i teksten?
++ Noget, der ser ægte ud udefra, men hvor det virkelige liv er forsvundet
+- En stor bygning
+- En turistbus
+- Et museum
+@ kun en kulisse, som turisterne går rundt i
+
+5 combine | Hvorfor bliver lejligheder lavet om til ferieboliger?
++ Det kan betale sig bedre end at leje ud til familier.
+- Familierne vil ikke bo i Venedig.
+- Kommunen har bestemt det.
+- Turisterne har købt dem.
+@ Lejlighederne bliver lavet om til ferieboliger, fordi det kan betale sig bedre end at leje ud til familier.
+
+6 combine | Hvorfor demonstrerer lokale ifølge Anders?
++ De har ikke længere råd til at bo i deres egen by.
+- De hader turister.
+- De vil have flere turister.
+- De vil have flere souvenirbutikker.
+@ Det er, fordi de ikke længere har råd til at bo i deres egen by.
+
+7 find | Hvad indrømmer Anders, at turismen skaber?
++ Arbejdspladser og penge
+- Bedre huslejer
+- Mindre affald
+- Flere bagere
+@ Nogle siger, at turismen skaber arbejdspladser og penge, og det gør den.
+
+8 combine | Hvorfor mener Anders alligevel ikke, at pengene opvejer problemerne?
++ Pengene havner ofte hos store firmaer, og jobbene er dårligt betalte og forsvinder efter sæsonen.
+- Turisterne bruger ingen penge.
+- Pengene går til byernes borgmestre.
+- Arbejdspladserne er kun for turister.
+@ Men pengene havner ofte hos store hotelkæder og udlejningsplatforme
+@ Og arbejdspladserne er tit dårligt betalte og forsvinder, når sæsonen slutter.
+
+9 find order | Sæt Anders' råd til turister i den rækkefølge, de står.
+= Rejs uden for sæsonen.
+= Bliv længere tid samme sted.
+= Bo hos lokale, og spis, hvor de spiser.
+= Vælg den by, ingen har hørt om.
+@ Rejs uden for sæsonen.
+
+10 text outside | Hvad er en klumme?
++ En personlig tekst, hvor skribenten giver sin mening til kende
+- En nyhed uden holdninger
+- En rejsebrochure
+- Et interview

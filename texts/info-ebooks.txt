@@ -88,7 +88,7 @@ Kan du ikke logge ind, så tjek først, at du har valgt det rigtige bibliotek. H
 - Vente to hverdage
 @ så tjek først, at du har valgt det rigtige bibliotek
 
-10 text | Hvilken slags tekst er det?
+10 text outside | Hvilken slags tekst er det?
 + En vejledning
 - En reklame for et forlag
 - En boganmeldelse

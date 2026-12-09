@@ -1,0 +1,15 @@
+title: Alle veje fører til Rom
+genre: cloze
+level: 3
+---
+Da Romerriget var størst for omkring 1.900 år siden, strakte det sig fra Britannien i nord til Egypten i syd. For at holde sammen på et så stort rige var romerne {{afhængige|uvidende|trætte}} af gode veje. Gennem flere århundreder byggede de et vejnet på over 80.000 kilometer, og mange af vejene bruges stadig i dag.
+
+Vejene blev først og fremmest bygget af militære grunde. Hvis der udbrød oprør i en fjern provins, skulle soldaterne kunne nå frem så {{hurtigt|sjældent|stille}} som muligt. En romersk legion kunne marchere omkring 30 kilometer om dagen på en god vej, mens det samme stykke i mudret terræn kunne tage {{flere|færre|ingen}} dage.
+
+En romersk vej var bygget i lag. Nederst gravede man en grøft, som blev fyldt med store sten. Ovenpå kom lag af grus og mindre sten, og øverst lå store, flade sten, som var lagt tæt sammen. Vejen var en smule {{hvælvet|hul|skæv}}, så regnvandet løb ud til siderne i stedet for at blive stående. Derfor kunne vejene holde i {{århundreder|minutter|sekunder}}.
+
+Romerne foretrak at bygge vejene så lige som muligt. De gravede tunneller gennem bakker og byggede broer over floder i stedet for at gå {{udenom|indenfor|ombord}}. Langs vejene stod milepæle, som {{fortalte|skjulte|glemte}} de rejsende, hvor langt der var til den nærmeste by.
+
+Vejene blev også vigtige for handel og {{kommunikation|kløer|kælder}}. Købmænd kunne transportere varer som vin, olivenolie og keramik over store afstande, og budbringere til hest kunne bringe nyheder fra den ene ende af riget til den anden på få uger. Sammen med varerne {{spredtes|sank|frøs}} også sprog, religion og ideer.
+
+Udtrykket "alle veje fører til Rom" bruger vi stadig. Det betyder, at der er mange måder at nå det samme mål på. Men det var også næsten {{bogstaveligt|sjældent|forkert}} sandt: Kejser Augustus lod en forgyldt milepæl rejse midt på Forum Romanum som et tegn på, at rigets store veje udgik fra hovedstaden.
