@@ -3,8 +3,17 @@ const $ = (s) => document.querySelector(s);
 let main;
 
 const layoutNow = () => (window.innerWidth >= 900 ? "split" : "tabs");
+// Navigation is buttons, never links: any element with data-go="#screen" goes there (one listener, in main below)
 const topBar = (title) =>
-  `<header class="top"><a href="#home" class="back" aria-label="Forsiden">←</a><h1>${esc(title)}</h1></header>`;
+  `<header class="top"><button class="btn back" data-go="#home">‹ Forsiden</button><h1>${esc(title)}</h1></header>`;
+// The home screen's tiles' icons: drawn in the accent colour, one stroke width
+const ICONS = {
+  search: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>`,
+  stats: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 20v-6M11 20V6M16 20v-9M21 20V9"/></svg>`,
+  settings: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h10M17 7h4M3 17h4M11 17h10"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>`,
+};
+const tile = (to, icon, label, sub) =>
+  `<button class="tile" data-go="${to}">${ICONS[icon]}<b>${esc(label)}</b><span>${sub}</span></button>`;
 
 function go(h) {
   if (location.hash === h) route();
@@ -61,8 +70,7 @@ function homeOpen() {
     warn = `Kun ${unreadAll} ulæste ${unreadAll === 1 ? "tekst" : "tekster"} tilbage. Bed om flere tekster i god tid: en tekst tæller kun med første gang, du læser den.`;
   const chip = (group, val, label, on) => `<button class="chip${on ? " on" : ""}" data-g="${group}" data-v="${val}">${esc(label)}</button>`;
   main.innerHTML = `
-  <header class="top home"><h1>LæseTutor</h1>
-    <nav><a href="#stats">Statistik</a><a href="#settings" aria-label="Indstillinger">Indstillinger</a></nav></header>
+  <header class="hero"><img src="icon.svg" alt=""><div><h1>LæseTutor</h1><p class="sub">Øv til læseprøven, fem minutter ad gangen</p></div></header>
   ${cur && TX.get(cur.text) ? `<section class="card banner"><p>Du har en runde i gang: <b>${esc(TX.get(cur.text).title)}</b></p>
     <div class="actions left"><button class="btn primary" id="cont">Fortsæt</button><button class="btn" id="drop">Afbryd</button></div></section>` : ""}
   ${warn ? `<section class="card warn"><p>${warn}</p></section>` : ""}
@@ -77,15 +85,11 @@ function homeOpen() {
     <button class="btn primary big" id="new">Start</button>
     <p class="sub">Ulæste tekster: ${unread}${S.filter.level || S.filter.genre ? ` af dit valg (${unreadAll} i alt)` : ` af ${TEXTBANK.length}`}</p>
   </section>
-  <section class="card">
-    <h2>Søg</h2>
-    <p class="sub">Find ord i en tekst, du har læst, så hurtigt du kan. Det træner at finde svarene i teksten.</p>
-    <button class="btn" id="search">Søg-øvelse</button>
-  </section>
-  <section class="card">
-    <h2>Dit normale</h2>
-    <p>${nm ? `Effektivt tempo <b>${Math.round(nm.med)}</b> ord/min, typisk ${Math.round(nm.lo)}–${Math.round(nm.hi)} (dine seneste ${nm.n} nye tekster). <a href="#stats">Statistik</a>` : `Når du har læst ${SCORE.NORMAL_MIN} tekster, står dit normale her.`}</p>
-  </section>`;
+  <nav class="tiles">
+    ${tile("#search", "search", "Søg", "Find ord hurtigt i en tekst, du har læst")}
+    ${tile("#stats", "stats", "Statistik", nm ? `Dit normale: <b>${Math.round(nm.med)}</b> ord/min, typisk ${Math.round(nm.lo)}–${Math.round(nm.hi)}` : `Dit normale vises efter ${SCORE.NORMAL_MIN} tekster`)}
+    ${tile("#settings", "settings", "Indstillinger", "Skrift, tempo og dine data")}
+  </nav>`;
   main.querySelectorAll(".chip").forEach(
     (b) =>
       (b.onclick = () => {
@@ -98,7 +102,6 @@ function homeOpen() {
       })
   );
   $("#new").onclick = newRound;
-  $("#search").onclick = () => go("#search");
   if ($("#cont")) $("#cont").onclick = () => go("#round");
   if ($("#drop"))
     $("#drop").onclick = () => {
@@ -110,6 +113,10 @@ function homeOpen() {
 }
 
 window.addEventListener("hashchange", route);
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-go]");
+  if (b) go(b.dataset.go);
+});
 window.addEventListener("DOMContentLoaded", () => {
   main = $("#main");
   dataUpgrade();

@@ -17,6 +17,8 @@ several texts) matters less than short, frequent rounds. One user, no profiles.
 - **No grade, no exam forecast.** The measure is effective speed against your own normal. A change is called progress
   only when it is larger than what varies from text to text.
 - **Techniques are optional.** Normal is the default; the others are offered, never required.
+- **An app, not a web page:** navigation is buttons (`data-go="#screen"`), never links, and every screen keeps its
+  controls by its content, in one centred column (the round: one centred frame), whatever the window's width.
 - **In code:** only `data.js` knows the stored keys and touches localStorage (`DATA_KEYS`); only `texts.js` knows
   the genres, categories and levels; screens render and compute nothing of their own. Plain scripts, no build step:
   deploy is a folder copy, and the app runs from `file://` too.

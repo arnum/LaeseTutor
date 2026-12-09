@@ -209,11 +209,15 @@ def app_run(b, url, name, size):
     ev = pg.evaluate("store.get('rounds', []).slice(-1)[0].ev.map((e) => e[1])")
     report("p" in ev and "r" in ev, tag + "the pause is in the record", " ".join(ev))
 
-    # statistics, the search drill
-    pg.evaluate("go('#stats')")
+    # statistics and the search drill, through the home screen's tiles and the back button
+    pg.click("#home")
+    pg.wait_for_selector(".tiles")
+    pg.click(".tile[data-go='#stats']")
     pg.wait_for_selector("#chart svg")
     report(pg.locator("#chart circle.dot").count() == len(plan) + 1, tag + "the statistics show each first reading")
-    pg.evaluate("go('#search')")
+    pg.click(".top .back")
+    pg.wait_for_selector(".tile[data-go='#search']")
+    pg.click(".tile[data-go='#search']")
     pg.wait_for_selector("#target")
     pg.evaluate("""() => { for (let i = 0; i < 20 && SR; i++) {
         const x = SR.targets[SR.k]; document.querySelector(`#text .w[data-w="${x.wi}"]`).click(); } }""")
@@ -227,7 +231,8 @@ def app_run(b, url, name, size):
     c = pg.evaluate("JSON.stringify({ r: dataExport().rounds, d: dataExport().drills })")
     report(a == c, tag + "export -> import gives the same data")
 
-    pg.evaluate("go('#settings')")
+    pg.evaluate("go('#home')")
+    pg.click(".tile[data-go='#settings']")
     pg.wait_for_selector("#exp")
     report(not errs, tag + "no errors on the page", "; ".join(errs[:5]))
     ctx.close()

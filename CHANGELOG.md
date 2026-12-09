@@ -23,4 +23,8 @@ The first build.
 - **The data** stays in the browser (localStorage), with export, import (joined by id) and reset. Each round is
   stored as raw events, so the scoring can change later.
 - A warning on the home screen when 10 unread texts or fewer are left.
+- **An app's home screen:** the new round first, then a tile for each other screen (Søg, Statistik with your normal,
+  Indstillinger). All navigation is buttons, and every screen has a "‹ Forsiden" button.
+- **The round is one centred frame** on a wide screen, so the bar's buttons (✕, the clock, pause) and the footer's
+  (Næste) stay by the text instead of at the window's edges.
 - Works offline once opened, and installs as an app (PWA).

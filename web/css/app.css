@@ -58,8 +58,21 @@ h1, h2, h3 { line-height: 1.25; }
 /* the top bar and the cards */
 .top { display: flex; align-items: center; gap: 0.75rem; padding: 1rem 0 0.4rem; }
 .top h1 { font-size: 1.35rem; margin: 0; flex: 1; }
-.top nav { display: flex; gap: 1rem; font-size: 0.95rem; }
-.back { text-decoration: none; font-size: 1.35rem; line-height: 1; padding: 0.2rem 0.4rem 0.2rem 0; }
+.btn.back { flex: none; padding: 0.4rem 0.85rem; font-size: 0.95rem; }
+
+/* the home screen: the app's name, then the new round, then a tile for each other screen */
+.hero { display: flex; align-items: center; gap: 0.85rem; padding: 1.5rem 0 0.5rem; }
+.hero img { width: 52px; height: 52px; border-radius: 13px; flex: none; }
+.hero h1 { font-size: 1.6rem; margin: 0; }
+.hero .sub { margin: 0.1rem 0 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr)); gap: 0.75rem; margin: 0.75rem 0; }
+.tile { font: inherit; color: var(--ink); text-align: left; display: grid; grid-template-columns: auto 1fr; column-gap: 0.8rem; row-gap: 0.15rem; align-items: center; align-content: start; padding: 0.95rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; cursor: pointer; }
+.tile:hover { border-color: var(--accent); background: var(--hover); }
+.tile svg { grid-row: span 2; align-self: start; width: 28px; height: 28px; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.tile b { font-size: 1.02rem; }
+.tile span { color: var(--ink-2); font-size: 0.85rem; line-height: 1.35; }
+.tile span b { font-size: inherit; color: var(--ink); }
+.btn:focus-visible, .chip:focus-visible, .tile:focus-visible, .icon:focus-visible, .opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.1rem; margin: 0.75rem 0; }
 .card h2 { font-size: 1.05rem; margin: 0 0 0.6rem; }
 .card p { margin: 0.4rem 0; }
@@ -83,9 +96,15 @@ h1, h2, h3 { line-height: 1.25; }
 .actions { display: flex; gap: 0.5rem; justify-content: center; margin: 1rem 0; flex-wrap: wrap; }
 .actions.left { justify-content: flex-start; margin: 0.6rem 0 0; }
 
-/* the round: full screen, a bar, the text and the questions, a footer */
-body[data-screen="round"], body[data-screen="search"] { overflow: hidden; }
-.round { position: fixed; inset: 0; display: flex; flex-direction: column; background: var(--bg); }
+/* the round: the full height, a bar, the text and the questions, a footer. One centred frame, as wide as the home
+   screen (side by side: as wide as the text and the questions need), so the bar's and the footer's buttons stay by
+   the text on a wide screen */
+body[data-screen="round"], body[data-screen="search"] { overflow: hidden; background: var(--bg-2); }
+.round { position: fixed; inset: 0; width: 100%; max-width: 46rem; margin: 0 auto; display: flex; flex-direction: column; background: var(--bg); }
+.round.split { max-width: 72rem; }
+@media (min-width: 46rem) {
+  .round { border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+}
 .rbar { display: flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.6rem; border-bottom: 1px solid var(--line); background: var(--surface); }
 .rmeta { flex: 1; color: var(--ink-2); font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .clock { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 0.9rem; min-width: 3.2em; text-align: right; }
