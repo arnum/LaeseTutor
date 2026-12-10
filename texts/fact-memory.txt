@@ -21,71 +21,71 @@ Nyere forskning viser, at søvnen spiller en afgørende rolle. Mens vi sover, ge
 Det praktiske råd er derfor at sprede læsningen ud over flere dage, at teste sig selv frem for blot at læse igen – og at sove.
 ---
 1 find | Hvor mange ting kan arbejdshukommelsen typisk rumme ad gangen?
-- Én til to
+- To til tre
 + Omkring fire til syv
+- Omkring otte til tolv
 - Omkring tyve
-- Ubegrænset mange
 @ typisk omkring fire til syv
 
 2 word | Forfatteren skriver, at hukommelsen ikke er "et arkiv". Hvad menes der?
+- Den kan ikke finde ting frem igen, når de først er gemt.
 + Den gemmer ikke alt ordnet og uforandret.
-- Den kan ikke huske gamle ting.
-- Den sidder ikke i hjernen.
-- Den kan kun huske tekst.
+- Den har kun plads til få ting ad gangen.
+- Den gemmer kun det, der vækker følelser.
 @ Hukommelsen er nemlig ikke et arkiv, hvor alt bliver lagt på plads, men snarere et netværk, der hele tiden ombygges.
 
 3 find | Hvilke to ting afgør især, om noget bliver gemt?
-- Søvn og mad
+- Søvn og gentagelse
 + Gentagelse og betydning
-- Alder og intelligens
-- Lyd og billeder
+- Følelser og søvn
+- Tid og opmærksomhed
 @ afhænger især af to ting: gentagelse og betydning
 
 4 combine | Hvorfor kan man huske en sang, man ikke har hørt i fem år? Brug forklaringerne i teksten.
-+ Man har hørt den mange gange, og den har måske vakt følelser.
-- Sange bliver gemt i arbejdshukommelsen.
-- Musik bliver kun gemt, mens man sover.
-- Man har lært den som meningsløse stavelser.
+- Sange ligger i arbejdshukommelsen, der aldrig bliver tømt helt.
++ Man har hørt den tit, og den har måske vakt følelser.
+- Melodier bliver gemt i søvnen, mens ord bliver glemt.
+- Sange er lettere at huske end stavelser uden mening.
 @ Information, vi bruger igen og igen, bliver styrket
 @ oplevelser, der vækker følelser, huskes bedre
 
 5 find | Hvad lærte Ebbinghaus sig udenad i sine forsøg?
-- Tyske digte
+- Lister med tyske gloser
 + Rækker af meningsløse stavelser
 - Lange talrækker
-- Navne på hjerneceller
+- Kendte tyske digte
 @ Han lærte sig lange rækker af meningsløse stavelser
 
 6 find | Hvornår glemmer man ifølge Ebbinghaus det meste?
 + Inden for det første døgn
-- Efter en uge
-- Efter en måned
-- Først efter flere år
+- Inden for den første time
+- I løbet af den første uge
+- Efter den første måned
 @ Det meste glemmes inden for det første døgn
 
 7 combine | Hvorfor er det en dårlig idé at læse hele natten op til en prøve?
-+ Man går glip af søvnen, som flytter stoffet til langtidshukommelsen.
-- Arbejdshukommelsen bliver fuld efter midnat.
-- Man glemmer alt, før prøven begynder.
-- Man lærer kun meningsløse stavelser om natten.
+- Arbejdshukommelsen kan kun rumme få ting, når man er træt.
++ Man går glip af søvnen, der flytter stoffet videre.
+- Man glemmer det meste inden for det første døgn.
+- Man gentager stoffet for mange gange på én gang.
 @ Mens vi sover, gennemgår hjernen dagens indtryk og flytter noget af det til langtidshukommelsen.
 @ snyder sig altså selv for den proces
 
 8 word | "Den, der læser op til en prøve hele natten, snyder sig altså selv". Hvad betyder "snyder sig selv" her?
-- Skriver af efter andre
+- Bilder sig ind, at man har lært mere, end man har
 + Skader sig selv uden at vide det
-- Får en bedre karakter
-- Lyver for sin lærer
+- Bryder de regler, der gælder ved prøven
+- Gør prøven sværere for de andre
 @ snyder sig altså selv
 
 9 interpret | Hvorfor begynder teksten med et spørgsmål?
-+ For at gøre læseren nysgerrig med noget, de selv kender
-- Fordi forfatteren ikke kender svaret
-- For at teste læserens hukommelse
-- For at vise, at gloser er ligegyldige
++ For at vække nysgerrighed med noget, læseren kender
+- For at vise, at forskerne ikke kender svaret
+- For at teste, om læseren kan huske en sang
+- For at vise, at gloser er sværere end sange
 
 10 text | Hvad er formålet med det sidste afsnit?
-- At fortælle om en ny undersøgelse
+- At forklare, hvordan søvnen virker i hjernen
 + At samle teksten op i konkrete råd
-- At stille et nyt spørgsmål
-- At rette en fejl tidligere i teksten
+- At sammenligne nyere forskning med Ebbinghaus
+- At stille et nyt spørgsmål om hukommelsen

@@ -25,70 +25,70 @@ Du får et introduktionskursus på tre timer, et fællesskab med andre frivillig
 Lyder det som noget for dig? Kom til et uforpligtende informationsmøde den første mandag i hver måned klokken 17.30.
 ---
 1 find | Hvor mange elever kommer i lektiecaféen hver uge?
-- Omkring 10
 - Omkring 16
+- Omkring 40
 + Omkring 60
 - Omkring 100
 @ Hver uge kommer omkring 60 elever
 
 2 interpret | Hvorfor er lektiecaféen vigtig for mange af eleverne?
-+ De har ikke nogen derhjemme, der kan hjælpe dem.
-- De har ikke lov til at lave lektier hjemme.
-- Skolen har ingen lærere.
-- De kan ikke lide deres lærere.
++ Ingen derhjemme kan hjælpe dem.
+- De får for mange lektier for i skolen.
+- Der er for lidt ro til lektier derhjemme.
+- Skolen tilbyder ikke selv lektiehjælp.
 @ Mange af dem har ikke nogen derhjemme, der kan hjælpe med dansk, matematik eller engelsk.
 
 3 find | Hvad er det vigtigste for en lektiehjælper ifølge teksten?
-+ At lytte, stille spørgsmål og hjælpe eleven med selv at finde vej
-- At kunne svaret på alt
-- At undervise hele klassen
-- At være god til alle fag
+- At være god til dansk, matematik og engelsk
++ At lytte og hjælpe eleven med selv at finde vej
+- At forklare stoffet, så eleven forstår det
+- At sørge for, at lektierne bliver lavet færdige
 @ Det vigtigste er, at du lytter, stiller spørgsmål og hjælper eleven med selv at finde vej.
 
-4 combine | Hvilke elever kan en frivillig på 17 år hjælpe?
+4 combine | Hvilke elever kan en frivillig på 17 år, der går i gymnasiet, hjælpe?
 + Elever fra 3. til 6. klasse
 - Alle elever fra 3. til 10. klasse
-- Kun elever i 10. klasse
-- Ingen, man skal være 18 år
+- Elever fra 7. til 10. klasse
+- Elever fra 3. til 9. klasse
 @ Går du selv i skole, kan du hjælpe de yngste elever fra 3. til 6. klasse. Er du over 18 år, kan du også hjælpe de ældre.
 
 5 word outside | Hvad er en "børneattest"?
-+ Et papir, der viser, om man er dømt for seksuelle overgreb mod børn
-- Et bevis på, at man har børn
-- En udtalelse fra en lærer
-- Et kursus i at arbejde med børn
++ Et papir fra politiet om, man er dømt for overgreb mod børn
+- Et bevis på, at man har gået på kursus i at arbejde med børn
+- En udtalelse fra en lærer om, at man er god til børn
+- En tilladelse fra elevernes forældre til at hjælpe dem
 @ skal vi indhente en børneattest
 
 6 combine | Hvorfor skal alle frivillige have en børneattest?
-+ De skal arbejde med børn, og det er et krav i loven.
-- Lektiecaféen har haft problemer før.
-- Det koster penge at være frivillig.
-- Eleverne har bedt om det.
+- Lektiecaféen har haft dårlige erfaringer før.
++ Det er et krav i loven, når man arbejder med børn.
+- Forældrene til eleverne har bedt om det.
+- Det er en betingelse for at få en udtalelse.
 @ Fordi du skal arbejde med børn, skal vi indhente en børneattest, før du starter. Det er et krav i loven
 
 7 find | Hvor længe skal man mindst være frivillig?
-- En måned
+- Tre måneder
 + Et halvt år
 - Et år
-- Ti år
+- Et skoleår
 @ i mindst et halvt år
 
 8 interpret | Hvorfor ønsker lektiecaféen, at de frivillige kommer fast?
-+ Eleverne bliver tryggere, når de møder de samme voksne.
-- Det er lettere for lederen at lave en plan.
-- Kurset er dyrt.
-- Ellers får de frivillige ikke en udtalelse.
++ Eleverne bliver tryggere ved de samme voksne.
+- Så de frivillige lærer elevernes fag at kende.
+- Så det er lettere at lægge en plan for ugen.
+- Fordi introduktionskurset tager tid at give.
 @ eleverne bliver tryggere, når de møder de samme voksne
 
 9 word | Hvad betyder "uforpligtende"?
 + At man ikke lover noget ved at komme
-- At man skal betale
-- At det er obligatorisk
-- At det er hemmeligt
+- At man ikke behøver at melde sig til
+- At det er gratis at deltage
+- At man kan komme og gå, som man vil
 @ et uforpligtende informationsmøde
 
 10 text | Hvad er formålet med teksten?
 + At få flere til at melde sig som frivillige
-- At fortælle om elevernes karakterer
-- At kritisere skolerne
-- At forklare reglerne for børneattester
+- At fortælle forældre om lektiecaféens tilbud
+- At få flere elever til at bruge lektiecaféen
+- At takke de frivillige for deres arbejde

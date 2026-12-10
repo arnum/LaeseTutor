@@ -21,67 +21,67 @@ Virksomhederne bag appsene har en økonomisk interesse i din opmærksomhed, ford
 Man kan også selv tage styringen tilbage: søge aktivt efter det, man vil se, rydde sin historik eller sætte en tidsgrænse.
 ---
 1 word | Hvad er en algoritme ifølge teksten?
+- Et program, der samler alt, hvad brugeren gør, i en database
 + Et sæt regler, som en computer følger for at løse en opgave
-- En app med korte videoer
-- En person, der vælger videoer ud
-- En reklame, der følger brugeren
+- Den del af appen, der viser reklamer til den enkelte bruger
+- En liste over de videoer, som flest brugere har set
 @ et sæt regler, som en computer følger for at løse en opgave
 
 2 find | Hvad er algoritmens opgave i den slags apps?
-- At vise de nyeste videoer først
+- At vise brugeren de videoer, vennerne har delt
 + At få brugeren til at blive så længe som muligt
-- At vise det, ens venner deler
-- At beskytte brugeren mod reklamer
+- At finde de videoer, brugeren aktivt har liket
+- At vise de nyeste og mest populære videoer først
 @ Få brugeren til at blive så længe som muligt.
 
 3 find | Hvilket af disse signaler måler algoritmen ifølge teksten?
-- Hvad du siger højt, mens du ser
+- Hvilke videoer dine venner har liket i dag
 + Hvor længe du ser en video
-- Hvilke bøger du læser
-- Hvem du sidder ved siden af
+- Hvad du har skrevet i dine beskeder
+- Hvor du befinder dig, når du ser videoer
 @ Den måler, hvor længe du ser en video
 
 4 combine | Hvordan kan man få mere af et emne, man aldrig selv har valgt?
-+ Man har tøvet ved en video om emnet, og det bliver tolket som interesse.
-- Ens venner har bestemt det for en.
-- Reklamerne vælger emnet.
-- Man har slået historikken fra.
++ Man har tøvet ved en video om emnet.
+- Man har liket en video om emnet for længe siden og glemt det igen.
+- Ens venner har delt mange videoer om emnet med hinanden.
+- Emnet er populært blandt brugere på ens egen alder.
 @ Det betyder, at du kan få mere af noget, du aldrig bevidst har valgt.
 @ Har du blot tøvet et par sekunder ved en video om et bestemt emne, kan algoritmen tolke det som interesse.
 
 5 combine | Hvorfor bliver indhold, der gør folk vrede, vist til mange?
-+ Det får mange reaktioner, og derfor viser systemet det til flere.
-- Virksomhederne er selv vrede.
-- EU kræver, at det bliver vist.
-- Brugerne søger aktivt efter det.
+- Virksomhederne vil skabe debat om vigtige emner i samfundet.
++ Det får mange reaktioner.
+- Brugerne søger selv aktivt efter den slags indhold.
+- Det bliver delt videre af mange, der er enige i det.
 @ får ofte mange reaktioner – og bliver derfor vist til endnu flere
 
 6 word | Hvad betyder "forargelse"?
-- Glæde
+- Skuffelse over noget, man havde glædet sig til
 + Vrede over noget, man synes er forkert
-- Kedsomhed
-- Overraskelse
+- Frygt for noget, der kan ske i fremtiden
+- Uro over noget, man ikke forstår
 @ vrede eller forargelse
 
 7 interpret | Hvad mener forskerne med, at opmærksomhed er "internettets valuta"?
-+ Ens tid i appen er det, virksomhederne tjener penge på.
-- Man kan betale med likes i butikker.
-- Forskerne får penge for at se videoer.
-- Internettet har sine egne mønter.
++ Brugernes tid er det, virksomhederne tjener penge på.
+- Brugerne betaler for apps med de data, de giver fra sig, i stedet for med penge.
+- Opmærksomhed er blevet lige så vigtig for forskere som penge.
+- Virksomhederne betaler brugerne for at se reklamer.
 @ Derfor kalder nogle forskere opmærksomhed for internettets valuta.
 
 8 interpret | Hvad siger teksten om, hvorvidt algoritmerne skaber uenighed i samfundet?
-- At det er bevist, at de gør det
-- At de slet ikke gør det
+- At forskerne har vist, at algoritmerne er hovedårsagen
+- At det kun gælder for brugere, der i forvejen er vrede
 + At det kan ske, men at forskerne er uenige om hvor meget
-- Teksten siger ikke noget om det
+- At EU's regler har fået problemet til at forsvinde
 @ selv om forskerne ikke er enige om, hvor stor effekten er
 
 9 find | Hvad skal EU's regler blandt andet give brugerne mulighed for?
-- At slette appen gratis
-+ At vælge en feed, der ikke bygger på personlig profilering
-- At se færre reklamer
-- At tjene penge på deres videoer
+- At se, hvilke oplysninger appen har gemt om dem
++ At vælge en feed uden personlig profilering
+- At sætte en grænse for, hvor længe de bruger appen
+- At slå reklamerne fra, hvis de betaler et lille beløb
 @ at vælge en feed, der ikke bygger på personlig profilering
 
 10 text click | Klik på den sætning, hvor teksten går fra at forklare til at give læseren råd.

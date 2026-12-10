@@ -19,10 +19,10 @@ De første moderne møller stod på marker rundt om i landet. Men mange naboer k
 Vindkraft har ét stort problem: Den kommer kun, når det blæser. På en vindstille vinteraften, hvor alle tænder lys og laver mad, kan møllerne stå næsten stille. Så må strømmen komme andre steder fra, for eksempel fra kraftværker eller fra nabolandene gennem kabler. Forskere arbejder på at gemme overskydende strøm fra blæsende dage, så den kan bruges senere. En mulighed er at lave den om til brint, som kan lagres.
 ---
 1 find | Hvor stor en del af danskernes strøm kommer i nogle år fra vindmøller?
-- Omkring en tiendedel
+- Omkring en tredjedel
 - Omkring en fjerdedel
 + Omkring halvdelen
-- Næsten det hele
+- Omkring tre fjerdedele
 @ omkring halvdelen af den strøm, danskerne bruger, fra vindmøller
 
 2 find order | Sæt trinnene i den rækkefølge, de sker i en vindmølle.
@@ -33,58 +33,58 @@ Vindkraft har ét stort problem: Den kommer kun, når det blæser. På en vindst
 @ får den vingerne til at dreje rundt
 
 3 find | Hvorfor er nye vindmøller meget høje?
-+ Højt oppe blæser det stærkere og mere jævnt.
-- Så kan de ses langt væk.
-- Så larmer de mindre.
-- Så kan fuglene flyve under dem.
++ Højt oppe blæser det stærkere og jævnere.
+- Så er vingerne længere og laver mere strøm.
+- Så generer de naboerne mindre med skygger.
+- Så kan de stå på havet uden at blive ramt af bølger.
 @ Jo højere oppe, desto stærkere og jævnere blæser det.
 
 4 combine | Hvorfor bygges de fleste store møller i dag på havet?
-+ Der blæser mere, og ingen naboer bliver generet af støj og skygger.
-- Det er billigere end at bygge på land.
-- Der er ikke plads på markerne længere.
-- Møllerne holder længere i saltvand.
+- Der er ikke længere plads på markerne.
++ Der blæser mere, og der er ingen naboer.
+- Det er billigere at bygge og passe dem der.
+- Strømmen kan nemmere sendes til nabolandene.
 @ Men mange naboer klagede over støj og over skygger fra vingerne
 @ Her blæser det mere, og der er ingen naboer.
 
 5 find | Hvad er ulempen ved møller på havet?
-- De laver mindre strøm.
+- De laver mindre strøm, fordi saltet slider.
 + De er dyrere at bygge og vedligeholde.
-- De går oftere i stykker af salt.
-- De skal være lavere.
+- De står stille, når der er storm.
+- De larmer mere for skibene.
 @ Til gengæld er det dyrere at bygge og vedligeholde en mølle
 
 6 word | "Til gengæld er det dyrere at bygge og vedligeholde en mølle". Hvad betyder "til gengæld" her?
 - Derfor
 + Men på den anden side
-- Til sidst
-- For eksempel
+- Desuden
+- Med tiden
 @ Til gengæld er det dyrere
 
 7 interpret | Hvorfor nævner teksten netop "en vindstille vinteraften"?
-+ Fordi folk bruger meget strøm, netop når møllerne laver lidt
-- Fordi møllerne fryser til om vinteren
-- Fordi det altid er vindstille om vinteren
-- Fordi kraftværkerne lukker om aftenen
+- Fordi det oftest er vindstille om vinteren
++ Fordi man bruger meget strøm, når møllerne laver lidt
+- Fordi møllerne kan fryse fast, når det er koldt
+- Fordi strømmen fra nabolandene er dyrest om vinteren
 @ På en vindstille vinteraften, hvor alle tænder lys og laver mad, kan møllerne stå næsten stille.
 
 8 combine | Hvordan kan brint hjælpe på vindstille dage?
-+ Strøm fra blæsende dage kan laves om til brint og gemmes til senere.
-- Brint kan få vingerne til at dreje uden vind.
-- Brint gør møllerne lettere, så de drejer i svag vind.
-- Brint kan sendes gennem kablerne fra nabolandene.
+- Brint kan bruges til at drive møllerne, når der ikke er vind.
++ Strøm fra blæsende dage kan gemmes som brint.
+- Brint kan sendes fra nabolandene gennem kablerne.
+- Brint gør vingerne lettere, så de drejer i svag vind.
 @ Forskere arbejder på at gemme overskydende strøm fra blæsende dage, så den kan bruges senere.
 @ En mulighed er at lave den om til brint, som kan lagres.
 
 9 word | Hvad betyder "overskydende" strøm?
-- Farlig strøm
+- Strøm, der bliver sendt til udlandet
 + Strøm, der er mere af, end der bliver brugt
-- Gammel strøm
-- Strøm fra udlandet
+- Strøm, der bliver lavet om natten
+- Strøm, der bliver tabt undervejs i de lange kabler
 @ gemme overskydende strøm
 
 10 text | Hvordan er teksten bygget op?
-+ Den forklarer, hvordan møllerne virker, hvor de står, og hvad deres problem er.
-- Den fortæller en historie om en mølleejer.
-- Den giver argumenter for og imod at bo tæt på en mølle.
-- Den sammenligner vindkraft med solenergi.
+- Den giver argumenter for og imod vindmøller på land.
++ Hvordan møllerne virker, hvor de står, og deres problem
+- Den følger vindkraftens historie fra de første møller.
+- Den sammenligner vindkraft med kul, sol og andre slags energi.

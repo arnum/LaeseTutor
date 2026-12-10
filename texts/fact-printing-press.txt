@@ -20,39 +20,39 @@ Mange historikere sammenligner bogtrykket med internettet: Begge opfindelser æn
 ---
 1 find | Hvem skrev ofte bøgerne af i middelalderen?
 + Munke i klostrene
-- Kongerne
+- Kongens skrivere
 - Guldsmede
-- Lærere
+- Lærde ved universiteterne
 @ ofte af munke i klostrene
 
 2 combine | Hvorfor ejede de fleste mennesker ingen bøger i middelalderen?
-+ Bøger skulle skrives i hånden og var derfor meget dyre.
-- Det var forbudt for almindelige mennesker at eje bøger.
-- Der fandtes kun én bibel.
-- Bøgerne var skrevet på kinesisk.
+- Kirken ville ikke have, at almindelige mennesker læste.
++ Bøger blev skrevet i hånden og var meget dyre.
+- Der fandtes kun bøger på latin, som få forstod.
+- Bøgerne blev opbevaret i klostrene og kunne ikke lånes.
 @ Hver eneste bog skulle skrives af i hånden
 @ den kunne koste lige så meget som et hus
 
 3 word | Hvad er "løse typer"?
-+ Små bogstaver i metal, der kan sættes sammen og bruges igen
-- Bøger uden indbinding
-- Træblokke med hele sider
-- Sider, der falder ud af en bog
+- Udskårne træblokke, som hver kan trykke en hel side
++ Små bogstaver i metal, der kan bruges igen
+- Ark, der bliver trykt hver for sig og samlet bagefter
+- Bogstaver, der bliver malet på med en pensel
 @ løse typer: små bogstaver støbt i metal
 
 4 combine | Hvad var nyt ved Gutenbergs metode i forhold til kinesernes?
-+ Bogstaverne kunne genbruges i nye ord og linjer.
-- Han var den første, der trykte noget.
-- Han brugte træblokke.
-- Han skrev bøgerne i hånden.
+- Han var den første, der trykte bøger i stedet for at skrive dem.
++ Bogstaverne kunne genbruges i nye ord.
+- Han kunne trykke med farver og billeder.
+- Han trykte på papir i stedet for på silke.
 @ Kineserne havde allerede trykt med udskårne træblokke
 @ som kunne sættes sammen til ord og linjer og bruges igen og igen
 
 5 find | Hvor mange eksemplarer af Gutenbergbiblen trykte han?
 - Omkring 18
 + Omkring 180
+- Omkring 500
 - Omkring 1.450
-- Millioner
 @ Han trykte omkring 180 eksemplarer
 
 6 find | Hvornår blev den første bog trykt i Danmark?
@@ -63,24 +63,24 @@ Mange historikere sammenligner bogtrykket med internettet: Begge opfindelser æn
 @ Den første bog i Danmark blev trykt i Odense i 1482.
 
 7 interpret | Hvorfor fik Luthers kritik så stor betydning?
-+ Hans skrifter blev trykt og spredt til mange mennesker.
-- Han var selv bogtrykker.
-- Kirken var enig med ham.
-- Han skrev den første trykte bibel.
+- Han var den første, der kritiserede kirken.
++ Hans skrifter blev spredt til mange.
+- Kongerne i Europa støttede ham fra starten.
+- Han oversatte Gutenbergbiblen til tysk.
 @ blev hans skrifter trykt i tusindvis af eksemplarer og læst i hele Europa
 
 8 interpret | Titlen siger, at opfindelsen "satte ord på vinger". Hvad betyder det?
 + At ord og tanker kunne sprede sig hurtigt og langt
-- At bøgerne fik billeder af fugle
-- At bøgerne blev lettere at bære
-- At man begyndte at skrive digte
+- At bøgerne blev så billige, at alle kunne købe dem
+- At folk begyndte at skrive om drømme og fantasi
+- At bøger kunne sendes med post til andre lande
 
 9 text click | Klik på den sætning, hvor bogtrykket sammenlignes med noget fra vores tid.
 @ Mange historikere sammenligner bogtrykket med internettet
 
 10 interpret | Hvad mener teksten, at bogtrykket og internettet har til fælles?
-+ De ændrede, hvem der kunne få viden, og hvor hurtigt.
-- De er begge opfundet i Tyskland.
-- De gjorde bøger dyrere.
-- De blev begge opfundet af guldsmede.
+- De gjorde det billigere at skrive end at læse.
++ De ændrede, hvem der fik viden, og hvor hurtigt.
+- De blev først brugt af kirken og staten.
+- De fik flere til at skrive bøger selv.
 @ Begge opfindelser ændrede, hvem der kunne få viden, og hvor hurtigt.

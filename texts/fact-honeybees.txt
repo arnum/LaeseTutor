@@ -23,66 +23,66 @@ Du kan selv hjælpe. Lad et hjørne af haven gro vildt, eller så blomster, som 
 1 find | Hvad kaldes det fine, gule pulver i blomsten?
 - Nektar
 + Pollen
-- Honning
-- Voks
+- Bivoks
+- Frø
 @ et fint, gult pulver, som hedder pollen
 
 2 find | Hvor mange bier kan der bo i én bistade om sommeren?
 - Op til 5.000
 - Op til 15.000
 + Op til 50.000
-- Over 100.000
+- Op til 500.000
 @ op til 50.000 bier i én bistade
 
 3 combine | Hvordan kommer pollen fra én blomst over til en anden?
-+ Det sætter sig i biens hår og falder af ved den næste blomst.
-- Blomsterne bøjer sig ind mod hinanden.
-- Bierne bærer det hjem til dronningen.
-- Vinden blæser det ind i bistaden.
+- Bien samler det i en lille kurv og lægger det i den næste blomst.
++ Det sætter sig i biens hår og falder af ved den næste.
+- Bien blander det med nektar og bærer det hjem til boet.
+- Det bliver blæst videre, når bien flyver væk fra blomsten.
 @ sætter pollen sig fast i dens hår
 @ Ved den næste blomst falder noget af det af.
 
 4 find | Hvem lægger æggene i bistaden?
 - Arbejderne
 + Dronningen
-- Alle bierne skiftes
-- Larverne
+- De ældste bier
+- Hannerne
 @ hun lægger alle æggene
 
 5 word | "Derfor lokker de insekter til med farver, duft og sød nektar." Hvad betyder "lokker" her?
-- Skræmmer
-+ Får til at komme
-- Holder fast
 - Fodrer
++ Får til at komme
+- Advarer
+- Holder fast
 @ Derfor lokker de insekter til
 
 6 find | Hvad fortæller biens dans de andre bier?
-- Hvor mange bier der er i boet
-- At dronningen er syg
+- Hvor mange blomster den har besøgt
+- Hvornår de skal flyve ud
 + Hvor maden er
-- At vinteren kommer
+- Hvilke blomster der dufter mest
 @ hvor maden er
 
 7 combine | Hvad bruger bierne nektaren til?
-+ De drikker den og laver honning af den til vinteren.
-- De bygger boet af den.
-- De giver den til blomsterne som tak.
-- De bruger den til at vise vej.
+- De fodrer dronningen og larverne med den.
++ De drikker den og laver honning af den.
+- De bygger tavlerne i boet af den.
+- De samler den og giver den til blomsterne igen.
 @ for at drikke nektar
 @ Af nektaren laver bierne honning, som er deres mad om vinteren.
 
 8 interpret | Hvorfor begynder teksten med et æble?
-- Fordi bier spiser æbler
-+ For at vise, at bierne betyder noget for den mad, vi spiser
-- For at forklare, hvordan man planter et æbletræ
-- Fordi æbler er den eneste frugt, bier bestøver
+- Fordi æbletræer er de blomster, bierne helst besøger
++ For at vise, at bier betyder noget for vores mad
+- For at forklare, at bier laver honning af æbler
+- Fordi æbler var den første frugt, man vidste blev bestøvet
 @ Når du spiser et æble, kan du takke en bi.
 
 9 word | "Haver med kortklippet græs giver ingen mad." Hvad er "kortklippet" græs?
-+ Græs, der er slået, så det er lavt
-- Græs, der er visnet
-- Græs med mange blomster
-- Kunstigt græs
++ Græs, der er slået lavt
+- Græs, der lige er sået
+- Græs, der er visnet i solen
+- Græs med ukrudt imellem
 @ Og haver med kortklippet græs giver ingen mad.
 
 10 text click | Klik på den sætning, hvor teksten begynder at give læseren gode råd.

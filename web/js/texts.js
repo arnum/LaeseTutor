@@ -7,6 +7,8 @@ const GENRE_ABOUT = {
   story: "Novelle og fortælling",
   cloze: "Vælg det ord, der passer i hullet",
 };
+// Each genre's mark in the charts (with its colour, --g-<genre> in app.css), so a genre never rests on colour alone
+const GENRE_MARK = { fact: "circle", info: "square", debate: "triangle", story: "diamond", cloze: "cross" };
 const CATS = { find: "Find", combine: "Sammenhold", interpret: "Fortolk", word: "Ord", text: "Teksten" };
 const CAT_ABOUT = {
   find: "Svaret står i teksten.",

@@ -241,6 +241,31 @@ def app_run(b, url, name, size):
         report(False, tag + "an unread text with an outside question to play")
     pg.evaluate("(() => { const S = settings(); S.testOnly = false; saveSettings(S); })()")
 
+    # the questions in any order: skip the first, see the overview, go back to it, hand in
+    tid = pg.evaluate("(%s || {}).id" % (unseen % "t.genre !== 'cloze'"))
+    played += 1
+    pg.evaluate(f"roundNew('normal', {json.dumps(tid)})")
+    pg.wait_for_selector("#round")
+    pg.click("#act")  # to the questions
+    pg.wait_for_selector(".qnav")
+    pg.click("#act")  # Næste without an answer
+    second = pg.inner_text(".qnum").startswith("Spørgsmål 2 af")
+    pg.click(".qn.all")
+    pg.wait_for_selector(".qlist")
+    missing = pg.locator(".qrow:not(.done)").count()
+    total = pg.locator(".qrow").count()
+    pg.click(".qrow >> nth=0")
+    pg.wait_for_selector(".stem")
+    back = pg.inner_text(".qnum").startswith("Spørgsmål 1 af")
+    report(second and missing == total and back, tag + "a question can be skipped, and reached again from the overview",
+           f"second {second}, {missing} of {total} missing, back {back}")
+    end = pg.evaluate(PLAY)
+    r = pg.evaluate("""(() => { const r = store.get('rounds', []).slice(-1)[0], t = TX.get(r.text);
+        const asked = t.qs.filter((q, i) => q.kind !== 'gap' && SCORE.asked(r, i)).length;
+        return { asked, answered: Object.keys(r.ans).length, ov: r.ev.some((e) => e[1] === 'ov') }; })()""")
+    report(end.startswith("#review/") and r["answered"] == r["asked"] and r["ov"],
+           tag + "the round with a skipped question is handed in from the overview, all answered", str(r))
+
     n = pg.evaluate("store.get('rounds', []).length")
     firsts = pg.evaluate("SCORE.firsts().length")
     report(n == played and firsts == played, tag + "each round is kept, each a first reading", f"{played} played, {n} rounds, {firsts} firsts")
@@ -271,8 +296,12 @@ def app_run(b, url, name, size):
     pg.wait_for_selector(".tiles")
     pg.click(".tile[data-go='#stats']")
     pg.wait_for_selector("#chart svg")
-    dots = pg.locator("#chart circle.dot").count()
-    report(dots == played + 1, tag + "the statistics show each first reading", f"{dots} dots for {played + 1} rounds")
+    dots = pg.locator("#chart .gm").count()
+    report(dots == played + 1, tag + "the statistics show each first reading, marked by its genre", f"{dots} dots for {played + 1} rounds")
+    pg.click(".glegend [data-g] >> nth=0")
+    report(pg.get_attribute("#chart", "data-hl") not in (None, "") and pg.locator(".glegend [aria-pressed='true']").count() == 1,
+           tag + "a genre in the legend is picked out in the chart")
+    report(pg.locator("text=Tid pr. spørgsmål").count() == 1, tag + "the statistics show the time per question for each category")
     pg.click(".top .back")
     pg.wait_for_selector(".tile[data-go='#search']")
     pg.click(".tile[data-go='#search']")

@@ -27,22 +27,22 @@ Inden for EU kan du som udgangspunkt bruge din telefon, som du gør derhjemme. U
 1 find | Hvor kan du se, hvor meget data du bruger?
 - På selskabets hjemmeside
 + Under indstillinger på telefonen
-- På regningen fra sidste år
-- I musiktjenesten
+- På din seneste regning
+- I appen fra dit selskab
 @ Det kan du se under indstillinger på din telefon.
 
 2 find | Hvilket af abonnementerne har fri data?
 - Mini
 - Medium
 + Maks
-- Ingen af dem
+- Både Medium og Maks
 @ Maks: Fri data, fri tale.
 
 3 combine | Hvad koster Medium i alt det første år?
 - 1.788 kr.
 + 2.088 kr.
 - 2.388 kr.
-- 1.494 kr.
+- 1.988 kr.
 @ 149 kr. om måneden de første seks måneder, derefter 199 kr.
 
 4 combine | Hvad skal du mindst betale i alt, hvis du vælger Maks?
@@ -53,38 +53,38 @@ Inden for EU kan du som udgangspunkt bruge din telefon, som du gør derhjemme. U
 @ 249 kr. om måneden. Kræver binding i seks måneder.
 
 5 word | Hvad betyder "binding"?
+- At prisen er låst, så den ikke kan stige
 + En periode, hvor man ikke kan opsige abonnementet
-- En rabat for unge
-- At abonnementet kun virker i Danmark
-- En ekstra pris for data
+- At ens forældre skal skrive under på aftalen
+- At man skal bruge en bestemt mængde data
 @ altså en periode, hvor du ikke kan opsige abonnementet
 
 6 word | Hvad er en "introduktionspris"?
-- Prisen for at oprette sig som kunde
+- Prisen for at blive oprettet som ny kunde
 + En lav pris i starten, som senere stiger
-- Prisen for en ny telefon
-- En pris, der kun gælder i udlandet
+- En særlig pris for unge under 18 år
+- Prisen for det billigste abonnement
 @ En lav introduktionspris kan stige markant, når kampagnen udløber.
 
 7 interpret | Hvad mener teksten om den gratis musiktjeneste?
-+ Den er kun en fordel, hvis man ellers ville have betalt for den.
-- Den er altid en god grund til at vælge Medium.
-- Den er et trick, man skal holde sig fra.
-- Den gør Medium billigere end Mini.
+- Den gør Medium til det bedste køb.
++ Den er kun en fordel, hvis man ellers ville betale for den.
+- Den er et trick, som selskaberne bruger.
+- Den er grunden til, at Medium stiger i pris.
 @ men det er kun en fordel, hvis du ellers ville have betalt for tjenesten
 
 8 interpret | Hvem passer Mini bedst til?
-+ En, der mest bruger beskeder og sociale medier uden for wifi
-- En, der streamer video i bussen hver dag
-- En, der ofte rejser uden for EU
-- En, der gerne vil have musik med
+- En, der streamer musik på vej til skole hver dag
++ En, der mest bruger beskeder og sociale medier
+- En, der vil være sikker på aldrig at løbe tør for data
+- En, der tit rejser uden for EU med familien
 @ Ser du kun beskeder og sociale medier, er et lille forbrug ofte nok.
 
 9 find | Hvad bør du gøre, før du rejser uden for EU?
-- Opsige dit abonnement
+- Skifte til et abonnement med fri data
 + Slå data fra eller købe en rejsepakke
-- Skifte til Maks
-- Ingenting, telefonen virker som derhjemme
+- Bede dine forældre skrive under på en ny aftale
+- Tjekke dit forbrug under indstillinger
 @ Slå data fra, eller køb en rejsepakke, inden du tager af sted.
 
 10 text click | Klik på den sætning, der er tekstens vigtigste råd om at sammenligne tilbud.

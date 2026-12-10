@@ -1,6 +1,20 @@
 // ---------- Settings: the font size, the speeds of the techniques, and the data (export, import, reset)
 const FONTS = [0.92, 1, 1.12, 1.26]; // the text's size, times the normal
-const DEFAULTS = { font: 1, variant: "normal", filter: { level: "", genre: "" }, pacerWpm: 200, skimWpm: 400, testOnly: false };
+const DEFAULTS = { font: 1, variant: "normal", filter: { level: "", genre: "" }, pacerWpm: 200, skimWpm: 400, paceAuto: false, testOnly: false };
+
+// The speed Tempo or Overblik uses now: your own (from your normal læsetempo) when chosen and there is a normal yet,
+// else the fixed one set here
+function paceNow(variant, S = settings()) {
+  const a = S.paceAuto ? SCORE.autoPace(variant) : null;
+  if (a) return { wpm: a.wpm, auto: true, base: a.base };
+  return { wpm: variant === "pacer" ? S.pacerWpm : S.skimWpm, auto: false, waiting: !!S.paceAuto };
+}
+function paceText(variant, p) {
+  const how = variant === "pacer" ? "10 % over" : "det dobbelte af";
+  if (p.auto) return `${p.wpm} ord/min, ${how} dit læsetempo (${p.base})`;
+  if (p.waiting) return `${p.wpm} ord/min, fast, til du har et læsetempo (3 tekster, ikke lukkede)`;
+  return `${p.wpm} ord/min, fast`;
+}
 
 function settings() {
   const s = store.get("settings", {});
@@ -23,9 +37,19 @@ function settingsOpen() {
     <div class="chips" id="fonts">${FONTS.map((f, i) => `<button class="chip${S.font === i ? " on" : ""}" data-i="${i}" style="font-size:${f}em">Aa</button>`).join("")}</div>
   </section>
   <section class="card">
-    <h2>Teknikkerne</h2>
-    <div class="row"><span>Tempo: markørens fart</span><span class="stepper"><button class="icon" data-k="pacerWpm" data-d="-10">−</button><b id="pacerWpm">${S.pacerWpm}</b><button class="icon" data-k="pacerWpm" data-d="10">+</button></span><span class="unit">ord/min</span></div>
-    <div class="row"><span>Overblik: tid til teksten, svarende til</span><span class="stepper"><button class="icon" data-k="skimWpm" data-d="-25">−</button><b id="skimWpm">${S.skimWpm}</b><button class="icon" data-k="skimWpm" data-d="25">+</button></span><span class="unit">ord/min</span></div>
+    <h2>Teknikkerne: fart</h2>
+    <div class="choices" role="radiogroup" aria-label="Fart">${[
+      ["", "Fast fart", "Du vælger selv farten herunder."],
+      ["1", "Følg mit læsetempo", "Tempo går 10 % hurtigere, end du normalt læser; Overblik giver tid svarende til det dobbelte."],
+    ]
+      .map(
+        ([v, label, sub]) =>
+          `<button class="choice${(v === "1") === !!S.paceAuto ? " on" : ""}" role="radio" aria-checked="${(v === "1") === !!S.paceAuto}" data-pa="${v}"><span class="cl"><b>${label}</b><span>${sub}</span></span></button>`
+      )
+      .join("")}</div>
+    <p class="sub">Nu: Tempo ${esc(paceText("pacer", paceNow("pacer", S)))}. Overblik ${esc(paceText("skim", paceNow("skim", S)))}.</p>
+    ${S.paceAuto ? "" : `<div class="row"><span>Tempo: markørens fart</span><span class="stepper"><button class="icon" data-k="pacerWpm" data-d="-10">−</button><b id="pacerWpm">${S.pacerWpm}</b><button class="icon" data-k="pacerWpm" data-d="10">+</button></span><span class="unit">ord/min</span></div>
+    <div class="row"><span>Overblik: tid til teksten, svarende til</span><span class="stepper"><button class="icon" data-k="skimWpm" data-d="-25">−</button><b id="skimWpm">${S.skimWpm}</b><button class="icon" data-k="skimWpm" data-d="25">+</button></span><span class="unit">ord/min</span></div>`}
   </section>
   <section class="card">
     <h2>Statistik</h2>
@@ -40,6 +64,16 @@ function settingsOpen() {
   ${installHtml(true)}
   <section class="card"><p class="sub">LæseTutor · udgave ${APP_BUILD} · ${TEXTBANK.length} tekster</p></section>`;
   bindInstall(settingsOpen);
+  main.querySelectorAll("[data-pa]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        S.paceAuto = b.dataset.pa === "1";
+        saveSettings(S);
+        const y = window.scrollY;
+        settingsOpen();
+        window.scrollTo(0, y);
+      })
+  );
   $("#fonts").onclick = (e) => {
     const b = e.target.closest(".chip");
     if (!b) return;

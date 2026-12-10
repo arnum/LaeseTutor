@@ -21,72 +21,72 @@ Det er her, problemet bliver vores eget. Når vi spiser fisk og skaldyr, kan vi 
 Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre affaldssystemer, især i de lande, hvor meget affald i dag ender direkte i floderne. Men også i Danmark kan man gøre en forskel: Mindre engangsplastik og bedre sortering betyder, at mindre plastik ender i naturen.
 ---
 1 find | Hvor ligger det mest kendte område med plastik i havet?
-- I Atlanterhavet ved Grønland
+- I Atlanterhavet ud for Vestafrika
 + I Stillehavet mellem Californien og Hawaii
-- I Østersøen
-- Ved Arktis
+- I Det Indiske Ocean syd for Indien
+- I Stillehavet mellem Japan og Filippinerne
 @ Det mest kendte område ligger i Stillehavet mellem Californien og Hawaii.
 
 2 combine | Hvorfor er det misvisende at kalde området en ø af affald?
-+ Det meste er små stykker, der flyder spredt i vandet.
-- Området er meget mindre, end man tror.
-- Affaldet ligger på havbunden.
-- Der er kun fiskenet og ingen flasker.
+- Området er meget mindre, end de fleste tror.
++ Det er små stykker, der flyder spredt i vandet.
+- Det meste af affaldet ligger på havbunden.
+- Affaldet flytter sig hele tiden rundt med havstrømmene.
 @ Man kan ikke gå på den.
 @ Det meste er små stykker, der flyder spredt i vandet som en slags suppe.
 
 3 find | Hvad får ifølge teksten plastik til at smuldre?
-- Bakterier og fisk
+- Bakterier, kulde og salt
 + Sol, salt og bølger
-- Kulde og is
-- Kemikalier fra fabrikker
+- Sand, sten og strøm
+- Vind, regn og is
 @ Sol, salt og bølger får den i stedet til at smuldre
 
 4 word | Hvad betyder "med det blotte øje"?
-- Med lukkede øjne
+- Uden at kigge efter
 + Uden lup eller mikroskop
-- Kun i dagslys
-- Med ét øje
+- På stor afstand
+- Når man kigger hurtigt efter
 @ så små, at man ikke kan se dem med det blotte øje
 
 5 find | Hvor er mikroplast fundet ifølge teksten?
-+ I sand på havbunden, i is fra Arktis og i dyr
-- Kun i fisk fra Stillehavet
-- I drikkevand fra danske vandværker
-- I regnvand og skyer
+- I fisk, i drikkevand og i regnvand
++ På havbunden, i is fra Arktis og i dyr
+- I floder, i søer og i grundvandet
+- I havskum, i tang og på strandene
 @ den er fundet både i sand på havbunden, i is fra Arktis og i maven på fisk, muslinger og fugle
 
 6 combine | Hvordan kan mikroplast ende i mennesker?
-- Gennem luften ved stranden
-+ Gennem fisk og skaldyr, som har fået den i sig
-- Gennem huden, når man bader
-- Det kan den ikke
+- Gennem havluften, når man går ved stranden
++ Gennem fisk og skaldyr, man spiser
+- Gennem huden, når man bader i havet
+- Gennem engangsplastik, man drikker af
 @ i maven på fisk, muslinger og fugle
 @ Når vi spiser fisk og skaldyr, kan vi også få mikroplast i os.
 
 7 interpret | Hvorfor skriver forfatteren "Det er her, problemet bliver vores eget"?
-- For at sige, at det er danskernes skyld
-+ For at vise, at plastikken også kan ramme mennesker
-- For at sige, at problemet er løst
-- For at skifte til et helt andet emne
+- For at sige, at plastikken i havet kommer fra Danmark
++ For at vise, at plastikken også kan ramme os selv
+- For at sige, at forskerne nu har fundet en løsning
+- For at sige, at mikroplast er farligere end store stykker
 @ Det er her, problemet bliver vores eget.
 
 8 word | "Det bliver ofte kaldt en ø af affald, men det er misvisende." Hvad betyder "misvisende"?
-- Forkert stavet
+- Overdrevet
 + Giver et forkert billede
-- Meget præcist
-- Svært at udtale
+- Svært at forstå
+- Ikke bevist
 @ men det er misvisende
 
 9 interpret | Hvorfor sammenligner forfatteren plastik med et æbleskrog?
-- Fordi æbleskrog også ender i havet
+- For at vise, at plastik og madaffald ofte bliver smidt ud sammen
 + For at vise, at plastik ikke forsvinder, som naturligt affald gør
-- For at vise, at plastik er lavet af planter
-- Fordi begge dele flyder
+- For at vise, at plastik også bliver spist af dyr i havet
+- For at vise, at plastik nedbrydes langsomt, men til sidst forsvinder
 @ Plastik nedbrydes ikke som et æbleskrog.
 
 10 text outside | Hvilken slags tekst er det?
-- En novelle om en tur på stranden
+- En nyhedsartikel om en ny opdagelse
 + En fagtekst, der forklarer et problem
-- En reklame for affaldssortering
-- Et læserbrev fra en fisker
+- En debattekst, der vil forbyde plastik
+- En vejledning i at sortere affald

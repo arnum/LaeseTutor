@@ -28,60 +28,60 @@ Det mærkelige er, at så klogt et dyr lever så kort. De fleste blæksprutter b
 @ tre hjerter
 
 2 find | Hvor mange af blækspruttens nerveceller sidder i armene?
-- En fjerdedel
+- En tredjedel
 - Halvdelen
 + To tredjedele
-- Alle sammen
+- Tre fjerdedele
 @ to tredjedele af dem sidder i armene
 
 3 combine | Hvorfor kan en arm undersøge noget, mens hjernen holder øje med noget andet?
-+ Der sidder så mange nerveceller i armen, at den kan tage beslutninger selv.
-- Blæksprutten har en hjerne i hver arm.
-- Armene er forbundet med de tre hjerter.
-- Blæksprutten har ingen knogler.
+- Blæksprutten har en lille hjerne i hver arm.
++ Armen har nok nerveceller til at bestemme selv.
+- Hvert af de tre hjerter styrer sine egne arme.
+- Armene har ingen knogler og kan derfor bevæge sig frit.
 @ to tredjedele af dem sidder i armene
 @ Hver arm kan derfor føle, smage og tage beslutninger selv.
 
 4 find | Hvad bruger en af arterne kokosnøddeskaller til?
 - At knuse muslinger med
 + At gemme sig i
-- At bygge rede af
-- At lokke hunner til
+- At samle mad i
+- At lægge æg i
 @ så den kan gemme sig i dem senere
 
 5 word | Hvad betyder "snedig"?
 + Klog og fiffig
-- Doven
-- Farlig
-- Genert
+- Forsigtig
+- Hurtig
+- Legesyg
 @ Snedig og nysgerrig
 
 6 combine | Hvilke to ting kan blæksprutten ændre ved sin hud?
+- Farven og størrelsen
 + Farven og overfladen
-- Farven og tykkelsen
-- Størrelsen og formen på armene
-- Antallet af farveceller og blækket
+- Mønsteret og tykkelsen
+- Formen og temperaturen
 @ Den kan skifte farve og mønster på under et sekund.
 @ Den kan også ændre huden, så den bliver ru som en sten eller bølget som tang.
 
 7 text | Hvad er overskrifterne i teksten med til?
-+ At dele teksten op efter, hvad hvert afsnit handler om
-- At fortælle, hvem der har skrevet teksten
-- At stille spørgsmål, som læseren skal svare på
-- At vise, hvor teksten er hentet fra
++ At dele teksten op efter emne
+- At opsummere tekstens vigtigste konklusion
+- At stille de spørgsmål, som forskerne ikke kan svare på
+- At vise rækkefølgen i blækspruttens liv
 
 8 word | Hvad betyder "forklædning"?
-- Tøj til en fest
-+ At se ud som noget andet for ikke at blive genkendt
-- At være meget hurtig
-- At have mange farver
+- At kunne skjule sig i en skal
++ At ligne noget andet for ikke at blive genkendt
+- At kunne skifte farve, når man er bange
+- At kunne flygte bag en sky af blæk
 @ Mester i forklædning
 
 9 interpret | Hvorfor står der et spørgsmålstegn i titlen?
-+ For at vække nysgerrighed om en påstand, som teksten så giver eksempler på
-- Fordi forfatteren mener, at blæksprutten er dum
-- Fordi ingen ved, hvad blæksprutter spiser
-- Fordi teksten er en quiz med svar til sidst
++ For at gøre læseren nysgerrig på en påstand
+- Fordi forskerne har vist, at blæksprutten ikke er klog
+- Fordi teksten slutter med et spørgsmål, ingen kan svare på
+- Fordi hunden er klogere end blæksprutten
 
 10 find click | Klik på den sætning, der viser, hvad forskerne stadig ikke har forstået.
 @ Forskerne undrer sig stadig over

@@ -36,70 +36,70 @@ Museets café i stueetagen serverer frokost, kage og kaffe. I butikken kan du k�
 1 find | Hvilken dag er museet normalt lukket?
 + Mandag
 - Tirsdag
-- Torsdag
 - Søndag
+- Fredag
 @ Mandag er museet lukket
 
 2 find | Hvornår har museet åbent om aftenen?
 - Tirsdag
 + Torsdag
+- Fredag
 - Lørdag
-- Hver dag
 @ Torsdag er der åbent til kl. 21.
 
 3 combine | Hvad koster det for to voksne og et barn på 10 år at se både museet og særudstillingen?
 - 240 kr.
 + 320 kr.
 - 360 kr.
-- 280 kr.
+- 400 kr.
 @ Voksne: 120 kr.
 @ Særudstillingen koster 40 kr. ekstra for voksne, men er stadig gratis for børn og unge.
 
 4 find | Hvornår kan man se særudstillingen?
-- Hele året
+- Fra den 1. maj til den 31. august
 + Fra den 1. marts til den 31. oktober
-- Kun i sommerferien
-- Kun om torsdagen
+- Fra den 1. april til den 30. september
+- Fra den 1. marts til den 31. december
 @ Fra den 1. marts til den 31. oktober
 
 5 find | Hvad handler særudstillingen om?
-+ Asteroiden, der ramte jorden for 66 millioner år siden
-- De første encellede organismer
-- Fossiler fra Danmark
-- Dyr, der lever i dag
+- De første encellede organismer på jorden
++ Asteroiden, der ramte jorden
+- Dinosaurer, der levede i Danmark
+- Fossiler fra havet omkring Vejbæk
 @ særudstillingen om asteroiden, der ramte jorden for 66 millioner år siden
 
 6 combine | Hvad koster det for en skoleklasse at komme på et forløb med en formidler?
 + 600 kr.
-- 600 kr. plus entré for hver elev
-- 40 kr. pr. elev
-- Det er gratis.
+- 600 kr. plus 40 kr. pr. elev
+- 100 kr. pr. elev
+- 600 kr. plus entré for læreren
 @ Skoleklasser kommer gratis ind, også i særudstillingen.
 @ De varer en time og koster 600 kr. pr. klasse.
 
 7 word | Hvad er en "formidler" på et museum?
-+ En person, der fortæller og forklarer om udstillingerne
-- En person, der passer på genstandene om natten
-- En person, der sælger billetter
-- En person, der laver mad i caféen
+- En person, der finder og undersøger genstandene
++ En person, der fortæller om udstillingerne
+- En person, der passer på udstillingerne
+- En person, der bestiller besøg for skoler
 @ Vi tilbyder også forløb med en af vores formidlere.
 
 8 combine | Hvorfor må man ikke bruge blitz?
+- Det forstyrrer de andre gæster i udstillingen.
 + Lyset kan skade de gamle genstande.
-- Det forstyrrer de andre gæster.
-- Det er dyrt at fotografere.
-- Billederne bliver for lyse.
+- Det giver genskin i glasmontrerne.
+- Museet sælger selv billeder af udstillingen.
 @ da lyset kan skade de gamle genstande
 
 9 interpret | Hvorfor kræver skabene en tikrone, "som du får igen"?
-+ Så man låser skabet, men ikke betaler for det
-- Fordi museet tjener penge på skabene
-- Fordi skabene er gamle
-- Fordi tasker skal betale entré
++ Så skabet låses, uden at det koster noget
+- Så museet kan tjene lidt på garderoben
+- Så der ikke ligger tasker i udstillingerne
+- Så man husker at tømme skabet, før man går
 @ Skabene kræver en tikrone, som du får igen.
 
 10 text | Hvem er teksten først og fremmest skrevet til?
 + Folk, der overvejer at besøge museet
-- Forskere, der arbejder på museet
-- Folk, der vil sælge fossiler
-- Elever, der skal skrive opgave om dinosaurer
+- Lærere, der vil bestille et forløb til deres klasse
+- Familier med børn, der interesserer sig for dinosaurer
+- Gæster, der allerede er inde på museet

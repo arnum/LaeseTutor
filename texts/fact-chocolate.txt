@@ -21,15 +21,15 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 1 find | Hvor dyrkes det meste kakao i dag?
 - I Sydamerika
 + I Vestafrika
-- I Asien
-- I Sydeuropa
+- I Sydøstasien
+- I Mellemamerika
 @ I dag dyrkes det meste kakao i Vestafrika
 
 2 find | Hvor mange bønner er der i en kakaofrugt?
-- 5 til 10
 - 10 til 20
+- 20 til 30
 + 30 til 50
-- Over 100
+- 50 til 80
 @ ligger 30 til 50 bønner
 
 3 find order | Sæt trinnene i den rigtige rækkefølge.
@@ -40,48 +40,48 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 @ Først skal bønnerne gære.
 
 4 combine | Hvad er forskellen på mørk chokolade og mælkechokolade?
+- Til mørk chokolade bliver bønnerne ristet længere.
 + Mælkechokolade har også mælkepulver i.
-- Mørk chokolade er ristet længere.
-- Mælkechokolade har ikke sukker i.
-- Mørk chokolade er lavet af andre bønner.
+- Mørk chokolade har ikke noget sukker i.
+- Mælkechokolade bliver lavet af andre bønner.
 @ Til mørk chokolade blander man massen med sukker. Til mælkechokolade kommer der også mælkepulver i.
 
 5 word | Hvad betyder det, at bønnerne skal "gære"?
-+ De skal ligge varmt et stykke tid, så smagen ændrer sig.
-- De skal vaskes.
-- De skal skæres i stykker.
-- De skal fryses ned.
+- De skal tørre langsomt i skyggen.
++ De skal ligge varmt et stykke tid og ændre smag.
+- De skal ristes ved lav varme.
+- De skal skilles fra frugtmassen.
 @ Her bliver de varme, og smagen begynder at ændre sig.
 
 6 combine | Hvorfor dyrker man ikke kakao i Danmark?
-+ Kakaotræet vokser kun i varme og fugtige lande tæt på ækvator.
-- Der er ikke bananblade i Danmark.
-- Danske fabrikker vil ikke bruge kakao.
-- Det er forbudt at plukke bønner i Europa.
+- Bønnerne kan ikke tørre i solen her.
++ Kakaotræet vokser kun i varme, fugtige lande.
+- Fabrikkerne ligger for langt væk.
+- Der er for lidt plads til de store træer.
 @ Det vokser kun i varme og fugtige lande tæt på ækvator.
 
 7 word | "Selv om chokolade er en sød ting, har den en mørk side." Hvad betyder "en mørk side" her?
-- At chokoladen bliver mørk, når den ristes
+- At bønnerne smager bittert, når de bliver plukket
 + At der er noget dårligt forbundet med den
-- At den skal opbevares mørkt
-- At mørk chokolade er den bedste
+- At den mørke chokolade er den mest solgte
+- At chokolade ikke er sund at spise
 @ har den en mørk side
 
 8 interpret | Hvorfor hedder det sidste afsnit "Et bittert problem"?
-+ Det leger med, at bønnerne er bitre, og at problemet er alvorligt.
-- Chokoladen bliver bitter, hvis bønderne er fattige.
-- Børn kan ikke lide mørk chokolade.
-- Afsnittet handler om opskrifter.
+- Fordi afsnittet forklarer, hvorfor bønnerne smager bittert
++ Det leger med bønnernes smag og et alvorligt problem.
+- Fordi bønderne kun får råd til mørk chokolade
+- Fordi børnene på markerne ikke får chokolade
 
 9 find | Hvad skal mærkerne på chokoladen vise?
-- At chokoladen er sund
+- At der ikke har arbejdet børn på markerne
 + At bønderne har fået en fair betaling
-- At chokoladen er lavet i Danmark
-- At der ikke er sukker i
+- At bønnerne er dyrket uden sprøjtegift
+- At chokoladen er lavet i Europa
 @ at bønderne har fået en fair betaling
 
 10 text | Hvad vil forfatteren have læseren til i det sidste afsnit?
-- At holde op med at spise chokolade
+- At spise mindre chokolade for at hjælpe børnene
 + At tænke over, hvilken chokolade man køber
-- At rejse til Ghana
-- At lave chokolade selv
+- At købe mørk chokolade frem for mælkechokolade
+- At give penge til skoler i Vestafrika

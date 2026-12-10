@@ -46,6 +46,42 @@ const SCORE = {
     return { active, read, running: run, phase };
   },
 
+  // The time on each question (ms, the clock running, from shown to left), by index: only the questions after the
+  // text, in the question phase; the overview and the gaps of a cloze text count for none
+  qTimes(r) {
+    const out = {};
+    let cur = null,
+      run = true,
+      last = 0,
+      phase = null;
+    for (const [t, c, i] of r.ev) {
+      if (run && cur != null && c !== "lost") out[cur] = (out[cur] || 0) + (t - last);
+      last = t;
+      if (this.STOPS.includes(c)) run = false;
+      else if (c === "r") run = true;
+      else if (c === "qlist" || c === "read" || c === "qs") (phase = c), (cur = null);
+      else if (c === "q" && phase === "qs") cur = i;
+      else if (c === "n" || c === "ov" || c === "end") cur = null;
+    }
+    return out;
+  },
+  // Per category: right or not, and the seconds, of each question after the text in the first readings (oldest
+  // first); not the cloze texts, where a gap is filled while reading and has no time of its own
+  byCategory() {
+    const rounds = Object.fromEntries(store.get("rounds", []).map((r) => [r.id, r]));
+    const out = {};
+    for (const s of this.firsts()) {
+      if (s.text.genre === "cloze") continue;
+      const r = rounds[s.id],
+        tm = this.qTimes(r);
+      s.text.qs.forEach((q, i) => {
+        if (q.kind === "gap" || !this.asked(r, i)) return;
+        (out[q.cat] = out[q.cat] || []).push({ ok: this.right(q, r.ans[i]), sec: tm[i] ? tm[i] / 1000 : null });
+      });
+    }
+    return out;
+  },
+
   // Whether question i was asked in the round (a round may leave some out: "Som i prøven")
   asked(r, i) {
     return !(r.skip || []).includes(i);
@@ -113,6 +149,16 @@ const SCORE = {
     const i = (s.length - 1) * p,
       lo = Math.floor(i);
     return s[lo] + (s[Math.ceil(i)] - s[lo]) * (i - lo);
+  },
+  // The speed of Tempo and Overblik when they follow your own reading: your normal læsetempo (first readings; a cloze
+  // text has none) times a factor: the pacer a little faster than you read, the overview twice as fast (TUNING.md)
+  PACE_FACTOR: { pacer: 1.1, skim: 2 },
+  autoPace(variant) {
+    const nm = this.normal(this.firsts().map((x) => x.wpmRead));
+    if (!nm) return null;
+    const step = variant === "pacer" ? 10 : 25;
+    const wpm = Math.round((nm.med * this.PACE_FACTOR[variant]) / step) * step;
+    return { wpm: Math.max(80, Math.min(900, wpm)), base: Math.round(nm.med) };
   },
   // Your normal: the median of the last n values and their middle half ("typically lo to hi")
   normal(vals, n = this.NORMAL_N) {

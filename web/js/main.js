@@ -118,7 +118,9 @@ function setupOpen() {
   main.innerHTML = `${topBar("Ny runde")}
   <section class="card">
     <h2>Teknik</h2>
-    <div class="choices" role="radiogroup" aria-label="Teknik">${Object.entries(VARIANTS).map(([k, v]) => row("variant", k, v.name, v.about, null, S.variant)).join("")}</div>
+    <div class="choices" role="radiogroup" aria-label="Teknik">${Object.entries(VARIANTS)
+      .map(([k, v]) => row("variant", k, v.name, v.about + (k === "pacer" || k === "skim" ? ` Fart: ${paceText(k, paceNow(k, S))}.` : ""), null, S.variant))
+      .join("")}</div>
   </section>
   <section class="card">
     <h2>Niveau</h2>

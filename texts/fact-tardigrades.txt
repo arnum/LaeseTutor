@@ -21,22 +21,22 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 1 find | Hvor lange er bjørnedyr sjældent mere end?
 - En millimeter
 + En halv millimeter
-- En centimeter
-- Fem millimeter
+- En tiendedel millimeter
+- To millimeter
 @ sjældent mere end en halv millimeter lange
 
 2 find | Hvor kan man finde bjørnedyr ifølge teksten?
+- I mos, i jord og i ferskvand
 + I mos, i havet, på bjerge og i isen
-- Kun i mos på tage
-- Kun i rummet
-- Kun i varme lande
+- På tage, i træer og i ørkenen
+- I havet, i søer og i varme kilder
 @ i mos, i havet, på bjerge og i isen på Antarktis
 
 3 combine | Hvorfor hedder dyret bjørnedyr?
-+ Det minder om en lille bjørn med sine korte ben og tykke krop.
-- Det lever de samme steder som bjørne.
-- Det blev opdaget af en forsker, der hed Bjørn.
-- Det er lige så stærkt som en bjørn.
+- Det går i hi ligesom en bjørn, når det bliver koldt.
++ Det ligner en lille bjørn.
+- Det er lige så stærkt som en bjørn i forhold til sin størrelse.
+- Det lever de samme kolde steder som isbjørne.
 @ så de minder lidt om en lille bjørn. Deraf navnet.
 
 4 find order | Sæt det, der sker, når mosset tørrer ud, i rækkefølge.
@@ -48,38 +48,38 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 
 5 word | Hvad betyder "stofskiftet går næsten i stå"?
 + At kroppens processer næsten stopper
-- At dyret skifter hud
-- At dyret holder op med at spise for altid
-- At dyret dør
+- At dyret holder op med at vokse
+- At dyret holder op med at bevæge sig
+- At kroppen næsten bliver frosset
 @ stofskiftet går næsten i stå
 
 6 find | Hvor koldt kan et tørret bjørnedyr tåle?
 - Minus 100 grader
-- Minus 73 grader
+- Næsten minus 173 grader
 + Næsten minus 273 grader
-- Minus 2007 grader
+- Minus 73 grader
 @ kulde ned til næsten minus 273 grader
 
 7 combine | Hvad viste forsøget i rummet?
-+ Mange bjørnedyr overlevede ti dage i rummet og vågnede igen.
-- Bjørnedyr kan leve i rummet uden at blive tørret.
-- Alle bjørnedyrene døde af strålingen.
-- Bjørnedyr kan kun overleve i rummet i en dag.
+- At bjørnedyr kan leve og få unger i rummet.
++ At mange overlevede ti dage i rummet.
+- At kun de bjørnedyr, der var beskyttet mod solen, overlevede.
+- At bjørnedyr kan klare rummet i årevis.
 @ i ti dage
 @ vågnede mange af dem op igen
 
 8 word | Hvad betyder "lufttomhed"?
 + At der ikke er nogen luft
-- At luften er meget kold
-- At luften er giftig
-- At det blæser meget
+- At luften er meget tynd
+- At der ikke er noget lys
+- At der ikke er nogen tyngdekraft
 @ lufttomhed
 
 9 interpret | Hvorfor er forskerne interesserede i bjørnedyr?
-+ De kan måske lære noget, der kan bruges til at opbevare medicin.
-- De vil bruge bjørnedyr som mad i rummet.
-- De vil udrydde bjørnedyrene.
-- De vil gøre bjørnedyrene større.
+- De vil finde ud af, om der kan være liv på andre planeter.
++ De kan måske lære at opbevare medicin uden køleskab.
+- De vil bruge dem til at måle stråling i rummet.
+- De vil finde ud af, hvordan de kan leve så længe.
 @ kan man måske en dag bruge det til at opbevare medicin uden køleskab
 
 10 text click | Klik på den sætning, der fortæller, hvordan du selv kan finde et bjørnedyr.

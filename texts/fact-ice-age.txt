@@ -19,71 +19,71 @@ Isen nåede imidlertid aldrig ud over hele landet. Den standsede ved en grænse,
 Isens efterladenskaber har haft betydning langt ud over landskabets udseende. Smeltevandet gravede dale, som mange af nutidens søer og åer ligger i. Og leret i den østdanske moræne er frugtbart, hvilket er en del af forklaringen på, at de største landbrug og byer historisk opstod i den østlige del af landet.
 ---
 1 find | Hvor tyk var isen mange steder?
-- Omkring 10 meter
 - Omkring 100 meter
+- Et par hundrede meter
 + Over en kilometer
-- Over ti kilometer
+- Over tre kilometer
 @ der mange steder var over en kilometer tyk
 
 2 word | Hvad er "vandreblokke"?
-+ Store sten, som isen har slæbt hertil fra Skandinavien
-- Bakker, der flytter sig
-- Stier for vandrere på heden
-- Isstykker, der flyder i havet
++ Store sten, som isen har slæbt hertil
+- Bunker af sten, grus og ler, som isen har efterladt
+- Isstykker, der er brækket af gletsjerne
+- Sten, som smeltevandet har rullet runde
 @ De kaldes vandreblokke.
 
 3 find | Hvad kaldes grænsen, hvor isen standsede?
-- Smeltevandslinjen
+- Morænelinjen
 + Hovedopholdslinjen
-- Morænegrænsen
-- Hedelinjen
+- Smeltevandsgrænsen
+- Israndslinjen
 @ som geologerne kalder hovedopholdslinjen
 
 4 combine | Hvorfor er Vestjylland fladt?
-+ Isen nåede ikke derud, og smeltevandet lagde sand og grus i flade sletter.
-- Vinden har blæst bakkerne væk.
-- Isen var tykkest i vest og pressede landet fladt.
-- Havet har dækket området indtil for nylig.
+- Isen var tykkest i vest og pressede landet fladt under sig.
++ Smeltevandet lagde sand og grus ud i sletter.
+- Havet dækkede området, længe efter at isen var smeltet.
+- Vinden har gennem tusinder af år blæst bakkerne væk.
 @ Isen nåede imidlertid aldrig ud over hele landet.
 @ Her løb smeltevandet ud fra isen i brede floder og aflejrede sand og grus i store, flade sletter.
 
 5 combine | Hvorfor var det vestjyske land længe svært at dyrke?
-- Der lå for mange vandreblokke.
-+ Smeltevandet havde lagt næringsfattigt sand.
-- Det var dækket af is indtil for 200 år siden.
-- Der var for mange søer.
+- Jorden var fuld af sten, som isen havde slæbt med.
++ Jorden var næringsfattigt sand.
+- Leret var så tungt, at det ikke kunne pløjes.
+- Smeltevandet stod længe i store søer.
 @ aflejrede sand og grus i store, flade sletter
 @ Sandet er næringsfattigt
 
 6 word | Hvad betyder "aflejrede" i teksten?
-- Gravede væk
+- Gravede ud
 + Lagde fra sig
-- Frøs til is
-- Skyllede ud i havet
+- Førte med sig
+- Blandede sammen
 @ aflejrede sand og grus
 
 7 interpret | Hvad vil forfatteren opnå med den første sætning?
 + Få læseren til at se landskabet som et spor fra fortiden
-- Anbefale en vandretur i Østjylland
-- Bevise, at bakkerne er nye
-- Beskrive udsigten fra et bestemt hus
+- Vise, at Østjylland har Danmarks smukkeste udsigt
+- Forklare, hvor man bedst kan se vandreblokke
+- Vise, at bakkerne i Østjylland er de højeste i landet
 
 8 find | Hvad skete der med mange hedeområder, da man fik moderne gødning og vanding?
-- De blev til skov.
+- De blev plantet til med skov.
 + De blev til marker.
-- De blev til søer.
-- De blev fredet.
+- De blev til søer og enge.
+- De blev bygget til med byer.
 @ blev mange af hedeområderne til marker
 
 9 interpret | Hvilken sammenhæng peger det sidste afsnit på?
 + At jorden fra istiden har påvirket, hvor folk har bosat sig
-- At byerne ligger, hvor isen var tyndest
-- At søerne er gravet af landmænd
-- At Vestjylland altid har haft flest indbyggere
+- At byerne ligger der, hvor isen smeltede først
+- At smeltevandets dale har gjort Vestjylland frugtbart
+- At de største landbrug altid har ligget ved søer og åer
 @ hvilket er en del af forklaringen på, at de største landbrug og byer historisk opstod i den østlige del af landet
 
 10 text | Hvad er tekstens emne?
-- Klimaforandringer i fremtiden
+- Hvordan livet var for de første mennesker i Danmark
 + Hvordan istiden har formet Danmarks landskab
-- Livet for mennesker under istiden
-- Hvordan man finder vandreblokke
+- Forskellen på landbruget i Øst- og Vestjylland
+- Hvordan gletsjere smelter i dag

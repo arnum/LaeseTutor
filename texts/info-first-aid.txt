@@ -23,72 +23,72 @@ Ring straks 112, og sæt telefonen på højttaler. Start hjertemassage: Placer d
 Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en væg med et grønt skilt. Hjertestarteren fortæller selv med en stemme, hvad du skal gøre.
 ---
 1 find | Hvordan tjekker man, om personen er vågen?
-+ Man taler højt og ryster forsigtigt i skuldrene.
-- Man hælder vand i ansigtet.
 - Man mærker efter pulsen på halsen.
-- Man løfter personens ben.
++ Man taler højt og ryster i skuldrene.
+- Man løfter hagen og ser efter vejrtrækning.
+- Man klapper personen let på kinden.
 @ Gå hen til personen, og tal højt til vedkommende. Ryst forsigtigt i skuldrene.
 
 2 find | Hvor længe skal man se, lytte og mærke efter vejrtrækning?
-- I et minut
+- I op til fem sekunder
 + I op til ti sekunder
-- I 30 sekunder
-- Indtil hjælpen kommer
+- I op til 30 sekunder
+- I et helt minut
 @ i op til ti sekunder
 
 3 word | Hvad betyder "aflåst sideleje"?
+- At personen ligger på ryggen med hovedet bøjet bagover
 + At personen ligger på siden, så kroppen ikke kan rulle
-- At personen bliver låst inde, til ambulancen kommer
-- At personen ligger på ryggen med armene oppe
-- At personen sidder op ad en væg
+- At personen ligger på maven med hovedet til siden
+- At personen sidder lænet op ad noget
 @ Det betyder, at personen ligger på siden med den øverste arm og det øverste ben bøjet, så kroppen ikke kan rulle.
 
 4 combine | Hvad er forskellen på, hvad du gør, når personen trækker vejret, og når den ikke gør?
-+ Trækker personen vejret, lægger du den på siden; ellers ringer du straks og giver hjertemassage.
-- Trækker personen vejret, giver du hjertemassage; ellers lægger du den på siden.
-- I begge tilfælde skal du bare vente på ambulancen.
-- I begge tilfælde skal du først hente en hjertestarter.
+- Trækker personen vejret, giver du hjertemassage; ellers sideleje.
++ Trækker den vejret: sideleje; ellers 112 og hjertemassage.
+- Trækker personen vejret, ringer du 112; ellers henter du en hjertestarter.
+- Der er ingen forskel: du ringer 112 og venter.
 @ Trækker personen vejret normalt, skal du lægge vedkommende i aflåst sideleje.
 @ Ring straks 112, og sæt telefonen på højttaler. Start hjertemassage
 
 5 find | Hvor mange tryk giver man, før man giver to indblæsninger?
-- 10
 - 15
+- 20
 + 30
-- 100
+- 50
 @ Efter 30 tryk giver du to indblæsninger.
 
 6 combine | Hvorfor er det smart at sætte telefonen på højttaler?
-+ Så du kan give hjertemassage med begge hænder og samtidig tale med 112.
-- Så personen kan høre, at hjælpen er på vej.
-- Så andre kan høre, at du ringer.
-- Så hjertestarteren kan høre telefonen.
+- Så den, der henter hjertestarteren, kan høre, hvad der sker.
++ Så du har hænderne fri og kan tale med 112.
+- Så personen kan høre en rolig stemme.
+- Så du kan høre hjertestarterens stemme samtidig.
 @ Ring straks 112, og sæt telefonen på højttaler.
 @ Placer dine hænder midt på brystet
 
 7 find | Hvordan kan man finde en hjertestarter?
-- Den er altid rød.
+- Den hænger ved siden af en rød førstehjælpskasse.
 + Den hænger ofte på en væg med et grønt skilt.
-- Den findes kun i ambulancer.
-- Den ligger i førstehjælpskassen.
+- Den står ved alle busstoppesteder.
+- Den har et skilt med et rødt kors.
 @ Mange steder hænger der en på en væg med et grønt skilt.
 
 8 word | "Gå hen til personen, og tal højt til vedkommende." Hvem er "vedkommende"?
 + Personen, der er faldet om
-- Den, der ringer 112
-- En læge
-- En, der går forbi
+- Den, der hjælper
+- Den, man ringer til
+- En, der står ved siden af
 @ tal højt til vedkommende
 
 9 interpret | Hvorfor skriver forfatteren "Du kan ikke gøre det forkert – kun at gøre ingenting er forkert"?
-+ For at få læseren til at turde hjælpe, selv om de er usikre
-- For at sige, at førstehjælp er let
-- For at advare mod at røre ved personen
-- For at sige, at man ikke behøver at ringe 112
++ For at få læseren til at turde hjælpe
+- For at sige, at førstehjælp er så let, at alle kan det uden at øve sig
+- For at sige, at man ikke kan skade personen med hjertemassage
+- For at sige, at 112 altid fortæller en, hvad man skal gøre
 @ Du kan ikke gøre det forkert – kun at gøre ingenting er forkert.
 
 10 text | Hvorfor er teksten delt op med overskrifter?
+- For at vise, hvad der er vigtigst, og hvad der er mindre vigtigt
 + Så man hurtigt kan finde det næste skridt
-- Så teksten ser længere ud
-- Fordi den er skrevet af flere personer
-- Fordi den er en fortælling
+- For at skille det, man skal vide, fra det, man skal gøre
+- For at vise, at der er flere måder at hjælpe på

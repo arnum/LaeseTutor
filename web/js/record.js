@@ -3,7 +3,8 @@
 //   qlist / read / qs   a phase begins: the questions shown first, the text, the questions
 //   q i order           question i is shown (order: the options or items in the order on screen)
 //   a i answer          an answer is chosen (score.js says what an answer is); null takes it back
-//   n i                 question i is left for the next one
+//   n i                 question i is left (for another one, or the overview: the questions may be taken in any order)
+//   ov                  the overview of the questions is shown
 //   txt 1|0             the text is shown or hidden while answering (on a narrow screen)
 //   sc permille         how far down the text is scrolled, at most once a second
 //   p / r               pause / go on;  hid: the page was hidden (the clock stops; "r" when you go on)
@@ -11,6 +12,7 @@
 //   pace wpm            the pacer's speed is changed;  skimEnd: the overview's time ran out
 //   lay split|tabs      the layout changed (the screen turned or resized)
 //   end
+// pace: the speed of Tempo or Overblik, words a minute (paceAuto: it followed your læsetempo)
 // skip: the questions left out of the round ("Som i prøven"), by index; a round without it asked them all.
 const REC = {
   cur: null,
@@ -24,7 +26,8 @@ const REC = {
       rev: text.rev,
       first: fresh,
       variant,
-      pace: variant === "pacer" ? S.pacerWpm : variant === "skim" ? S.skimWpm : null,
+      pace: variant === "pacer" || variant === "skim" ? paceNow(variant, S).wpm : null,
+      paceAuto: (variant === "pacer" || variant === "skim") && paceNow(variant, S).auto, // the speed followed your læsetempo
       start: Date.now(),
       layout: layoutNow(),
       font: S.font,

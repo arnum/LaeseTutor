@@ -39,9 +39,9 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 
 2 find | Hvornår skal billetten være købt?
 + Før bussen kører
-- Når man står af
-- Inden for en time
-- Når chaufføren spørger
+- Før man står af
+- Senest ved næste stoppested
+- Inden for 30 minutter
 @ Husk, at billetten skal være købt, før bussen kører.
 
 3 find | Hvad koster en billet til 3 zoner for en voksen?
@@ -69,8 +69,8 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 6 word | Hvad betyder det, at et ungdomskort kan "betale sig"?
 + At man sparer penge ved at købe det
 - At man selv skal betale for det
-- At det er gratis
-- At man får penge tilbage, hvis man ikke bruger det
+- At det kun gælder for skoleelever
+- At man kan betale det over flere måneder
 @ kan et ungdomskort betale sig
 
 7 combine | Hvor stor er kontrolafgiften for en på 16 år uden billet?
@@ -82,9 +82,9 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 
 8 word | Hvad betyder "gyldig" billet?
 + En billet, der gælder lige nu
-- En billet, der er gratis
 - En billet, der er købt i appen
-- En billet til flere zoner
+- En billet, der er vist til chaufføren
+- En billet til den rigtige pris
 @ Hvis du ikke har en gyldig billet
 
 9 find | Hvornår må man ikke tage cyklen med?

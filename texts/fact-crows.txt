@@ -23,67 +23,67 @@ Kragens hjerne er lille, men den er tæt pakket med nerveceller. Krager lever de
 Så næste gang en krage kigger på dig fra et tag, så husk, at den måske kigger tilbage og husker dig.
 ---
 1 find | Hvad bruger krager på Ny Kaledonien deres kroge til?
-- At bygge rede
+- At trække grene ned, så de kan nå bærrene
 + At fiske larver ud af træstammer
-- At åbne skraldespande
-- At fange fisk i havet
+- At åbne nødder, som de ikke kan knække
+- At hive fisk op af vandet
 @ bruger dem til at fiske larver ud af hullerne i træstammer
 
 2 find | Hvordan lærer ungerne at lave redskaber?
 + Ved at se på de voksne
-- Ved at prøve sig frem alene
-- Ved at se på mennesker
-- Det er medfødt
+- Ved at prøve sig frem
+- Ved at lege med søskende
+- De kan det fra fødslen
 @ Ungerne lærer det ved at se på de voksne.
 
 3 word | Hvad betyder "i årevis"?
-- I et enkelt år
+- I et helt år
 + I mange år
-- Hvert år på samme tid
-- For mange år siden
+- Hvert år om foråret
+- Efter et år
 @ I årevis efter skreg kragerne
 
 4 combine | Hvad viser det, at unge krager også skreg af masken?
-+ At krager kan lære af hinanden, hvem der er farlig
-- At de unge krager selv var blevet fanget
-- At krager bliver bange for alle masker
-- At forskerne havde fanget for mange krager
++ At krager kan lære af hinanden
+- At de unge krager havde set forskerne fange de andre
+- At krager er bange for alle mennesker med masker
+- At de unge krager havde fået en ring om benet
 @ unge krager, som aldrig selv var blevet fanget, også skreg af masken. De havde lært af de andre.
 
 5 find | Hvad brugte ravnene stenen til?
-- At knuse nødder
-- At kaste efter andre ravne
+- At knække nødder, der lå i kassen
+- At slå på kassen, så forskerne kom
 + At åbne en kasse med mad
-- At bygge rede
+- At bytte den for mad med de andre
 @ til at åbne en kasse med mad
 
 6 interpret | Hvorfor valgte ravnene stenen dagen efter?
-+ De regnede med, at de skulle bruge den til at få mad.
-- Stenen var den eneste ting, de kunne bære.
-- Forskerne havde lært dem at vælge sten.
-- De kunne godt lide stenens farve.
++ De regnede med at skulle bruge den.
+- Stenen lignede den mad, de havde fået dagen før.
+- Forskerne havde lagt mad ved siden af stenen.
+- De andre ting var for tunge at løfte.
 @ De vidste altså, at de skulle bruge den senere.
 
 7 combine | Hvilke to forklaringer giver teksten på, at krager er kloge?
-+ Hjernen er tæt pakket med nerveceller, og de lever i grupper.
-- Hjernen er stor, og de lever alene.
-- De bruger redskaber, og de flyver langt.
-- De spiser larver, og de lever længe.
+- De bruger redskaber, og ungerne bliver længe hos de voksne.
++ Hjernen er tæt pakket, og de lever i grupper.
+- Hjernen er stor, og de husker ansigter.
+- De kan planlægge, og de lever mange år.
 @ Kragens hjerne er lille, men den er tæt pakket med nerveceller.
 @ Krager lever desuden i grupper, hvor de skal holde styr på venner og fjender.
 
 8 word | "tæt pakket med nerveceller". Hvad betyder "tæt pakket" her?
-- Pakket ind i noget
+- Beskyttet af et tykt lag
 + Fyldt med mange på lidt plads
-- Svær at åbne
-- Meget tung
+- Delt op i mange små rum
+- Forbundet med hinanden
 @ tæt pakket med nerveceller
 
 9 text click | Klik på den sætning, der fortæller, hvad mange mennesker tror om krager.
 @ Mange tænker på krager som larmende fugle
 
 10 text | Hvordan er teksten bygget op?
-+ Med en indledning, afsnit med hver sin overskrift og en afslutning
-- Som en fortælling om en bestemt krage
-- Som et brev til en forsker
-- Som en liste med regler
+- Som en beretning om ét forsøg fra start til slut
++ Indledning, afsnit med overskrifter og en afslutning
+- Som spørgsmål fra læsere og svar fra en forsker
+- Som en række råd om, hvordan man behandler krager

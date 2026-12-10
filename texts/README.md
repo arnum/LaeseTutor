@@ -67,5 +67,6 @@ The text. Paragraphs are separated by a blank line.
   information texts to find. About half the texts have one click question; some have an order question.
 - Wrong options are plausible: they use words from the text, or are true of the text but do not answer the
   question. No "all of the above", no trick negations.
-- The right option does not stand out by its length or its wording.
+- The right option does not stand out by its length or its wording. It may be the longest in at most 3 of a text's
+  questions (`tools/texts.py` warns), and the wrong ones are plausible: near misses from the text, not jokes.
 - `python3 tools/texts.py --list` shows each text's words, LIX and its questions per category.

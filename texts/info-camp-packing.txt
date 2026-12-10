@@ -39,16 +39,16 @@ Line og Kasper
 ---
 1 find | Hvor skal klassen bo?
 + På Vandrerhjemmet Grenen
-- På en campingplads
-- Hos Line og Kasper
-- På et hotel ved stranden
+- På Campingpladsen Grenen
+- På Lejrskolen Grenen
+- På Feriecentret Grenen
 @ Vi skal bo på Vandrerhjemmet Grenen
 
 2 find | Hvornår kører bussen?
 - Klokken 7.30
 + Klokken 7.45
-- Klokken 16
-- Klokken 21.30
+- Klokken 8.00
+- Klokken 7.15
 @ Bussen kører præcis klokken 7.45
 
 3 combine | Hvor mange nætter skal klassen sove på lejrskole?
@@ -60,49 +60,49 @@ Line og Kasper
 
 4 find | Hvad skal man have med til mandag?
 + Madpakke og drikkedunk
-- Slik og sodavand
-- Penge til frokost
-- En lille taske med frugt
+- Frugt og drikkedunk
+- Madpakke og frugt
+- Madpakke og lommepenge
 @ Madpakke og drikkedunk til mandag
 
 5 find | Hvor mange lommepenge må man højst have med?
 - 100 kroner
 + 150 kroner
 - 200 kroner
-- 50 kroner
+- 250 kroner
 @ Du må højst have 150 kroner med.
 
 6 combine | Hvornår har eleverne ikke deres mobiltelefon?
-+ Fra klokken 21.30 om aftenen til efter morgenmaden
-- Hele ugen
-- Kun i bussen
-- Om dagen, når de er på tur
++ Fra 21.30 til efter morgenmaden
+- Når de er på tur om dagen
+- Fra 21.30 til klokken 7 næste morgen
+- Under måltiderne
 @ de bliver samlet ind om aftenen klokken 21.30 og delt ud igen efter morgenmaden
 
 7 interpret | Hvorfor skal slik og sodavand blive hjemme?
-+ Skolen sørger selv for maden.
-- Det er forbudt at spise slik i Skagen.
-- Lærerne vil spise det selv.
-- Der er ikke plads i bussen.
++ Skolen sørger selv for mad og frugt.
+- Der kan være elever med allergi i klassen.
+- Eleverne kan købe det for lommepengene.
+- Vandrerhjemmet tillader det ikke.
 @ Vi sørger for mad og frugt.
 
 8 find | Hvornår skal forældrene senest skrive om medicin og allergi?
 - Den 15. september
 + Den 1. september
-- Ved afgang
-- Den 19. september
+- Ved afgang mandag morgen
+- Den 10. september
 @ senest den 1. september
 
 9 word | Hvad er en "souvenir"?
 + En ting, man køber for at huske en tur
-- En slags is
-- En lille taske
-- En billet til bussen
+- En lille gave, man giver til en ven
+- Et postkort, man sender hjem
+- Noget, man finder på stranden
 @ købe is og en souvenir
 
 10 text | Hvem er brevet skrevet til?
 + Eleverne i 7.b og deres forældre
-- Vandrerhjemmet
-- Buschaufføren
-- Skolens ledelse
+- Forældrene til eleverne i 7.b
+- Alle elever på skolen
+- Eleverne i 7.b
 @ Kære elever og forældre i 7.b

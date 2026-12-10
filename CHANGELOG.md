@@ -9,6 +9,22 @@ the build you have.
 - **40 new texts, 80 in all** (802 questions): 9 factual texts, 9 information, 8 debate, 8 stories and 6 cloze
   texts; 10 easy, 14 middle and 16 hard, so there are more hard ones to grow into. 15 have a click question, 9 an
   order question. Why: 40 texts last about six weeks at a round a day.
+- **Tempo and Overblik can follow your own reading speed** (Indstillinger → Teknikkerne: fart): Tempo goes 10 %
+  faster than your normal læsetempo, Overblik gives time for twice it. Until you have a normal (3 texts, not cloze),
+  the fixed speed is used, and it says so. The speed is always said plainly: on the new round's screen, in the
+  settings, in the round's bar (with "ord/min"), and in the round with where it comes from and, for Overblik, the
+  seconds for the text. The round keeps the speed it used and whether it followed you.
+- **The chart shows the genres without filtering:** each text's dot has its genre's colour and shape, the legend
+  under it gives each genre's median and count, and a tap on a genre picks it out (the others fade, its median is
+  drawn as a line). Hovering a dot names the genre too. The normal's line and band are grey now, so they are not
+  taken for a genre.
+- **Time per question for each category** (Pr. slags spørgsmål): the median seconds of your last 30 of each kind
+  against the 30 before, said as faster, slower or unchanged by the same rule as elsewhere. Each kind against itself
+  only, and only the questions after the text, not the cloze texts, whose gaps are filled while reading.
+- **The questions in any order, as in the test.** A row of numbers above the question (the answered ones filled) goes
+  to any question; ‹ and Næste move on without an answer; ☰ opens the overview, every question with Besvaret or
+  Mangler, where the round is handed in (Aflever; it asks first if answers are missing). An answer can be changed
+  until then. The record notes each question left and the overview shown, so the time per question stays measurable.
 - **Som i prøven,** a choice on the new round's screen (Spørgsmål): the round asks only the kinds of questions the
   test asks, and leaves out clicking in the text, what a word means, and the 10 questions that need knowledge from
   outside the text (what a "leder" or a "klumme" is, and the like). A cloze text's gaps stay; each text keeps 6 to 9
@@ -17,6 +33,12 @@ the build you have.
   will not import the new ones).
 
 ### Changed
+- **The options give less away** (factual and information texts so far): in many questions the right option was
+  the longest and most careful, and the wrong ones were silly, so you could guess 7 of 10 without reading. The wrong
+  options are now near misses taken from the text (other numbers, other days, other reasons it mentions), and the
+  right one is no longer the longest more than 3 times in a text. `tools/texts.py` warns when a text breaks that,
+  and `--list` gives the share for all texts (68 % before, chance is about 25 %). The debates, stories and cloze
+  texts are still to do.
 - **Søg has real statistics,** as effective speed has: a chart of each drill (seconds a word, lower is better) with
   your normal, the trend (your last 10 against the 10 before), and the median wrong taps. Before, it said only how
   many drills you had done. After a drill: faster than how many of your 10 drills before it.

@@ -24,66 +24,66 @@ Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige 
 ---
 1 find | Hvad viser energimærket?
 + Hvor meget strøm apparatet bruger
-- Hvad apparatet koster
-- Hvor apparatet er lavet
-- Hvor gammelt apparatet er
+- Hvor meget apparatet koster i drift om året
+- Hvor længe apparatet kan holde
+- Hvor meget CO2 der er brugt på at lave apparatet
 @ som viser, hvor meget strøm apparatet bruger
 
 2 find | Hvilken farve har klasse G?
 - Grøn
-- Gul
+- Orange
 + Rød
-- Blå
+- Gul
 @ G er rød
 
 3 combine | Hvorfor blev skalaen lavet om i 2021?
-+ Næsten alle apparater var i de øverste klasser, så man kunne ikke se forskel.
-- Apparaterne var blevet dårligere.
-- EU ville have flere farver.
-- Bogstaverne var svære at læse.
+- EU ville gøre det lettere at se forskel på farverne.
++ Næsten alle apparater var i de øverste klasser.
+- Apparaterne var begyndt at bruge mere strøm end før.
+- Plusserne gjorde mærket for svært at læse for kunderne.
 @ Men efterhånden var næsten alle apparater i de øverste klasser, og så kunne man ikke se forskel.
 
 4 word | Hvad betyder det, at klasse A er "bevidst holdt næsten tom"?
-+ Det er med vilje, at næsten ingen apparater er i klasse A.
-- Klasse A er blevet glemt.
-- Der er ikke nogen apparater, der kan få klasse A.
-- Klasse A er forbeholdt fjernsyn.
+- Næsten ingen fabrikker har ønsket at få klasse A.
++ Det er med vilje, at næsten ingen apparater er i den.
+- Klasse A er kun for apparater, der ikke bruger strøm.
+- Apparater i klasse A er blevet fjernet fra butikkerne.
 @ Klassen A er bevidst holdt næsten tom
 
 5 combine | Hvorfor er tallet for kilowatttimer bedre at sammenligne med end bogstavet?
-+ Tallet viser det faktiske forbrug, mens bogstavet tager hensyn til størrelsen.
-- Tallet er større og lettere at læse.
-- Bogstavet ændrer sig hvert år.
-- Tallet viser prisen i butikken.
+- Tallet er nyere end bogstavet og mere præcist målt.
++ Tallet viser forbruget; bogstavet tager hensyn til størrelsen.
+- Bogstavet viser kun, hvor apparatet er lavet.
+- Tallet viser, hvad apparatet koster om året.
 @ Det tal er det bedste at sammenligne med.
 @ Bogstavet fortæller, hvor effektivt apparatet er i forhold til sin størrelse, mens tallet fortæller, hvad det faktisk bruger.
 
 6 interpret | Kan et køleskab i klasse B bruge mere strøm end et i klasse D?
 + Ja, hvis det er meget større.
-- Nej, klasse B bruger altid mindre.
-- Ja, men kun hvis det er gammelt.
-- Nej, de bruger altid det samme.
+- Nej, et køleskab i klasse B bruger altid mindre strøm.
+- Ja, hvis det er købt før skalaen blev lavet om i 2021.
+- Nej, ikke hvis de er lige gamle.
 @ Et stort køleskab i klasse B kan nemlig godt bruge mere strøm end et lille i klasse D.
 
 7 find | Hvordan måles støjen fra en vaskemaskine?
 + I decibel
-- I kilowatttimer
-- I vask
-- I liter
+- I kilowatt
+- I watt
+- I hertz
 @ målt i decibel
 
 8 find | Hvad kan man bruge QR-koden til?
-- At betale for apparatet
+- At se, hvad apparatet koster i andre butikker
 + At finde flere oplysninger om modellen
-- At tænde apparatet
-- At få rabat
+- At regne strømprisen ud for apparatet
+- At registrere garantien på apparatet
 @ kan du finde flere oplysninger om modellen i en fælles database
 
 9 word | Hvad betyder det, at et apparat er "billigt i drift"?
 + Det koster lidt at bruge det.
-- Det er billigt i butikken.
-- Det går sjældent i stykker.
-- Det er let at flytte.
+- Det er på tilbud i butikken.
+- Det er billigt at reparere.
+- Det holder i mange år.
 @ kan være billigt i drift
 
 10 find order | Sæt trinnene i det regnestykke, teksten foreslår, i rækkefølge.

@@ -27,17 +27,17 @@ Glas og metal skal være tomt, men det behøver ikke at være skyllet. Et hurtig
 Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. Er en spand fyldt før tid, kan du bestille en ekstra tømning for 50 kr. på kommunens hjemmeside.
 ---
 1 find | Hvor mange typer affald skal husstandene sortere i?
-- Tre
 - Seks
+- Otte
 + Ti
 - Tolv
 @ i ti forskellige typer
 
 2 find | Hvor skal plast afleveres?
-- I spand 1
-- I spand 2
-+ I fælles containere ved indkøbscentret
+- I spand 3 sammen med metal
 - På genbrugspladsen
++ I containere ved indkøbscentret
+- I spand 2 sammen med pap
 @ Plast og mad- og drikkekartoner afleveres i fælles containere ved indkøbscentret.
 
 3 combine | Du har en pizzabakke med fedt og ost på. Hvor skal den hen?
@@ -51,48 +51,48 @@ Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. 
 4 combine | Hvor skal et tomt syltetøjsglas med metallåg hen?
 - Glasset i spand 3 og låget i spand 1
 + Både glas og låg i spand 3
-- Det hele i spand 2
-- På genbrugspladsen
+- Glasset i spand 3, låget på genbrugspladsen
+- Begge dele i spand 3, efter de er skyllet
 @ Spand 3: glas og metal
 @ Låg af metal fra syltetøjsglas skal skrues af og lægges i samme rum.
 
 5 find | Hvad bliver madaffaldet lavet om til?
-- Nyt plastik
+- Kompost og jord
 + Biogas og gødning
-- Papir
-- Dyrefoder
+- Fjernvarme og strøm
+- Biogas og dyrefoder
 @ biogas og gødning
 
 6 word | Hvad betyder "genanvendes"?
-+ Bruges igen til at lave nye ting
-- Brændes af
-- Gemmes på et lager
-- Sendes til udlandet
++ Bruges igen til nye ting
+- Sorteres i flere typer
+- Brændes til fjernvarme
+- Afleveres på genbrugspladsen
 @ kan meget af det genanvendes, så det bliver til nye ting
 
 7 interpret | Hvorfor forklarer teksten, hvorfor pizzabakker ikke må komme i papspanden?
-+ Det er lettere at huske en regel, når man forstår grunden.
-- For at klage over pizzeriaerne
-- Fordi pizzabakker er farligt affald
-- For at få folk til at spise mindre pizza
+- For at vise, at de fleste sorterer forkert
++ En regel er lettere at huske, når man kender grunden.
+- For at få folk til at skrabe madresterne af
+- Fordi pizzabakker er den hyppigste fejl i kommunen
 @ fordi fedtet ødelægger papfibrene
 
 8 find | Hvor ofte bliver spand 2 tømt?
 - Hver uge
 - Hver anden uge
 + Hver fjerde uge
-- Kun når man bestiller det
+- Hver tredje uge
 @ Spand 2 og 3 bliver tømt hver fjerde uge.
 
 9 word | "Det lyder af meget, men det bliver hurtigt en vane." Hvad er "en vane"?
-- Noget, man glemmer
+- Noget, man skal lære af andre
 + Noget, man gør uden at tænke over det
-- En regel fra kommunen
-- Noget, der koster penge
+- Noget, man er nødt til at gøre
+- Noget, der er besværligt i starten
 @ det bliver hurtigt en vane
 
 10 text | Hvem har sandsynligvis skrevet teksten?
 + Kommunen
-- Et pizzeria
-- En elev i 9. klasse
-- Et firma, der sælger skraldespande
+- Genbrugspladsen
+- Et affaldsselskab
+- En miljøforening

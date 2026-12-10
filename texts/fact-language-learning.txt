@@ -19,69 +19,69 @@ Det er derfor, eksperterne råder forældre til at tale meget med deres børn, s
 Mange forældre har været bange for, at det forvirrer et barn at lære to sprog på samme tid. Forskningen viser, at den bekymring er ubegrundet. Tosprogede børn kan blande sprogene i en periode, men de lærer begge, og nogle undersøgelser tyder på, at de bliver bedre til at skifte opmærksomhed. Til gengæld kræver det, at barnet hører begge sprog tit og i virkelige samtaler.
 ---
 1 find | Hvor mange ord kan de fleste treårige forstå?
-- Omkring hundrede
+- Omkring 300
 - Omkring 500
 + Over tusind
-- Over ti tusind
+- Over fem tusind
 @ forstå over tusind ord
 
 2 combine | Hvad sker der med babyers evne til at høre sproglyde omkring ét års alderen?
-+ De bliver bedre til lydene i deres eget sprog og dårligere til andre.
-- De begynder at kunne høre alle verdens sproglyde.
-- De holder op med at lytte til deres mor.
-- De bliver lige gode til alle sprog.
+- De begynder at kunne høre lyde fra alle verdens sprog.
++ De bliver bedre til eget sprog og dårligere til andre.
+- De bliver lige gode til lydene i alle de sprog, de hører.
+- De holder op med at foretrække deres mors stemme.
 @ Barnet bliver bedre til lydene i sit eget sprog og dårligere til dem, det ikke hører.
 
 3 word | Hvad betyder "skelne mellem"?
-+ Høre eller se forskel på
-- Blande sammen
-- Gentage
-- Glemme
++ Høre forskel på
+- Gentage efter
+- Lægge mærke til
+- Vælge imellem
 @ kan babyer skelne mellem næsten alle de lyde
 
 4 find | Hvad skete der, når babyerne så den kinesiske voksne på en skærm?
-- De lærte lige så meget som før.
+- De lærte lige så meget som med en levende voksen.
 + De lærte næsten ingenting.
-- De begyndte at græde.
-- De lærte mere end med en levende voksen.
+- De lærte lydene, men langsommere.
+- De mistede interessen efter få minutter.
 @ Når babyerne så den samme voksne på en skærm, lærte de næsten ingenting.
 
 5 combine | Hvad konkluderer forskerne ud fra forsøget?
-+ Levende kontakt, hvor den voksne reagerer, er afgørende.
-- Skærme er det bedste til at lære sprog.
-- Kinesisk er lettere at lære end dansk.
-- Babyer kan ikke lære fremmede sprog.
+- At babyer lærer bedst, når de hører mange sprog på én gang
++ At levende kontakt, hvor den voksne reagerer, er afgørende
+- At kinesiske lyde er de sværeste for amerikanske babyer
+- At babyer skal lære sprog, før de er et år
 @ Den levende kontakt, hvor den voksne reagerer på barnet, ser ud til at være afgørende.
 
 6 word | Hvad betyder det, at et barn "pludrer"?
-+ Det laver lyde, der ligner tale, før det kan sige rigtige ord.
-- Det græder højt.
-- Det sover uroligt.
-- Det taler meget hurtigt.
+- Det gentager de ord, det hører de voksne sige.
++ Det laver lyde, der ligner tale.
+- Det taler med sig selv, mens det leger.
+- Det blander to sprog sammen.
 @ svare, når barnet pludrer
 
 7 word | Hvad betyder det, at bekymringen er "ubegrundet"?
 + Der er ingen god grund til den.
-- Den er meget alvorlig.
-- Den er bevist af forskere.
-- Den gælder kun for nogle børn.
+- Ingen har undersøgt den endnu.
+- Den gælder kun i en kort periode.
+- Den er svær at forklare.
 @ den bekymring er ubegrundet
 
 8 find | Hvad kan tosprogede børn ifølge nogle undersøgelser blive bedre til?
-- At læse
+- At lære et tredje sprog
 + At skifte opmærksomhed
-- At regne
-- At udtale kinesisk
+- At huske mange ord
+- At høre forskel på lyde
 @ de bliver bedre til at skifte opmærksomhed
 
 9 interpret | Hvilket råd til forældre kan man udlede af hele teksten?
-+ Tal med barnet og svar det, i stedet for at lade en skærm gøre det.
-- Lad barnet lære ét sprog ad gangen.
-- Send barnet til sprogundervisning tidligt.
-- Lad barnet se film på mange sprog.
+- Vent med det andet sprog, til barnet kan det første.
++ Tal med barnet, og svar det, frem for at bruge en skærm.
+- Lad barnet høre sange og film på mange sprog.
+- Ret barnet, når det blander sprogene sammen.
 
 10 text | Hvordan begynder teksten?
-+ Med en iagttagelse og et spørgsmål, som resten af teksten svarer på
-- Med en historie om en bestemt familie
-- Med en konklusion
-- Med en liste med råd
++ Med en iagttagelse og et spørgsmål
+- Med et forsøg, som resten af teksten forklarer
+- Med en historie om en familie med to sprog
+- Med et råd, som resten af teksten begrunder

@@ -21,31 +21,31 @@ Solen har perioder med mere og mindre uro, i en cyklus på omkring 11 år. Når 
 Vil du selv se nordlys, så find et mørkt sted væk fra byens lys, og hold øje med prognoserne for solstorme.
 ---
 1 find | Hvad hedder strømmen af partikler fra solen?
-- Nordlyset
-+ Solvinden
-- Magnetfeltet
 - Solstormen
++ Solvinden
+- Nordlyset
+- Solcyklussen
 @ Strømmen kaldes solvinden.
 
 2 word | Teksten kalder Jordens magnetfelt "et usynligt skjold". Hvad menes der?
-+ At det beskytter Jorden, selv om man ikke kan se det
-- At det er lavet af metal
-- At det kun findes om natten
-- At det skjuler nordlyset
++ At det beskytter Jorden, men ikke kan ses
+- At det skjuler nordlyset for os det meste af tiden
+- At det kun virker omkring de magnetiske poler
+- At det får partiklerne til at lyse
 @ som virker som et usynligt skjold
 
 3 find | Hvor højt oppe opstår nordlyset?
 - 10 til 30 kilometer over jorden
 + 100 til 300 kilometer over jorden
-- Over 1.000 kilometer over jorden
-- Lige over skyerne
+- 300 til 1.000 kilometer over jorden
+- 30 til 100 kilometer over jorden
 @ mellem 100 og 300 kilometer over jorden
 
 4 find | Hvad giver det grønne lys?
 + Ilt
 - Kvælstof
-- Solen selv
-- Magnetfeltet
+- Solvinden
+- Brint
 @ Ilt giver det grønne lys
 
 5 find order | Sæt trinnene i den rækkefølge, de sker.
@@ -57,34 +57,34 @@ Vil du selv se nordlys, så find et mørkt sted væk fra byens lys, og hold øje
 @ Solen sender hele tiden en strøm af små, elektrisk ladede partikler ud i rummet.
 
 6 word | Hvad er "nuancer"?
+- Striber af lys
 + Forskellige udgaver af en farve
-- Lyde
-- Former
-- Bevægelser
+- Lys, der blinker
+- Farver, der blandes
 @ blå og lilla nuancer
 
 7 combine | Hvorfor kunne man se nordlys i Danmark i maj 2024?
-+ Der var en kraftig solstorm, så lyset kunne ses længere mod syd.
-- Det var en meget mørk og kold nat.
-- Jordens magnetfelt var forsvundet.
-- Det sker hvert 11. år på samme dag.
+- Det var en usædvanligt mørk og klar nat over hele landet.
++ En kraftig solstorm gjorde, at det kunne ses længere mod syd.
+- Magnetfeltet var svagere end normalt over Danmark.
+- Solen var i den rolige del af sin cyklus på 11 år.
 @ Så kan nordlyset ses langt længere mod syd, også i Danmark. Det skete blandt andet i maj 2024
 
 8 find | Hvad hedder fænomenet på den sydlige halvkugle?
-- Nordlys
+- Polarlys
 + Sydlys
-- Solvind
 - Solstorm
+- Sydpolslys
 @ der hedder det sydlys
 
 9 interpret | Hvorfor beskriver teksten nordlyset som "gardiner i vinden" i starten?
 + For at give læseren et billede af, hvordan det ser ud
-- For at forklare, hvordan nordlys opstår
-- Fordi nordlys kun ses, når det blæser
-- Fordi nordlys ligner rigtige gardiner
+- For at forklare, at solvinden får lyset til at bevæge sig
+- For at vise, at nordlys kun ses, når det blæser
+- For at forklare, hvorfor lyset er grønt
 
 10 text | Hvad gør teksten til sidst?
 + Den giver læseren et råd.
-- Den stiller et spørgsmål.
-- Den fortæller en historie.
-- Den gentager indledningen.
+- Den forklarer, hvorfor lyset er grønt.
+- Den beskriver nordlyset i maj 2024.
+- Den sammenligner nordlys og sydlys.

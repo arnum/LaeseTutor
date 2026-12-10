@@ -36,61 +36,61 @@ Det handler ikke om aldrig at drikke sodavand. Det handler om at vide, hvad man 
 + Cirka 50 gram
 - Cirka 10 gram
 - Cirka 25 gram
-- Cirka 100 gram
+- Cirka 53 gram
 @ For en teenager svarer det til cirka 50 gram om dagen.
 
 3 combine | Hvorfor kan én flaske cola være nok til en hel dag?
-+ Flasken indeholder omtrent lige så meget sukker, som man højst bør få på en dag.
-- Flasken indeholder mere vand, end man skal drikke på en dag.
-- Man bliver mæt af en flaske i mange timer.
-- WHO siger, at man kun må drikke én flaske om dagen.
+- Den giver så mange kalorier, at man ikke behøver at spise mere.
++ Den har omtrent den mængde sukker, man højst bør få.
+- WHO anbefaler højst én sodavand om dagen.
+- Man bliver mæt af sukkeret i mange timer bagefter.
 @ cirka 53 gram sukker
 @ For en teenager svarer det til cirka 50 gram om dagen.
 
 4 find | Hvorfor er sukker i drikke værre end sukker i kage?
-- Det smager sødere.
+- Det skader tænderne mere.
 + Det mætter næsten ikke.
-- Det indeholder flere bakterier.
-- Det giver færre kalorier.
+- Det bliver hurtigere optaget.
+- Der er mere af det.
 @ Men sukker i drikke mætter næsten ikke.
 
 5 word | Hvad er "tandemaljen"?
 + Det hårde lag yderst på tænderne
-- Tandkødet
-- En slags bakterie
-- Tandpasta
+- Belægningen af bakterier på tænderne
+- Tandkødet omkring tænderne
+- Den bløde inderste del af tanden
 @ som angriber tandemaljen
 
 6 find | Hvad er light-sodavand sødet med?
-- Honning
+- Frugtsukker
 + Sødestoffer
-- Frugtsaft
 - Mindre sukker
+- Honning
 @ Light-sodavand er sødet med sødestoffer i stedet for sukker.
 
 7 combine | Hvorfor kan light-sodavand stadig skade tænderne?
-+ Fordi drikken er sur
-- Fordi den indeholder meget sukker
-- Fordi den giver mange kalorier
-- Fordi bakterierne lever af sødestofferne
++ Den er sur.
+- Sødestofferne giver bakterierne mad.
+- Den indeholder stadig lidt sukker.
+- Brusen slider på emaljen.
 @ Men drikken er stadig sur, og syren kan skade tænderne
 
 8 word | Hvad betyder det at "nippe til" en drik?
 + At drikke lidt ad gangen
-- At drikke den meget hurtigt
-- At blande den med vand
-- At hælde den ud
+- At drikke den med sugerør
+- At drikke den, mens den er kold
+- At smage på den, før man køber den
 @ at sidde og nippe til den i timevis
 
 9 interpret | Hvad er tekstens hovedbudskab?
-- Man skal aldrig drikke sodavand.
-+ Man skal vide, hvor meget sukker der er, og drikke sodavand med måde.
-- Light-sodavand er sundt.
-- Vand smager bedre end sodavand.
+- At man bør skifte til light-sodavand.
++ At man skal vide, hvad man drikker, og drikke med måde.
+- At man kun bør drikke sodavand til fester.
+- At sukker i drikke er farligere end sukker i mad.
 @ Det handler ikke om aldrig at drikke sodavand.
 
 10 text | Hvad er formålet med punkterne til sidst?
 + At give læseren konkrete råd
-- At opsummere forskningen
-- At reklamere for en bestemt sodavand
-- At fortælle en historie
+- At opsummere WHO's anbefalinger
+- At sammenligne de forskellige drikke
+- At forklare, hvordan syren skader tænderne

@@ -30,17 +30,17 @@ Hvis den første pandekage mislykkes, så tag det roligt. Det sker for alle, for
 Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem som aftensmad, kan du fylde dem med for eksempel spinat og ost.
 ---
 1 find | Hvor mange pandekager giver opskriften?
-- Omkring 4
 - Omkring 8
+- Omkring 10
 + Omkring 12
-- Omkring 20
+- Omkring 15
 @ Denne opskrift giver omkring 12 tynde pandekager.
 
 2 find | Hvor meget mælk skal der i dejen i alt?
 - 3 dl
 + 5 dl
-- 2,5 dl
-- 1 liter
+- 4 dl
+- 6 dl
 @ 5 dl mælk
 
 3 find order | Sæt trinnene i den rigtige rækkefølge.
@@ -52,14 +52,14 @@ Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem so
 @ Pisk æg, sukker og salt sammen i en skål.
 
 4 find | Hvorfor skal dejen hvile?
-+ Så pandekagerne bliver mere smidige og ikke går så let i stykker
-- Så dejen bliver tykkere
-- Så smørret kan nå at smelte
-- Så panden kan nå at blive varm
+- Så melet kan nå at suge mælken til sig og dejen blive tykkere
++ Så pandekagerne bliver smidige og ikke går i stykker
+- Så klumperne i dejen kan nå at forsvinde af sig selv
+- Så panden kan nå at blive varm nok i mellemtiden
 @ Så bliver pandekagerne mere smidige og går ikke så let i stykker.
 
 5 combine | Hvor meget mælk skal i dejen sammen med melet?
-- 1 dl
+- 1,5 dl
 + 2,5 dl
 - 3 dl
 - 5 dl
@@ -67,36 +67,36 @@ Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem so
 @ 5 dl mælk
 
 6 word | Hvad betyder "smidige"?
-- Sprøde
+- Tynde og sprøde
 + Bløde og lette at bøje
-- Søde
-- Tykke
+- Lette og luftige
+- Fyldige og saftige
 @ mere smidige
 
 7 combine | Hvor mange æg skal du bruge, hvis du vil lave omkring 24 pandekager?
 + 6
 - 3
 - 4
-- 12
+- 8
 @ Denne opskrift giver omkring 12 tynde pandekager.
 @ 3 æg
 
 8 word | Hvad er en "paletkniv"?
+- En skarp kniv til at skære pandekagen ud
 + En flad, bred kniv til at vende med
-- En kniv til at skære frugt med
-- En pensel til smør
-- En stor ske
+- En lille kniv til at smøre syltetøj med
+- En kniv med savtakker til at dele med
 @ Vend den med en paletkniv
 
 9 interpret | Hvorfor skriver forfatteren "tag det roligt"?
-+ For at berolige læseren, så de ikke giver op
-- For at sige, at man skal bage langsomt
-- For at advare mod en varm pande
-- For at sige, at man skal smide den første pandekage ud
++ For at læseren ikke skal give op
+- For at sige, at man ikke skal bage for hurtigt
+- For at advare mod, at panden bliver for varm
+- For at sige, at den første pandekage skal smides ud
 @ Hvis den første pandekage mislykkes, så tag det roligt.
 
 10 text | Hvordan er opskriften bygget op?
-+ Først ingredienserne, så fremgangsmåden og til sidst gode råd
-- Først gode råd og så ingredienserne
-- Som en historie om en familie, der laver mad
-- Kun som en liste uden forklaringer
+- Først gode råd, så ingredienserne og til sidst fremgangsmåden
++ Ingredienser, fremgangsmåde og gode råd
+- Først fremgangsmåden og bagefter en liste med ingredienser
+- Ingredienserne og fremgangsmåden blandet sammen i ét afsnit

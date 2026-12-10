@@ -17,21 +17,31 @@ function statsOpen() {
   const read = new Set(rounds.map((r) => r.text)).size;
   const activeAll = rounds.reduce((a, r) => a + SCORE.times(r).active, 0);
 
-  // understanding per category: your last 30 questions of each kind, first readings only
-  const cats = {};
-  for (const s of all) {
-    const r = rounds.find((x) => x.id === s.id);
-    s.text.qs.forEach((q, i) => {
-      if (SCORE.asked(r, i)) (cats[q.cat] = cats[q.cat] || []).push(SCORE.right(q, r.ans[i]));
-    });
-  }
+  // per category: right answers and seconds a question, your last 30 of each against the 30 before (each category
+  // against itself: Sammenhold always takes longer than Find)
+  const CN = 30,
+    byCat = SCORE.byCategory();
   const catRows = Object.keys(CATS)
-    .filter((c) => cats[c])
+    .filter((c) => byCat[c])
     .map((c) => {
-      const v = cats[c].slice(-30),
-        k = v.filter(Boolean).length,
+      const v = byCat[c].slice(-CN),
+        k = v.filter((x) => x.ok).length,
         p = Math.round((100 * k) / v.length);
       return `<div class="barrow" title="${esc(CAT_ABOUT[c])}"><span class="bl">${esc(CATS[c])}</span><span class="bar"><i style="width:${p}%"></i></span><span class="bv">${k} af ${v.length}</span></div>`;
+    })
+    .join("");
+  const catSpeed = Object.keys(CATS)
+    .filter((c) => byCat[c])
+    .map((c) => {
+      const secs = byCat[c].map((x) => x.sec).filter((x) => x != null),
+        now = secs.slice(-CN),
+        before = secs.slice(-2 * CN, -CN);
+      const med = SCORE.quantile(now, 0.5),
+        cmp = before.length >= 10 && now.length >= 10 ? SCORE.compare(now, before) : null;
+      const say = !cmp ? "—" : cmp.dir === "same" ? "uændret" : cmp.dir === "down" ? "hurtigere" : "langsommere";
+      return `<tr><td>${esc(CATS[c])}</td><td>${now.length}</td><td>${med == null ? "—" : r0(med)}</td><td>${
+        cmp ? `${r0(cmp.before.med)} → ${r0(cmp.now.med)}, ${say}` : "—"
+      }</td></tr>`;
     })
     .join("");
 
@@ -74,7 +84,13 @@ function statsOpen() {
     <div class="chips small" id="lv">${chip("", "Alle niveauer")}${[1, 2, 3].map((l) => chip(l, LEVELS[l])).join("")}</div>
     ${
       firsts.length
-        ? `<div class="chart" id="chart">${normChart(effs, { floor: 10, fmt: r0, x: "nye tekster", aria: "Effektivt tempo for hver ny tekst, med dit normale" })}</div><div class="tip" id="tip" hidden></div>`
+        ? `<div class="chart" id="chart">${normChart(effs, {
+            floor: 10,
+            fmt: r0,
+            x: "nye tekster",
+            groups: firsts.map((s) => s.text.genre),
+            aria: "Effektivt tempo for hver ny tekst, markeret efter teksttype, med dit normale",
+          })}</div><div class="tip" id="tip" hidden></div>${genreLegend(firsts)}`
         : `<p>Ingen nye tekster læst${lv ? " på dette niveau" : ""} endnu.</p>`
     }
     <p>${nm ? `Dit normale: <b>${r0(nm.med)}</b> ord/min, typisk ${r0(nm.lo)}–${r0(nm.hi)}.` : `Når du har læst ${SCORE.NORMAL_MIN} nye tekster, står dit normale her.`}</p>
@@ -106,7 +122,14 @@ function statsOpen() {
   </section>`
       : ""
   }
-  ${catRows ? `<section class="card"><h2>Rigtige svar pr. slags spørgsmål</h2><p class="sub">Dine seneste 30 af hver slags.</p>${catRows}</section>` : ""}
+  ${
+    catRows
+      ? `<section class="card"><h2>Pr. slags spørgsmål</h2><p class="sub">Rigtige svar: dine seneste ${CN} af hver slags.</p>${catRows}
+    <h3>Tid pr. spørgsmål</h3>
+    <p class="sub">Sekunder fra spørgsmålet vises, til du går videre (midterværdien af dine seneste ${CN}), mod de ${CN} før. Lavere er hurtigere. Hver slags sammenlignes kun med sig selv: Sammenhold tager altid længere tid end Find. Kun spørgsmålene efter teksten, ikke de lukkede tekster.</p>
+    <table class="tbl"><thead><tr><th>Slags</th><th>Spørgsmål</th><th>Sek.</th><th>Før → nu</th></tr></thead><tbody>${catSpeed}</tbody></table></section>`
+      : ""
+  }
   ${varRows ? `<section class="card"><h2>Teknikkerne</h2><p class="sub">Midterværdien for runderne med hver teknik. Læsetempo: ord pr. minut, mens du læste teksten.</p>
     <table class="tbl"><thead><tr><th>Teknik</th><th>Runder</th><th>Effektivt tempo</th><th>Rigtige</th><th>Læsetempo</th></tr></thead><tbody>${varRows}</tbody></table></section>` : ""}
   ${list ? `<section class="card"><h2>Runderne</h2><table class="tbl click"><thead><tr><th>Dato</th><th>Tekst</th><th>Rigtige</th><th>Eff. tempo</th></tr></thead><tbody>${list}</tbody></table></section>` : ""}`;
@@ -118,13 +141,23 @@ function statsOpen() {
     saveSettings(S);
     statsOpen();
   };
+  main.querySelectorAll(".glegend [data-g]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        const c = $("#chart"),
+          g = b.dataset.g,
+          on = c.dataset.hl === g;
+        c.dataset.hl = on ? "" : g;
+        main.querySelectorAll(".glegend [data-g]").forEach((x) => x.setAttribute("aria-pressed", String(!on && x === b)));
+      })
+  );
   main.querySelectorAll("tr[data-id]").forEach((tr) => (tr.onclick = () => go("#review/" + tr.dataset.id)));
   chartHover(
     $("#chart"),
     $("#tip"),
     (i) => {
       const s = firsts[i];
-      return `<b>${r0(s.eff)}</b> ord/min · ${s.right}/${s.n} rigtige<br>${esc(s.text.title)}<br><span class="sub">${day(s.start)} · ${esc(LEVELS[s.text.level])} · ${esc(VARIANTS[s.variant].name)}</span>`;
+      return `<b>${r0(s.eff)}</b> ord/min · ${s.right}/${s.n} rigtige<br>${esc(s.text.title)}<br><span class="sub">${esc(GENRES[s.text.genre])} · ${day(s.start)} · ${esc(LEVELS[s.text.level])} · ${esc(VARIANTS[s.variant].name)}</span>`;
     },
     (i) => go("#review/" + firsts[i].id)
   );
@@ -205,13 +238,55 @@ function normChart(ys, o) {
     const [lx, ln] = pts[pts.length - 1];
     label = `<text class="lbl" x="${lx + 8}" y="${y(ln.med) + 4}">dit normale</text>`;
   }
+  // the dots: one mark per genre when the values have genres (o.groups), and each genre's median as a line, drawn
+  // when that genre is picked out
+  const gs = o.groups;
   const dots = ys
-    .map((v, i) => `<circle class="dot" cx="${x(i)}" cy="${y(v)}" r="4"/><circle class="hit" data-i="${i}" cx="${x(i)}" cy="${y(v)}" r="11"/>`)
+    .map(
+      (v, i) =>
+        `${gs ? `<g class="gm g-${gs[i]}">${genreMark(gs[i], x(i), y(v))}</g>` : `<circle class="dot" cx="${x(i)}" cy="${y(v)}" r="4"/>`}<circle class="hit" data-i="${i}" cx="${x(i)}" cy="${y(v)}" r="11"/>`
+    )
     .join("");
+  const gmeds = gs
+    ? [...new Set(gs)]
+        .map((g) => {
+          const m = SCORE.quantile(ys.filter((v, i) => gs[i] === g), 0.5);
+          return `<line class="gmed g-${g}" x1="${L}" x2="${W - R}" y1="${y(m)}" y2="${y(m)}"/>`;
+        })
+        .join("")
+    : "";
   const xl = `<text class="ax" x="${x(0)}" y="${H - 6}" text-anchor="${ys.length === 1 ? "middle" : "start"}">1</text>${
     ys.length > 1 ? `<text class="ax" x="${x(ys.length - 1)}" y="${H - 6}" text-anchor="end">${ys.length}</text>` : ""
   }<text class="ax" x="${(L + W - R) / 2}" y="${H - 6}" text-anchor="middle">${esc(o.x)}</text>`;
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria)}">${g}${band}${line}${label}${dots}${xl}</svg>`;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria)}">${g}${band}${line}${label}${gmeds}${dots}${xl}</svg>`;
+}
+
+// A genre's mark (GENRE_MARK) at x, y
+function genreMark(g, x, y, r = 4.5) {
+  const m = GENRE_MARK[g];
+  if (m === "square") return `<rect x="${x - r * 0.85}" y="${y - r * 0.85}" width="${r * 1.7}" height="${r * 1.7}" rx="1"/>`;
+  if (m === "triangle") return `<path d="M${x},${y - r * 1.1}L${x + r},${y + r * 0.75}L${x - r},${y + r * 0.75}Z"/>`;
+  if (m === "diamond") return `<path d="M${x},${y - r * 1.15}L${x + r * 1.05},${y}L${x},${y + r * 1.15}L${x - r * 1.05},${y}Z"/>`;
+  if (m === "cross")
+    return `<path d="M${x - r * 0.4},${y - r}h${r * 0.8}v${r * 0.6}h${r * 0.6}v${r * 0.8}h-${r * 0.6}v${r * 0.6}h-${r * 0.8}v-${r * 0.6}h-${r * 0.6}v-${r * 0.8}h${r * 0.6}Z"/>`;
+  return `<circle cx="${x}" cy="${y}" r="${r}"/>`;
+}
+
+// The genres under the chart: each one's mark, its median and how many; a tap picks one out (the others fade, its
+// median is drawn), a tap again shows all alike
+function genreLegend(firsts) {
+  const items = Object.keys(GENRES)
+    .map((g) => {
+      const v = firsts.filter((s) => s.text.genre === g).map((s) => s.eff);
+      if (!v.length) return "";
+      const med = SCORE.quantile(v, 0.5);
+      return `<button class="gl g-${g}" data-g="${g}" aria-pressed="false"><svg viewBox="0 0 14 14" aria-hidden="true">${genreMark(g, 7, 7, 4.5)}</svg><span>${esc(
+        GENRES[g]
+      )}</span><b>${r0(med)}</b><i>${v.length}</i></button>`;
+    })
+    .join("");
+  return `<div class="glegend" role="group" aria-label="Teksttyperne: midterværdi og antal; tryk for at fremhæve">${items}</div>
+    <p class="sub">Tallet er teksttypens midterværdi (ord/min), det lille tal hvor mange tekster. Tryk på en type for at fremhæve den.</p>`;
 }
 
 // The tooltip on a chart's dots (html(i) fills it); a tap on a dot opens open(i), when given

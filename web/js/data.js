@@ -47,7 +47,8 @@ const store = {
 };
 
 // The steps from older versions of the data, run at start
-//   2: a round may have skip, the questions it left out ("Som i prøven"). A round without it asked them all, so
+//   2: a round may have skip, the questions it left out ("Som i prøven"), and paceAuto, whether Tempo's or Overblik's
+//      speed followed your læsetempo. A round without them asked all and had a fixed speed, so
 //      nothing changes in the stored rounds; the version only stops an older app from importing the new rounds.
 function dataUpgrade() {
   const v = store.get("dataV", DATA_V);

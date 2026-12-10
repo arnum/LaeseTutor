@@ -21,67 +21,67 @@ Meget af vores viden kommer fra fem skibe, der blev fundet i Roskilde Fjord. Omk
 Kopierne bliver sejlet på rigtige togter. I 2007 sejlede en kopi af et stort langskib fra Roskilde til Dublin i Irland. Turen viste, at skibet var hurtigt, men også at livet om bord var hårdt: Besætningen var våd og kold i ugevis.
 ---
 1 find | Hvornår var vikingetiden ifølge teksten?
-- Fra år 500 til 800
+- Fra omkring år 700 til 1000
 + Fra omkring år 800 til 1050
-- Fra år 1050 til 1200
-- Fra år 1070 til 1962
+- Fra omkring år 850 til 1100
+- Fra omkring år 900 til 1070
 @ Vikingetiden varede fra omkring år 800 til 1050.
 
 2 word | Hvad betyder det, at skibene var "klinkbyggede"?
+- Plankerne lå kant mod kant og var tætnet med tjære.
 + Plankerne lå lidt over hinanden og var naglet sammen.
-- Skibene var bygget af sten.
-- Skibene havde to master.
-- Plankerne lå kant mod kant uden søm.
+- Skroget var lavet af ét langt, udhulet træ.
+- Plankerne var bundet sammen med reb i stedet for søm.
 @ lå lidt over hinanden som tagsten og blev naglet sammen
 
 3 combine | Hvad var forskellen på et langskib og en knarr?
-+ Langskibet var smalt og hurtigt, knarren bred og beregnet til varer.
 - Langskibet blev brugt til handel, knarren til krig.
-- Knarren havde flest folk om bord.
-- Langskibet kunne kun ros, knarren kun sejles.
++ Langskibet var smalt og hurtigt, knarren bred og til varer.
+- Knarren kunne ros, mens langskibet kun kunne sejles.
+- Langskibet havde få mand om bord, knarren mange.
 @ Langskibene var smalle og hurtige
 @ Knarrerne var bredere og tungere.
 
 4 find | Hvorfor blev de fem skibe i Roskilde Fjord sænket?
-- De var blevet for gamle.
-- De sank i en storm.
-+ De skulle spærre sejlrenden ind til Roskilde.
-- De blev sænket af fjender.
+- De var blevet for gamle til at sejle.
+- De blev sænket under et angreb på byen.
++ De skulle spærre sejlrenden.
+- De skulle gemmes til senere.
 @ var de blevet sænket med vilje for at spærre sejlrenden ind til Roskilde
 
 5 find | Hvornår blev skibene gravet ud?
-- I 1070
 - I 1907
+- I 1957
 + I 1962
 - I 2007
 @ I 1962 blev de gravet ud.
 
 6 combine | Omtrent hvor længe lå skibene i fjorden, før de blev gravet ud?
-- Omkring 200 år
-- Omkring 500 år
+- Omkring 700 år
+- Omkring 1.000 år
 + Næsten 900 år
-- Over 1.000 år
+- Omkring 1.150 år
 @ Omkring år 1070 var de blevet sænket med vilje
 @ I 1962 blev de gravet ud.
 
 7 word | "Kopierne bliver sejlet på rigtige togter." Hvad betyder "togter" her?
 - Kapsejladser
 + Lange sørejser
-- Udstillinger
-- Prøveture i havnen
+- Krigstogter med våben
+- Opvisninger for publikum
 @ Kopierne bliver sejlet på rigtige togter.
 
 8 interpret | Hvorfor bygger museet kopier efter de gamle metoder?
-- For at sælge dem til turister
+- For at vise publikum, hvordan skibene så ud som nye
 + For at finde ud af, hvordan skibene virkede i virkeligheden
-- Fordi de gamle skibe er gået i stykker
-- For at kunne bruge dem i krig
+- Fordi de fundne skibe er for skrøbelige til at udstille
+- For at bevare håndværket, så det ikke bliver glemt
 
 9 interpret | Hvad kan man slutte om en knarr ud fra teksten?
-- Den havde mange mænd til at ro.
+- Den var hurtigere end et langskib, fordi den var tungere.
 + Der var mere plads til last end til mennesker.
-- Den blev brugt til overraskende angreb.
-- Den kunne kun sejle på floder.
+- Den blev mest brugt på floderne inde i landet.
+- Den kunne både sejles og ros af mange mand.
 @ De blev brugt til at fragte varer som tømmer, pelse og salt, og de havde kun få mands besætning.
 
 10 text click | Klik på den sætning, der forklarer, hvorfor vikingerne kunne nå så langt.

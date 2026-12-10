@@ -41,8 +41,8 @@ Har du ønsker til menuen? Læg en seddel i den grønne kasse ved udgangen. Hver
 1 find | Hvornår har kantinen åbent?
 + Fra klokken 9.30 til 13.00
 - Fra klokken 8.00 til 13.00
-- Fra klokken 9.30 til 15.00
-- Kun i frokostpausen
+- Fra klokken 9.30 til 12.30
+- Fra klokken 10.00 til 13.00
 @ fra klokken 9.30 til 13.00
 
 2 find | Hvad koster tomatsuppen?
@@ -85,25 +85,25 @@ Har du ønsker til menuen? Læg en seddel i den grønne kasse ved udgangen. Hver
 - Med elevkort
 - Med MobilePay
 + Med kontanter
-- Med telefonen
+- Med både elevkort og MobilePay
 @ Vi tager ikke imod kontanter.
 
 8 word | Hvad betyder det at lave mad "fra bunden"?
-+ At lave den selv af råvarer i stedet for at købe den færdig
-- At lave den i en stor gryde
-- At lave den om morgenen
-- At lave den uden kød
++ At lave den selv af råvarer
+- At lave den efter gamle opskrifter
+- At lave den med økologiske varer
+- At lave den sammen med eleverne
 @ Vi laver al maden fra bunden
 
 9 interpret | Hvorfor skal man helst give besked dagen før om en allergi?
-+ Så kantinen kan nå at lave en ret uden det, man ikke tåler
-- Så kantinen kan tage ekstra betaling
-- Fordi kantinen er lukket om morgenen
-- Fordi allergier er forbudt i kantinen
++ Så kantinen kan nå at lave en ret til en
+- Så kokkene kan skrive allergien på menuen
+- Fordi eleverne fra 9. klasse kun laver mad om mandagen
+- Fordi kantinen først åbner klokken 9.30
 @ hvis du giver besked dagen før
 
 10 text | Hvad er formålet med teksten?
-+ At informere eleverne om mad, priser og regler i kantinen
-- At få eleverne til at spise mere frugt
-- At fortælle om økologi
-- At få eleverne til at lave mad selv
++ At informere om mad, priser og regler
+- At få eleverne til at spise sundere mad i skolen
+- At få flere elever til at vælge madkundskab
+- At samle elevernes ønsker til nye retter

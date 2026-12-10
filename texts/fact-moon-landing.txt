@@ -21,64 +21,64 @@ Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. M
 1 find | Hvornår landede de første mennesker på Månen?
 - Den 20. juli 1961
 + Den 20. juli 1969
-- I 1957
-- I 1972
+- Den 20. juli 1957
+- Den 20. juli 1972
 @ Den 20. juli 1969
 
 2 find | Hvor mange mennesker så med i fjernsynet?
-- Omkring 6 millioner
 - Omkring 60 millioner
+- Omkring 300 millioner
 + Omkring 600 millioner
-- Omkring 6 milliarder
+- Omkring 1 milliard
 @ omkring 600 millioner mennesker
 
 3 word | Hvad betyder "grynede" billeder?
-+ Utydelige billeder med mange små prikker
-- Farvestrålende billeder
-- Billeder taget om natten
-- Billeder i slowmotion
+- Billeder i sort og hvid
++ Utydelige billeder med små prikker
+- Billeder, der hakker
+- Billeder taget langt væk fra
 @ På de grynede billeder
 
 4 combine | Hvorfor lovede Kennedy at lande et menneske på Månen?
-+ Sovjetunionen var kommet først med både en satellit og et menneske i rummet.
-- Han ville selv rejse til Månen.
-- Sovjetunionen havde allerede landet på Månen.
-- Forskerne havde fundet guld på Månen.
+- Amerikanerne ville finde ud af, hvad Månen var lavet af.
++ Sovjetunionen var kommet først ud i rummet.
+- Sovjetunionen havde planer om at lande på Månen samme år.
+- Han ville vise, at USA havde verdens største raket.
 @ I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden, og i 1961 blev en sovjetisk kosmonaut det første menneske i rummet.
 
 5 word | Hvad betyder "før årtiet var omme"?
 + Før de ti år var gået
-- Før året var slut
-- Før han døde
-- Før raketten var bygget
+- Før året var omme
+- Før han ikke var præsident mere
+- Inden for de næste tyve år
 @ før årtiet var omme
 
 6 find | Hvad lavede Michael Collins, mens de andre var på Månen?
-- Han tog billeder på overfladen.
+- Han tog billeder fra stigen ved landingsfartøjet.
 + Han blev i rumskibet, der kredsede om Månen.
-- Han ventede på Jorden.
-- Han satte flaget op.
+- Han fulgte landingen fra kontrolrummet på Jorden.
+- Han samlede sten nær landingsstedet.
 @ blev den tredje, Michael Collins, i rumskibet, der kredsede om Månen
 
 7 find | Hvor længe var astronauterne ude på overfladen?
 - Cirka tre døgn
 + Cirka to en halv time
 - Cirka en halv time
-- Cirka ti timer
+- Cirka seks timer
 @ i cirka to en halv time
 
 8 combine | Hvorfor er fodsporene der sandsynligvis stadig?
-+ Der er ingen vind eller regn, der kan fjerne dem.
-- Astronauterne har beskyttet dem.
-- Månen er lavet af hård sten.
-- Andre astronauter har gjort dem dybere.
+- Ingen har været på Månen siden 1972.
++ Der er ingen vind eller regn.
+- Månens støv er hårdt som beton.
+- Landingsstedet er fredet.
 @ På Månen er der ingen luft og derfor heller ingen vind eller regn.
 
 9 interpret | Hvad mente Armstrong med "et kæmpe spring for menneskeheden"?
-+ At det var en stor begivenhed for alle mennesker, ikke kun for ham
-- At han hoppede meget højt på Månen
-- At USA havde vundet over alle andre lande
-- At Månen var et farligt sted
++ At det var en stor begivenhed for alle mennesker
+- At USA nu var foran Sovjetunionen i kapløbet
+- At mennesker snart ville kunne bo på Månen
+- At rejsen havde været lang og farlig
 @ men et kæmpe spring for menneskeheden
 
 10 text click | Klik på den sætning, der fortæller, hvad landene planlægger nu.

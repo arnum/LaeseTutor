@@ -33,58 +33,58 @@ Vi kan ændre vilkårene. Ved større ændringer giver vi dig besked i appen min
 
 2 combine | Hvem kan sende beskeder til en bruger på 14 år?
 + Kun personer, brugeren har godkendt
-- Alle brugere af Klippr
-- Kun brugere under 16 år
-- Ingen, før brugeren fylder 16
+- Kun brugere, der også er under 16 år
+- Alle, der følger brugeren
+- Kun brugerens forældre
 @ kun personer, du har godkendt, kan sende dig beskeder
 
 3 word | Hvad betyder det, at du "accepterer" vilkårene?
-+ At du siger ja til at følge dem
-- At du har læst dem højt
-- At du kan ændre dem
-- At du får penge for dem
++ At du siger ja til dem
+- At du har læst dem grundigt
+- At du har forstået dem
+- At du har fået dem forklaret
 @ accepterer du disse vilkår
 
 4 combine | Hvad må Klippr gøre med dine offentlige videoer, hvis du ikke ændrer noget i indstillingerne?
 + Bruge dem i reklamer for Klippr
-- Sælge dem til andre virksomheder
-- Eje dem for altid
-- Slette dem efter 30 dage
+- Dele dem med virksomheder, der driver appen
+- Beholde dem, efter du har slettet dem
+- Sælge dem videre til andre apps
 @ Vi må også bruge offentlige videoer i reklamer for Klippr, medmindre du har slået det fra i indstillingerne.
 
 5 interpret | Hvorfor kan en slettet video stadig findes på nettet?
-+ Andre brugere kan have gemt eller delt kopier af den.
-- Klippr gemmer alle videoer for altid.
-- Det tager over et år at slette en video.
-- Videoer kan ikke slettes på Klippr.
+- Klippr gemmer en kopi af den i 30 dage.
++ Andre kan have gemt eller delt den.
+- Klippr har stadig ret til at vise den.
+- Videoer i reklamer kan ikke slettes.
 @ Kopier, som andre brugere har gemt eller delt, kan vi dog ikke fjerne.
 
 6 find | Hvad bruger Klippr oplysningerne om, hvad du ser, til?
-+ At vælge, hvilke videoer og reklamer du får vist
-- At sælge dem til andre
-- At finde ud af, hvor du bor
-- At lave nye regler
++ At vælge, hvad du får vist
+- At sælge dem til reklamefirmaer
+- At finde ud af, om du overholder reglerne
+- At lave statistik over, hvad unge kan lide
 @ Det bruger vi til at vælge, hvilke videoer og reklamer du får vist.
 
 7 word | Hvad betyder "uden varsel"?
 + Uden at give besked først
-- Uden at det koster noget
-- Uden grund
-- Uden at spørge forældrene
+- Uden at give en grund
+- Uden at man kan klage
+- Uden at slette videoerne
 @ lukke din profil uden varsel
 
 8 find | Hvor lang tid før en større ændring af vilkårene får man besked?
 - 30 dage
 + Mindst 14 dage
-- 16 dage
-- Man får ikke besked.
+- Mindst 7 dage
+- Mindst 16 dage
 @ mindst 14 dage før
 
 9 interpret | Hvad er der grund til at være kritisk over for i vilkårene?
-+ At appen samler mange oplysninger om, hvad man ser og kan lide
-- At man skal være 13 år
-- At man ikke må mobbe andre
-- At man kan få en kopi af sine oplysninger
+- At profilen er privat, til man fylder 16
++ At appen samler meget om, hvad man ser
+- At man ikke må bruge musik uden rettigheder
+- At man kan bede om en kopi af sine oplysninger
 
 10 text click | Klik på den sætning, der siger, at du stadig har ejerskab over dine videoer.
 @ Du ejer stadig de videoer, du lægger op.

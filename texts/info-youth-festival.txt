@@ -33,9 +33,9 @@ Har du spørgsmål under festivalen, så kig efter de frivillige i gule veste. F
 ---
 1 find | Hvem kan deltage i festivalen?
 + Unge mellem 13 og 17 år
-- Alle over 13 år
-- Unge mellem 15 og 18 år
-- Familier med børn
+- Unge mellem 13 og 18 år
+- Unge mellem 15 og 17 år
+- Unge mellem 12 og 17 år
 @ for unge mellem 13 og 17 år
 
 2 find | Hvornår spiller rapperen Kaja?
@@ -46,56 +46,56 @@ Har du spørgsmål under festivalen, så kig efter de frivillige i gule veste. F
 @ 20.00 Rapperen Kaja på Storescenen
 
 3 combine | Hvor mange timer er pladsen åben om lørdagen?
-- 6 timer
 - 9 timer
+- 10 timer
 + 11 timer
-- 13 timer
+- 12 timer
 @ 12.00 Pladsen åbner
 @ 23.00 Festivalen lukker
 
 4 combine | Hvor meget sparer man ved at købe et partoutarmbånd frem for to endagsbilletter?
-- Ingenting
-+ 50 kr.
 - 100 kr.
++ 50 kr.
 - 150 kr.
+- 25 kr.
 @ Et partoutarmbånd til begge dage koster 250 kr. Endagsbilletter koster 150 kr.
 
 5 word | Hvad betyder "først-til-mølle-princippet"?
 + Dem, der kommer først, får pladserne.
-- Man skal møde op ved møllen.
+- Dem, der har tilmeldt sig, får pladserne.
 - Pladserne bliver trukket lod om.
-- De ældste får plads først.
+- Dem med armbånd får pladserne først.
 @ efter først-til-mølle-princippet
 
 6 word | Hvad betyder "uden refusion af billetten"?
-- Man får en ny billet.
-+ Man får ikke pengene for billetten tilbage.
-- Man skal betale billetten igen.
-- Billetten bliver flyttet til næste år.
+- Uden at man kan bruge billetten igen
++ Uden at man får pengene tilbage
+- Uden at man kan købe en ny billet
+- Uden at man kan klage over det
 @ bliver bortvist uden refusion af billetten
 
 7 interpret | Hvorfor kan endagsbilletter først købes efter den 1. juni, hvis der er flere tilbage?
-+ Arrangørerne vil først sælge så mange armbånd til begge dage som muligt.
-- Festivalen varer kun én dag før juni.
-- Programmet bliver først lavet i juni.
-- Endagsbilletter er dyrere end armbånd.
++ Armbåndene til begge dage skal sælges først.
+- Hovednavnet bliver først afsløret i juni.
+- Workshopperne skal først have tilmeldinger.
+- Der er færre pladser på festivalen om fredagen.
 
 8 find | Hvor kan forældre vente under festivalen?
-- På festivalpladsen ved Lillescenen
+- I et telt ved siden af Lillescenen
 + I forældrecaféen ved indgangen
-- I førstehjælpsteltet
-- Ved Storescenen
+- I et område bag Storescenen
+- I caféen ved havnen
 @ indrettet en forældrecafé ved indgangen
 
 9 interpret | Hvorfor nævner teksten, at unge frivillige har stået for alt fra musik til indretning?
 + For at vise, at festivalen er lavet af unge for unge
-- For at undskylde, hvis noget går galt
-- For at forklare, hvorfor billetterne er dyre
-- For at sige, at de voksne ikke har hjulpet
+- For at forklare, at festivalen ikke har kostet kommunen noget
+- For at takke de frivillige for et års arbejde med festivalen
+- For at få flere unge til at melde sig som frivillige næste år
 @ en gruppe frivillige unge, som har stået for alt fra valg af musik til indretning af pladsen
 
 10 text | Hvilken slags tekst er det?
-- En anmeldelse af sidste års festival
-+ Et program og praktisk information til gæsterne
-- En nyhedsartikel om en ulykke
-- Et debatindlæg om festivaler
+- En anmeldelse af festivalen
++ Et program med praktisk information
+- En nyhed om festivalens hovednavn
+- En invitation til de frivillige

@@ -7,7 +7,7 @@ const VARIANTS = {
     name: "Overblik",
     about: "Kort tid til teksten: få overblikket fra overskrifter og første linjer. Detaljerne finder du, når du svarer.",
   },
-  pacer: { name: "Tempo", about: "En markering går linje for linje i et fast tempo. Hold trit, og spring ikke tilbage." },
+  pacer: { name: "Tempo", about: "En markering går linje for linje i et jævnt tempo. Hold trit, og spring ikke tilbage." },
 };
 
 let RS = null; // the round on screen: { t, phase, qi, picks, showText, lay, timers }
@@ -52,8 +52,9 @@ function roundOpen() {
   for (const [, c, i] of r.ev) {
     if (c === "qlist" || c === "read" || c === "qs") phase = c;
     if (c === "n") qi = nextQuestion(t, i, r);
+    if (c === "q" && phase === "qs" && t.qs[i].kind !== "gap") qi = i; // the questions may be taken in any order
   }
-  RS = { t, phase, qi, picks: [], showText: false, lay: layoutNow(), timers: [] };
+  RS = { t, phase, qi, list: false, picks: [], showText: false, lay: layoutNow(), timers: [] };
   const a = r.ans[qi];
   if (Array.isArray(a)) RS.picks = a.slice();
   roundFrame();
@@ -70,7 +71,8 @@ function roundFrame() {
     <header class="rbar">
       <button class="icon" id="rquit" title="Afbryd runden" aria-label="Afbryd runden">✕</button>
       <span class="rmeta">${esc(GENRES[t.genre])} · ${esc(LEVELS[t.level])}${r.first ? "" : " · læst før"}</span>
-      ${pacer ? `<span class="pace"><button class="icon" id="slower" aria-label="Langsommere">−</button><span id="wpm">${r.pace}</span><button class="icon" id="faster" aria-label="Hurtigere">+</button></span>` : ""}
+      ${pacer ? `<span class="pace" title="Markørens fart"><button class="icon" id="slower" aria-label="Langsommere">−</button><span><b id="wpm">${r.pace}</b> ord/min</span><button class="icon" id="faster" aria-label="Hurtigere">+</button></span>` : ""}
+      ${r.variant === "skim" ? `<span class="pace" title="Tiden til teksten svarer til denne fart"><b>${r.pace}</b> ord/min</span>` : ""}
       <span class="clock" id="clock">0:00</span>
       <button class="icon" id="rpause" title="Pause" aria-label="Pause">❚❚</button>
     </header>
@@ -114,7 +116,7 @@ function roundShow() {
   const t = RS.t,
     r = REC.cur,
     el = $("#round");
-  const q = RS.phase === "qs" ? t.qs[RS.qi] : null;
+  const q = RS.phase === "qs" && !RS.list ? t.qs[RS.qi] : null;
   el.className = `round ${RS.lay} ph-${RS.phase}${RS.showText ? " show-text" : ""}${q && q.kind === "click" ? " clickq" : ""}`;
   $("#tpane").classList.toggle("picking", !!(q && q.kind === "click"));
   const qp = $("#qpane"),
@@ -142,10 +144,18 @@ function roundShow() {
     qp.innerHTML =
       r.variant === "qfirst"
         ? stemsHtml(t, "Spørgsmålene, mens du læser:")
-        : `<p class="hint">${esc(VARIANTS[r.variant].about)}</p>`;
+        : `<p class="hint">${esc(VARIANTS[r.variant].about)}</p>${paceHint(t, r)}`;
     ft.innerHTML = `<button class="btn primary" id="act">Til spørgsmålene</button>`;
     $("#act").onclick = toQuestions;
   } else questionShow();
+}
+
+// The speed of Tempo or Overblik, said plainly: how fast, where it comes from, and the overview's time
+function paceHint(t, r) {
+  if (r.variant !== "pacer" && r.variant !== "skim") return "";
+  const from = r.paceAuto ? "følger dit læsetempo" : "fast fart, sat i Indstillinger";
+  const time = r.variant === "skim" ? ` Tid til teksten: ${Math.round((t.words / r.pace) * 60)} sek.` : "";
+  return `<p class="pacenow">Fart: <b><span id="pacenowv">${r.pace}</span> ord/min</b> (<span id="pacefrom">${from}</span>).${time}</p>`;
 }
 
 function stemsHtml(t, lead) {
@@ -158,20 +168,23 @@ function toQuestions() {
   REC.ev("qs");
   RS.phase = "qs";
   RS.qi = firstQuestion(RS.t);
+  RS.list = false;
   RS.picks = [];
   RS.showText = false;
   $("#tpane").scrollTop = 0;
   roundShow();
 }
 
-// The question on screen
+// The question on screen, or the overview of them all. The questions can be taken in any order: a number in the row
+// at the top (or ‹ and Næste) goes to another, an answer can be changed until the round is handed in, from the
+// overview.
 function questionShow() {
+  if (RS.list) return overviewShow();
   const t = RS.t,
     r = REC.cur,
     i = RS.qi,
     q = t.qs[i];
   const list = askedQs(t, r),
-    n = list.length,
     k = list.indexOf(i) + 1;
   // the order on screen is kept with the record, so it is the same after a reload
   if (q.kind === "mc" || q.kind === "order") {
@@ -199,38 +212,94 @@ function questionShow() {
         return `<button class="opt ord${p >= 0 ? " sel" : ""}" data-o="${o}"><b>${p >= 0 ? p + 1 : ""}</b>${esc(q.items[o])}</button>`;
       })
       .join("")}</div>`;
-  $("#qpane").innerHTML = `<p class="qnum">Spørgsmål ${k} af ${n}</p><p class="stem">${esc(q.q)}</p>${body}`;
+  $("#qpane").innerHTML = `${qnavHtml(list, r, i)}<p class="qnum">Spørgsmål ${k} af ${list.length}</p><p class="stem">${esc(q.q)}</p>${body}`;
   $("#qpane")
     .querySelectorAll(".opt")
     .forEach((b) => (b.onclick = () => optTap(+b.dataset.o)));
+  qnavBind();
   // the chosen sentence, shown in the text
   document.querySelectorAll("#text .s.chosen").forEach((s) => s.classList.remove("chosen"));
   if (q.kind === "click" && r.ans[i] != null) $(`#text .s[data-s="${r.ans[i]}"]`).classList.add("chosen");
 
-  const last = nextQuestion(t, i, r) < 0,
-    answered = r.ans[i] != null;
+  const last = nextQuestion(t, i, r) < 0;
   const textBtn =
     RS.lay === "tabs" && q.kind !== "click"
       ? `<button class="btn" id="tog">${RS.showText ? "Til spørgsmålet" : "Se teksten"}</button>`
       : "";
-  $("#rfoot").innerHTML = `${textBtn}<button class="btn primary" id="act"${answered ? "" : " disabled"}>${last ? "Færdig" : "Næste"}</button>`;
+  $("#rfoot").innerHTML = `${textBtn}<button class="btn" id="prev" aria-label="Forrige spørgsmål" title="Forrige spørgsmål"${
+    k === 1 ? " disabled" : ""
+  }>‹</button><button class="btn primary" id="act">${last ? "Oversigt" : "Næste"}</button>`;
   if (textBtn)
     $("#tog").onclick = () => {
       RS.showText = !RS.showText;
       REC.ev("txt", RS.showText ? 1 : 0);
       roundShow();
     };
+  $("#prev").onclick = () => questionGo(list[k - 2]);
+  $("#act").onclick = () => questionGo(last ? "list" : nextQuestion(t, i, r));
+}
+
+// The row of question numbers: answered ones filled, the one on screen marked; ☰ the overview
+function qnavHtml(list, r, cur) {
+  return `<nav class="qnav" aria-label="Spørgsmålene">${list
+    .map(
+      (j, k) =>
+        `<button class="qn${j === cur ? " on" : ""}${r.ans[j] != null ? " done" : ""}" data-j="${j}" aria-label="Spørgsmål ${k + 1}${
+          r.ans[j] != null ? ", besvaret" : ""
+        }"${j === cur ? ' aria-current="true"' : ""}>${k + 1}</button>`
+    )
+    .join("")}<button class="qn all${cur == null ? " on" : ""}" data-j="list" aria-label="Oversigt" title="Oversigt">☰</button></nav>`;
+}
+function qnavBind() {
+  $("#qpane")
+    .querySelectorAll("[data-j]")
+    .forEach((b) => (b.onclick = () => questionGo(b.dataset.j === "list" ? "list" : +b.dataset.j)));
+}
+
+// Leaves the question on screen (or the overview) for question j, or for the overview ("list")
+function questionGo(j) {
+  if (j === RS.qi && !RS.list) return;
+  if (RS.showText) {
+    RS.showText = false;
+    REC.ev("txt", 0);
+  }
+  if (!RS.list) REC.ev("n", RS.qi);
+  if (j === "list") {
+    RS.list = true;
+    REC.ev("ov");
+  } else {
+    RS.list = false;
+    RS.qi = j;
+    const a = REC.cur.ans[j];
+    RS.picks = Array.isArray(a) ? a.slice() : [];
+  }
+  roundShow();
+  $("#qpane").scrollTop = 0;
+}
+
+// The overview: every question, answered or not; one is opened with a tap, and the round is handed in here
+function overviewShow() {
+  const t = RS.t,
+    r = REC.cur,
+    list = askedQs(t, r),
+    done = list.filter((j) => r.ans[j] != null).length;
+  document.querySelectorAll("#text .s.chosen").forEach((s) => s.classList.remove("chosen"));
+  $("#qpane").innerHTML = `${qnavHtml(list, r, null)}<p class="qnum">Oversigt</p>
+    <p class="hint">Tryk på et spørgsmål for at svare eller rette. Aflever, når du er færdig.</p>
+    <ol class="qlist">${list
+      .map(
+        (j, k) =>
+          `<li><button class="qrow${r.ans[j] != null ? " done" : ""}" data-j="${j}"><b>${k + 1}</b><span>${esc(t.qs[j].q)}</span><i>${
+            r.ans[j] != null ? "Besvaret" : "Mangler"
+          }</i></button></li>`
+      )
+      .join("")}</ol>`;
+  qnavBind();
+  $("#rfoot").innerHTML = `<span class="count">${done} af ${list.length} besvaret</span><button class="btn primary" id="act">Aflever</button>`;
   $("#act").onclick = () => {
-    if (RS.showText) {
-      RS.showText = false;
-      REC.ev("txt", 0);
-    }
-    REC.ev("n", i);
-    if (last) return roundEnd();
-    RS.qi = nextQuestion(t, i, r);
-    RS.picks = [];
-    roundShow();
-    $("#qpane").scrollTop = 0;
+    const left = list.length - done;
+    if (left && !confirm(`Du mangler ${left} svar. Aflever alligevel?`)) return;
+    roundEnd();
   };
 }
 
@@ -254,7 +323,7 @@ function textTap(e) {
   if (!REC.running()) return;
   const gap = e.target.closest(".gap");
   if (gap && RS.phase === "read") return gapMenu(gap);
-  const q = RS.phase === "qs" && RS.t.qs[RS.qi];
+  const q = RS.phase === "qs" && !RS.list && RS.t.qs[RS.qi];
   if (q && q.kind === "click") {
     const s = e.target.closest(".s");
     if (!s) return;
@@ -389,6 +458,9 @@ function pacerSpeed(d) {
   r.pace = Math.max(80, Math.min(600, r.pace + d));
   REC.ev("pace", r.pace);
   $("#wpm").textContent = r.pace;
+  if ($("#pacenowv")) $("#pacenowv").textContent = r.pace;
+  if ($("#pacefrom")) $("#pacefrom").textContent = "justeret af dig";
+  if (r.paceAuto) return; // following your læsetempo: the fixed speed in the settings stays as it is
   const S = settings();
   S.pacerWpm = r.pace;
   saveSettings(S);

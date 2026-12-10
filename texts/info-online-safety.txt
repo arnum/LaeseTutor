@@ -28,58 +28,58 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 ---
 1 find | Hvad er det vigtigste ved en stærk adgangskode ifølge teksten?
 + At den er lang
-- At den har mange tal
-- At den er let at gætte
-- At den bliver skiftet hver dag
+- At den har både tal og tegn
+- At den bliver skiftet tit
+- At den er svær at huske
 @ En stærk adgangskode er lang.
 
 2 combine | Hvorfor skal man ikke bruge samme adgangskode flere steder?
-+ Hvis én tjeneste bliver hacket, kan de andre også blive det.
-- Man kan ikke huske så mange koder.
-- Tjenesterne tillader det ikke.
-- Det gør adgangskoden kortere.
+- Så er den lettere for andre at gætte.
++ Bliver én tjeneste hacket, kan de andre også blive det.
+- Tjenesterne kan se hinandens adgangskoder.
+- Så virker totrinsbekræftelsen ikke.
 @ Hvis én tjeneste bliver hacket, kan de andre ellers også blive det.
 
 3 word | Hvad er "totrinsbekræftelse"?
-+ At man skal bruge både sin adgangskode og en kode på telefonen
-- At man skal logge ind to gange om dagen
-- At to venner skal godkende en profil
-- At man har to adgangskoder
+- At man skal skrive sin adgangskode to gange
++ At man bruger sin adgangskode og en kode fra telefonen
+- At en voksen skal godkende, at man logger ind
+- At man skal svare på et hemmeligt spørgsmål
 @ Med totrinsbekræftelse skal du både bruge din adgangskode og en kode, du får på din telefon
 
 4 combine | Hvorfor hjælper totrinsbekræftelse, hvis nogen kender ens adgangskode?
-+ De mangler stadig koden fra ens telefon.
-- Adgangskoden bliver skiftet automatisk.
-- Profilen bliver slettet.
-- De kan kun se ens venners opslag.
++ De mangler koden fra ens telefon.
+- Adgangskoden bliver skiftet, når nogen prøver.
+- Man får besked, så man kan slette profilen.
+- De kan kun logge ind på ens egen telefon.
 @ Selv hvis nogen kender din adgangskode, kan de så ikke komme ind.
 
 5 find | Hvad skal man tjekke, når man lægger billeder op?
-- Om billedet er skarpt
+- Om der er andre med på billedet
 + Om ens placering bliver vist
-- Om ens venner er online
-- Om billedet har mange likes
+- Om billedet kan deles videre
+- Om alle kan se billedet
 @ om din placering bliver vist
 
 6 interpret | Hvorfor nævner teksten en lærer eller en fremtidig arbejdsgiver?
-+ For at få læseren til at tænke på, at opslag kan blive set af andre senere
-- Fordi lærere holder øje med elevernes profiler
-- Fordi arbejdsgivere ejer de sociale medier
-- For at sige, at man ikke må dele noget
++ Fordi det, man deler, kan blive set af andre senere
+- Fordi lærere og arbejdsgivere tjekker unges profiler
+- Fordi det er dem, der bestemmer reglerne for nettet
+- Fordi man ikke må dele noget om sin skole
 @ Ville jeg være okay med, at min lærer eller en fremtidig arbejdsgiver så det?
 
 7 word | Hvad betyder "presserende"?
-+ At noget skal gøres meget hurtigt
-- At noget er sjovt
-- At noget er langt
-- At noget er hemmeligt
++ At noget skal gøres hurtigt
+- At noget virker truende
+- At noget ser officielt ud
+- At noget er skrevet forkert
 @ Er en besked mærkelig eller presserende
 
 8 find | Hvad vil svindlerne have dig til?
+- At sende dem billeder af dig selv
 + At klikke på et link og skrive din adgangskode
-- At købe noget i en butik
-- At slette din profil
-- At lægge billeder op
+- At slå totrinsbekræftelse fra
+- At dele deres opslag med dine venner
 @ De vil have dig til at klikke på et link og skrive din adgangskode.
 
 9 find order | Sæt rådene i den rækkefølge, de står i teksten.
@@ -91,7 +91,7 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 @ Brug en stærk adgangskode
 
 10 text | Hvordan er teksten bygget op?
-+ En kort indledning, fem nummererede råd og et sidste råd
-- En fortælling om en, der blev hacket
-- En diskussion for og imod sociale medier
-- En liste med regler fra en skole
+- En historie om en, der blev hacket, og hvad hun lærte
++ En indledning, fem nummererede råd og et sidste råd
+- En liste med regler, som skolen har vedtaget
+- Spørgsmål fra unge og svar fra en ekspert
