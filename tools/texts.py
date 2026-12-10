@@ -79,13 +79,19 @@ class TextError(Exception):
     pass
 
 
-LONGEST_MAX = 3  # questions a text may have where the right option is the longest (by chance: about 1 in 4)
+LONGEST_MAX = 3  # questions a text may have where the right option is the longest, or the shortest (by chance: about 1 in 4)
 
 
 def longest_right(q):
     """Whether the right option is longer than every wrong one."""
     n = [len(o) for o in q["opts"]]
     return n[q["ok"]] > max(n[:q["ok"]] + n[q["ok"] + 1:])
+
+
+def shortest_right(q):
+    """Whether the right option is shorter than every wrong one."""
+    n = [len(o) for o in q["opts"]]
+    return n[q["ok"]] < min(n[:q["ok"]] + n[q["ok"] + 1:])
 
 
 def parse(path):
@@ -234,12 +240,13 @@ def parse(path):
         warns.append(f"{nwords} words (a round fits in about five minutes at {WORDS_RANGE[0]}-{WORDS_RANGE[1]})")
     if not QUESTIONS_RANGE[0] <= len(qs) <= QUESTIONS_RANGE[1]:
         warns.append(f"{len(qs)} questions (usually {QUESTIONS_RANGE[0]}-{QUESTIONS_RANGE[1]})")
-    # the right option must not give itself away by its length (guessing the longest should not pay)
+    # the right option must not give itself away by its length (guessing the longest, or the shortest, should not pay)
     mc = [q for q in qs if q["kind"] == "mc"]
-    longest = [i + 1 for i, q in enumerate(qs) if q in mc and longest_right(q)]
-    if len(longest) > LONGEST_MAX:
-        warns.append(f"the right option is the longest in {len(longest)} of {len(mc)} multiple-choice questions "
-                     f"({', '.join(map(str, longest))}); at most {LONGEST_MAX}")
+    for name, test in (("longest", longest_right), ("shortest", shortest_right)):
+        hits = [i + 1 for i, q in enumerate(qs) if q in mc and test(q)]
+        if len(hits) > LONGEST_MAX:
+            warns.append(f"the right option is the {name} in {len(hits)} of {len(mc)} multiple-choice questions "
+                         f"({', '.join(map(str, hits))}); at most {LONGEST_MAX}")
     if errs:
         raise TextError(f"{tid}:\n  " + "\n  ".join(errs))
     return {
@@ -295,8 +302,10 @@ def main():
                   + (f"  outside:{sum(1 for q in t['qs'] if q.get('outside'))}" if any(q.get("outside") for q in t["qs"]) else ""))
     if "--list" in sys.argv:
         mc = [q for t in texts for q in t["qs"] if q["kind"] == "mc"]
-        print(f"the right option is the longest in {sum(map(longest_right, mc))} of {len(mc)} multiple-choice questions"
-              f" ({100 * sum(map(longest_right, mc)) // max(1, len(mc))} %; by chance about 25 %)")
+        for name, test in (("longest", longest_right), ("shortest", shortest_right)):
+            k = sum(map(test, mc))
+            print(f"the right option is the {name} in {k} of {len(mc)} multiple-choice questions"
+                  f" ({100 * k // max(1, len(mc))} %; by chance about 25 %)")
     want = bank_js(texts)
     have = open(OUT, encoding="utf-8").read() if os.path.exists(OUT) else ""
     if "--check" in sys.argv:

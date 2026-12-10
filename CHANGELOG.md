@@ -33,12 +33,13 @@ the build you have.
   will not import the new ones).
 
 ### Changed
-- **The options give less away** (factual and information texts so far): in many questions the right option was
-  the longest and most careful, and the wrong ones were silly, so you could guess 7 of 10 without reading. The wrong
-  options are now near misses taken from the text (other numbers, other days, other reasons it mentions), and the
-  right one is no longer the longest more than 3 times in a text. `tools/texts.py` warns when a text breaks that,
-  and `--list` gives the share for all texts (68 % before, chance is about 25 %). The debates, stories and cloze
-  texts are still to do.
+- **The options give less away,** in all 80 texts: in many questions the right option was the longest and most
+  careful, and the wrong ones were silly, so you could guess 7 of 10 without reading. The wrong options are now near
+  misses taken from the text (other numbers, other days, other reasons it mentions). The right one is the longest
+  in 16 % of the questions (68 % before) and the shortest in 24 % (chance is about 25 %); `tools/texts.py` warns
+  when a text has it longest, or shortest, more than 3 times, and `--list` gives both shares. The cloze texts' wrong
+  words are now the same kind of word and fit the sentence, so the gap needs the text around it ("samle penge ind",
+  not "samle sne ind"). Rounds already read on these texts are marked in the review as read before the text changed.
 - **Søg has real statistics,** as effective speed has: a chart of each drill (seconds a word, lower is better) with
   your normal, the trend (your last 10 against the 10 before), and the median wrong taps. Before, it said only how
   many drills you had done. After a drill: faster than how many of your 10 drills before it.

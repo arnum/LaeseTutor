@@ -16,69 +16,69 @@ Lommeregneren gjorde ikke eleverne dårligere til matematik, fordi skolen lærte
 ---
 1 text | Hvem har skrevet teksten?
 + En dansklærer
-- En elev
-- En programmør
+- En skoleleder
 - En matematiklærer
+- En it-ekspert
 @ Kronik af Helle Vang, dansklærer og censor
 
 2 find | Hvornår kom lommeregneren ind i skolerne?
-- I 1950'erne
+- I 1960'erne
 + I 1970'erne
+- I 1980'erne
 - I 1990'erne
-- For ti år siden
 @ Da lommeregneren kom ind i skolerne i 1970'erne
 
 3 combine | Hvorfor mener forfatteren, at et forbud ikke virker?
-+ Programmerne er overalt, man kan ikke kontrollere eleverne derhjemme, og kun de ærlige rammes.
-- Eleverne vil ikke respektere lærerne.
-- Det er ulovligt at forbyde programmer.
-- Programmerne er for dyre at forbyde.
+- Eleverne vil bare bruge programmerne i skolen alligevel.
++ Det kan ikke kontrolleres og rammer kun de ærlige.
+- Programmerne bliver hele tiden bedre til at skjule sig.
+- Lærerne kan ikke se forskel på elevens og maskinens tekst.
 @ Programmerne findes på enhver telefon, og det er umuligt at kontrollere, hvad eleverne laver derhjemme. Et forbud vil kun ramme de ærlige.
 
 4 interpret | Hvad mener forfatteren med, at skrivning "er en måde at tænke på"?
-+ Man bliver klogere på sine egne tanker, når man selv skal formulere dem.
-- Man skal tænke, før man skriver.
-- Det er lettere at tænke end at skrive.
-- Gode tænkere skriver altid pænt.
+- Man skal have tænkt en tanke helt færdig, før man skriver den ned.
++ Man tænker tanken til ende, når man selv formulerer den.
+- Man viser læreren, hvad man ved, når man skriver.
+- Man lærer at stave og formulere sig ved at skrive meget.
 @ Det er en måde at tænke på.
 
 5 find | Hvor skal den vigtigste skrivning ifølge forfatteren foregå?
 - Derhjemme
 + I skolen
-- På biblioteket
-- I programmerne
+- Til prøverne
+- I lektiecaféen
 @ Den vigtigste skrivning skal foregå i skolen
 
 6 combine | Hvilke måder at bruge programmerne på foreslår forfatteren?
-+ At få forklaret begreber, få modspil og finde fejl i egne tekster
-- At skrive stile og opsummere romaner
-- At løse fysikopgaver og snyde til prøver
-- At oversætte tekster og lave lektier
+- At opsummere romaner og forklare begreber
++ At forklare begreber, give modspil og finde fejl
+- At give modspil og skrive første udkast
+- At finde fejl og løse fysikopgaver
 @ til at få forklaret et begreb, til at få modspil på deres argumenter eller til at finde fejl i en tekst, de selv har skrevet
 
 7 word | Hvad betyder "modspil" i teksten?
-+ Modargumenter, der udfordrer ens egne
-- Et spil mod computeren
-- Musik i baggrunden
-- Hjælp til at stave
++ Argumenter, der udfordrer ens egne
+- Hjælp til at gøre argumenterne længere
+- Eksempler, der støtter ens mening
+- Rettelser af stavefejl i teksten
 @ til at få modspil på deres argumenter
 
 8 interpret | Hvorfor sammenligner forfatteren med lommeregneren?
-+ For at vise, at skolen før har lært eleverne at bruge et nyt værktøj fornuftigt
-- For at sige, at lommeregneren var farligere
-- For at foreslå et forbud mod lommeregnere
-- For at vise, at matematik er vigtigere end dansk
+- For at vise, at lærerne også dengang tog fejl af et forbud
++ Skolen har før lært eleverne at bruge et nyt værktøj.
+- For at vise, at eleverne til sidst glemte at regne selv
+- For at vise, at nye værktøjer altid bliver forbudt først
 @ Lommeregneren gjorde ikke eleverne dårligere til matematik
 
 9 word | Hvad betyder "dømmekraft"?
-+ Evnen til at vurdere, hvad der er rigtigt at gøre
-- Retten til at straffe nogen
-- Evnen til at regne hurtigt
-- En regel fra skolen
++ Evnen til at vurdere, hvad der er klogt
+- Evnen til at se, om en tekst er skrevet af en maskine
+- Retten til at bestemme over andre
+- Evnen til at følge skolens regler
 @ Den samme dømmekraft skal vi nu lære dem
 
 10 text | Hvordan er teksten bygget op?
-+ Et historisk eksempel, to løsninger, der afvises, og forfatterens eget forslag
-- En historie om en elev, der snyder
-- En liste med regler for brug af programmer
-- Et interview med en elev og en lærer
+- Fordele og ulemper ved kunstig intelligens, og en konklusion
++ Et eksempel, to løsninger, der afvises, og et forslag
+- En beskrivelse af problemet og et krav om et forbud
+- Forfatterens oplevelser som censor og hvad hun lærte

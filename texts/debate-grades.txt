@@ -15,68 +15,68 @@ Nogle vil sige, at karakterer forbereder os på livet, hvor vi også bliver vurd
 Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have det at vide på en måde, der hjælper os videre.
 ---
 1 find | Hvad vil Freja have?
-+ At karaktererne i grundskolen afskaffes, undtagen ved afgangsprøverne
 - At alle karakterer afskaffes, også ved afgangsprøverne
-- At eleverne selv giver karakterer
-- At lærerne skriver kortere kommentarer
++ Ingen karakterer, undtagen ved afgangsprøverne
+- At karaktererne kun gives ved afslutningen af hvert skoleår
+- At eleverne selv vælger, om de vil have karakter
 @ Derfor mener jeg, at karaktererne i grundskolen skal afskaffes, bortset fra ved afgangsprøverne.
 
 2 interpret | Hvad vil Freja vise med eksemplet om lærerens lange kommentar?
-+ At karakteren tager al opmærksomheden fra det, der kunne hjælpe eleven
-- At lærerne skriver for lange kommentarer
-- At eleverne er dovne
-- At lærerne bruger for lidt tid på opgaverne
+- At lærerne bruger for meget tid på at skrive kommentarer
++ At tallet tager opmærksomheden fra hjælpen
+- At kommentarerne ofte er for svære at forstå
+- At eleverne ikke har tid til at læse kommentarer
 @ Den lange kommentar, læreren har brugt en halv time på at skrive, læser næsten ingen.
 
 3 combine | Hvorfor er en kommentar mere nyttig end et 7-tal ifølge Freja?
-+ Kommentaren viser, præcis hvad hun skal arbejde med.
-- Kommentaren er længere.
-- Et 7-tal er en dårlig karakter.
-- Kommentaren er skrevet i hånden.
++ Den viser, hvad hun skal arbejde med.
+- Den er mere retfærdig end et tal.
+- Den kan ikke sammenlignes med andres.
+- Den giver ikke ondt i maven.
 @ Når jeg får et 7-tal, ved jeg ikke, hvad jeg skal gøre for at blive bedre.
 @ ved jeg præcis, hvad jeg skal arbejde med
 
 4 find | Hvad tyder undersøgelser på?
-+ Elever, der kun får skriftlig feedback, lærer mere.
-- Elever, der får karakterer, lærer mere.
-- Karakterer giver bedre trivsel.
-- Feedback har ingen betydning.
+- Elever, der får både feedback og karakter, lærer mest.
++ Elever med kun skriftlig feedback lærer mere.
+- Elever, der får karakter, afleverer oftere.
+- Elever lærer mere af mundtlig end skriftlig feedback.
 @ elever, der kun får skriftlig feedback, lærer mere end elever, der får både feedback og karakter
 
 5 word | Hvad betyder "præstationspres"?
-+ Følelsen af hele tiden at skulle klare sig godt
-- En prøve, man skal bestå
-- En slags lektie
-- At man er træt
++ At føle, man skal klare sig godt
+- At have for mange afleveringer på én gang
+- At være bange for at tale foran klassen
+- At skulle sammenligne sig med andre
 @ føler et stort præstationspres
 
 6 combine | Hvilket eksempel giver Freja på, at karakterer kan skade trivslen?
-+ Nogle elever vil hellere lade være med at aflevere end få et dårligt tal.
-- Nogle elever får for høje karakterer.
-- Nogle lærere giver forkerte karakterer.
-- Nogle elever snyder til prøverne.
+- Nogle elever sammenligner deres tal i frikvarteret.
++ Nogle afleverer hellere ikke end at få et dårligt tal.
+- Nogle elever får ondt i maven før prøverne.
+- Nogle elever snyder for at få bedre karakterer.
 @ Jeg kender elever, der hellere vil lade være med at aflevere end risikere et dårligt tal.
 
 7 find | Hvilke to modargumenter nævner Freja?
-+ At karakterer forbereder til livet, og at de motiverer
-- At karakterer er billige, og at de er hurtige
-- At forældre vil have dem, og at lærerne kan lide dem
-- At de er en tradition, og at de er retfærdige
++ At de forbereder til livet og motiverer
+- At de er retfærdige, og at de motiverer
+- At de forbereder til livet, og at forældrene vil have dem
+- At de gør det let at sammenligne elever, og at de motiverer
 @ Nogle vil sige, at karakterer forbereder os på livet
 @ Andre siger, at karakterer motiverer.
 
 8 interpret | Hvordan svarer Freja på, at karakterer motiverer?
-+ Det gælder måske for de dygtigste, men ikke for mange andre.
-- Hun er helt enig.
-- Hun siger, at ingen bliver motiveret af karakterer.
-- Hun svarer ikke på det.
+- Hun siger, at ingen bliver motiveret af et tal.
++ Måske for de dygtigste, men ikke for mange andre.
+- Hun er enig, men mener, at trivslen er vigtigere.
+- Hun siger, at feedback motiverer endnu mere.
 @ Det gør de måske for dem, der i forvejen får høje karakterer. Men for mange andre virker de modsat.
 
 9 word | Hvad betyder "afskaffes"?
-+ Fjernes, så det ikke findes mere
-- Ændres lidt
-- Gøres strengere
-- Gives oftere
++ Fjernes helt
+- Udskydes til senere
+- Erstattes af noget nyt
+- Ændres
 @ skal afskaffes
 
 10 text click | Klik på den sætning, hvor Freja gør det klart, at hun ikke er imod at vide, hvordan man klarer sig.

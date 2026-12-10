@@ -18,71 +18,71 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 ---
 1 find | Hvornår er billedet taget?
 + Den sommer, fortælleren fyldte tolv
-- Sidste jul
-- Den dag, faren flyttede ud
-- Da Ditte blev født
+- Den sommer, fortælleren fyldte elleve
+- Den sommer, faren flyttede ud
+- Den sommer, Ditte fyldte tolv
 @ Det er taget den sommer, jeg fyldte tolv
 
 2 find | Hvad holder billedet fast på køleskabet?
-- En tegnestift
+- En magnet formet som en appelsin
 + En magnet formet som en citron
-- Et stykke tape
-- En ramme
+- En magnet formet som en sol
+- En magnet fra Løkken
 @ holdt fast af en magnet formet som en citron
 
 3 combine | Hvilke detaljer på billedet antyder, at familien ikke var så glad, som den ser ud?
-+ Afstanden mellem forældrene, og at fortælleren kigger op på sin far
-- At alle smiler, og at solen skinner
-- At Ditte holder en citron
-- At billedet er taget på en strand
+- At Ditte ikke smiler, og at far kigger væk
++ Afstanden mellem forældrene og blikket op på far
+- At mor står lidt fremme, og at far ser træt ud
+- At ingen kigger ind i kameraet
 @ Der er en hånds bredde mellem min mor og min far.
 @ jeg kigger ikke ind i kameraet, men op på min far, som om jeg vil sikre mig, at han stadig er der
 
 4 interpret | Hvad betyder det, at "billedet har erstattet dagen"?
-+ Fortælleren husker kun billedet og ikke det, der skete den dag.
-- Billedet er blevet byttet ud med et nyt.
-- Fortælleren har mistet billedet.
-- Dagen var vigtigere end billedet.
++ Fortælleren husker kun billedet, ikke dagen.
+- Fortælleren vil hellere huske billedet end dagen.
+- Billedet viser dagen bedre, end den var.
+- Fortælleren har glemt, hvem der tog billedet.
 @ efterhånden har billedet erstattet dagen
 
 5 combine | Omtrent hvor gammel var fortælleren, da faren flyttede ud?
 + Tolv eller tretten år
+- Elleve år
 - Otte år
-- Seksten år
-- Det kan man ikke regne ud
+- Fjorten år
 @ Det er taget den sommer, jeg fyldte tolv
 @ Min far flyttede ud otte måneder senere.
 
 6 interpret | Hvad viser det, at farens sko "bare ikke længere" stod i entréen?
-+ At bruddet skete stille, uden store scener
-- At faren havde glemt sine sko
-- At moren havde smidt skoene ud
-- At faren kom tilbage igen
+- At faren flyttede, mens fortælleren var i skole
++ At bruddet skete stille
+- At moren havde ryddet op efter ham
+- At ingen havde fortalt fortælleren noget
 @ En dag stod hans sko der bare ikke længere i entréen
 
 7 word | Hvad betyder "dramatiske scener"?
-+ Voldsomme optrin med råb og følelser
-- Scener fra et teaterstykke
-- Glade øjeblikke
-- Stille samtaler
++ Voldsomme optrin
+- Lange skænderier
+- Triste afskeder
+- Pinlige øjeblikke
 @ Der var ingen dramatiske scener som i film.
 
 8 interpret | Hvorfor står moren "med ryggen til", da hun svarer?
-+ Måske vil hun ikke vise sine følelser.
-- Hun er vred på fortælleren.
-- Hun hører ikke spørgsmålet.
-- Hun har travlt med at dække bord.
++ Måske vil hun skjule sine følelser.
+- Hun har travlt med maden og hører ikke efter.
+- Hun synes, spørgsmålet er dumt.
+- Hun vil ikke vække gamle skænderier.
 @ Hun stod med ryggen til og rørte i sovsen.
 
 9 interpret | Hvad mener fortælleren med, at "et sekund også tæller"?
-+ At et lykkeligt øjeblik er ægte, selv om det ikke varede
-- At familien altid har været lykkelig
-- At billedet blev taget meget hurtigt
-- At tiden går for stærkt
+- At familien burde have taget flere billeder
++ At et kort lykkeligt øjeblik er ægte
+- At skilsmissen kom meget hurtigt
+- At man skal nyde øjeblikket, mens det er der
 @ Og at et sekund også tæller.
 
 10 text | Hvordan er fortællingen fortalt?
-+ Af en jeg-fortæller, der ser tilbage på sin barndom
-- Af en fortæller, der ved alt om alle personerne
-- Af moren, mens det sker
-- Som en dagbog fra den dag, billedet blev taget
+- Af en jeg-fortæller, mens det sker
++ Af en jeg-fortæller, der ser tilbage
+- Af moren, der ser tilbage
+- Af en fortæller, der ved alt

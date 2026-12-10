@@ -25,51 +25,51 @@ Moren så på uret og derefter på sin datter. Så lagde hun armene om hende.
 – Ja, sagde hun. Det kan man godt.
 ---
 1 find | Hvor fandt Sofie uret?
-+ I en skotøjsæske i morfars klædeskab
-- I morfars vestelomme
-- I en skuffe i køkkenet
-- Hos urmageren
++ I en skotøjsæske i klædeskabet
+- I en skuffe i morfars skrivebord
+- I lommen på morfars vest
+- I en æske på mormors natbord
 @ Det lå i en skotøjsæske øverst i morfars klædeskab
 
 2 find | Hvad viste uret, da Sofie fandt det?
 - 21.32
 + Ti minutter over fire
-- Halv seks
-- Kvart over ti
+- Ti minutter i fire
+- Kvart over fire
 @ Viserne stod stille på ti minutter over fire.
 
 3 word | Hvad er "initialer"?
 + Forbogstaverne i et navn
-- Et mønster
-- En dato
-- Et kælenavn
+- Et broderet mønster
+- En hilsen syet i stof
+- Et lille familievåben
 @ pakket ind i et lommetørklæde med hans initialer
 
 4 combine | Hvorfor græd Sofie ikke til begravelsen?
-+ Det føltes ikke rigtigt, at morfar var død.
-- Hun var vred på sin morfar.
-- Hun ville være stærk for sin far.
-- Hun havde allerede grædt meget før.
+- Hun ville være stærk for sin mormor.
++ Det føltes ikke, som om morfar var død.
+- Hun havde grædt meget, før begravelsen.
+- Hun skammede sig over at græde foran de andre.
 @ tænkt, at det ikke føltes rigtigt. Det var, som om morfar bare var gået ud for at fodre fuglene og snart ville komme tilbage.
 
 5 interpret | Hvorfor betyder lyden af uret så meget for Sofie?
-+ Den minder hende om at sidde hos morfar som lille.
-- Hun kan godt lide gamle ure.
-- Den hjælper hende med at falde i søvn.
-- Hun er bange for, at uret er i stykker.
++ Den minder hende om at sidde hos morfar.
+- Den viser, at uret ikke er gået i stykker alligevel.
+- Den får hende til at tænke på begravelsen igen.
+- Den betyder, at hun har fået uret til at virke.
 @ Lyden var den samme som den, hun kunne huske fra hans vestelomme
 
 6 interpret | Hvorfor begynder Sofie at græde, da uret er gået i stå igen?
-+ Det får hende til at forstå, at morfar ikke kommer tilbage.
-- Hun er bange for, at mormor bliver vred.
-- Hun er træt, fordi hun har sovet dårligt.
-- Hun tror, hun har ødelagt uret.
++ Hun forstår, at morfar ikke kommer igen.
+- Hun er bange for, at hun har ødelagt det.
+- Hun er skuffet over, at det kun gik et par timer.
+- Hun tænker på, at mormor vil blive ked af det.
 
 7 word | Hvad betyder "en klump i halsen"?
-+ En følelse af, at man er ved at græde
-- At man har ondt i halsen
-- At man har slugt noget
-- At man er sulten
++ En følelse af at være ved at græde
+- En følelse af at være bange
+- En følelse af at være vred
+- En følelse af at have ondt i halsen
 @ Først som en klump i halsen
 
 8 find order | Sæt begivenhederne i den rækkefølge, de sker.
@@ -81,13 +81,13 @@ Moren så på uret og derefter på sin datter. Så lagde hun armene om hende.
 @ Det var Sofie, der fandt uret.
 
 9 interpret | Hvad kan ønsket om at få uret lavet være et tegn på?
-+ At Sofie vil holde minderne om morfar levende
-- At Sofie vil sælge uret
-- At Sofie ikke kan lide sin telefon
-- At Sofie er vred på sin mor
++ At Sofie vil holde minderne levende
+- At Sofie vil have et ur, hun kan bruge til hverdag
+- At Sofie vil gøre mormor glad igen
+- At Sofie ikke vil tale om morfar mere
 
 10 text outside | Hvilken slags tekst er det?
 + En novelle
+- En erindring
+- Et eventyr
 - En nyhed
-- En vejledning
-- Et læserbrev

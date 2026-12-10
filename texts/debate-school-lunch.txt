@@ -22,66 +22,66 @@ Jeg håber, at politikerne lytter. Giv os mad i skolen. Så skal vi nok give jer
 ---
 1 find | Hvem har skrevet indlægget?
 + Amira fra 8.a
-- En lærer
-- En politiker
-- En mor
+- En lærer i 8.a
+- En mor til en elev i 8.a
+- Elevrådet i 8.a
 @ Af Amira, 8.a
 
 2 find | Hvad er Amiras holdning?
-+ Alle skoler skal give eleverne et gratis, sundt måltid hver dag.
-- Eleverne skal selv købe mad i kiosken.
-- Madpakker skal forbydes.
-- Skoledagen skal være kortere.
+- Skolerne skal sælge sund mad billigt i kiosken.
++ Alle skoler skal give et gratis, sundt måltid.
+- Forældrene skal have hjælp til sunde madpakker.
+- Kiosken skal kun sælge sund mad.
 @ Derfor mener jeg, at alle skoler skal give eleverne et gratis, sundt måltid hver dag.
 
 3 interpret | Hvorfor begynder Amira med at fortælle om hovedpine klokken halv tolv?
-+ For at vise et problem fra sin egen hverdag, som læseren kan forestille sig
-- Fordi hun er syg
-- For at klage over sin lærer
-- For at forklare, hvad klokken er
++ For at vise problemet fra sin egen hverdag
+- For at vise, at mange i klassen er syge om formiddagen
+- For at vise, at frokostpausen ligger for sent på dagen
+- For at klage over, at kiosken sælger usund mad
 @ Klokken er halv tolv, og jeg har ondt i hovedet.
 
 4 find | Hvilke lande nævner Amira som eksempler?
 - Norge og Sverige
 + Sverige og Finland
-- Finland og Island
-- Tyskland og Sverige
+- Finland og Norge
+- Danmark og Sverige
 @ I Sverige og Finland har alle elever fået gratis skolemad i mange år.
 
 5 combine | Hvad har lærerne i de lande oplevet?
-+ Eleverne er mere rolige og kan koncentrere sig længere.
-- Eleverne spiser mindre slik.
-- Eleverne får bedre karakterer i idræt.
-- Eleverne kommer tidligere i skole.
+- Eleverne er gladere og får bedre karakterer.
++ Eleverne er roligere og koncentrerer sig længere.
+- Eleverne spiser også sundere derhjemme.
+- Eleverne kommer sjældnere for sent.
 @ eleverne er mere rolige og kan holde koncentrationen længere om eftermiddagen
 
 6 combine | Hvorfor mener Amira, at skolemad er mere retfærdigt?
-+ Alle får det samme, så ingen behøver at skamme sig eller være sultne.
-- Det er billigere for skolen.
-- Forældrene får mere tid.
-- Lærerne kan spise med.
+- Forældrene sparer penge til madpakker.
++ Alle får det samme, så ingen skammer sig.
+- Alle elever skal spise på samme tid.
+- Skolen kan selv bestemme, hvad der er sundt.
 @ Når alle får det samme at spise, er der ingen, der skal skamme sig over deres mad, og ingen, der går sultne rundt.
 
 7 find | Hvilke to modargumenter nævner Amira?
-+ At det er for dyrt, og at det er forældrenes ansvar
-- At maden er usund, og at eleverne ikke vil spise den
-- At der ikke er plads, og at det tager for lang tid
-- At lærerne ikke vil, og at eleverne vil have madpakker
++ At det er dyrt, og at det er forældrenes ansvar
+- At det er dyrt, og at eleverne ikke vil spise maden
+- At det er forældrenes ansvar, og at madpakker er sundere
+- At det tager tid fra timerne, og at det er dyrt
 @ Nogle siger, at det er for dyrt.
 @ Andre siger, at det er forældrenes ansvar at give børnene mad.
 
 8 word | Hvad betyder "ansvar" her?
-+ Noget, man har pligt til at sørge for
-- En regel i skolen
-- En slags mad
-- En undskyldning
++ Noget, man skal sørge for
+- Noget, man har ret til
+- Noget, man selv vælger
+- Noget, man betaler for
 @ det er forældrenes ansvar
 
 9 interpret | Hvad mener Amira med "Så skal vi nok give jer noget igen"?
-+ At eleverne vil lære mere og gøre det bedre, hvis de får mad
-- At eleverne vil betale for maden
-- At eleverne vil lave mad til politikerne
-- At eleverne vil stemme på politikerne
+- At eleverne vil hjælpe med at lave maden i skolen
++ At eleverne vil lære mere
+- At eleverne vil spise op og ikke smide mad ud
+- At eleverne vil stemme på de politikere, der lytter
 @ Så skal vi nok give jer noget igen.
 
 10 text outside | Hvilken slags tekst er det?

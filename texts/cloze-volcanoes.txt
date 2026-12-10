@@ -2,14 +2,14 @@ title: Når jorden spyr ild
 genre: cloze
 level: 2
 ---
-Langt under vores fødder er Jorden så varm, at sten kan smelte. Den smeltede sten kaldes magma. Når magmaen presser sig op gennem en {{sprække|sky|skov}} i jordskorpen, opstår der et vulkanudbrud. Så snart magmaen når overfladen, kalder man den lava.
+Langt under vores fødder er Jorden så varm, at sten kan smelte. Den smeltede sten kaldes magma. Når magmaen presser sig op gennem en {{sprække|kilde|sø}} i jordskorpen, opstår der et vulkanudbrud. Så snart magmaen når overfladen, kalder man den lava.
 
-Der findes omkring 1.500 aktive vulkaner på Jorden. De fleste ligger langs kanten af de store plader, som jordskorpen er delt {{op|ned|over}} i. Pladerne bevæger sig langsomt, kun nogle få centimeter om året – omtrent lige så hurtigt, som dine negle {{vokser|synger|smelter}}.
+Der findes omkring 1.500 aktive vulkaner på Jorden. De fleste ligger langs kanten af de store plader, som jordskorpen er delt {{op|af|over}} i. Pladerne bevæger sig langsomt, kun nogle få centimeter om året – omtrent lige så hurtigt, som dine negle {{vokser|klippes|bøjer}}.
 
-Ikke alle udbrud er ens. Nogle vulkaner sender tynd lava ud, der flyder roligt ned ad siderne. Andre eksploderer med enorm {{kraft|frygt|ro}} og sender aske flere kilometer op i luften. Det afhænger blandt andet af, hvor meget gas der er i magmaen.
+Ikke alle udbrud er ens. Nogle vulkaner sender tynd lava ud, der flyder roligt ned ad siderne. Andre eksploderer med enorm {{kraft|ro|stilhed}} og sender aske flere kilometer op i luften. Det afhænger blandt andet af, hvor meget gas der er i magmaen.
 
-Island er et af de steder i verden, hvor man {{oftest|sjældent|aldrig}} ser udbrud. Øen ligger nemlig præcis dér, hvor to plader trækker sig væk fra hinanden. I 2010 gik vulkanen Eyjafjallajökull i udbrud. Asken spredte sig over store dele af Europa, og i flere dage måtte tusindvis af fly blive på {{jorden|vandet|månen}}.
+Island er et af de steder i verden, hvor man {{oftest|sjældent|aldrig}} ser udbrud. Øen ligger nemlig præcis dér, hvor to plader trækker sig væk fra hinanden. I 2010 gik vulkanen Eyjafjallajökull i udbrud. Asken spredte sig over store dele af Europa, og i flere dage måtte tusindvis af fly blive på {{jorden|himlen|vandet}}.
 
-Vulkaner kan være farlige, men de er også nyttige. Asken gør jorden meget {{frugtbar|farlig|flydende}}, og derfor bor mange landmænd tæt på vulkaner, selv om det er risikabelt. På Island bruger man desuden varmen fra undergrunden til at {{opvarme|afkøle|male}} huse og drivhuse.
+Vulkaner kan være farlige, men de er også nyttige. Asken gør jorden meget {{frugtbar|tør|hård}}, og derfor bor mange landmænd tæt på vulkaner, selv om det er risikabelt. På Island bruger man desuden varmen fra undergrunden til at {{opvarme|afkøle|bygge}} huse og drivhuse.
 
-Forskerne kan i dag ofte se et udbrud komme. De måler små jordskælv og holder øje med, om vulkanen {{hæver|tørrer|græder}} sig. Men helt præcist kan ingen sige, {{hvornår|hvorhen|hvilken}} den næste vulkan vågner.
+Forskerne kan i dag ofte se et udbrud komme. De måler små jordskælv og holder øje med, om vulkanen {{hæver|sænker|lukker}} sig. Men helt præcist kan ingen sige, {{hvornår|hvorfor|hvordan}} den næste vulkan vågner.

@@ -17,68 +17,68 @@ Jeg er ikke imod grøntsager. Min mor laver tit vegetarlasagne, og den er rigtig
 Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevrådet. Og hvis det bliver til et ja, så lad os i det mindste få nogle ordentlige portioner.
 ---
 1 text | Hvad vil Oliver med sit indlæg?
-+ Overbevise læseren om, at kødfri mandag er en dårlig idé
-- Fortælle, hvordan man laver vegetarlasagne
-- Klage over sin fodboldtræner
-- Fortælle om klimaet
+- Få flere vegetarretter i kantinen
++ Overbevise om, at kødfri mandag er dårligt
+- Få kantinen til at lave større portioner hver dag
+- Forklare, hvorfor kød er bedre for klimaet
 @ Jeg synes, det er en dårlig idé, og jeg vil forklare hvorfor.
 
 2 find | Hvem har besluttet, at der skal være kødfri mandag?
-- Kantinedamen
+- Kantinen
 - Elevrådet
 + Skolebestyrelsen
-- Klimaministeren
+- Skolelederen
 @ Det har skolebestyrelsen besluttet.
 
 3 find | Hvorfor kan elever, der vil spise grønt, allerede gøre det?
 + Der er en vegetarret hver dag.
-- De kan tage madpakke med.
-- Kantinen har en salatbar.
-- De kan gå ud og købe mad.
+- Der er en stor salatbar hver dag.
+- Der er grøn mad om fredagen.
+- De kan få vegetarlasagne.
 @ Vi har allerede en vegetarret hver dag.
 
 4 combine | Hvorfor er det et problem for Oliver, at han ikke bliver mæt?
-+ Han spiller meget fodbold og har brug for energi.
-- Han kan ikke lide bønner.
-- Han har ikke råd til at købe mere.
-- Han skal til eksamen.
+- Han har ikke penge til at købe ekstra mad.
++ Han spiller meget fodbold.
+- Han kan ikke lide bønnesalat.
+- Han skal have frokost før klokken elleve.
 @ Jeg spiller fodbold tre gange om ugen, og jeg har brug for meget energi.
 
 5 word | Hvad betyder "en dråbe i havet"?
-+ Så lidt, at det næsten ikke betyder noget
-- Noget, der er vigtigt for havet
-- Noget, man ikke kan se
-- En stor forandring
++ Så lidt, at det ikke betyder noget
+- En start, der kan vokse sig stor
+- Noget, der kun virker for en tid
+- Noget, der er umuligt at måle
 @ det er en dråbe i havet
 
 6 combine | Hvad er Olivers tre argumenter imod kødfri mandag?
-+ Kantinen skal ikke bestemme, man bliver ikke mæt, og det hjælper ikke klimaet meget.
-- Det er for dyrt, det smager dårligt, og det er usundt.
-- Vegetarmad er kedeligt, lærerne er imod, og forældrene er imod.
-- Der er ingen vegetarret, portionerne er for store, og det tager for lang tid.
+- Det smager dårligt, man bliver ikke mæt, og eleverne er ikke spurgt.
++ Ikke kantinens sag, ikke mæt, hjælper ikke klimaet.
+- Der er allerede vegetarret, portionerne er små, og det er for dyrt.
+- Kantinen bestemmer for meget, maden er kedelig, og det hjælper ikke.
 @ For det første er det ikke kantinens opgave at bestemme, hvad vi spiser.
 @ For det andet bliver mange af os ikke mætte.
 @ For det tredje tror jeg ikke, at det hjælper klimaet ret meget.
 
 7 interpret | Hvorfor fortæller Oliver om sin mors vegetarlasagne?
-+ For at vise, at han ikke er imod grøntsager, men imod beslutningen
-- For at rose sin mor
-- For at foreslå lasagne i kantinen hver dag
-- For at vise, at han selv er vegetar
+- For at foreslå, at kantinen laver den om mandagen
++ Han er ikke imod grønt, men imod beslutningen.
+- For at vise, at han spiser grønt derhjemme hver uge
+- For at vise, at vegetarmad kan mætte en fodboldspiller
 @ Jeg er ikke imod grøntsager.
 
 8 find | Hvad foreslår Oliver?
-- At kantinen lukker om mandagen
-+ At eleverne stemmer om det i elevrådet
-- At der kun skal være kød i kantinen
-- At forældrene bestemmer
+- At kødfri mandag bliver frivillig
++ At elevrådet stemmer om det
+- At der kun er grønt en gang om måneden
+- At forældrene bliver spurgt
 @ Lad os stemme om kødfri mandag i elevrådet.
 
 9 word | "Hvorfor skal alle andre tvinges til det?" Hvad betyder "tvinges"?
-- Inviteres
-+ Blive nødt til, uden at have valgt det
-- Lære noget
-- Blive belønnet
+- Opfordres
++ Være nødt til
+- Overtales
+- Blive vænnet til
 @ Hvorfor skal alle andre tvinges til det?
 
 10 interpret click | Klik på den sætning, der viser, at Oliver måske kan gå med til en kødfri mandag.

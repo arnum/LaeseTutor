@@ -2,12 +2,12 @@ title: Biblioteket om natten
 genre: cloze
 level: 1
 ---
-I vores by har biblioteket fået en ny ordning. Nu kan man komme ind, også når der ikke er {{personale|vejr|trafik}} på arbejde. Man skal bare bruge sit sygesikringskort og en kode ved {{døren|bordet|vinduet}}. Ordningen hedder selvbetjening, og den har gjort biblioteket meget mere {{populært|sjældent|langsomt}}.
+I vores by har biblioteket fået en ny ordning. Nu kan man komme ind, også når der ikke er {{personale|frivillige|vagter}} på arbejde. Man skal bare bruge sit sygesikringskort og en kode ved {{døren|skranken|hylden}}. Ordningen hedder selvbetjening, og den har gjort biblioteket meget mere {{populært|stille|dyrt}}.
 
-Før lukkede biblioteket klokken seks om aftenen. Det passede dårligt til mange {{familier|træer|biler}}, som først havde tid efter aftensmaden. Nu er der åbent fra syv om morgenen til ti om aftenen. Man låner bøger ved en {{maskine|hylde|stol}}, som læser bøgernes stregkode.
+Før lukkede biblioteket klokken seks om aftenen. Det passede dårligt til mange {{familier|ældre|børnehaver}}, som først havde tid efter aftensmaden. Nu er der åbent fra syv om morgenen til ti om aftenen. Man låner bøger ved en {{maskine|skranke|bibliotekar}}, som læser bøgernes stregkode.
 
-Nogle var bange for, at der ville ske hærværk, når ingen voksne var til stede. Men det er ikke {{sket|lovet|solgt}}. Der hænger kameraer, og alle, der går ind, bliver registreret. Bibliotekaren fortæller, at brugerne passer godt på stedet. – Folk {{rydder|råber|regner}} faktisk mere op efter sig selv nu, siger hun.
+Nogle var bange for, at der ville ske hærværk, når ingen voksne var til stede. Men det er ikke {{sket|stoppet|forbudt}}. Der hænger kameraer, og alle, der går ind, bliver registreret. Bibliotekaren fortæller, at brugerne passer godt på stedet. – Folk {{rydder|pynter|åbner}} faktisk mere op efter sig selv nu, siger hun.
 
-Om aftenen sidder der ofte unge og laver lektier ved de store borde. Der er {{stille|koldt|mørkt}}, og internettet er gratis. Ældre borgere bruger især morgentimerne, hvor de læser {{aviser|sko|kager}} og drikker en kop kaffe fra automaten.
+Om aftenen sidder der ofte unge og laver lektier ved de store borde. Der er {{stille|travlt|mørkt}}, og internettet er gratis. Ældre borgere bruger især morgentimerne, hvor de læser {{aviser|lektier|prøver}} og drikker en kop kaffe fra automaten.
 
-Ordningen har dog også en {{ulempe|fordel|farve}}. Når der ikke er personale, kan man ikke få hjælp til at finde en bog. Derfor er der stadig bemandet åbent to {{eftermiddage|måneder|år}} om ugen, hvor man kan stille spørgsmål.
+Ordningen har dog også en {{ulempe|fordel|regel}}. Når der ikke er personale, kan man ikke få hjælp til at finde en bog. Derfor er der stadig bemandet åbent to {{eftermiddage|uger|måneder}} om ugen, hvor man kan stille spørgsmål.

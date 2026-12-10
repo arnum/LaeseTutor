@@ -33,69 +33,69 @@ Hun så på ham længe. Så smilede hun.
 1 find | Hvornår gik den sidste bus?
 - 22.47
 + 22.50
-- 23.20
+- 22.55
 - 23.00
 @ Den sidste bus hjem gik 22.50
 
 2 find | Hvad lavede Mikkel og Jonas, før Mikkel løb?
 + De så en film.
 - De spillede computer.
-- De lavede lektier.
 - De spiste aftensmad.
+- De hørte musik.
 @ Filmen er ikke engang halvvejs.
 
 3 combine | Hvorfor løb Mikkel i stedet for at sove hos Jonas?
+- Jonas' forældre ville ikke have gæster.
 + Han havde lovet sin mor at tage bussen.
-- Jonas ville ikke have ham til at sove der.
-- Han kunne ikke lide filmen.
-- Han skulle tidligt op.
+- Han havde ikke sine ting med til at sove.
+- Hans mor havde ringet efter ham.
 @ Han havde lovet sin mor at tage den. Han havde lovet det to gange.
 
 4 word | "bageren, der for længst var lukket". Hvad betyder "for længst"?
 + For lang tid siden
-- For altid
-- Lige nu
-- Snart
+- For hele natten
+- For sidste gang
+- For en kort tid
 @ der for længst var lukket
 
 5 interpret | Hvad fortæller det, at Mikkel "frøs alligevel", selv om det ikke var koldt?
-+ At han var nervøs og ked af situationen
+- At han var våd af regnen
++ At han havde det dårligt
+- At han var træt efter løbeturen
 - At han havde glemt sin jakke
-- At han var ved at blive syg
-- At det begyndte at sne
 @ Det var ikke særlig koldt, men han frøs alligevel.
 
 6 interpret | Hvorfor ringer Mikkel ikke til sin mor?
-+ Han vil ikke høre hende tale om tillid.
-- Hans telefon er løbet tør for strøm.
-- Han ved, at hun sover.
-- Han har ikke hendes nummer.
++ Han vil ikke høre om tillid.
+- Han vil ikke vække hende.
+- Han skammer sig over at have løbet.
+- Han regner med at gå hjem.
 @ Han hadede det der med tillid.
 
 7 find | Hvem samler Mikkel op?
 - Jonas' far
 + Pedellen Erik
-- Buschaufføren
-- Hans mor
+- En nabo fra Engvej
+- Hans lærer
 @ Det var pedellen, Erik
 
 8 combine | Hvorfor kender pedellen sikkert Mikkel?
-+ Han arbejder på den skole, Mikkel går på.
-- Han er Mikkels nabo.
-- Han er Jonas' far.
-- Han kører bussen om dagen.
+- Han bor også ude ved Engvej.
++ Han arbejder på Mikkels skole.
+- Han kender Mikkels mor.
+- Han så Mikkel løbe forbi.
 @ forbi skolen, hvor der kun var lys i pedellens vindue
 @ Det var pedellen, Erik
 
 9 interpret | Hvorfor smiler moren til sidst?
-+ Fordi Mikkel fortæller sandheden, selv om han kunne have løjet
-- Fordi hun er glad for, at bussen kom til tiden
-- Fordi hun ikke har lagt mærke til, hvad klokken er
-- Fordi hun synes, det er sjovt, at han løb
+- Hun er lettet over, at han kom sikkert hjem.
++ Han siger sandheden, selv om han kunne lyve.
+- Hun kan se, at hunden har slikket ham.
+- Hun synes, det er sjovt, at han missede den.
 @ Nej, sagde han. Jeg missede den.
 
 10 text | Hvad handler fortællingen især om?
-+ Ærlighed og tillid mellem en søn og hans mor
-- Hvordan man når en bus
-- Et venskab mellem to drenge
-- En hund, der finder vej hjem
+- At holde det, man har lovet
++ Ærlighed og tillid mellem søn og mor
+- Venlighed fra en fremmed
+- At komme for sent

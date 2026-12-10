@@ -21,31 +21,31 @@ Der var stille i røret. Så hørte jeg ham trække vejret.
 – Sælg det ikke endnu, sagde han. Jeg kommer i morgen.
 ---
 1 find | Hvor længe var det siden, fortælleren sidst havde været i huset?
-- Tre uger
-- Syv år
+- Ti år
+- Tolv år
 + Femten år
-- Et år
+- Tyve år
 @ Det var femten år siden, jeg sidst havde været her.
 
 2 word | Hvad betyder det, at haven var "groet til"?
-+ At planter og ukrudt havde bredt sig overalt
-- At den var blevet større
-- At den var blevet sået til
-- At den var blevet ryddet
++ At ukrudt havde bredt sig overalt
+- At træerne var blevet store og gamle
+- At haven var blevet tør og gul
+- At haven var blevet delt op
 @ haven var groet til med brændenælder
 
 3 combine | Hvorfor spillede familien kort i lyset fra en petroleumslampe?
 + Der var ikke strøm i huset.
-- Det var hyggeligere end elektrisk lys.
-- Far havde slukket for strømmen.
-- Lampen var en gave.
+- Strømmen var gået.
+- Lampen var den eneste, de havde med.
+- Det var en tradition fra mors barndom.
 @ fordi der ikke var strøm
 
 4 interpret | Hvad mener fortælleren med "Det var den slags sommer"?
-+ At sommeren føltes så tryg og lykkelig, at den syntes at være uden ende
-- At det regnede hele sommeren
-- At sommeren var kedelig
-- At der skete noget farligt den sommer
+- At sommeren var varm og lang, som somre var dengang
++ Så lykkelig, at den syntes at vare evigt
+- At sommeren var den sidste, før forældrene blev skilt
+- At sommeren var ligesom alle andre somre på øen
 @ Dengang troede jeg, at det ville vare evigt. Det var den slags sommer.
 
 5 find order | Sæt begivenhederne i den rækkefølge, de sker i fortællerens liv.
@@ -57,36 +57,36 @@ Der var stille i røret. Så hørte jeg ham trække vejret.
 @ Hver sommer i min barndom havde vi boet her i tre uger
 
 6 combine | Hvorfor er fortælleren kommet til øen?
-+ For at rydde huset, før det skal sælges
-- For at holde sommerferie
-- For at besøge sin far
-- For at male huset
+- For at sætte huset i stand, så det kan sælges
++ For at rydde huset før salget
+- For at se, om broren vil købe huset
+- For at holde ferie på øen igen
 @ Jeg var kommet for at rydde det, før det endelig skulle sælges.
 
 7 interpret | Hvorfor rører teksten på tegningen ved fortælleren?
-+ Den viser et barns tro på, at familien altid ville være sammen, og sådan gik det ikke.
-- Tegningen er meget flot.
-- Fortælleren har glemt, at familien havde et hus.
-- Fortælleren er ked af, at bogstaverne er skæve.
+- Fortælleren kan ikke huske at have tegnet den.
++ Barnets tro på familien holdt ikke.
+- Tegningen viser, hvor glad far var for huset.
+- Fortælleren savner at være syv år og ung.
 @ VI ER HER ALTID.
 
 8 interpret | Hvad betyder sætningen "Det var os, der havde forandret os"?
-+ At det ikke er stedet, men familien, der har ændret sig
-- At huset er blevet ombygget
-- At fortælleren er blevet ældre og har fået briller
-- At naboerne er flyttet
+- At huset trængte til at blive sat i stand
++ At det er familien, der har ændret sig
+- At fortælleren var blevet voksen og ville sælge
+- At øen var blevet til et andet sted
 @ Det var os, der havde forandret os.
 
 9 word | Hvad betyder "gulnet"?
 + Blevet gul af alder
-- Malet gul
-- Revet i stykker
-- Vådt
+- Blevet bleg af solen
+- Blevet fugtig og plettet
+- Blevet skør
 @ krøllet og gulnet
 
 10 interpret | Hvad viser brorens svar til sidst?
-+ At tegningen og stedet også betyder noget for ham, og at de måske kan finde hinanden igen
-- At han vil købe huset for at tjene penge
-- At han er vred på fortælleren
-- At han ikke vil tale med fortælleren
+- At han gerne vil have huset for sig selv
++ At stedet også betyder noget for ham
+- At han er ked af, at far er død
+- At han synes, fortælleren skal vente med at bestemme
 @ Sælg det ikke endnu, sagde han. Jeg kommer i morgen.

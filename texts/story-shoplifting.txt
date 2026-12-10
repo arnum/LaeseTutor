@@ -29,8 +29,8 @@ Jeg har tænkt på det svar mange gange siden.
 1 find | Hvor mange penge havde de to tilsammen?
 + Tyve kroner
 - Ti kroner
-- Halvtreds kroner
-- Ingen
+- Tolv kroner
+- Tredive kroner
 @ Vi havde tyve kroner tilsammen
 
 2 find | Hvornår opdagede fortælleren, hvad Liv havde gjort?
@@ -41,57 +41,57 @@ Jeg har tænkt på det svar mange gange siden.
 @ Det var først ude på fortovet, at jeg så det.
 
 3 combine | Hvordan forsvarer Liv sig?
-+ Butikken har så mange, at den aldrig opdager det.
-- Hun siger, at hun har betalt for den.
-- Hun siger, at fortælleren har stjålet den.
-- Hun siger, at den var gratis.
+- Hun siger, at hun ville betale for den næste gang.
++ De har så mange, at de ikke opdager det.
+- Hun siger, at alle andre gør det.
+- Hun siger, at den var for dyr at købe.
 @ De har tusindvis af dem. De opdager det aldrig.
 
 4 interpret | Hvad viser det, at fortælleren "nikkede de rigtige steder"?
-+ At fortælleren lader, som om alt er normalt, selv om tankerne er et helt andet sted
-- At fortælleren er enig med Liv
-- At fortælleren er træt
-- At fortælleren lytter meget opmærksomt
+- At fortælleren er enig med det, Liv siger
++ At fortælleren lader, som om alt er normalt
+- At fortælleren gerne vil skifte emne
+- At fortælleren er bange for at blive opdaget
 @ Jeg nikkede de rigtige steder.
 
 5 word | Hvad betyder det, at det "kørte rundt" indeni?
-+ At tankerne og følelserne var i uro
-- At fortælleren var køresyg
-- At fortælleren skulle med bussen
-- At fortælleren var glad
++ At tankerne var i uro
+- At fortælleren fik kvalme
+- At fortælleren var vred
+- At fortælleren ikke kunne huske noget
 @ Indeni kørte det rundt.
 
 6 combine | Hvilke to modsatte følelser har fortælleren over for Liv?
-+ Fortælleren er både imponeret og vred.
-- Fortælleren er både glad og træt.
-- Fortælleren er både bange og jaloux.
-- Fortælleren er både skuffet og ligeglad.
++ Både imponeret og vred
+- Både bange og jaloux
+- Både skuffet og ligeglad
+- Både stolt og flov
 @ Det værste var, at en del af mig var imponeret.
 @ Og en anden del af mig var vred på hende
 
 7 interpret | Hvorfor tænker fortælleren på ekspedienten?
-+ Fortælleren tænker på, at tyveriet går ud over et rigtigt menneske.
-- Fortælleren er forelsket i ekspedienten.
-- Ekspedienten har set det hele.
-- Fortælleren vil købe neglelak.
+- Ekspedienten kunne have set dem på kameraet.
++ Tyveriet rammer et rigtigt menneske.
+- Ekspedienten havde været venlig over for Liv.
+- Fortælleren vil gå tilbage og sige det til ham.
 @ Jeg tænkte på ekspedienten, en ung fyr med træt blik
 
 8 interpret | Hvad betyder det, at fortælleren "ikke helt kunne genkende" Liv?
-+ At Liv har vist en side, fortælleren ikke kendte
-- At Liv har ændret frisure
-- At det var mørkt i bussen
-- At læbestiften gjorde hende grim
++ Liv har vist en ny side.
+- Liv lignede sig selv mindre med læbestift.
+- Liv var begyndt at opføre sig voksent.
+- Liv havde ikke set fortælleren i lang tid.
 @ Og alligevel kunne jeg ikke helt genkende hende.
 
 9 interpret | Hvorfor tænker fortælleren mange gange på sit svar bagefter?
-+ Fortælleren fortryder at have sagt det, Liv ville høre, i stedet for det, fortælleren mente.
-- Fortælleren synes, svaret var morsomt.
-- Fortælleren har glemt, hvad der blev sagt.
-- Fortælleren er stolt af at have været ærlig.
+- Fortælleren er glad for at have holdt venskabet.
++ Fortælleren sagde ikke det, der blev ment.
+- Fortælleren er bange for, at Liv blev opdaget.
+- Fortælleren synes, læbestiften klædte Liv.
 @ Jeg har tænkt på det svar mange gange siden.
 
 10 text | Hvordan er fortællingen fortalt?
-+ Af en jeg-fortæller, der ser tilbage på det, der skete
-- Af Liv
-- Af ekspedienten
-- Af en fortæller, der ved, hvad alle tænker
+- Af Liv, der ser tilbage
++ Af en jeg-fortæller, der ser tilbage
+- Af en jeg-fortæller, mens det sker
+- Af en fortæller, der ved alt

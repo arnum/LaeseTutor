@@ -15,70 +15,70 @@ Tilhængerne henviser til forsøg i udlandet, hvor elever og lærere har været 
 Jeg er enig i, at skoledagen skal blive bedre. Mere bevægelse, mere variation og færre spildte minutter. Men løsningen er at gøre de fem dage bedre, ikke at fjerne en af dem.
 ---
 1 find | Hvem har skrevet indlægget?
-- En elev
+- En lærer
 + En skoleleder
 - En forsker
 - En forælder
 @ Af Henrik Vestergaard, skoleleder
 
 2 word | Hvad betyder "forjættende"?
-+ Lokkende og tillokkende
-- Kedeligt
-- Skræmmende
-- Gammeldags
++ Lokkende
+- Overraskende
+- Urealistisk
+- Klogt
 @ det lyder jo forjættende
 
 3 interpret | Hvorfor nævner Henrik først fordelene ved forslaget?
-+ For at vise, at han forstår, hvorfor nogle er for, før han argumenterer imod
-- Fordi han er for forslaget
-- Fordi han har skiftet mening
-- For at gøre indlægget længere
+- Fordi han selv var for forslaget, før han tænkte over det
++ For at vise, at han forstår dem, der er for
+- For at vise, at eleverne har gode argumenter, som han er enig i
+- Fordi det er dem, eleverne har skrevet til ham om
 @ En ekstra fridag hver uge, mere tid til familien, til fritidsjob og til at slappe af.
 
 4 combine | Hvorfor mener Henrik, at en firedagesuge giver længere skoledage?
-+ Eleverne skal stadig lære det samme, så undervisningen skal klemmes ind på færre dage.
-- Lærerne vil have mere tid.
-- Eleverne skal have flere fag.
-- Frikvartererne bliver længere.
+- Lærerne skal bruge fridagen på at forberede sig.
++ Det samme stof skal klemmes ind på fire dage.
+- Eleverne skal have mere bevægelse hver dag.
+- Lektierne skal laves i skolen i stedet.
 @ Hvis den samme mængde undervisning skal klemmes ind på fire dage, bliver hver skoledag længere.
 
 5 find | Hvad siger forskningen i læring ifølge Henrik?
-+ Små portioner fordelt over tid giver mere end store portioner på én gang.
-- Lange skoledage giver de bedste resultater.
-- Elever lærer mest om fredagen.
-- Fridage er altid gode for læring.
+- Lange skoledage giver bedre resultater, hvis der er pauser.
++ Små portioner over tid giver mere end store.
+- Elever lærer mest, når de har en fridag midt i ugen.
+- Trivsel betyder mere for læring end antallet af timer.
 @ Forskning i læring peger på, at små portioner fordelt over tid giver mere, end store portioner på én gang.
 
 6 combine | Hvorfor er en ekstra fridag ikke en gave for nogle elever?
-+ For dem er skolen stedet, hvor de får mad, en voksen der lytter, og ro.
-- De kan ikke lide at have fri.
-- De har fritidsjob.
-- De bor langt fra skolen.
+- De mister timer, de har brug for til de svære fag.
++ Skolen giver dem mad, en voksen og ro.
+- De skal passe søskende, når der ikke er skole.
+- De har for langt til et fritidsjob.
 @ For nogle er skolen det sted, hvor de får et ordentligt måltid, en voksen, der lytter, og ro til at lave lektier.
 
 7 word | Hvad betyder det, at billedet er "blandet"?
 + At resultaterne både er gode og dårlige
-- At billedet er i mange farver
-- At resultaterne er hemmelige
-- At der ikke er nogen resultater
+- At resultaterne er usikre, fordi forsøgene var små
+- At resultaterne er forskellige fra land til land
+- At der er for få resultater til at sige noget
 @ er billedet blandet
 
 8 find | Hvad er der sket med de faglige resultater nogle steder i udlandet?
-- De er steget for alle.
-+ De er faldet, især for de svageste elever.
-- De er uændrede.
-- De er steget for de svageste elever.
+- De er steget i starten og så faldet.
++ De er faldet, især for de svageste.
+- De er faldet, især for de dygtigste.
+- De er steget sammen med trivslen.
 @ nogle steder er de faglige resultater faldet, især for de svageste elever
 
 9 interpret | Hvad er Henriks egen løsning?
-+ At gøre de fem skoledage bedre
-- At indføre firedagesugen som forsøg
-- At gøre skoledagen længere
++ At gøre de fem dage bedre
+- At prøve firedagesugen på nogle få skoler
+- At gøre fredagen til en kortere skoledag
 - At give flere lektier
 @ Men løsningen er at gøre de fem dage bedre, ikke at fjerne en af dem.
 
 10 text | Hvordan er argumentationen bygget op?
-+ Forståelse for forslaget, to problemer, svar på modargument og et eget forslag
-- Kun argumenter for forslaget
-- En fortælling om en bestemt elev
-- En liste med tal fra udlandet
+- To problemer, forsøg fra udlandet og en konklusion for forslaget
++ Forståelse, to problemer, et modargument og et forslag
+- Forslagets fordele, forslagets ulemper og en afstemning
+- Elevernes spørgsmål, forskningen og forfatterens tvivl

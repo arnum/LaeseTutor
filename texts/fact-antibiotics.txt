@@ -36,7 +36,7 @@ Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler
 + Infektioner, der før var dødelige, kunne nu behandles.
 - Man kunne for første gang forebygge sygdomme, før de opstod.
 - Lægerne kunne nu helbrede både bakterie- og virussygdomme.
-- Medicinen var billig og kunne derfor bruges i hele verden.
+- Medicinen var billig.
 @ Før antibiotika kunne en lille rift i fingeren eller en lungebetændelse være dødelig.
 @ pludselig til noget, man kunne behandle med en pillekur
 
@@ -44,7 +44,7 @@ Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler
 - At behandle forkølelse og influenza
 + At lave store operationer
 - At give husdyr vaccine mod sygdomme
-- At udvikle nye typer medicin hurtigere
+- At lave vacciner
 @ Antibiotika gjorde det også muligt at lave store operationer
 
 5 word | Hvad betyder "resistente" i teksten?

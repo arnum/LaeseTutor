@@ -19,69 +19,69 @@ Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen fo
 1 find | Hvem har skrevet indlægget?
 + En biolog
 - En dyrepasser
-- En elev
-- En politiker
+- En zoodirektør
+- En dyrlæge
 @ Af Mette Lund, biolog
 
 2 find | Hvad er Mettes holdning til zoologiske haver?
 + De gør mere godt end skade.
-- De bør lukkes.
-- De er kun gode for børn.
-- De er værre end for 50 år siden.
+- De er gode, men kun for de truede arter.
+- De bør være større.
+- De er bedre end for 50 år siden, men ikke gode nok.
 @ moderne zoologiske haver gør mere godt end skade
 
 3 interpret | Hvorfor indrømmer Mette først, at kritikerne har ret i noget?
-+ Det gør hende mere troværdig, fordi hun viser, at hun har tænkt over modargumenterne.
-- Hun har skiftet mening undervejs.
-- Hun vil egentlig have zoo lukket.
-- Hun er enig med kritikerne i det hele.
+- Hun er enig i, at nogle haver i Danmark bør lukke.
++ Det gør hende mere troværdig.
+- Hun vil vise, hvor meget zoo har ændret sig siden.
+- Hun vil have kritikerne til at besøge en zoo.
 @ Lad mig begynde med det, kritikerne har ret i.
 
 4 find | Hvilke dyr kan ifølge Mette næsten ikke trives i fangenskab?
 + Hvaler og store rovfugle
-- Tigre og antiloper
-- Alle dyr i zoo
-- Truede arter
+- Tigre og store rovfugle
+- Hvaler og antiloper
+- Rovdyr og hvaler
 @ for eksempel hvaler og store rovfugle
 
 5 word | Hvad betyder "trives"?
 + Have det godt
-- Leve længe
-- Få unger
-- Være vilde
+- Overleve
+- Vokse sig store
+- Føle sig hjemme
 @ som næsten ikke kan trives i fangenskab
 
 6 combine | Hvad er formålet med avlsprogrammerne?
-+ At redde truede arter og undgå, at dyrene bliver for nært beslægtede
-- At lave flere dyr til at sælge
-- At gøre dyrene tammere
-- At gøre dyrene større
+- At få flere dyr, så zoo kan bytte med hinanden
++ At redde truede arter uden indavl
+- At gøre dyrene klar til at leve i fangenskab
+- At få dyrene til at leve længere end i naturen
 @ samarbejder om avlsprogrammer, så de truede dyr ikke bliver for nært beslægtede
 
 7 find | Hvad er en arabisk oryx?
-- En slags tiger
+- En vildkat
 + En antilope
 - En rovfugl
-- En hval
+- En gazel
 @ den arabiske oryx, en antilope
 
 8 combine | Hvad viser eksemplet med oryxen?
-+ At zoo kan hjælpe en art tilbage i naturen, efter at den er udryddet der
-- At zoo udrydder dyr
-- At antiloper ikke kan leve i zoo
-- At alle dyr lever længere i zoo
+- At dyr lever længere i zoo end i naturen
++ At zoo kan bringe en udryddet art tilbage
+- At antiloper trives bedre i fangenskab end i naturen
+- At arter i Arabien er mere truede end andre
 @ Nogle arter fandtes slet ikke længere i naturen, men er blevet sat ud igen takket være zoo.
 @ som blev udryddet i naturen i 1970'erne
 
 9 interpret | Hvad mener Mette med "Man passer bedre på det, man kender og holder af"?
-+ At folk, der har mødt dyrene, får lyst til at beskytte dem
-- At dyrepasserne kender dyrene godt
-- At man kun skal passe på sine egne kæledyr
-- At dyrene passer på hinanden
+- At dyrepasserne passer bedst på de dyr, de kender
++ At den, der har mødt dyrene, vil beskytte dem
+- At børn skal have kæledyr for at lære om dyr
+- At biologer kun arbejder med dyr, de holder af
 @ Man passer bedre på det, man kender og holder af.
 
 10 text | Hvordan er indlægget bygget op?
-+ Holdning, modargumenter, egne argumenter og en afslutning
-- En historie om en bestemt tiger
-- En liste med regler for zoo
-- Spørgsmål og svar fra læserne
+- Kritikernes argumenter, hendes svar og et krav om flere zoo
++ Holdning, modargumenter, argumenter og afslutning
+- Fordele og ulemper og til sidst ingen konklusion
+- En historie om en skoleklasse og hvad den lærte

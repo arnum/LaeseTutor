@@ -17,66 +17,66 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 1 find | Hvilket valg vil forfatteren især give 16-årige stemmeret til?
 - Folketingsvalg
 + Kommunalvalg
-- Valg til EU-Parlamentet
-- Elevrådsvalg
+- Regionsvalg
+- Alle valg
 @ i hvert fald til kommunalvalg
 
 2 text | Hvem er afsenderen?
 + En elevrådsformand
-- En politiker
-- En forsker fra Østrig
-- En lærer
+- En lærer på Bakkeskolen
+- En ung politiker
+- En forsker i valg
 @ formand for elevrådet
 
 3 find | Hvornår fik 16-årige i Østrig stemmeret?
 - I 1997
 + I 2007
 - I 2017
-- Det står ikke i teksten
+- I 2010
 @ siden 2007
 
 4 combine | Hvordan svarer forfatteren på, at 16-årige ikke er modne nok?
-+ Modenhed følger ikke alder, og voksne skal heller ikke bevise noget.
-- Hun er enig og vil lave en prøve for unge.
-- Hun siger, at 16-årige er mere modne end voksne.
-- Hun svarer ikke på argumentet.
+- Hun indrømmer det, men mener, at de lærer det ved at stemme.
++ Modenhed følger ikke alderen.
+- Hun foreslår, at unge tager en prøve i politik.
+- Hun siger, at 16-årige er mere modne end mange voksne.
 @ Men modenhed følger ikke en fødselsdato.
 @ Vi kræver ikke, at voksne består en prøve, før de får lov at stemme.
 
 5 combine | Hvorfor er 16 år ifølge forfatteren et godt tidspunkt at stemme første gang?
-+ De fleste bor hjemme og går i skole, så de kan få hjælp og snakke om valget.
-- 16-årige har mere fritid end 18-årige.
-- 16-årige ved mere om politik end voksne.
-- Man skal stemme, før man får sin første gæld.
+- Unge er mere interesserede i politik som 16-årige.
++ Man bor hjemme og kan tale om valget i skolen.
+- Man har endnu ikke gæld at tænke på.
+- Man har mere tid, før man får et job.
 @ Som 16-årig bor de fleste stadig hjemme og går i skole.
 @ Det er et godt tidspunkt at stemme første gang, fordi man kan få hjælp og tale om valget i timerne.
 
 6 word | Hvad betyder det, at det første valg "risikerer at drukne"?
-+ At det kan blive glemt blandt alt det andet nye
-- At valget bliver aflyst på grund af regn
-- At de unge stemmer forkert
-- At valget bliver for dyrt
++ At det kan blive glemt
+- At det kan blive en skuffelse
+- At man kan stemme forkert
+- At man ikke kan nå at stemme
 @ og det første valg risikerer at drukne
 
 7 interpret | Hvorfor stiller forfatteren spørgsmålet "Hvorfor skal unge så bevise noget først?"
-+ For at få læseren til selv at se, at kravet virker urimeligt
-- Fordi hun ikke kender svaret
-- For at bede politikerne om en prøve
-- For at vise, at hun er i tvivl
+- Fordi hun vil have politikerne til at svare hende
++ Så læseren selv ser, at kravet er urimeligt
+- For at vise, at unge allerede har bevist nok
+- For at foreslå, at voksne også skal bevise noget
 @ Hvorfor skal unge så bevise noget først?
 
 8 word | Hvad er en "førstegangsvælger"?
-+ En person, der stemmer for første gang
-- En person, der vinder et valg
-- Den første, der stemmer på valgdagen
-- En politiker, der stiller op for første gang
++ En, der stemmer for første gang
+- En, der stiller op for første gang
+- En, der er ung, når der er valg
+- En, der stemmer tidligt på dagen
 @ førstegangsvælgere
 
 9 interpret | Hvad er forfatterens syn på demokrati i sidste afsnit?
-+ At de, der skal leve med beslutningerne, skal være med til at træffe dem
-- At kun kloge mennesker bør stemme
-- At unge stemmer klogere end voksne
-- At demokrati er for svært for unge
+- At alle bør stemme klogt, også de voksne
++ De, der lever med beslutningerne, skal være med.
+- At de unges stemmer er de vigtigste, fordi de skal leve længst
+- At demokrati kræver, at man følger med i politik
 @ Det handler om, at de, der skal leve med beslutningerne, også får lov til at være med til at træffe dem.
 
 10 text click | Klik på den sætning, der er forfatterens påstand.

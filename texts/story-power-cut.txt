@@ -26,51 +26,51 @@ Vi spillede til efter midnat, selv om det var en skoledag.
 ---
 1 find | Hvornår gik strømmen?
 + En tirsdag aften i november
-- En søndag morgen i november
+- En torsdag aften i november
 - En tirsdag aften i december
-- En lørdag aften i oktober
+- En tirsdag aften i oktober
 @ Det skete en tirsdag aften i november
 
 2 find | Hvordan kunne far se, at det ikke kun var deres hus?
-- Han ringede til elselskabet.
-+ Naboerne var også mørke.
-- Han hørte det i radioen.
 - Gadelygterne var slukket.
++ Naboerne var også mørke.
+- Hele vejen var stille.
+- Telefonen virkede ikke.
 @ Naboerne er også mørke.
 
 3 find | Hvor meget strøm havde fortællerens telefon?
 - 2 procent
 + 12 procent
 - 20 procent
-- 50 procent
+- 21 procent
 @ Batteriet var på 12 procent
 
 4 interpret | Hvad mener fortælleren med, at de "havde glemt, hvordan man er sammen uden en skærm"?
-+ At familien plejer at være sammen om skærmen i stedet for om hinanden
-- At de aldrig er sammen
-- At de ikke kan lide hinanden
-- At de ikke har noget spil
+- At de plejer at sidde hver for sig med deres telefoner
++ De plejer at samles om skærmen.
+- At de var irriterede over at gå glip af serien
+- At de var for trætte til at finde på noget
 @ Det var, som om vi havde glemt, hvordan man er sammen uden en skærm.
 
 5 word | Hvad betyder "åbenlyst"?
 + Så alle kunne se det
-- I hemmelighed
-- Ved et uheld
-- Langsomt
+- Uden at skamme sig
+- Med vilje
+- For sjov
 @ mor snød så åbenlyst
 
 6 combine | Hvad fik fortælleren at vide om mor under strømsvigtet?
-+ At hun var vokset op på en gård, hvor strømmen gik hver vinter
-- At hun var god til at snyde i kort
-- At hun var bange for mørke
-- At hun havde boet i en anden by
+- At hun lærte olsen af sin far som barn
++ At hun voksede op på en gård med strømsvigt
+- At hun altid snød i kort, da hun var barn
+- At hun var bange for mørke som barn
 @ Senere fortalte mor om dengang, hun var barn og boede på en gård, hvor strømmen gik hver vinter.
 
 7 interpret | Hvad ligger der i sætningerne "Hun havde aldrig fortalt det før. Jeg havde aldrig spurgt."?
-+ At fortælleren indser, at de ikke har talt rigtigt sammen før
-- At mor holder hemmeligheder
-- At fortælleren ikke er interesseret i mor
-- At historien ikke er sand
+- At mor har gemt på en hemmelighed
++ At de ikke har talt rigtigt sammen
+- At fortælleren skammer sig over sin mor
+- At mor ikke kan lide at tale om sin barndom
 @ Hun havde aldrig fortalt det før. Jeg havde aldrig spurgt.
 
 8 find order | Sæt begivenhederne i den rækkefølge, de sker.
@@ -83,14 +83,14 @@ Vi spillede til efter midnat, selv om det var en skoledag.
 @ Skærmen blev sort
 
 9 interpret | Hvorfor slukker Ida for fjernsynet til sidst?
-+ Hun vil hellere fortsætte med at være sammen om spillet.
-- Hun er træt af serien.
-- Hun er bange for, at strømmen går igen.
-- Hun skal i seng.
++ Hun vil hellere spille videre.
+- Hun er bange for den uhyggelige serie.
+- Hun vil vinde over mor i kort.
+- Hun vil spare på strømmen.
 @ Så rejste Ida sig og slukkede for fjernsynet.
 
 10 text | Hvad er fortællingens tema?
-+ At familien finder hinanden, da skærmene forsvinder
-- At strømsvigt er farlige
-- At man skal have stearinlys i huset
-- At kortspil er bedre end tv
+- At man skal være forberedt på et strømsvigt
++ At familien finder hinanden uden skærme
+- At gamle spil er sjovere end nye
+- At forældre har hemmeligheder for deres børn

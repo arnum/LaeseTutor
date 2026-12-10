@@ -2,14 +2,14 @@ title: Planternes køkken
 genre: cloze
 level: 3
 ---
-Alt liv på jorden har brug for energi, og næsten al energi kommer i sidste ende fra solen. Men dyr og mennesker kan ikke selv {{udnytte|udtale|udskrive}} sollyset. Det kan grønne planter, alger og nogle bakterier. De laver deres egen næring gennem en proces, der hedder fotosyntese. Ordet {{stammer|stemmer|strammer}} fra græsk og betyder noget i retning af "at sætte sammen med lys".
+Alt liv på jorden har brug for energi, og næsten al energi kommer i sidste ende fra solen. Men dyr og mennesker kan ikke selv {{udnytte|opbevare|spejle}} sollyset. Det kan grønne planter, alger og nogle bakterier. De laver deres egen næring gennem en proces, der hedder fotosyntese. Ordet {{stammer|handler|fortæller}} fra græsk og betyder noget i retning af "at sætte sammen med lys".
 
-Fotosyntesen foregår især i bladene. Her findes små grønne korn, der hedder grønkorn. De indeholder et farvestof, klorofyl, som kan {{opfange|opløse|opvarme}} lyset fra solen. Det er klorofyllet, der giver planterne deres grønne farve.
+Fotosyntesen foregår især i bladene. Her findes små grønne korn, der hedder grønkorn. De indeholder et farvestof, klorofyl, som kan {{opfange|sprede|spejle}} lyset fra solen. Det er klorofyllet, der giver planterne deres grønne farve.
 
-Til fotosyntesen skal planten bruge tre ting: lys, vand og kuldioxid. Vandet suges op gennem {{rødderne|blomsterne|frugterne}} og transporteres op til bladene. Kuldioxiden kommer fra luften og trænger ind gennem små åbninger på bladets underside, som kaldes spalteåbninger. Med energien fra lyset {{omdanner|undgår|opdager}} planten vand og kuldioxid til sukker og ilt.
+Til fotosyntesen skal planten bruge tre ting: lys, vand og kuldioxid. Vandet suges op gennem {{rødderne|bladene|blomsterne}} og transporteres op til bladene. Kuldioxiden kommer fra luften og trænger ind gennem små åbninger på bladets underside, som kaldes spalteåbninger. Med energien fra lyset {{omdanner|blander|deler}} planten vand og kuldioxid til sukker og ilt.
 
-Sukkeret bruger planten som byggesten og som {{brændstof|legetøj|tøj}}, når den skal vokse. Noget af det bliver lavet om til stivelse og {{oplagret|udåndet|afbrændt}} i for eksempel rødder, frø og knolde. Når vi spiser en kartoffel, spiser vi altså planters oplagrede solenergi.
+Sukkeret bruger planten som byggesten og som {{brændstof|beskyttelse|affald}}, når den skal vokse. Noget af det bliver lavet om til stivelse og {{oplagret|udskilt|forbrændt}} i for eksempel rødder, frø og knolde. Når vi spiser en kartoffel, spiser vi altså planters oplagrede solenergi.
 
-Ilten er derimod et {{affaldsstof|næringsstof|farvestof}} for planten. Den slipper ud gennem spalteåbningerne. Men for os er den livsvigtig. Det er fotosyntesen, der gennem milliarder af år har fyldt atmosfæren med den ilt, vi {{indånder|udånder|undgår}}.
+Ilten er derimod et {{affaldsstof|næringsstof|byggesten}} for planten. Den slipper ud gennem spalteåbningerne. Men for os er den livsvigtig. Det er fotosyntesen, der gennem milliarder af år har fyldt atmosfæren med den ilt, vi {{indånder|udånder|frigiver}}.
 
-Fotosyntesen spiller også en rolle i klimadebatten. Når planter vokser, optager de kuldioxid fra luften. Skove og havets alger fungerer derfor som et lager for kulstof. Fældes eller brændes skovene, bliver kulstoffet {{frigivet|fanget|fordoblet}} igen som kuldioxid. Derfor er det ikke ligegyldigt, hvordan vi passer på verdens skove.
+Fotosyntesen spiller også en rolle i klimadebatten. Når planter vokser, optager de kuldioxid fra luften. Skove og havets alger fungerer derfor som et lager for kulstof. Fældes eller brændes skovene, bliver kulstoffet {{frigivet|fanget|oplagret}} igen som kuldioxid. Derfor er det ikke ligegyldigt, hvordan vi passer på verdens skove.

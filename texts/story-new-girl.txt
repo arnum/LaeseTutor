@@ -34,9 +34,9 @@ Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
 ---
 1 find | Hvornår kom Nour til klassen?
 + En mandag i februar
-- En fredag i august
-- Efter sommerferien
-- En tirsdag i maj
+- En mandag i januar
+- En tirsdag i februar
+- En fredag i marts
 @ Hun kom en mandag i februar
 
 2 text | Hvis tanker og minder får læseren at kende?
@@ -47,57 +47,57 @@ Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
 @ Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse.
 
 3 interpret | Hvad viser det, at Nour stod i døren "med sin jakke på"?
-+ At hun var usikker og måske ikke havde lyst til at være der
-- At det var koldt i klassen
-- At hun skulle hjem igen med det samme
-- At hun havde glemt at hænge den op
+- At hun var kommet for sent og havde haft travlt
++ At hun var usikker på at blive
+- At hun var kold efter turen til skolen
+- At hun ikke vidste, hvor hun skulle hænge den
 @ som om hun ikke var sikker på, at hun ville blive
 
 4 combine | Hvorfor går Emma over til Nour?
-+ Hun husker, hvordan det var selv at være ny.
-- Læreren har bedt hende om det.
-- Hun gider ikke spille fodbold med Malthe.
-- Nour har spurgt, om hun må være med.
+- De mangler en spiller til fodbold.
++ Hun husker selv at være ny.
+- Hun sidder ved siden af hende i klassen.
+- Malthe har bedt hende hente Nour.
 @ Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse.
 
 5 combine | Hvor mange dage gik der, før nogen talte med Emma, da hun var ny?
 - Fire
 - Syv
 + Elleve
-- Ingen
+- Fjorten
 @ Hvordan hun havde talt de dage, hvor ingen sagde noget til hende. Det var blevet til elleve.
 
 6 word | Hvad betyder det, at Nour "trak på skuldrene"?
-+ Hun viste, at hun var usikker eller ikke ville gøre noget stort ud af det.
-- Hun havde ondt i ryggen.
-- Hun var vred.
-- Hun gjorde sig klar til at løbe.
+- Hun sagde nej uden at sige det.
++ Hun ville ikke gøre noget stort ud af det.
+- Hun var flov over spørgsmålet.
+- Hun forstod ikke spørgsmålet.
 @ Nour trak på skuldrene.
 
 7 interpret | Hvorfor siger Nour, at hun kan spille "lidt"?
-+ Hun er beskeden og vil ikke prale.
-- Hun er ikke særlig god.
-- Hun har ikke lyst til at spille.
-- Hun har aldrig spillet før.
++ Hun vil ikke prale.
+- Hun har ikke spillet længe.
+- Hun er genert over for drengene.
+- Hun er ikke sikker på reglerne.
 @ Nour var ikke lidt god.
 
 8 find | Hvor bor pigerne i forhold til hinanden?
 - I samme opgang
 + Tre opgange fra hinanden
-- I hver sin ende af byen
-- Tre gader fra hinanden
+- Tre huse fra hinanden
+- I samme gade
 @ de boede tre opgange fra hinanden
 
 9 interpret | Hvad takker Nour for til sidst?
-+ At Emma tog sig af hende og fik hende med i fællesskabet
-- At Emma lånte hende en blyant
-- At Emma fulgte hende helt hjem
-- At Emma lod hende vinde
+- At Emma fulgte hende hjem fra skole
++ At Emma tog hende med i fællesskabet
+- At Emma sagde hej til hende i timen
+- At Emma fik hende på Malthes hold
 @ Tak, sagde Nour, da de skiltes.
 
 10 word | Hvad betyder det, at pigerne "skiltes"?
 - De blev uvenner.
 + De gik hver til sit.
-- De holdt hinanden i hånden.
-- De lavede en aftale.
+- De sagde farvel for altid.
+- De gik hjem sammen.
 @ da de skiltes

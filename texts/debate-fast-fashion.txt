@@ -15,70 +15,70 @@ Jeg foreslår ikke, at vi skal gå i sæk og aske. Jeg elsker selv tøj. Men vi 
 Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hvem har egentlig betalt for den?
 ---
 1 find | Hvad gør Saras veninde med tøjet efter festen?
-+ Lægger det bagerst i skabet eller smider det ud
-- Sælger det videre
-- Giver det til sin bedstemor
-- Tager det på igen til næste fest
+- Sælger det på nettet eller bytter det med venner
++ Gemmer det bagerst i skabet eller smider det ud
+- Giver det til genbrug eller til sin lillesøster
+- Tager det på igen til den næste fest
 @ ryger tøjet bagerst i skabet eller direkte i skraldespanden
 
 2 word | Hvad mener Sara med, at veninden er "normalen"?
-+ At mange gør ligesom hende
-- At hun ser helt almindelig ud
-- At hun har en sund holdning
-- At hun er den eneste, der gør det
++ At mange gør som hende
+- At hun ikke køber mere end andre unge
+- At hun ikke er rig, men almindelig
+- At hun har en sund holdning til tøj
 @ Hun er ikke den eneste. Hun er normalen.
 
 3 combine | Hvem betaler ifølge Sara den rigtige pris for billigt tøj?
-+ Naturen og syerskerne i de lande, hvor tøjet bliver lavet
-- Saras veninde
-- Tøjfirmaerne
-- Bedsteforældrene
+- Tøjfirmaerne, som tjener mindre på hvert stykke
++ Naturen og syerskerne, hvor tøjet laves
+- De unge, som må købe nyt tøj hele tiden
+- Butikkerne, der må smide det usolgte tøj ud
 @ Farvningen forurener floder i de lande, hvor tøjet bliver syet. Og syerskerne får ofte en løn, man ikke kan leve af.
 
 4 find | Hvad bruges der tusindvis af liter vand til?
-- At vaske en T-shirt
+- At farve stoffet til én T-shirt
 + At dyrke bomulden til én T-shirt
-- At farve en top
-- At sy et par bukser
+- At vaske én T-shirt i et år
+- At sy og farve en top
 @ Det tager tusindvis af liter vand at dyrke bomulden til én T-shirt.
 
 5 combine | Hvordan svarer Sara på, at det er firmaernes ansvar?
-+ Hun er delvis enig, men siger, at firmaerne laver det, folk køber.
-- Hun er helt uenig og siger, at firmaerne ingen skyld har.
-- Hun siger, at det er politikernes ansvar.
-- Hun svarer ikke på det.
+- Hun er uenig: det er alene købernes ansvar.
++ Delvis enig, men firmaerne laver det, vi køber.
+- Hun er enig og vil have politikerne til at gribe ind.
+- Hun siger, at både firmaer og syersker har ansvaret.
 @ Det er rigtigt, at firmaerne skal stilles til ansvar. Men firmaerne producerer det, vi køber.
 
 6 word | Hvad betyder udtrykket "gå i sæk og aske"?
-+ Vise anger ved at leve fattigt og trist
-- Gå med tøj af gamle sække
-- Brænde sit gamle tøj
-- Handle i genbrugsbutikker
++ At vise anger ved at leve fattigt og trist
+- At gå i gammelt tøj, til det er slidt op
+- At holde helt op med at købe nyt tøj
+- At købe alt sit tøj brugt
 @ Jeg foreslår ikke, at vi skal gå i sæk og aske.
 
 7 interpret | Hvorfor skriver Sara "Jeg elsker selv tøj"?
-+ For at vise, at hun ikke er imod tøj, så flere har lyst til at lytte til hende
-- For at fortælle om sin egen stil
-- For at indrømme, at hun selv køber alt for meget
-- For at reklamere for et tøjmærke
+- For at indrømme, at hun selv køber for meget tøj
++ For at vise, at hun ikke er imod tøj
+- For at vise, at hun ved meget om tøjproduktion
+- For at forklare, hvorfor hun startede byttemarkedet
 @ Jeg elsker selv tøj.
 
 8 find | Hvad skete der ved byttemarkedet?
-- Klassen tjente 200 kroner.
+- Klassen tjente over 200 kroner.
 + Over 200 stykker tøj fik nye ejere.
-- Der kom over 200 gæster.
-- Det blev aflyst.
+- Over 200 elever byttede tøj.
+- Der blev repareret over 200 stykker tøj.
 @ Over 200 stykker tøj fik nye ejere
 
 9 interpret | Hvorfor slutter teksten med et spørgsmål?
-+ For at få læseren til at tænke over sit eget forbrug
-- Fordi Sara ikke kender svaret
-- For at starte en konkurrence
-- For at vise, at tøj er for dyrt
++ Læseren skal tænke over sit eget forbrug.
+- Sara vil have læserne til at skrive deres svar til hende.
+- Sara vil vise, at ingen kender svaret.
+- Spørgsmålet opsummerer tallene i teksten.
 @ Hvem har egentlig betalt for den?
 
 10 text | Hvordan er teksten bygget op?
-+ Et eksempel, argumenter, et modargument, forslag og en opfordring til sidst
-- En historie fra start til slut uden argumenter
-- En liste med fakta om tøjproduktion
-- Et interview med en syerske
+- Fakta om tøj, Saras egne oplevelser og en konklusion
++ Eksempel, argumenter, modargument, forslag og opfordring
+- Et modargument, Saras svar og en historie om byttemarkedet
+- En historie om veninden og hvad Sara lærte af den

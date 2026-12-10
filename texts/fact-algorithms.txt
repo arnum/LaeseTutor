@@ -37,7 +37,7 @@ Man kan også selv tage styringen tilbage: søge aktivt efter det, man vil se, r
 3 find | Hvilket af disse signaler måler algoritmen ifølge teksten?
 - Hvilke videoer dine venner har liket i dag
 + Hvor længe du ser en video
-- Hvad du har skrevet i dine beskeder
+- Dine beskeder
 - Hvor du befinder dig, når du ser videoer
 @ Den måler, hvor længe du ser en video
 

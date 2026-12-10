@@ -25,15 +25,15 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 1 find | Hvornår ringede vækkeuret?
 + Klokken 5.15
 - Klokken 6.15
-- Klokken 6.30
 - Klokken 5.45
+- Klokken 5.30
 @ Vækkeuret ringede klokken 5.15.
 
 2 find | Hvor mange adresser skulle fortælleren levere til?
-- 14
+- 36
 + 63
 - 85
-- 11
+- 53
 @ På sedlen stod der 63 adresser.
 
 3 find order | Sæt uheldene i den rækkefølge, de sker.
@@ -46,46 +46,46 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 + Fem minutter
 - Elleve minutter
 - Femten minutter
-- Tredive minutter
+- Ti minutter
 @ Klokken 6.30 skulle alle aviser være leveret. Klokken 6.25 havde jeg stadig elleve tilbage.
 
 5 interpret | Hvad forventede fortælleren, da den gamle mand kiggede på sit ur?
 + At han ville skælde ud
-- At han ville give drikkepenge
-- At han ville spørge om vej
 - At han ville klage til avisen
+- At han ville spørge efter den gamle avisbud
+- At han ville sige, at avisen var våd
 @ jeg ventede, at han ville skælde ud
 
 6 word | Hvad er en "morgenkåbe"?
-+ En slags lang, blød frakke, man har på hjemme om morgenen
-- En regnfrakke
-- En arbejdsuniform
-- En dyne
+- En varm jakke til at gå tur i om morgenen
++ En lang, blød kåbe til hjemmebrug
+- Et tæppe, man tager om sig i kulde
+- En regnfrakke med hætte
 @ stod en gammel mand ude i sin indkørsel i morgenkåbe
 
 7 interpret | Hvorfor betyder avisbuddet så meget for den gamle mand?
-+ Det er det første, han taler med nogen om hele dagen, så han er nok ensom.
-- Han skal læse nyhederne, før han går på arbejde.
-- Han vil sikre sig, at avisen ikke bliver stjålet.
-- Han er chef for avisbuddene.
+- Han vil have avisen, før han går på arbejde.
++ Han er nok ensom.
+- Han er bange for, at avisen bliver stjålet.
+- Han er nysgerrig.
 @ Det er det første, jeg taler med nogen om hele dagen.
 
 8 find | Hvor meget tjente fortælleren den første dag?
 - 63 kroner
 + 85 kroner
-- 14 kroner
-- 615 kroner
+- 58 kroner
+- 95 kroner
 @ Jeg havde tjent 85 kroner
 
 9 combine | Hvad har fortælleren besluttet sig for til sidst?
-+ At være ved den gamle mand kvart over seks næste gang
-- At sige jobbet op
-- At købe nye sko
-- At tage en anden rute
+- At stå tidligere op, så alle aviser når frem til 6.30
++ At være der kvart over seks
+- At tage en ny rute, der starter hos den gamle mand
+- At finde et job, der er mindre hårdt
 @ og på at jeg næste gang skulle være der kvart over seks
 
 10 text | Hvad handler fortællingen især om?
-+ At et lille job kan betyde meget for et andet menneske
-- Hvordan man finder vej i en by
-- At det er hårdt at stå tidligt op
-- Hvordan man passer på aviser i regnvejr
+- At det første job er hårdere, end man regner med
++ At et lille job kan betyde meget for en anden
+- At man skal komme til tiden, når man har et job
+- At man lærer meget af at tjene sine egne penge

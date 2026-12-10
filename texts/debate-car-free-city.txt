@@ -16,64 +16,64 @@ Byer forandrer sig hele tiden. Spørgsmålet er ikke, om vores bymidte skal ænd
 ---
 1 find | Hvad er Sofies holdning?
 + Bymidten skal være bilfri.
-- Der skal bygges flere parkeringspladser.
-- Butikkerne skal flytte ud af byen.
-- Alle biler skal forbydes i hele byen.
+- Gaderne i bymidten skal være gågader om dagen.
+- Alle biler skal forbydes.
+- Der skal være færre parkeringspladser i bymidten.
 @ Bymidten i vores by skal være bilfri.
 
 2 interpret | Hvorfor begynder Sofie med at bede læseren forestille sig to gader?
-+ For at få læseren til selv at se forskellen og være enig, før argumenterne kommer
-- For at beskrive sin egen gade
-- For at forklare, hvordan man planlægger byer
-- For at vise, at begge gader er gode
++ Så læseren selv ser forskellen, før argumenterne kommer
+- For at beskrive, hvordan hendes egen gade så ud før og efter
+- For at vise, at de fleste gader i byen allerede er bilfri
+- For at forklare, hvordan en byplanlægger arbejder med gader
 
 3 find | Hvem kommer den største indvending fra?
-- Byplanlæggerne
+- Bilisterne
 + De handlende
-- Cyklisterne
-- De ældre
+- Beboerne
+- Politikerne
 @ Den største indvending kommer fra de handlende.
 
 4 combine | Hvorfor nævner Sofie Strøget?
-+ For at vise, at butikkerne klarede sig godt, selv om ejerne var imod gågaden
-- For at vise, at København har for mange biler
-- Fordi Strøget stadig har biler
-- Fordi butiksejerne var glade for gågaden fra starten
+- For at vise, at butiksejerne hurtigt blev glade for gågaden
++ Ejerne var imod, men gaden blev en succes.
+- For at vise, at gågader kun virker i store byer som København
+- For at vise, at Strøget har været gågade længere end andre gader
 @ Da Strøget i København blev gågade i 1962, var mange butiksejere rasende. I dag er det en af Nordens mest besøgte handelsgader.
 
 5 interpret | Hvad vil Sofie sige med sætningen om folk, der går, og folk, der kører?
-+ At fodgængere lægger mærke til butikkerne, mens bilister er optaget af at parkere
-- At bilister handler mere end fodgængere
-- At fodgængere ikke har penge
-- At bilister kører for hurtigt
+- At bilister ofte kører forbi butikkerne, fordi der ikke er plads
++ Fodgængere ser butikkerne; bilister leder efter parkering.
+- At fodgængere og bilister handler i forskellige butikker
+- At bilister køber mere, fordi de kan bære flere ting
 @ Folk, der går, kigger ind ad vinduerne. Folk, der kører, kigger efter en parkeringsplads.
 
 6 find | Hvilke to byer i udlandet nævner Sofie?
 + Pontevedra og Gent
-- København og Gent
-- Pontevedra og Paris
-- Spanien og Belgien
+- Pontevedra og Bilbao
+- Gent og Brugge
+- Sevilla og Gent
 @ Byer som Pontevedra i Spanien og Gent i Belgien
 
 7 word | Hvad betyder "gennemkørende trafik"?
-+ Biler, der kører igennem byen uden at skulle være der
-- Busser og tog
-- Biler, der parkerer i centrum
-- Cykler på vej til arbejde
++ Biler, der bare kører igennem byen
+- Biler, der kører ind for at parkere
+- Varebiler, der leverer til butikkerne
+- Biler, der kører i begge retninger
 @ har lukket centrum for gennemkørende trafik
 
 8 combine | Hvordan forsøger Sofie at imødekomme dem, der har brug for bil?
-+ Hun foreslår p-huse, busser, adgang for ældre og handicappede og levering om morgenen.
-- Hun foreslår, at de flytter væk fra byen.
-- Hun foreslår gratis taxaer.
-- Hun foreslår, at bilerne kun må køre om natten.
+- Hun foreslår gratis parkering i centrum for ældre og handicappede.
++ Med p-huse, busser, adgang for ældre og morgenlevering.
+- Hun foreslår, at biler må køre i centrum om aftenen og natten.
+- Hun foreslår, at butikkerne selv må bestemme, om bilerne skal ind.
 @ Der skal være p-huse i kanten af centrum, gode busforbindelser, og ældre og handicappede skal kunne komme frem. Varebiler skal kunne levere om morgenen.
 
 9 word | Hvad betyder "oplagt" i "gør det mere oplagt at gå eller cykle"?
-+ Naturligt og nærliggende
-- Forbudt
-- Farligt
-- Dyrt
++ Naturligt
+- Sikkert
+- Hurtigt
+- Sundt
 @ gør det også mere oplagt at gå eller cykle
 
 10 text click | Klik på den sætning, hvor Sofie siger, at det ikke handler om at forbyde biler.

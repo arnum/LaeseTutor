@@ -2,12 +2,12 @@ title: Ny i Aarhus
 genre: cloze
 level: 2
 ---
-Da mine forældre fortalte, at vi skulle flytte til Aarhus, blev jeg vred. Jeg havde boet i den samme lille by hele mit liv, og alle mine venner {{boede|spiste|sov}} på den samme vej som mig. Jeg sagde, at jeg ikke ville med. Det hjalp {{selvfølgelig|heldigvis|aldrig}} ikke.
+Da mine forældre fortalte, at vi skulle flytte til Aarhus, blev jeg vred. Jeg havde boet i den samme lille by hele mit liv, og alle mine venner {{boede|legede|cyklede}} på den samme vej som mig. Jeg sagde, at jeg ikke ville med. Det hjalp {{selvfølgelig|heldigvis|faktisk}} ikke.
 
-Den første uge i den nye skole var {{hård|blød|sød}}. Klassen var dobbelt så stor som min gamle, og alle kendte {{hinanden|ingen|sig}} i forvejen. I frikvartererne gik jeg rundt og lod, som om jeg havde travlt med {{noget|nogen|ingen}}. Om aftenen skrev jeg med mine gamle venner, men det var ikke det samme.
+Den første uge i den nye skole var {{hård|nem|sjov}}. Klassen var dobbelt så stor som min gamle, og alle kendte {{hinanden|mig|ingen}} i forvejen. I frikvartererne gik jeg rundt og lod, som om jeg havde travlt med {{noget|nogen|ingen}}. Om aftenen skrev jeg med mine gamle venner, men det var ikke det samme.
 
-Så skete der noget. I idræt skulle vi spille basketball, og jeg var den eneste, der kunne {{ramme|ringe|rydde}} kurven fra midten af banen. Jeg havde trænet i fem år i min gamle klub. Pludselig ville alle have mig på deres hold, og en dreng, der hed Sami, spurgte, om jeg ville {{med|mod|ved}} til træning i hans klub.
+Så skete der noget. I idræt skulle vi spille basketball, og jeg var den eneste, der kunne {{ramme|se|holde}} kurven fra midten af banen. Jeg havde trænet i fem år i min gamle klub. Pludselig ville alle have mig på deres hold, og en dreng, der hed Sami, spurgte, om jeg ville {{med|ud|op}} til træning i hans klub.
 
-Det var starten. Gennem basketball lærte jeg byen at kende. Vi cyklede til træning gennem gader, jeg aldrig havde set, og efter kampene spiste vi pizza ved {{åen|ilden|sengen}} midt i byen.
+Det var starten. Gennem basketball lærte jeg byen at kende. Vi cyklede til træning gennem gader, jeg aldrig havde set, og efter kampene spiste vi pizza ved {{åen|skoven|marken}} midt i byen.
 
-I dag har jeg boet her i et år. Jeg savner stadig mine gamle venner, og vi ses, når jeg er hjemme på {{besøg|arbejde|skolen}}. Men når nogen spørger, hvor jeg kommer fra, er jeg ikke længere {{sikker|syg|sulten}} på, hvad jeg skal svare.
+I dag har jeg boet her i et år. Jeg savner stadig mine gamle venner, og vi ses, når jeg er hjemme på {{besøg|arbejde|skolen}}. Men når nogen spørger, hvor jeg kommer fra, er jeg ikke længere {{sikker|tryg|vant}} på, hvad jeg skal svare.

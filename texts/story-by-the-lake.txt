@@ -26,68 +26,68 @@ Vi roede hjem med én aborre og et spørgsmål, som ingen af os havde svaret på
 - Klokken syv
 + Klokken fem
 - Klokken seks
-- Ved midnat
+- Klokken halv fem
 @ Far vækkede mig klokken fem.
 
 2 find | Hvor længe er det siden, de sidst har fisket sammen?
-- Et år
+- To år
 + Tre år
 - Fem år
-- Siden fortælleren var otte
+- Otte år
 @ Det havde han ikke gjort i tre år
 
 3 interpret | Hvad viser det, at farens stemme var "mere usikker" end før?
-+ At han var nervøs for, hvordan fortælleren ville reagere
-- At han var syg
-- At han var vred
-- At han var søvnig
+- At han var træt, fordi det var tidligt
++ At han var nervøs for svaret
+- At han havde dårlig samvittighed over noget
+- At han var blevet ældre siden sidst
 @ Hans stemme var mere usikker, end jeg huskede den.
 
 4 interpret | Hvorfor lader fortælleren faren sætte madding på krogen?
-+ For at lade faren være far som i gamle dage
-- Fordi fortælleren ikke kan finde ud af det
-- Fordi maddingen er farlig at røre ved
-- Fordi fortælleren er bange for orme
++ For at lade ham være far som før
+- Fordi fortælleren har glemt, hvordan man gør
+- For at undgå at skulle snakke med ham
+- Fordi det er farens faste plads i båden
 @ Jeg lod ham gøre det.
 
 5 combine | Hvordan har fortællerens syn på farens "jamen dog" ændret sig?
-+ Før troede fortælleren, at faren ikke lyttede; nu ved fortælleren, at han gør.
-- Før var det sjovt; nu er det irriterende.
-- Faren siger det ikke længere.
-- Fortælleren har aldrig lagt mærke til det.
+- Før lød det venligt; nu lyder det trist.
++ Før lød det som ligegyldighed; nu som at lytte.
+- Før var det irriterende; nu er det hyggeligt.
+- Før sagde han det tit; nu siger han det sjældent.
 @ og jeg havde troet, at han ikke hørte efter
 @ og denne gang vidste jeg, at han hørte efter
 
 6 text | Hvordan er fortællingen fortalt?
-+ Af en jeg-fortæller, der ser tilbage på en bestemt morgen
-- Af faren
-- Af moren, der var hjemme
-- Af en fortæller, der ved, hvad alle tænker
++ Af en jeg-fortæller, der ser tilbage
+- Af faren, der fortæller om sin søn
+- Af en fortæller, der ved, hvad faren tænker
+- Af en jeg-fortæller, mens det sker
 
 7 combine | Hvorfor havde faren i virkeligheden taget fortælleren med på fisketur?
-+ Han ville tale om, at familien måske skulle flytte.
-- Han ville lære fortælleren at fiske.
-- Han skulle bruge hjælp til at ro.
-- Han ville fortælle, at forældrene skulle skilles.
+- Han ville fortælle, at han og mor skulle skilles.
++ Han ville tale om at flytte.
+- Han ville vise sit faste sted ved søen igen.
+- Han savnede søen.
 @ Han ville høre, hvad jeg tænkte, før de besluttede noget.
 @ Ikke for fiskenes skyld.
 
 8 word | Hvad betyder "uafbrudt"?
 + Uden pause
-- Højt
-- Langsomt
-- Sjældent
+- Meget højt
+- Med glæde
+- Hurtigt
 @ Dengang havde jeg snakket uafbrudt
 
 9 word | Hvad er "madding"?
-+ Noget, man sætter på krogen for at lokke fisk til
-- En slags fiskestang
-- Mad til madpakken
-- En lille båd
++ Noget, der lokker fisk til
+- Et lod på fiskelinen
+- En lille krog
+- Et net til fisk
 @ Han satte madding på krogen for mig
 
 10 interpret | Hvorfor er det "den bedste fisketur", selv om spørgsmålet ikke blev besvaret?
-+ Fordi far og barn kom tættere på hinanden
-- Fordi de fangede mange fisk
-- Fordi de besluttede ikke at flytte
-- Fordi vejret var godt
++ Far og barn kom tættere på hinanden.
+- De fik endelig en fisk igen efter tre år.
+- Fortælleren fik lov til at bestemme over flytningen.
+- Fortælleren fandt ud af, at det var godt at være barn igen.

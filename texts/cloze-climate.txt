@@ -2,14 +2,14 @@ title: Drivhuset om jorden
 genre: cloze
 level: 3
 ---
-Jorden er omgivet af en atmosfære, et tyndt lag af luft, som gør livet her muligt. Atmosfæren indeholder blandt andet nogle gasser, der kaldes drivhusgasser. Den vigtigste er vanddamp, og den mest omtalte er kuldioxid. Drivhusgasserne lader sollyset slippe igennem, men de {{holder|smider|sender}} på en del af den varme, som jorden sender tilbage mod rummet. Uden dem ville gennemsnitstemperaturen på jorden være omkring minus 18 grader, og jorden ville være dækket af is.
+Jorden er omgivet af en atmosfære, et tyndt lag af luft, som gør livet her muligt. Atmosfæren indeholder blandt andet nogle gasser, der kaldes drivhusgasser. Den vigtigste er vanddamp, og den mest omtalte er kuldioxid. Drivhusgasserne lader sollyset slippe igennem, men de {{holder|lukker|sender}} på en del af den varme, som jorden sender tilbage mod rummet. Uden dem ville gennemsnitstemperaturen på jorden være omkring minus 18 grader, og jorden ville være dækket af is.
 
-Drivhuseffekten er altså i sig selv {{naturlig|kunstig|farlig}} og nødvendig. Problemet opstår, når der kommer flere drivhusgasser i atmosfæren, end der ellers ville være. Så holder atmosfæren på mere varme, og temperaturen {{stiger|falder|svinder}}.
+Drivhuseffekten er altså i sig selv {{naturlig|kunstig|farlig}} og nødvendig. Problemet opstår, når der kommer flere drivhusgasser i atmosfæren, end der ellers ville være. Så holder atmosfæren på mere varme, og temperaturen {{stiger|falder|svinger}}.
 
-Siden industrialiseringen begyndte i 1800-tallet, har mennesker brændt store mængder kul, olie og gas af. Når fossile brændstoffer brænder, bliver der {{udledt|opsuget|plantet}} kuldioxid. Også skovrydning og landbrug {{bidrager|mangler|forsvinder}} til udledningen. I dag er der omkring halvdelen mere kuldioxid i atmosfæren, end der var før industrialiseringen.
+Siden industrialiseringen begyndte i 1800-tallet, har mennesker brændt store mængder kul, olie og gas af. Når fossile brændstoffer brænder, bliver der {{udledt|opsuget|fjernet}} kuldioxid. Også skovrydning og landbrug {{bidrager|hjælper|svarer}} til udledningen. I dag er der omkring halvdelen mere kuldioxid i atmosfæren, end der var før industrialiseringen.
 
-Følgerne kan allerede mærkes. Jordens gennemsnitstemperatur er steget med lidt over én grad. Gletsjere og indlandsis {{smelter|fryser|vokser}}, og havet stiger, dels fordi der kommer mere smeltevand, dels fordi varmt vand fylder mere end koldt. Mange steder bliver vejret mere {{ekstremt|ensformigt|forsigtigt}}, med kraftigere skybrud, længere tørkeperioder og flere hedebølger.
+Følgerne kan allerede mærkes. Jordens gennemsnitstemperatur er steget med lidt over én grad. Gletsjere og indlandsis {{smelter|fryser|vokser}}, og havet stiger, dels fordi der kommer mere smeltevand, dels fordi varmt vand fylder mere end koldt. Mange steder bliver vejret mere {{ekstremt|stabilt|mildt}}, med kraftigere skybrud, længere tørkeperioder og flere hedebølger.
 
-For at begrænse opvarmningen har næsten alle verdens lande i Parisaftalen fra 2015 {{forpligtet|forbudt|forvandlet}} sig til at holde temperaturstigningen et godt stykke under to grader. Det kræver, at udledningen af drivhusgasser {{reduceres|fordobles|opdages}} kraftigt i de kommende årtier, blandt andet ved at bruge vedvarende energi som vind og sol i stedet for fossile brændstoffer.
+For at begrænse opvarmningen har næsten alle verdens lande i Parisaftalen fra 2015 {{forpligtet|forbudt|forvandlet}} sig til at holde temperaturstigningen et godt stykke under to grader. Det kræver, at udledningen af drivhusgasser {{reduceres|øges|måles}} kraftigt i de kommende årtier, blandt andet ved at bruge vedvarende energi som vind og sol i stedet for fossile brændstoffer.
 
-Der er ikke én enkelt løsning. Men hver tiendedel af en grad, vi {{undgår|opdager|låner}}, gør en forskel for de mennesker, dyr og planter, der skal leve på jorden i fremtiden.
+Der er ikke én enkelt løsning. Men hver tiendedel af en grad, vi {{undgår|måler|tåler}}, gør en forskel for de mennesker, dyr og planter, der skal leve på jorden i fremtiden.

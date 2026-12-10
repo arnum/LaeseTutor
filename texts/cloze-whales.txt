@@ -4,10 +4,10 @@ level: 2
 ---
 Blåhvalen er det største dyr, der nogensinde har levet på jorden. Den kan blive op til 30 meter lang og veje mere end 150 tons. Selv de største dinosaurer var {{mindre|større|tungere}}. Alligevel lever blåhvalen af nogle af havets mindste dyr: krill, som er små rejelignende krebsdyr.
 
-Hvaler er ikke fisk, men {{pattedyr|insekter|planter}}. De har lunger og skal op til overfladen for at {{trække|skifte|tælle}} vejret. Når de puster ud gennem blåsthullet på toppen af hovedet, kan man se en sky af damp, der står flere meter op i luften. Ungerne bliver født levende og får {{mælk|krill|vand}} af deres mor.
+Hvaler er ikke fisk, men {{pattedyr|krybdyr|krebsdyr}}. De har lunger og skal op til overfladen for at {{trække|holde|skifte}} vejret. Når de puster ud gennem blåsthullet på toppen af hovedet, kan man se en sky af damp, der står flere meter op i luften. Ungerne bliver født levende og får {{mælk|krill|alger}} af deres mor.
 
-Mange hvaler kommunikerer med lyde. Pukkelhvalens han synger lange, komplicerede {{sange|tænder|bølger}}, der kan vare i over ti minutter. Lyden kan høres mange kilometer væk under vandet, og forskerne ved stadig ikke {{præcis|aldrig|ingen}}, hvad sangene betyder.
+Mange hvaler kommunikerer med lyde. Pukkelhvalens han synger lange, komplicerede {{sange|skrig|signaler}}, der kan vare i over ti minutter. Lyden kan høres mange kilometer væk under vandet, og forskerne ved stadig ikke {{præcis|aldrig|ofte}}, hvad sangene betyder.
 
-I flere hundrede år blev hvaler jaget for deres spæk og kød. I det 20. århundrede blev der dræbt så mange, at flere arter var tæt på at {{uddø|vokse|svømme}}. I 1986 blev den meste kommercielle hvalfangst derfor forbudt. Siden er nogle bestande vokset igen, men mange hvaler er stadig {{truede|tamme|tørre}}.
+I flere hundrede år blev hvaler jaget for deres spæk og kød. I det 20. århundrede blev der dræbt så mange, at flere arter var tæt på at {{uddø|vokse|flygte}}. I 1986 blev den meste kommercielle hvalfangst derfor forbudt. Siden er nogle bestande vokset igen, men mange hvaler er stadig {{truede|talrige|tamme}}.
 
-I dag er de største farer andre. Hvalerne bliver ramt af skibe, de bliver viklet ind i fiskenet, og støjen fra skibstrafik forstyrrer deres {{kommunikation|madpakke|fødselsdag}}. Klimaforandringer ændrer desuden, hvor krillen findes, og dermed hvor hvalerne kan {{finde|miste|bygge}} mad.
+I dag er de største farer andre. Hvalerne bliver ramt af skibe, de bliver viklet ind i fiskenet, og støjen fra skibstrafik forstyrrer deres {{kommunikation|vandring|jagt}}. Klimaforandringer ændrer desuden, hvor krillen findes, og dermed hvor hvalerne kan {{finde|miste|dele}} mad.

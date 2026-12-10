@@ -15,66 +15,66 @@ Kritikerne siger, at et forbud bare vil få børnene til at snyde med alderen, o
 Selvfølgelig skal der også mere til: undervisning i digital dannelse i skolen og krav til virksomhederne om at gøre deres apps mindre afhængighedsskabende. Men en klar aldersgrænse er et godt sted at begynde.
 ---
 1 find | Hvad er aldersgrænsen på de fleste sociale medier i dag?
-- 11 år
+- 12 år
 + 13 år
 - 15 år
-- 18 år
+- 16 år
 @ De fleste sociale medier har en aldersgrænse på 13 år.
 
 2 find | Hvad vil lederen have?
-+ At aldersgrænsen bliver hævet til 15 år og kontrolleret
-- At sociale medier bliver forbudt for alle
-- At forældrene bestemmer alene
-- At aldersgrænsen bliver fjernet
+- At grænsen bliver hævet til 15 år, men uden kontrol
++ En grænse på 15 år, der bliver kontrolleret
+- At grænsen på 13 år bliver kontrolleret bedre
+- At forældrene skal give lov, før man fylder 15
 @ hæver aldersgrænsen til 15 år, og at den bliver kontrolleret for alvor
 
 3 word | Hvad betyder det, at grænsen ikke bliver "håndhævet"?
-+ Ingen sørger for, at den bliver overholdt.
-- Den er skrevet med håndskrift.
-- Den er for lav.
-- Den gælder kun i nogle lande.
++ Ingen sørger for, at den overholdes.
+- Ingen kender til den.
+- Den står ikke i loven.
+- Den bliver ændret hele tiden.
 @ Grænsen bliver ikke håndhævet
 
 4 combine | Hvad går det ifølge teksten ud over, når medierne holder på opmærksomheden?
-+ Søvnen, koncentrationen og tiden til venner og fritidsinteresser
-- Karaktererne i dansk og matematik
-- Forældrenes økonomi
-- Telefonernes batteri
+- Søvnen, karaktererne og forholdet til forældrene
++ Søvn, koncentration og tid til venner
+- Koncentrationen, kropsidealerne og fritiden
+- Lektierne, søvnen og sporten
 @ Det går ud over søvnen, koncentrationen og tiden til venner og fritidsinteresser.
 
 5 interpret | Hvorfor stiller lederen spørgsmålet om voksne, der ikke kan lægge telefonen?
-+ For at vise, at det er urimeligt at forvente, at børn kan styre det bedre end voksne
-- For at kritisere forældrene
-- For at foreslå et forbud for voksne
-- Fordi skribenten ikke kender svaret
+- For at sige, at forældrene skal være bedre forbilleder
++ Hvis voksne ikke kan, kan børn heller ikke.
+- For at foreslå en aldersgrænse for voksne også
+- For at vise, at telefonen ikke er farlig for voksne
 @ hvordan kan vi så forvente, at en elleveårig kan?
 
 6 word | Hvad betyder "hensigter"?
-+ Planer eller formål med det, man gør
-- Venner
++ Formål
+- Vaner
+- Meninger
 - Profiler
-- Billeder
 @ voksne med dårlige hensigter
 
 7 find | Hvad siger kritikerne?
-+ At børnene vil snyde med alderen, og at det er forældrenes opgave
-- At sociale medier er sunde for børn
-- At aldersgrænsen allerede virker
-- At politikerne ikke ved noget om sociale medier
+- At børnene vil snyde, og at loven er for svær at kontrollere
++ At børn vil snyde, og at forældre skal bestemme
+- At forældrene skal bestemme, og at grænsen er for høj
+- At skolen skal undervise, og at børn vil snyde
 @ Kritikerne siger, at et forbud bare vil få børnene til at snyde med alderen, og at det er forældrenes opgave at sætte grænser.
 
 8 combine | Hvordan svarer lederen på kritikken?
-+ En fælles regel gør det lettere for den enkelte familie at sige nej.
-- Kritikerne tager helt fejl.
-- Børn snyder aldrig med alderen.
-- Forældre skal ikke sætte grænser.
+- Børn, der snyder, skal have deres profil lukket.
++ En fælles regel gør det lettere at sige nej.
+- Forældrene har ikke tid til at sætte grænser.
+- Kontrollen bliver så god, at ingen kan snyde.
 @ Det er svært for den enkelte familie at sige nej, når alle andre i klassen må. En lov flytter presset væk fra forældrene og børnene.
 
 9 text outside | Hvad er en leder?
-+ Et indlæg, der udtrykker avisens egen holdning
-- Et brev fra en læser
-- En nyhedsartikel uden holdning
-- Et interview med en politiker
++ Et indlæg med avisens egen holdning
+- Et indlæg fra en læser til avisen
+- En nyhed om en ny lov
+- Et indlæg skrevet af en politiker
 
 10 text click | Klik på den sætning, hvor lederen siger, at et forbud ikke er nok alene.
 @ Selvfølgelig skal der også mere til

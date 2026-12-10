@@ -15,72 +15,72 @@ Men ingen af problemerne er uløselige. Skolen kan holde åbent fra klokken otte
 Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan vi se, om erfaringerne fra udlandet holder i Danmark. Det koster ikke meget at prøve – men det kan koste meget at lade være.
 ---
 1 text outside | Teksten er en leder. Hvad er en leder?
-+ En artikel, hvor avisen selv siger sin mening
-- En nyhed om en skoleleder
-- Et brev fra en læser
-- En reportage fra en skole
++ En artikel, hvor avisen siger sin mening
+- En artikel skrevet af en skoleleder
+- Et indlæg, hvor en læser siger sin mening
+- En artikel, der forklarer begge sider uden at vælge
 
 2 find | Hvor mange timers søvn har en 15-årig brug for ifølge teksten?
 - Omkring syv
 - Omkring otte
 + Omkring ni
-- Omkring elleve
+- Omkring ti
 @ har stadig brug for omkring ni timers søvn
 
 3 combine | Hvorfor "går regnestykket ikke op"?
-+ Unge bliver trætte sent, men skal tidligt op, så de får for lidt søvn.
-- Eleverne kan ikke regne om morgenen.
-- Skolen har ikke råd til at starte senere.
-- Busserne kører for sent.
+- Skoledagen er for lang til, at eleverne kan nå at sove.
++ Unge bliver trætte sent, men skal tidligt op.
+- Eleverne bruger for lang tid på skærme om aftenen.
+- Bussen kører så tidligt, at eleverne skal op før seks.
 @ En 15-årig bliver typisk først træt sent på aftenen og har stadig brug for omkring ni timers søvn.
 @ Regnestykket går ikke op, når vækkeuret ringer kvart over seks.
 
 4 find | Hvilke erfaringer har man fra skoler i udlandet?
+- Eleverne får bedre karakterer og mere fritid.
 + Eleverne sover mere og er mere opmærksomme.
-- Eleverne får dårligere karakterer.
-- Forældrene er blevet mere tilfredse.
-- Skolerne har sparet penge.
+- Eleverne er gladere, men lærer det samme.
+- Eleverne går tidligere i seng om aftenen.
 @ Eleverne sover mere, kommer sjældnere for sent og er mere opmærksomme i timerne.
 
 5 combine | Hvilket modargument svarer avisen på med, at skolen kan åbne klokken otte?
-+ At nogle forældre skal tidligt på arbejde og vil følges med deres børn
++ At forældre vil følges med børnene tidligt
 - At skolebusserne kører efter faste planer
-- At der bliver mindre tid til fritidsjob
-- At eleverne er dovne
+- At der bliver mindre tid til fritidsjob og sport
+- At eleverne går glip af morgenmaden
 @ Nogle forældre skal tidligt på arbejde og vil gerne følges med deres børn.
 @ Skolen kan holde åbent fra klokken otte for dem, der har brug for det
 
 6 word | Hvad betyder "uløselige"?
 + Umulige at løse
-- Lette at løse
-- Dyre
-- Nye
+- Svære at forstå
+- Store og dyre
+- Gamle og kendte
 @ Men ingen af problemerne er uløselige.
 
 7 interpret | Hvorfor skriver avisen, at modstanderne har gode argumenter?
-+ For at virke fair og gøre sin egen konklusion mere overbevisende
-- Fordi avisen er enig med modstanderne
-- For at gøre grin med modstanderne
-- Fordi avisen ikke har nogen holdning
+- Fordi avisen er blevet i tvivl om forslaget
++ For at virke fair og mere overbevisende
+- Fordi modstanderne har skrevet til avisen
+- For at vise, at forslaget ikke kan gennemføres
 @ Modstanderne har gode argumenter, og dem skal man tage alvorligt.
 
 8 find | Hvad foreslår avisen konkret?
-- At alle skoler starter klokken ni fra næste uge
+- At de ældste klasser møder klokken ni fra næste skoleår
 + Et forsøg på to skoler i et år
-- At skolebusserne bliver afskaffet
-- At eleverne får lov at sove i timerne
+- Et forsøg på én skole
+- At eleverne selv vælger, hvornår de møder
 @ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år.
 
 9 interpret | Hvad mener avisen med den sidste sætning?
-+ At det er mere risikabelt ikke at gøre noget end at prøve
-- At forsøget bliver meget dyrt
-- At kommunen skal spare penge
-- At eleverne selv skal betale for forsøget
+- At forsøget er billigt, fordi kun to skoler er med
++ At det er farligere at lade være end at prøve
+- At kommunen sparer penge, hvis eleverne sover mere
+- At forsøget kan blive dyrt, hvis det mislykkes
 @ Det koster ikke meget at prøve – men det kan koste meget at lade være.
 
 10 word | "Det er, fordi deres krop er indstillet på et andet tidspunkt." Hvad betyder "indstillet på" her?
 + Sat til at fungere efter
-- Uenig i
-- Træt af
-- Bange for
+- Vant til at sove på
+- Forberedt på at vågne
+- Bestemt til at være træt
 @ deres krop er indstillet på et andet tidspunkt

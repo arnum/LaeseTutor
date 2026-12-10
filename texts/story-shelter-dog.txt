@@ -32,66 +32,66 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 ---
 1 find | Hvad ville fortælleren have, da familien kom til internatet?
 + En hvalp
-- En terrier
-- En gammel hund
 - En kat
+- En stor hund
+- En hund, der kunne løbe med
 @ Jeg ville have en hvalp.
 
 2 find | Hvorfor kunne familien ikke få terrieren?
-- Den var for lille.
+- Den var for vild.
 + Den var allerede reserveret.
-- Den bed.
-- Den var syg.
+- Den var for gammel.
+- Den skulle blive en uge mere.
 @ Den er allerede reserveret
 
 3 combine | Hvordan er Balder anderledes end de andre hunde?
-+ Han gør ikke og hopper ikke, han ligger bare og kigger.
-- Han logrer mere end de andre.
-- Han er mindre end de andre.
-- Han er den yngste.
+- Han er den eneste, der logrer.
++ Han gør ikke, men ligger og kigger.
+- Han er den eneste, der hopper op ad gitteret.
+- Han er den yngste på internatet.
 @ De gøede og hoppede op ad gitteret, da vi gik forbi.
 @ Den gøede ikke. Den kiggede bare på os med brune øjne.
 
 4 find | Hvorfor er Balder på internatet?
-+ Hans ejer døde i foråret.
-- Han er løbet hjemmefra.
-- Han har bidt nogen.
-- Han blev fundet på gaden.
++ Hans ejer døde.
+- Hans ejer flyttede til udlandet.
+- Han blev fundet alene i en skov.
+- Hans ejer havde ikke tid til ham.
 @ Hans ejer døde i foråret.
 
 5 interpret | Hvad fortæller det, at fortælleren "ikke kunne lade være med at kigge tilbage"?
-+ At fortælleren allerede er begyndt at holde af Balder
-- At fortælleren er bange for Balder
-- At fortælleren leder efter sine forældre
-- At fortælleren vil se terrieren igen
+- At fortælleren har ondt af Balder, men stadig vil have en hvalp
++ At fortælleren er begyndt at holde af ham
+- At fortælleren er usikker på, om Balder er farlig
+- At fortælleren venter på, at forældrene kommer
 @ Jeg gik videre, men jeg kunne ikke lade være med at kigge tilbage.
 
 6 word | Hvad betyder det at sætte sig "på hug"?
-+ At sætte sig ned med bøjede knæ tæt ved jorden
-- At sætte sig på en stol
-- At lægge sig ned
-- At stå på tæer
++ At sidde med bøjede knæ tæt ved jorden
+- At sætte sig på knæ
+- At sidde med korslagte ben
+- At læne sig op ad noget
 @ satte mig på hug
 
 7 interpret | Hvad betyder det, at Balder slikkede hånden "som om han spurgte om lov"?
-+ At han var forsigtig og høflig, som om han ikke turde regne med noget
-- At han var sulten
-- At han ville bide
-- At han var træt
+- At han var bange for at blive slået
++ At han ikke turde regne med noget
+- At han var vant til at få lov af sin ejer
+- At han ikke kunne lide at blive rørt ved
 @ som om han spurgte om lov
 
 8 interpret | Hvad har fortælleren forstået, når der bliver sagt "Men han har brug for os"?
-+ At det ikke kun handler om, hvad man selv ønsker sig
-- At gamle hunde er bedre end hvalpe
-- At hvalpe er for dyre
-- At Balder er den sødeste hund
+- At en gammel hund er lettere at passe end en hvalp
++ At det ikke kun handler om ens eget ønske
+- At forældrene skal bestemme, hvilken hund de får
+- At Balder er bedre opdragen end en hvalp
 @ Men han har brug for os.
 
 9 combine | Hvorfor sov Balder ikke i fortællerens seng?
 + Han var for stor.
+- Han var for gammel.
+- Mor ville ikke have det.
 - Han ville ikke.
-- Forældrene havde forbudt det.
-- Han var bange for sengen.
 @ Han var for stor.
 
 10 text click | Klik på den sætning, der viser, at Balder og fortælleren allerede er knyttet til hinanden.

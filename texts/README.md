@@ -56,7 +56,8 @@ The text. Paragraphs are separated by a blank line.
   which the test does not ask either. The mark does not change the text's `rev`. Prefer a question the text answers;
   each text keeps at least 6 questions the test would ask.
 - **A cloze text** (`genre: cloze`) has gaps in the text, `{{right|wrong|wrong}}` (3 or 4 options, the right one first;
-  the app shuffles them), 8 or more. Each gap is a question of its own (category word). It may have questions after
+  the app shuffles them), 8 or more. Each gap is a question of its own (category word). The wrong words are the same kind of
+  word and fit the sentence's grammar, so only the text around the gap tells them apart. It may have questions after
   the gaps too.
 
 ## Writing a text
@@ -68,5 +69,5 @@ The text. Paragraphs are separated by a blank line.
 - Wrong options are plausible: they use words from the text, or are true of the text but do not answer the
   question. No "all of the above", no trick negations.
 - The right option does not stand out by its length or its wording. It may be the longest in at most 3 of a text's
-  questions (`tools/texts.py` warns), and the wrong ones are plausible: near misses from the text, not jokes.
+  questions, and the shortest in at most 3 (`tools/texts.py` warns), and the wrong ones are plausible: near misses from the text, not jokes.
 - `python3 tools/texts.py --list` shows each text's words, LIX and its questions per category.

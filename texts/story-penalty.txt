@@ -27,66 +27,66 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 1 find | Hvad er stillingen, da fortælleren skal sparke?
 + 2-2
 - 1-1
-- 3-2
-- 0-0
+- 3-3
+- 2-1
 @ Stillingen er 2-2.
 
 2 combine | Hvad sker der, hvis fortælleren brænder?
-+ Holdet er ude af turneringen.
-- Kampen går i forlænget spilletid.
-- Fortælleren får et nyt forsøg.
-- Det andet hold skal sparke igen.
++ Holdet er ude.
+- Det andet hold skal også sparke en gang mere.
+- Holdet får ét forsøg mere med en anden spiller.
+- Kampen ender uafgjort og skal spilles om.
 @ hvis jeg brænder, er vi ude
 
 3 interpret | Hvorfor retter fortælleren på bolden, selv om den ligger fint?
-+ For at vinde lidt tid, fordi fortælleren er nervøs
-- Fordi dommeren beder om det
-- Fordi bolden er flad
-- For at irritere målmanden
++ For at vinde tid
+- For at vise målmanden, at fortælleren er rolig
+- For at sigte bedre mod venstre hjørne
+- Fordi træneren har lært fortælleren det
 @ Det giver mig tre sekunder mere.
 
 4 find | Hvad havde træneren sagt i pausen?
 + At man skal bestemme sig og ikke skifte
-- At man skal sparke hårdt midt på
-- At man skal se målmanden i øjnene
-- At man skal sparke mod højre
+- At man skal vente på, at målmanden flytter sig
+- At man skal sparke lavt i venstre hjørne
+- At man skal tage fire skridt tilbage
 @ Træneren sagde i pausen, at man skal bestemme sig og ikke skifte.
 
 5 combine | Hvad får fortælleren til at tvivle i sidste øjeblik?
-+ Synet af faren og tanken om alt det, han har ofret
-- At målmanden er meget høj
-- At dommeren fløjter for tidligt
-- At holdkammeraterne råber
+- At målmanden hopper fra side til side
++ Synet af far og det, han har ofret
+- At dommeren fløjter, før fortælleren er klar
+- At holdet allerede har brændt et spark
 @ I samme øjeblik ser jeg min far på tribunen.
 @ Og pludselig tænker jeg på alt det, han har ofret.
 
 6 word | Hvad betyder det, at faren har "ofret" noget?
-+ At han har givet afkald på tid og penge for fortællerens skyld
-- At han har mistet noget
-- At han har vundet noget
-- At han har lovet noget
++ At han har givet afkald på noget
+- At han har lånt penge til noget
+- At han har haft travlt med noget
+- At han har drømt om noget
 @ alt det, han har ofret
 
 7 combine | Hvorfor scorede fortælleren alligevel?
-+ Bolden gik til højre, mens målmanden kastede sig til venstre, og den ramte stolpen og gik ind.
-- Fortælleren sparkede i venstre hjørne som planlagt.
-- Målmanden gled i græsset.
-- Dommeren dømte mål, selv om bolden ikke var inde.
+- Fortælleren sparkede i venstre hjørne, som det var øvet.
++ Målmanden gik til venstre, bolden til højre og ind via stolpen.
+- Målmanden nåede bolden, men den gled ud af hænderne på ham.
+- Bolden ramte stolpen og sprang ind i ryggen på målmanden.
 @ Bolden flyver mod højre. Målmanden har kastet sig til venstre.
 @ Så ruller den ind over stregen.
 
 8 word | Hvad betyder "en anelse"?
 + En lille smule
-- Meget
-- En følelse
-- En fejl
+- Pludselig
+- Uden at ville det
+- Forkert
 @ foden drejer en anelse
 
 9 interpret | Hvad betyder det, at det er "lige meget" for faren, om målet var held?
-+ For ham betyder det mest, at fortælleren stod der og turde.
-- Han så ikke målet.
-- Han interesserer sig ikke for fodbold.
-- Han er skuffet over sparket.
+- Han ved ikke, at fortælleren havde planlagt et andet hjørne.
++ For ham betyder det mest, at fortælleren turde.
+- Han er mest glad for, at holdet gik videre.
+- Han synes, held hører med til fodbold.
 @ og at det er lige meget for ham
 
 10 text click | Klik på den sætning, der viser, hvor lang tid der føles at gå, mens bolden rammer stolpen.

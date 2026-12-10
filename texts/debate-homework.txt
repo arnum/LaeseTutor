@@ -17,72 +17,72 @@ Fritiden er også vigtig. Børn skal have tid til sport, venner, kedsomhed og s�
 Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 ---
 1 text | Hvad er forfatterens hovedpåstand?
-+ Lektierne skal laves i skolen i stedet for derhjemme.
-- Børn skal have flere lektier.
-- Matematik er for svært for forældre.
-- Lektiecaféerne skal lukkes.
++ Lektierne skal laves i skolen.
+- Lektierne skal kun gives til de ældste elever.
+- Forældrene skal have hjælp til at hjælpe med lektier.
+- Der skal være færre lektier.
 @ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 
 2 find | Hvad siger forskningen ifølge forfatteren om lektier til de mindste elever?
 + De har næsten ingen effekt.
-- De har en stor effekt.
-- De gør eleverne mere selvstændige.
-- Der findes ingen forskning om dem.
+- De virker kun, hvis forældrene hjælper.
+- De virker godt.
+- De gør forskellen mellem eleverne mindre.
 @ For de mindste elever tyder meget på, at lektier næsten ingen effekt har på, hvor meget de lærer.
 
 3 find | Hvornår kan lektier have en effekt for de ældste elever?
-- Altid
+- Hvis forældrene har tid til at hjælpe
 + Hvis opgaverne er gode og ikke for mange
-- Kun i matematik
-- Hvis forældrene hjælper
+- Hvis de laves i en lektiecafé
+- Hvis eleverne selv vælger dem
 @ men kun hvis opgaverne er gode og ikke for mange
 
 4 combine | Hvorfor gør lektier ifølge forfatteren forskellen mellem eleverne større?
-+ Nogle forældre kan hjælpe derhjemme, og andre kan ikke.
-- Nogle elever laver ikke deres lektier.
-- Lærerne giver forskellige elever forskellige lektier.
-- De dygtige elever får flere lektier.
+- De dygtige elever bliver hurtigere færdige med dem.
++ Ikke alle forældre kan hjælpe derhjemme.
+- Nogle elever har ikke ro til at lave dem.
+- Lærerne retter ikke alles lektier lige grundigt.
 @ Lektier gør forskellen mellem eleverne større.
 @ Nogle børn har forældre, der har tid, overskud og viden til at hjælpe. Andre har ikke.
 
 5 combine | Hvordan svarer forfatteren på argumentet om, at eleverne skal lære at arbejde selvstændigt?
-+ Han er enig, men mener, at det kan læres lige så godt i skolen.
-- Han er uenig og mener, at børn ikke skal være selvstændige.
-- Han mener, at forældrene skal lære dem det.
-- Han svarer ikke på det.
+- Han er uenig: børn lærer ikke selvstændighed af lektier.
++ Enig, men det kan læres lige så godt i skolen.
+- Han er enig og vil derfor beholde nogle lektier.
+- Han mener, at selvstændighed læres bedst i fritiden.
 @ Det er jeg enig i. Men det kan de lære lige så godt i skolen
 
 6 interpret | Hvorfor begynder teksten med scenen ved køkkenbordet?
-+ For at få læseren til at genkende problemet fra sit eget liv
-- For at vise, at forfatteren er dårlig til matematik
-- For at fortælle, hvad familien laver om aftenen
-- For at klage over datterens lærer
+- For at vise, at datterens matematikopgaver er for svære
++ Så læseren genkender problemet
+- For at vise, at forfatteren selv har opgivet at hjælpe
+- For at vise, at lektierne tager for lang tid om aftenen
 @ Kender du billedet? Så er du ikke alene.
 
 7 word | "Lektier er en af de mest selvfølgelige ting i skolen." Hvad betyder "selvfølgelige" her?
-+ Noget, som alle bare regner med
-- Noget, der er forbudt
-- Noget, der er nyt
-- Noget, der er svært
++ Noget, alle bare regner med
+- Noget, der er godt for alle
+- Noget, der er let at forstå
+- Noget, som loven kræver
 @ Lektier er en af de mest selvfølgelige ting i skolen.
 
 8 word | Hvad betyder "overskud" i teksten?
-- Penge, der er tilbage
-+ Energi og kræfter til mere
-- For mange lektier
-- Et godt resultat
+- Tid tilovers
++ Energi og kræfter
+- Penge til hjælp
+- God tålmodighed
 @ der har tid, overskud og viden til at hjælpe
 
 9 interpret | Hvad mener forfatteren med, at fritid "ikke er spildtid"?
-+ At tid uden skolearbejde også er vigtig for børns udvikling
-- At børn skal bruge fritiden på lektier
-- At sport er vigtigere end skole
-- At kedsomhed er farligt
+- At børn lærer mere i fritiden end i skolen
++ At fritiden også er vigtig for børn
+- At fritid er spild af tid
+- At kedsomhed skal undgås, så tiden ikke spildes
 @ Det er ikke spildtid.
 
 10 text | Hvem har skrevet teksten?
 + En forælder
-- En elev
 - En lærer
+- En skoleleder
 - En forsker
 @ Af Morten Lind, far til to skolebørn

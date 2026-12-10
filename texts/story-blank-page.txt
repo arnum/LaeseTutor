@@ -19,68 +19,68 @@ På vej ud spurgte Laura, hvordan det var gået.
 – Det gik, sagde han. Det gik faktisk.
 ---
 1 find | Hvordan havde Ahmed forberedt sig?
-+ Han havde lært årstal udenad og lavet flashcards.
-- Han havde læst gamle prøver.
-- Han havde læst sammen med Laura.
-- Han havde slet ikke forberedt sig.
+- Han havde læst gamle prøver og lavet noter.
++ Årstal udenad og flashcards.
+- Han havde øvet sig sammen med Laura.
+- Han havde læst om industrialiseringen.
 @ Han kunne de ti vigtigste årstal udenad og havde lavet flashcards med alle begreberne.
 
 2 combine | Hvilket fag er prøven sandsynligvis i?
 + Historie
 - Dansk
-- Matematik
-- Fysik
+- Samfundsfag
+- Geografi
 @ Første spørgsmål handlede om industrialiseringen.
 @ Spørgsmål fire handlede om Grundloven i 1849.
 
 3 interpret | Hvad betyder billedet af "en dør, der var låst"?
-+ At Ahmed vidste svaret, men ikke kunne komme i tanke om det
-- At klasselokalets dør var låst
-- At læreren ikke ville lukke ham ud
-- At spørgsmålet var forkert stillet
++ Han vidste svaret, men kunne ikke finde det.
+- Han havde aldrig lært det, der blev spurgt om.
+- Han forstod ikke, hvad spørgsmålet betød.
+- Han turde ikke skrive det, han tænkte.
 @ Men det var, som om svaret lå bag en dør, der var låst.
 
 4 find | Hvor lang tid var der gået, da Ahmed kiggede på uret?
-- Et minut
+- Tre minutter
 + Fem minutter
 - Ti minutter
-- En halv time
+- Et kvarter
 @ Uret over tavlen sagde, at der var gået fem minutter.
 
 5 interpret | Hvorfor nævner fortællingen, at Lauras blyant knasede?
-+ Det gør Ahmed endnu mere nervøs, fordi hun skriver løs, mens han sidder fast.
-- Det viser, at Laura har en dårlig blyant.
-- Det forstyrrer læreren.
-- Det viser, at Laura snyder.
++ Hun skriver løs, mens han sidder fast.
+- Det viser, at Laura har forberedt sig bedre end Ahmed.
+- Det forstyrrer Ahmed, så han ikke kan høre sine tanker.
+- Det viser, at Laura er nervøs og trykker hårdt.
 @ Ved bordet ved siden af skrev Laura, så blyanten knasede.
 
 6 find | Hvilket råd hjælper Ahmed?
 + At springe over, når man sidder fast
-- At læse spørgsmålet højt
-- At spørge læreren om hjælp
-- At skrive alt, hvad man kan huske
+- At tage en dyb indånding, når man er nervøs
+- At læse spørgsmålet igen langsomt
+- At skrive det, man kan huske, først
 @ Når du sidder fast, så spring over.
 
 7 combine | Hvorfor kan Ahmed pludselig svare på det første spørgsmål til sidst?
-+ Hjernen har arbejdet videre i baggrunden, mens han svarede på noget andet.
-- Laura hviskede svaret til ham.
-- Han kiggede i sine flashcards.
-- Læreren gav ham et hint.
+- Spørgsmål fire mindede ham om svaret.
++ Hjernen arbejdede videre i baggrunden.
+- Han var ikke længere bange for at dumpe.
+- Han havde fået mere tid, end han troede.
 @ Hjernen arbejder videre i baggrunden.
 @ Da han kom tilbage til det første spørgsmål, var døren ikke længere låst.
 
 8 word | Hvad betyder det, at det hele "væltede ud"?
-+ At han pludselig kunne skrive meget og hurtigt
-- At han tabte sine papirer
-- At han blev dårlig
-- At han begyndte at græde
++ At han kunne skrive meget og hurtigt
+- At han blev forvirret over alle tankerne
+- At han skrev alt for meget
+- At han glemte det, han havde skrevet
 @ det hele væltede ud
 
 9 word | Hvad betyder "træt, på den gode måde"?
 + Træt efter at have gjort sit bedste
-- Så træt, at han faldt i søvn
-- Træt af skolen
-- Træt, fordi han havde sovet dårligt
+- Lettet over, at prøven var slut
+- Så træt, at han var ligeglad
+- Træt, men glad for at have fået hjælp
 @ Han var bare træt, på den gode måde.
 
 10 text click | Klik på den sætning, hvor vendepunktet i fortællingen begynder.

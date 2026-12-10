@@ -18,58 +18,58 @@ Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster a
 ---
 1 find | Hvad er skribentens arbejde?
 + Rejseskribent
-- Borgmester i Venedig
-- Hotelejer
+- Rejseleder
 - Turistguide
+- Rejsejournalist på tv
 @ Klumme af Anders Kjær, rejseskribent
 
 2 interpret | Hvorfor skriver Anders, at han skriver "med en vis skam"?
-+ Fordi han selv er en af de turister, han kritiserer
-- Fordi han har gjort noget ulovligt
-- Fordi han ikke kan lide at rejse
-- Fordi hans tekst er dårligt skrevet
++ Han er selv en af de turister, han kritiserer.
+- Han skammer sig over at skrive dårligt om Venedig.
+- Han har tjent penge på at anbefale de travle byer.
+- Han ved, at mange læsere vil blive sure.
 @ Derfor er det med en vis skam, at jeg skriver dette
 
 3 find | Hvor mange fastboende har den gamle bydel i Venedig omkring?
-- 5.000
+- 15.000
 + 50.000
+- 150.000
 - 500.000
-- 20.000
 @ omkring 50.000 fastboende i den gamle bydel
 
 4 word | Hvad betyder "kulisse" i teksten?
-+ Noget, der ser ægte ud udefra, men hvor det virkelige liv er forsvundet
-- En stor bygning
-- En turistbus
-- Et museum
+- En by fuld af gamle bygninger
++ Noget, der ser ægte ud, men er tomt indeni
+- En by, der kun har åbent om sommeren
+- Et sted, hvor alle bare tager billeder af hinanden
 @ kun en kulisse, som turisterne går rundt i
 
 5 combine | Hvorfor bliver lejligheder lavet om til ferieboliger?
-+ Det kan betale sig bedre end at leje ud til familier.
-- Familierne vil ikke bo i Venedig.
-- Kommunen har bestemt det.
-- Turisterne har købt dem.
+- Familierne flytter, fordi der er for meget støj.
++ Det betaler sig bedre.
+- Turisterne vil hellere bo i lejligheder end hoteller.
+- Byen giver tilskud til ferieboliger.
 @ Lejlighederne bliver lavet om til ferieboliger, fordi det kan betale sig bedre end at leje ud til familier.
 
 6 combine | Hvorfor demonstrerer lokale ifølge Anders?
-+ De har ikke længere råd til at bo i deres egen by.
-- De hader turister.
-- De vil have flere turister.
-- De vil have flere souvenirbutikker.
+- De er trætte af støjen og affaldet fra turisterne.
++ De har ikke råd til at bo i byen.
+- De vil have, at turisterne betaler entré.
+- De har mistet deres arbejde, da sæsonen sluttede.
 @ Det er, fordi de ikke længere har råd til at bo i deres egen by.
 
 7 find | Hvad indrømmer Anders, at turismen skaber?
 + Arbejdspladser og penge
-- Bedre huslejer
-- Mindre affald
-- Flere bagere
+- Liv og arbejdspladser
+- Penge og bedre forbindelser
+- Nye butikker og penge
 @ Nogle siger, at turismen skaber arbejdspladser og penge, og det gør den.
 
 8 combine | Hvorfor mener Anders alligevel ikke, at pengene opvejer problemerne?
-+ Pengene havner ofte hos store firmaer, og jobbene er dårligt betalte og forsvinder efter sæsonen.
-- Turisterne bruger ingen penge.
-- Pengene går til byernes borgmestre.
-- Arbejdspladserne er kun for turister.
+- Byerne bruger pengene på flere krydstogtskibe.
++ Pengene går til store firmaer, og jobbene er dårlige.
+- Turisterne bruger færre penge end før.
+- Pengene går til at rydde op efter turisterne.
 @ Men pengene havner ofte hos store hotelkæder og udlejningsplatforme
 @ Og arbejdspladserne er tit dårligt betalte og forsvinder, når sæsonen slutter.
 
@@ -81,7 +81,7 @@ Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster a
 @ Rejs uden for sæsonen.
 
 10 text outside | Hvad er en klumme?
-+ En personlig tekst, hvor skribenten giver sin mening til kende
-- En nyhed uden holdninger
-- En rejsebrochure
-- Et interview
++ En personlig tekst med skribentens mening
+- En nyhed skrevet af en journalist
+- En anmeldelse af en rejse eller et hotel
+- Et indlæg fra en læser

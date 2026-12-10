@@ -26,69 +26,69 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 ---
 1 find | Hvorfor havde mormor fået en ny telefon?
 + Hun havde fået den i fødselsdagsgave.
-- Hendes gamle var gået i stykker.
-- Hun havde købt den selv.
-- Hun havde vundet den.
+- Hendes gamle telefon var gået i stykker.
+- Fortælleren havde givet hende den.
+- Hun havde fået den i julegave.
 @ Mormor havde fået en ny telefon i fødselsdagsgave.
 
 2 interpret | Hvad viser det, at mormor kiggede på telefonen, "som om den kunne bide"?
-+ At hun var usikker på og lidt bange for den nye telefon
-- At telefonen var gået i stykker
-- At hun ikke kunne se den
-- At hun var vred på fortælleren
+- At hun syntes, telefonen var grim
++ At hun var lidt bange for den
+- At hun var sur over gaven
+- At hun ikke kunne se ordentligt
 @ som om den kunne bide
 
 3 find | Hvad kunne mormor godt lide ved sin gamle telefon?
 + At den havde knapper
-- At den var stor
-- At den kunne tage billeder
-- At den var ny
+- At den havde stor skrift
+- At den var lille
+- At den var let
 @ Den havde knapper.
 
 4 find | Hvad tog mormor ved et uheld et billede af?
 - Sin kat
 + Sin egen næse
-- Fortælleren
-- Køkkenbordet
+- Sin egen hånd
+- Fortællerens ansigt
 @ kom hun til at tage et billede af sin egen næse
 
 5 combine | Hvorfor var det ikke helt sandt, at det havde taget fortælleren lang tid?
-+ Fortælleren havde lært det på en eftermiddag.
-- Fortælleren kunne slet ikke finde ud af telefonen.
-- Fortælleren havde aldrig haft en telefon.
 - Fortælleren havde lært det af mormor.
++ Det tog kun en eftermiddag.
+- Fortælleren kunne det stadig ikke helt.
+- Fortælleren havde lært det i skolen.
 @ Det tog også mig lang tid at lære det.
 @ Jeg havde lært det på en eftermiddag.
 
 6 combine | Hvor har fortælleren ordet "Igen" fra?
+- Fra sin mor, da fortælleren lærte at cykle
 + Fra mormor, da hun lærte fortælleren at strikke
-- Fra en lærer i skolen
-- Fra telefonens vejledning
-- Fra fortællerens mor
+- Fra mormor, da hun lærte fortælleren at bage
+- Fra en lærer, da fortælleren lærte at læse
 @ Hun havde bare sagt: "Igen."
 
 7 word | Hvad betyder "utålmodig"?
-+ At man ikke kan vente og hurtigt bliver irriteret
-- At man er meget rolig
-- At man er træt
-- At man er glad
++ Hurtigt irriteret over at vente
+- Meget bestemt og streng
+- Træt og uopmærksom
+- Bekymret og nervøs
 @ hun havde aldrig været utålmodig
 
 8 interpret | Hvorfor er der små fejl i mormors besked?
-+ Hun er ikke vant til at skrive på en telefon endnu.
-- Hun kan ikke stave.
-- Hun skrev i en fart, fordi hun var vred.
-- Katten trykkede på telefonen.
++ Hun er ikke vant til at skrive på den.
+- Hun havde ikke sine briller på, da hun skrev.
+- Hun skrev hurtigt, fordi hun var glad.
+- Telefonen rettede ordene forkert.
 @ tak for idag min skat. igen i morgen?
 
 9 interpret | Hvorfor er beskeden det fineste, fortælleren har fået hele ugen?
-+ Den viser, at mormor har lært noget og gerne vil være sammen med fortælleren igen.
-- Billedet af katten er meget flot.
-- Fortælleren får sjældent beskeder.
-- Mormor har sendt penge med.
+- Fordi billedet af katten er sjovt
++ Mormor har lært det og vil ses igen.
+- Fordi mormor skriver "min skat" til fortælleren
+- Fordi det er første gang, mormor har sendt en besked
 
 10 text | Hvad handler fortællingen om?
-+ At to generationer lærer hinanden noget med tålmodighed
-- Hvordan man bruger en smartphone
-- En kat, der bliver fotograferet
-- En fødselsdag, der går galt
+- En mormor, der ikke kan lide ny teknik
++ To generationer, der lærer hinanden noget
+- Et barnebarn, der lærer at være ærlig
+- En fødselsdag, hvor gaven ikke passer

@@ -32,65 +32,65 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 ---
 1 find | Hvor længe havde fortælleren øvet sig?
 + Hver aften i tre uger
-- Hver dag i et år
-- Hele weekenden
-- Kun dagen før
+- Hver aften i to uger
+- Hver dag i en måned
+- Hver weekend i tre uger
 @ hver aften i tre uger
 
 2 interpret | Hvad ligger der i "Det vil sige, det kunne jeg i går"?
-+ At nervøsiteten får fortælleren til at tvivle på, om det kan lade sig gøre nu
-- At fortælleren har glemt sangen
-- At fortælleren kun øvede sig i går
-- At sangen er blevet ændret
+- At fortælleren holdt op med at øve sig dagen før
++ At nervøsiteten gør fortælleren usikker nu
+- At fortælleren spillede sangen forkert i går
+- At fortælleren er bange for at have øvet for lidt
 @ Det vil sige, det kunne jeg i går.
 
 3 find | Hvem spillede før fortælleren?
 + Oscar fra 9. klasse
-- Laila
-- Et andet band
-- Fortællerens lærer
+- Laila fra bandet
+- Oscar fra 8. klasse
+- En pige fra 9. klasse
 @ Han hed Oscar og gik i 9. klasse.
 
 4 word | Hvad betyder "overlegen"?
-+ At man viser, at man føler sig bedre end andre
-- At man er meget venlig
-- At man er nervøs
-- At man er træt
+- Hånlig og ond
++ Som om man er bedre
+- Hemmelighedsfuld
+- Nervøs og anstrengt
 @ ikke på en overlegen måde
 
 5 combine | Hvorfor overvejede fortælleren at gå hjem?
-+ Oscar var så god, at fortælleren mistede modet.
-- Fortælleren var syg.
-- Bandet var ikke søde.
-- Guitaren var i stykker.
+- Fortælleren kunne ikke få fingrene til at holde op med at ryste.
++ Oscar var så god, at modet forsvandt.
+- Fortælleren havde glemt omkvædet til sangen.
+- Bandet så ud til allerede at have valgt Oscar.
 @ Han var så god, at jeg overvejede at rejse mig og gå hjem.
 
 6 word | Hvad betyder det, at "hjernen blev hvid"?
-+ At fortælleren pludselig ikke kunne huske noget
-- At fortælleren fik hovedpine
-- At fortælleren blev glad
-- At lyset gik
++ At alt pludselig var glemt
+- At fortælleren blev svimmel og bleg
+- At alt blev stille
+- At fortælleren holdt op med at lytte
 @ min hjerne blev hvid
 
 7 interpret | Hvad er vendepunktet i fortællingen?
-+ Da fortælleren spørger, om det er muligt at starte forfra, i stedet for at gå
-- Da Oscar kommer ud af salen
-- Da fortælleren sætter sig på stolen
-- Da Laila nikker
+- Da Oscar siger, at bandet er søde
++ Da fortælleren beder om at starte forfra
+- Da fortælleren spiller forkert i omkvædet
+- Da Laila siger, at fortælleren bare kan starte
 @ Må jeg starte forfra?
 
 8 combine | Hvad hjælper fortælleren til at spille sangen helt igennem?
-+ At tænke på sit værelse og de aftener, hvor sangen var fortællerens egen
-- At se på bandet
-- At tænke på Oscar
-- At spille hurtigere
+- At Laila siger, at det er i orden at starte forfra
++ At tænke på aftenerne på værelset
+- At huske, hvad Oscar sagde i gangen
+- At lukke øjnene, så bandet ikke kan ses
 @ Jeg tænkte på mit værelse og alle de aftener, hvor sangen bare havde været min.
 
 9 interpret | Hvad mener Laila med, at fortælleren spillede, "som om du mente det"?
-+ At fortælleren spillede med følelse, ikke bare rigtigt
-- At fortælleren spillede meget højt
-- At fortælleren spillede uden fejl
-- At fortælleren havde skrevet sangen
++ Med følelse, ikke bare rigtigt
+- Bedre end Oscar havde gjort det
+- Uden fejl, hele vejen igennem
+- Som om sangen var skrevet til en
 @ Du er den første, der har spillet den, som om du mente det.
 
 10 text click | Klik på den sætning, der viser, at Oscar ikke ser fortælleren som en konkurrent, han skal slå.

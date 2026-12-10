@@ -25,7 +25,7 @@ Jeg har tænkt på ham mange gange siden. Ikke på stormen, men på ham. Det er 
 1 find | Hvornår skulle færgen have været fremme?
 + Klokken 23
 - Klokken 23.40
-- Klokken 0.15
+- Klokken 22.30
 - Klokken 22
 @ Færgen skulle have lagt til i Rønne klokken 23.
 
@@ -33,56 +33,56 @@ Jeg har tænkt på ham mange gange siden. Ikke på stormen, men på ham. Det er 
 - Han græd.
 + Han sov.
 - Han læste.
-- Han spiste.
+- Han var søsyg.
 @ Anton, sov med hovedet i hendes skød
 
 3 combine | Hvor meget var færgen forsinket, da bølgerne blev mindre?
 - 15 minutter
 - 40 minutter
 + Over en time
-- Tre timer
+- Over to timer
 @ Færgen skulle have lagt til i Rønne klokken 23.
 @ Klokken 0.15 blev bølgerne mindre.
 
 4 interpret | Hvad viser det, at bogstaverne "gled rundt på siden"?
-+ At fortælleren var for urolig til at læse
-- At bogen var dårligt trykt
-- At der var for mørkt
-- At fortælleren var ved at falde i søvn
++ Fortælleren var for urolig til at læse.
+- Skibet gyngede, så bogen gled ned.
+- Lyset flakkede i stormen.
+- Fortælleren var søsyg og svimmel.
 @ men bogstaverne gled rundt på siden
 
 5 interpret | Hvorfor beskriver fortælleren både en dame, der beder, og en mand, der spiser?
-+ For at vise to helt forskellige måder at reagere på stormen
-- Fordi de rejser sammen
-- For at vise, at der var mange mennesker om bord
-- Fordi de sad lige ved siden af fortælleren
+- For at vise, hvor få der var om bord den nat
++ For at vise to måder at reagere på
+- For at vise, at manden ikke tog damen alvorligt
+- For at vise, at de var de eneste vågne
 
 6 combine | Hvorfor hjalp det fortælleren at se på manden?
-+ Hans ro fik fortælleren til at tro, at der ikke var fare.
-- Han fortalte, hvornår stormen ville stoppe.
-- Han delte sin sandwich.
-- Han holdt fortælleren i hånden.
+- Han fortalte, at det snart ville være overstået.
++ Hans ro gjorde fortælleren tryg.
+- Han forklarede, hvordan en færge holdes oven vande.
+- Han tog sig af mor og Anton.
 @ så længe han spiste roligt videre, kunne der ikke ske noget
 
 7 find | Hvor ofte har manden sejlet turen?
-- Én gang før
-- Hver dag i to år
+- Hver uge i seks år
+- Hver dag i otte år
 + Hver uge i otte år
-- Hver måned i ti år
+- Hver måned i otte år
 @ Hver uge i otte år
 
 8 word | Hvad betyder det at "gå fra borde"?
 + At gå af skibet
-- At rydde bordet
-- At forlade cafeteriaet
-- At falde over bord
+- At gå ned på bildækket
+- At rejse sig fra bordet
+- At gå op på dækket
 @ Da vi gik fra borde
 
 9 interpret | Hvad viser det, at mor lægger posen fra sig "ubrugt"?
-+ At hun alligevel ikke blev søsyg
++ At hun ikke blev søsyg
 - At hun havde glemt den
-- At hun var vred
-- At hun ville gemme den til næste gang
+- At hun ville spare den
+- At hun ikke var bange
 @ Mor åbnede øjnene og lagde posen fra sig, ubrugt.
 
 10 text click | Klik på den sætning, der siger, hvad fortællingen i virkeligheden handler om.
