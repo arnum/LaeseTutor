@@ -40,8 +40,8 @@ Vindkraft har ét stort problem: Den kommer kun, når det blæser. På en vindst
 @ Jo højere oppe, desto stærkere og jævnere blæser det.
 
 4 combine | Hvorfor bygges de fleste store møller i dag på havet?
-- Der er ikke længere plads på markerne.
 + Der blæser mere, og der er ingen naboer.
+- Der er ikke længere plads på markerne.
 - Det er billigere at bygge og passe dem der.
 - Strømmen kan nemmere sendes til nabolandene.
 @ Men mange naboer klagede over støj og over skygger fra vingerne
@@ -62,15 +62,15 @@ Vindkraft har ét stort problem: Den kommer kun, når det blæser. På en vindst
 @ Til gengæld er det dyrere
 
 7 interpret | Hvorfor nævner teksten netop "en vindstille vinteraften"?
-- Fordi det oftest er vindstille om vinteren
 + Fordi man bruger meget strøm, når møllerne laver lidt
+- Fordi det oftest er vindstille om vinteren
 - Fordi møllerne kan fryse fast, når det er koldt
 - Fordi strømmen fra nabolandene er dyrest om vinteren
 @ På en vindstille vinteraften, hvor alle tænder lys og laver mad, kan møllerne stå næsten stille.
 
 8 combine | Hvordan kan brint hjælpe på vindstille dage?
-- Brint kan bruges til at drive møllerne, når der ikke er vind.
 + Strøm fra blæsende dage kan gemmes som brint.
+- Brint kan bruges til at drive møllerne, når der ikke er vind.
 - Brint kan sendes fra nabolandene gennem kablerne.
 - Brint gør vingerne lettere, så de drejer i svag vind.
 @ Forskere arbejder på at gemme overskydende strøm fra blæsende dage, så den kan bruges senere.
@@ -84,7 +84,7 @@ Vindkraft har ét stort problem: Den kommer kun, når det blæser. På en vindst
 @ gemme overskydende strøm
 
 10 text | Hvordan er teksten bygget op?
-- Den giver argumenter for og imod vindmøller på land.
 + Hvordan møllerne virker, hvor de står, og deres problem
+- Den giver argumenter for og imod vindmøller på land.
 - Den følger vindkraftens historie fra de første møller.
 - Den sammenligner vindkraft med kul, sol og andre slags energi.

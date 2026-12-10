@@ -28,8 +28,8 @@ Jeg håber, at politikerne lytter. Giv os mad i skolen. Så skal vi nok give jer
 @ Af Amira, 8.a
 
 2 find | Hvad er Amiras holdning?
-- Skolerne skal sælge sund mad billigt i kiosken.
 + Alle skoler skal give et gratis, sundt måltid.
+- Skolerne skal sælge sund mad billigt i kiosken.
 - Forældrene skal have hjælp til sunde madpakker.
 - Kiosken skal kun sælge sund mad.
 @ Derfor mener jeg, at alle skoler skal give eleverne et gratis, sundt måltid hver dag.
@@ -49,15 +49,15 @@ Jeg håber, at politikerne lytter. Giv os mad i skolen. Så skal vi nok give jer
 @ I Sverige og Finland har alle elever fået gratis skolemad i mange år.
 
 5 combine | Hvad har lærerne i de lande oplevet?
-- Eleverne er gladere og får bedre karakterer.
 + Eleverne er roligere og koncentrerer sig længere.
+- Eleverne er gladere og får bedre karakterer.
 - Eleverne spiser også sundere derhjemme.
 - Eleverne kommer sjældnere for sent.
 @ eleverne er mere rolige og kan holde koncentrationen længere om eftermiddagen
 
 6 combine | Hvorfor mener Amira, at skolemad er mere retfærdigt?
-- Forældrene sparer penge til madpakker.
 + Alle får det samme, så ingen skammer sig.
+- Forældrene sparer penge til madpakker.
 - Alle elever skal spise på samme tid.
 - Skolen kan selv bestemme, hvad der er sundt.
 @ Når alle får det samme at spise, er der ingen, der skal skamme sig over deres mad, og ingen, der går sultne rundt.
@@ -78,8 +78,8 @@ Jeg håber, at politikerne lytter. Giv os mad i skolen. Så skal vi nok give jer
 @ det er forældrenes ansvar
 
 9 interpret | Hvad mener Amira med "Så skal vi nok give jer noget igen"?
-- At eleverne vil hjælpe med at lave maden i skolen
 + At eleverne vil lære mere
+- At eleverne vil hjælpe med at lave maden i skolen
 - At eleverne vil spise op og ikke smide mad ud
 - At eleverne vil stemme på de politikere, der lytter
 @ Så skal vi nok give jer noget igen.

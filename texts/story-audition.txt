@@ -38,8 +38,8 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 @ hver aften i tre uger
 
 2 interpret | Hvad ligger der i "Det vil sige, det kunne jeg i går"?
-- At fortælleren holdt op med at øve sig dagen før
 + At nervøsiteten gør fortælleren usikker nu
+- At fortælleren holdt op med at øve sig dagen før
 - At fortælleren spillede sangen forkert i går
 - At fortælleren er bange for at have øvet for lidt
 @ Det vil sige, det kunne jeg i går.
@@ -52,15 +52,15 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 @ Han hed Oscar og gik i 9. klasse.
 
 4 word | Hvad betyder "overlegen"?
-- Hånlig og ond
 + Som om man er bedre
+- Hånlig og ond
 - Hemmelighedsfuld
 - Nervøs og anstrengt
 @ ikke på en overlegen måde
 
 5 combine | Hvorfor overvejede fortælleren at gå hjem?
-- Fortælleren kunne ikke få fingrene til at holde op med at ryste.
 + Oscar var så god, at modet forsvandt.
+- Fortælleren kunne ikke få fingrene til at holde op med at ryste.
 - Fortælleren havde glemt omkvædet til sangen.
 - Bandet så ud til allerede at have valgt Oscar.
 @ Han var så god, at jeg overvejede at rejse mig og gå hjem.
@@ -73,15 +73,15 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 @ min hjerne blev hvid
 
 7 interpret | Hvad er vendepunktet i fortællingen?
-- Da Oscar siger, at bandet er søde
 + Da fortælleren beder om at starte forfra
+- Da Oscar siger, at bandet er søde
 - Da fortælleren spiller forkert i omkvædet
 - Da Laila siger, at fortælleren bare kan starte
 @ Må jeg starte forfra?
 
 8 combine | Hvad hjælper fortælleren til at spille sangen helt igennem?
-- At Laila siger, at det er i orden at starte forfra
 + At tænke på aftenerne på værelset
+- At Laila siger, at det er i orden at starte forfra
 - At huske, hvad Oscar sagde i gangen
 - At lukke øjnene, så bandet ikke kan ses
 @ Jeg tænkte på mit værelse og alle de aftener, hvor sangen bare havde været min.

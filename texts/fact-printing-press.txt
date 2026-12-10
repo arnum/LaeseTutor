@@ -26,23 +26,23 @@ Mange historikere sammenligner bogtrykket med internettet: Begge opfindelser æn
 @ ofte af munke i klostrene
 
 2 combine | Hvorfor ejede de fleste mennesker ingen bøger i middelalderen?
-- Kirken ville ikke have, at almindelige mennesker læste.
 + Bøger blev skrevet i hånden og var meget dyre.
+- Kirken ville ikke have, at almindelige mennesker læste.
 - Der fandtes kun bøger på latin, som få forstod.
 - Bøgerne blev opbevaret i klostrene og kunne ikke lånes.
 @ Hver eneste bog skulle skrives af i hånden
 @ den kunne koste lige så meget som et hus
 
 3 word | Hvad er "løse typer"?
-- Udskårne træblokke, som hver kan trykke en hel side
 + Små bogstaver i metal, der kan bruges igen
+- Udskårne træblokke, som hver kan trykke en hel side
 - Ark, der bliver trykt hver for sig og samlet bagefter
 - Bogstaver, der bliver malet på med en pensel
 @ løse typer: små bogstaver støbt i metal
 
 4 combine | Hvad var nyt ved Gutenbergs metode i forhold til kinesernes?
-- Han var den første, der trykte bøger i stedet for at skrive dem.
 + Bogstaverne kunne genbruges i nye ord.
+- Han var den første, der trykte bøger i stedet for at skrive dem.
 - Han kunne trykke med farver og billeder.
 - Han trykte på papir.
 @ Kineserne havde allerede trykt med udskårne træblokke
@@ -63,8 +63,8 @@ Mange historikere sammenligner bogtrykket med internettet: Begge opfindelser æn
 @ Den første bog i Danmark blev trykt i Odense i 1482.
 
 7 interpret | Hvorfor fik Luthers kritik så stor betydning?
-- Han var den første, der kritiserede kirken.
 + Hans skrifter blev spredt til mange.
+- Han var den første, der kritiserede kirken.
 - Kongerne i Europa støttede ham fra starten.
 - Han oversatte Gutenbergbiblen til tysk.
 @ blev hans skrifter trykt i tusindvis af eksemplarer og læst i hele Europa
@@ -79,8 +79,8 @@ Mange historikere sammenligner bogtrykket med internettet: Begge opfindelser æn
 @ Mange historikere sammenligner bogtrykket med internettet
 
 10 interpret | Hvad mener teksten, at bogtrykket og internettet har til fælles?
-- De gjorde det billigere at skrive end at læse.
 + De ændrede, hvem der fik viden, og hvor hurtigt.
+- De gjorde det billigere at skrive end at læse.
 - De blev først brugt af kirken og staten.
 - De fik flere til at skrive bøger selv.
 @ Begge opfindelser ændrede, hvem der kunne få viden, og hvor hurtigt.

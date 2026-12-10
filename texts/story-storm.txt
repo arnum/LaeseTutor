@@ -52,14 +52,14 @@ Jeg har tænkt på ham mange gange siden. Ikke på stormen, men på ham. Det er 
 @ men bogstaverne gled rundt på siden
 
 5 interpret | Hvorfor beskriver fortælleren både en dame, der beder, og en mand, der spiser?
-- For at vise, hvor få der var om bord den nat
 + For at vise to måder at reagere på
+- For at vise, hvor få der var om bord den nat
 - For at vise, at manden ikke tog damen alvorligt
 - For at vise, at de var de eneste vågne
 
 6 combine | Hvorfor hjalp det fortælleren at se på manden?
-- Han fortalte, at det snart ville være overstået.
 + Hans ro gjorde fortælleren tryg.
+- Han fortalte, at det snart ville være overstået.
 - Han forklarede, hvordan en færge holdes oven vande.
 - Han tog sig af mor og Anton.
 @ så længe han spiste roligt videre, kunne der ikke ske noget

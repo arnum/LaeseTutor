@@ -35,8 +35,8 @@ Du kan selv hjælpe. Lad et hjørne af haven gro vildt, eller så blomster, som 
 @ op til 50.000 bier i én bistade
 
 3 combine | Hvordan kommer pollen fra én blomst over til en anden?
-- Bien samler det i en lille kurv og lægger det i den næste blomst.
 + Det sætter sig i biens hår og falder af ved den næste.
+- Bien samler det i en lille kurv og lægger det i den næste blomst.
 - Bien blander det med nektar og bærer det hjem til boet.
 - Det bliver blæst videre, når bien flyver væk fra blomsten.
 @ sætter pollen sig fast i dens hår
@@ -64,8 +64,8 @@ Du kan selv hjælpe. Lad et hjørne af haven gro vildt, eller så blomster, som 
 @ hvor maden er
 
 7 combine | Hvad bruger bierne nektaren til?
-- De fodrer dronningen og larverne med den.
 + De drikker den og laver honning af den.
+- De fodrer dronningen og larverne med den.
 - De bygger tavlerne i boet af den.
 - De samler den og giver den til blomsterne igen.
 @ for at drikke nektar

@@ -73,8 +73,8 @@ Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på
 @ Vandrutsjebanen er kun åben lørdag og søndag fra kl. 11.
 
 6 find | Hvorfor skal man vaske sig, før man går i vandet?
-- Så man ikke tager sæbe med i bassinet
 + Så vandet holdes rent med mindre klor
+- Så man ikke tager sæbe med i bassinet
 - Så huden ikke bliver tør af kloren
 - Så livredderen kan se, at man er klar
 @ Det holder vandet rent, så vi kan bruge mindre klor.

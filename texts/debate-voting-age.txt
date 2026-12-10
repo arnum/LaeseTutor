@@ -36,16 +36,16 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 @ siden 2007
 
 4 combine | Hvordan svarer forfatteren på, at 16-årige ikke er modne nok?
-- Hun indrømmer det, men mener, at de lærer det ved at stemme.
 + Modenhed følger ikke alderen.
+- Hun indrømmer det, men mener, at de lærer det ved at stemme.
 - Hun foreslår, at unge tager en prøve i politik.
 - Hun siger, at 16-årige er mere modne end mange voksne.
 @ Men modenhed følger ikke en fødselsdato.
 @ Vi kræver ikke, at voksne består en prøve, før de får lov at stemme.
 
 5 combine | Hvorfor er 16 år ifølge forfatteren et godt tidspunkt at stemme første gang?
-- Unge er mere interesserede i politik som 16-årige.
 + Man bor hjemme og kan tale om valget i skolen.
+- Unge er mere interesserede i politik som 16-årige.
 - Man har endnu ikke gæld at tænke på.
 - Man har mere tid, før man får et job.
 @ Som 16-årig bor de fleste stadig hjemme og går i skole.
@@ -59,8 +59,8 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 @ og det første valg risikerer at drukne
 
 7 interpret | Hvorfor stiller forfatteren spørgsmålet "Hvorfor skal unge så bevise noget først?"
-- Fordi hun vil have politikerne til at svare hende
 + Så læseren selv ser, at kravet er urimeligt
+- Fordi hun vil have politikerne til at svare hende
 - For at vise, at unge allerede har bevist nok
 - For at foreslå, at voksne også skal bevise noget
 @ Hvorfor skal unge så bevise noget først?
@@ -73,8 +73,8 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 @ førstegangsvælgere
 
 9 interpret | Hvad er forfatterens syn på demokrati i sidste afsnit?
-- At alle bør stemme klogt, også de voksne
 + De, der lever med beslutningerne, skal være med.
+- At alle bør stemme klogt, også de voksne
 - At de unges stemmer er de vigtigste, fordi de skal leve længst
 - At demokrati kræver, at man følger med i politik
 @ Det handler om, at de, der skal leve med beslutningerne, også får lov til at være med til at træffe dem.

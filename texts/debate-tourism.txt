@@ -38,22 +38,22 @@ Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster a
 @ omkring 50.000 fastboende i den gamle bydel
 
 4 word | Hvad betyder "kulisse" i teksten?
-- En by fuld af gamle bygninger
 + Noget, der ser ægte ud, men er tomt indeni
+- En by fuld af gamle bygninger
 - En by, der kun har åbent om sommeren
 - Et sted, hvor alle bare tager billeder af hinanden
 @ kun en kulisse, som turisterne går rundt i
 
 5 combine | Hvorfor bliver lejligheder lavet om til ferieboliger?
-- Familierne flytter, fordi der er for meget støj.
 + Det betaler sig bedre.
+- Familierne flytter, fordi der er for meget støj.
 - Turisterne vil hellere bo i lejligheder end hoteller.
 - Byen giver tilskud til ferieboliger.
 @ Lejlighederne bliver lavet om til ferieboliger, fordi det kan betale sig bedre end at leje ud til familier.
 
 6 combine | Hvorfor demonstrerer lokale ifølge Anders?
-- De er trætte af støjen og affaldet fra turisterne.
 + De har ikke råd til at bo i byen.
+- De er trætte af støjen og affaldet fra turisterne.
 - De vil have, at turisterne betaler entré.
 - De har mistet deres arbejde, da sæsonen sluttede.
 @ Det er, fordi de ikke længere har råd til at bo i deres egen by.
@@ -66,8 +66,8 @@ Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster a
 @ Nogle siger, at turismen skaber arbejdspladser og penge, og det gør den.
 
 8 combine | Hvorfor mener Anders alligevel ikke, at pengene opvejer problemerne?
-- Byerne bruger pengene på flere krydstogtskibe.
 + Pengene går til store firmaer, og jobbene er dårlige.
+- Byerne bruger pengene på flere krydstogtskibe.
 - Turisterne bruger færre penge end før.
 - Pengene går til at rydde op efter turisterne.
 @ Men pengene havner ofte hos store hotelkæder og udlejningsplatforme

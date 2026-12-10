@@ -34,6 +34,7 @@ function route() {
   if (h === "#round") return roundOpen();
   if (h.startsWith("#review/")) return reviewOpen(h.slice(8));
   if (h === "#stats") return statsOpen();
+  if (h === "#debug") return debugOpen();
   if (h === "#settings") return settingsOpen();
   if (h === "#search") return searchOpen();
   if (h === "#setup") return setupOpen();

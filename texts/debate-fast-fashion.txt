@@ -15,8 +15,8 @@ Jeg foreslår ikke, at vi skal gå i sæk og aske. Jeg elsker selv tøj. Men vi 
 Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hvem har egentlig betalt for den?
 ---
 1 find | Hvad gør Saras veninde med tøjet efter festen?
-- Sælger det på nettet eller bytter det med venner
 + Gemmer det bagerst i skabet eller smider det ud
+- Sælger det på nettet eller bytter det med venner
 - Giver det til genbrug eller til sin lillesøster
 - Tager det på igen til den næste fest
 @ ryger tøjet bagerst i skabet eller direkte i skraldespanden
@@ -29,8 +29,8 @@ Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hv
 @ Hun er ikke den eneste. Hun er normalen.
 
 3 combine | Hvem betaler ifølge Sara den rigtige pris for billigt tøj?
-- Tøjfirmaerne, som tjener mindre på hvert stykke
 + Naturen og syerskerne, hvor tøjet laves
+- Tøjfirmaerne, som tjener mindre på hvert stykke
 - De unge, som må købe nyt tøj hele tiden
 - Butikkerne, der må smide det usolgte tøj ud
 @ Farvningen forurener floder i de lande, hvor tøjet bliver syet. Og syerskerne får ofte en løn, man ikke kan leve af.
@@ -43,8 +43,8 @@ Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hv
 @ Det tager tusindvis af liter vand at dyrke bomulden til én T-shirt.
 
 5 combine | Hvordan svarer Sara på, at det er firmaernes ansvar?
-- Hun er uenig: det er alene købernes ansvar.
 + Delvis enig, men firmaerne laver det, vi køber.
+- Hun er uenig: det er alene købernes ansvar.
 - Hun er enig og vil have politikerne til at gribe ind.
 - Hun siger, at både firmaer og syersker har ansvaret.
 @ Det er rigtigt, at firmaerne skal stilles til ansvar. Men firmaerne producerer det, vi køber.
@@ -57,8 +57,8 @@ Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hv
 @ Jeg foreslår ikke, at vi skal gå i sæk og aske.
 
 7 interpret | Hvorfor skriver Sara "Jeg elsker selv tøj"?
-- For at indrømme, at hun selv køber for meget tøj
 + For at vise, at hun ikke er imod tøj
+- For at indrømme, at hun selv køber for meget tøj
 - For at vise, at hun ved meget om tøjproduktion
 - For at forklare, hvorfor hun startede byttemarkedet
 @ Jeg elsker selv tøj.
@@ -78,7 +78,7 @@ Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hv
 @ Hvem har egentlig betalt for den?
 
 10 text | Hvordan er teksten bygget op?
-- Fakta om tøj, Saras egne oplevelser og en konklusion
 + Eksempel, argumenter, modargument, forslag og opfordring
+- Fakta om tøj, Saras egne oplevelser og en konklusion
 - Et modargument, Saras svar og en historie om byttemarkedet
 - En historie om veninden og hvad Sara lærte af den

@@ -31,8 +31,8 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 @ holdt fast af en magnet formet som en citron
 
 3 combine | Hvilke detaljer på billedet antyder, at familien ikke var så glad, som den ser ud?
-- At Ditte ikke smiler, og at far kigger væk
 + Afstanden mellem forældrene og blikket op på far
+- At Ditte ikke smiler, og at far kigger væk
 - At mor står lidt fremme, og at far ser træt ud
 - At ingen kigger ind i kameraet
 @ Der er en hånds bredde mellem min mor og min far.
@@ -54,8 +54,8 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 @ Min far flyttede ud otte måneder senere.
 
 6 interpret | Hvad viser det, at farens sko "bare ikke længere" stod i entréen?
-- At faren flyttede, mens fortælleren var i skole
 + At bruddet skete stille
+- At faren flyttede, mens fortælleren var i skole
 - At moren havde ryddet op efter ham
 - At ingen havde fortalt fortælleren noget
 @ En dag stod hans sko der bare ikke længere i entréen
@@ -75,14 +75,14 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 @ Hun stod med ryggen til og rørte i sovsen.
 
 9 interpret | Hvad mener fortælleren med, at "et sekund også tæller"?
-- At familien burde have taget flere billeder
 + At et kort lykkeligt øjeblik er ægte
+- At familien burde have taget flere billeder
 - At skilsmissen kom meget hurtigt
 - At man skal nyde øjeblikket, mens det er der
 @ Og at et sekund også tæller.
 
 10 text | Hvordan er fortællingen fortalt?
-- Af en jeg-fortæller, mens det sker
 + Af en jeg-fortæller, der ser tilbage
+- Af en jeg-fortæller, mens det sker
 - Af moren, der ser tilbage
 - Af en fortæller, der ved alt

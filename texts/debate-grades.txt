@@ -15,15 +15,15 @@ Nogle vil sige, at karakterer forbereder os på livet, hvor vi også bliver vurd
 Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have det at vide på en måde, der hjælper os videre.
 ---
 1 find | Hvad vil Freja have?
-- At alle karakterer afskaffes, også ved afgangsprøverne
 + Ingen karakterer, undtagen ved afgangsprøverne
+- At alle karakterer afskaffes, også ved afgangsprøverne
 - At karaktererne kun gives ved afslutningen af hvert skoleår
 - At eleverne selv vælger, om de vil have karakter
 @ Derfor mener jeg, at karaktererne i grundskolen skal afskaffes, bortset fra ved afgangsprøverne.
 
 2 interpret | Hvad vil Freja vise med eksemplet om lærerens lange kommentar?
-- At lærerne bruger for meget tid på at skrive kommentarer
 + At tallet tager opmærksomheden fra hjælpen
+- At lærerne bruger for meget tid på at skrive kommentarer
 - At kommentarerne ofte er for svære at forstå
 - At eleverne ikke har tid til at læse kommentarer
 @ Den lange kommentar, læreren har brugt en halv time på at skrive, læser næsten ingen.
@@ -37,8 +37,8 @@ Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have de
 @ ved jeg præcis, hvad jeg skal arbejde med
 
 4 find | Hvad tyder undersøgelser på?
-- Elever, der får både feedback og karakter, lærer mest.
 + Elever med kun skriftlig feedback lærer mere.
+- Elever, der får både feedback og karakter, lærer mest.
 - Elever, der får karakter, afleverer oftere.
 - Elever lærer mere af mundtlig end skriftlig feedback.
 @ elever, der kun får skriftlig feedback, lærer mere end elever, der får både feedback og karakter
@@ -51,8 +51,8 @@ Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have de
 @ føler et stort præstationspres
 
 6 combine | Hvilket eksempel giver Freja på, at karakterer kan skade trivslen?
-- Nogle elever sammenligner deres tal i frikvarteret.
 + Nogle afleverer hellere ikke end at få et dårligt tal.
+- Nogle elever sammenligner deres tal i frikvarteret.
 - Nogle elever får ondt i maven før prøverne.
 - Nogle elever snyder for at få bedre karakterer.
 @ Jeg kender elever, der hellere vil lade være med at aflevere end risikere et dårligt tal.
@@ -66,8 +66,8 @@ Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have de
 @ Andre siger, at karakterer motiverer.
 
 8 interpret | Hvordan svarer Freja på, at karakterer motiverer?
-- Hun siger, at ingen bliver motiveret af et tal.
 + Måske for de dygtigste, men ikke for mange andre.
+- Hun siger, at ingen bliver motiveret af et tal.
 - Hun er enig, men mener, at trivslen er vigtigere.
 - Hun siger, at feedback motiverer endnu mere.
 @ Det gør de måske for dem, der i forvejen får høje karakterer. Men for mange andre virker de modsat.

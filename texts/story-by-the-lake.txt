@@ -37,8 +37,8 @@ Vi roede hjem med én aborre og et spørgsmål, som ingen af os havde svaret på
 @ Det havde han ikke gjort i tre år
 
 3 interpret | Hvad viser det, at farens stemme var "mere usikker" end før?
-- At han var træt, fordi det var tidligt
 + At han var nervøs for svaret
+- At han var træt, fordi det var tidligt
 - At han havde dårlig samvittighed over noget
 - At han var blevet ældre siden sidst
 @ Hans stemme var mere usikker, end jeg huskede den.
@@ -51,8 +51,8 @@ Vi roede hjem med én aborre og et spørgsmål, som ingen af os havde svaret på
 @ Jeg lod ham gøre det.
 
 5 combine | Hvordan har fortællerens syn på farens "jamen dog" ændret sig?
-- Før lød det venligt; nu lyder det trist.
 + Før lød det som ligegyldighed; nu som at lytte.
+- Før lød det venligt; nu lyder det trist.
 - Før var det irriterende; nu er det hyggeligt.
 - Før sagde han det tit; nu siger han det sjældent.
 @ og jeg havde troet, at han ikke hørte efter
@@ -65,8 +65,8 @@ Vi roede hjem med én aborre og et spørgsmål, som ingen af os havde svaret på
 - Af en jeg-fortæller, mens det sker
 
 7 combine | Hvorfor havde faren i virkeligheden taget fortælleren med på fisketur?
-- Han ville fortælle, at han og mor skulle skilles.
 + Han ville tale om at flytte.
+- Han ville fortælle, at han og mor skulle skilles.
 - Han ville vise sit faste sted ved søen igen.
 - Han savnede søen.
 @ Han ville høre, hvad jeg tænkte, før de besluttede noget.

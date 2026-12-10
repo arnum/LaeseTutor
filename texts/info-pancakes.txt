@@ -52,8 +52,8 @@ Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem so
 @ Pisk æg, sukker og salt sammen i en skål.
 
 4 find | Hvorfor skal dejen hvile?
-- Så melet kan nå at suge mælken til sig og dejen blive tykkere
 + Så pandekagerne bliver smidige og ikke går i stykker
+- Så melet kan nå at suge mælken til sig og dejen blive tykkere
 - Så klumperne i dejen kan nå at forsvinde af sig selv
 - Så panden kan nå at blive varm nok i mellemtiden
 @ Så bliver pandekagerne mere smidige og går ikke så let i stykker.
@@ -82,8 +82,8 @@ Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem so
 @ 3 æg
 
 8 word | Hvad er en "paletkniv"?
-- En skarp kniv til at skære pandekagen ud
 + En flad, bred kniv til at vende med
+- En skarp kniv til at skære pandekagen ud
 - En lille kniv til at smøre syltetøj med
 - En kniv med savtakker til at dele med
 @ Vend den med en paletkniv
@@ -96,7 +96,7 @@ Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem so
 @ Hvis den første pandekage mislykkes, så tag det roligt.
 
 10 text | Hvordan er opskriften bygget op?
-- Først gode råd, så ingredienserne og til sidst fremgangsmåden
 + Ingredienser, fremgangsmåde og gode råd
+- Først gode råd, så ingredienserne og til sidst fremgangsmåden
 - Først fremgangsmåden og bagefter en liste med ingredienser
 - Ingredienserne og fremgangsmåden blandet sammen i ét afsnit

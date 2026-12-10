@@ -63,8 +63,8 @@ Museets café i stueetagen serverer frokost, kage og kaffe. I butikken kan du k�
 @ Fra den 1. marts til den 31. oktober
 
 5 find | Hvad handler særudstillingen om?
-- De første encellede organismer på jorden
 + Asteroiden, der ramte jorden
+- De første encellede organismer på jorden
 - Dinosaurer, der levede i Danmark
 - Fossiler fra havet omkring Vejbæk
 @ særudstillingen om asteroiden, der ramte jorden for 66 millioner år siden
@@ -78,15 +78,15 @@ Museets café i stueetagen serverer frokost, kage og kaffe. I butikken kan du k�
 @ De varer en time og koster 600 kr. pr. klasse.
 
 7 word | Hvad er en "formidler" på et museum?
-- En person, der finder og undersøger genstandene
 + En person, der fortæller om udstillingerne
+- En person, der finder og undersøger genstandene
 - En person, der passer på udstillingerne
 - En person, der bestiller besøg for skoler
 @ Vi tilbyder også forløb med en af vores formidlere.
 
 8 combine | Hvorfor må man ikke bruge blitz?
-- Det forstyrrer de andre gæster i udstillingen.
 + Lyset kan skade de gamle genstande.
+- Det forstyrrer de andre gæster i udstillingen.
 - Det giver genskin i glasmontrerne.
 - Museet sælger selv billeder af udstillingen.
 @ da lyset kan skade de gamle genstande

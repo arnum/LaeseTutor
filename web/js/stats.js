@@ -132,6 +132,7 @@ function statsOpen() {
   }
   ${varRows ? `<section class="card"><h2>Teknikkerne</h2><p class="sub">Midterværdien for runderne med hver teknik. Læsetempo: ord pr. minut, mens du læste teksten.</p>
     <table class="tbl"><thead><tr><th>Teknik</th><th>Runder</th><th>Effektivt tempo</th><th>Rigtige</th><th>Læsetempo</th></tr></thead><tbody>${varRows}</tbody></table></section>` : ""}
+  ${all.length >= 6 ? `<div class="actions"><button class="btn" data-go="#debug">Model (forsøg): renset for tekstblandingen ›</button></div>` : ""}
   ${list ? `<section class="card"><h2>Runderne</h2><table class="tbl click"><thead><tr><th>Dato</th><th>Tekst</th><th>Rigtige</th><th>Eff. tempo</th></tr></thead><tbody>${list}</tbody></table></section>` : ""}`;
 
   $("#lv").onclick = (e) => {

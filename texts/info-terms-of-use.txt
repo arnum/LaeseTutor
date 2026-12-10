@@ -53,8 +53,8 @@ Vi kan ændre vilkårene. Ved større ændringer giver vi dig besked i appen min
 @ Vi må også bruge offentlige videoer i reklamer for Klippr, medmindre du har slået det fra i indstillingerne.
 
 5 interpret | Hvorfor kan en slettet video stadig findes på nettet?
-- Klippr gemmer en kopi af den i 30 dage.
 + Andre kan have gemt eller delt den.
+- Klippr gemmer en kopi af den i 30 dage.
 - Klippr har stadig ret til at vise den.
 - Videoer i reklamer kan ikke slettes.
 @ Kopier, som andre brugere har gemt eller delt, kan vi dog ikke fjerne.
@@ -81,8 +81,8 @@ Vi kan ændre vilkårene. Ved større ændringer giver vi dig besked i appen min
 @ mindst 14 dage før
 
 9 interpret | Hvad er der grund til at være kritisk over for i vilkårene?
-- At profilen er privat, til man fylder 16
 + At appen samler meget om, hvad man ser
+- At profilen er privat, til man fylder 16
 - At man ikke må bruge musik uden rettigheder
 - At man kan bede om en kopi af sine oplysninger
 

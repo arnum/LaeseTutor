@@ -217,6 +217,133 @@ const SCORE = {
     return vals.filter((x) => x != null && (lower ? v < x : v > x)).length;
   },
 
+  // ---- The model (a proposal, shown on #debug). The effective speed of each first reading, on a log scale,
+  // is your level at that point plus a factor for each thing about the round: its genre, its level, its technique,
+  // "Som i prøven" and the text's length. Each factor is learned from all the rounds at once (no cells of genre x
+  // technique), and pulled towards no difference (lamF) until the rounds show one. Your level is a line through the
+  // rounds, pulled towards straight (lamT), so it follows your progress and a factor cannot take it up.
+  // The reference round, whose factors are all 1: Fagtekst, Middel, Normal, all questions, the median length.
+  FIT_REF: { genre: "fact", level: "2", variant: "normal", test: "all" },
+  FIT_AXES: {
+    genre: (s) => s.text.genre,
+    level: (s) => String(s.text.level),
+    variant: (s) => s.variant || "normal",
+    test: (s) => (s.skip && s.skip.length ? "test" : "all"),
+  },
+  fit(o = {}) {
+    const lamT = o.lamT ?? 300,
+      lamF = o.lamF ?? 0.5;
+    const skips = Object.fromEntries(store.get("rounds", []).map((r) => [r.id, r.skip]));
+    const all = this.firsts().map((s) => ({ ...s, skip: skips[s.id] }));
+    const rows = all.filter((s) => s.eff > 0); // nothing understood: no speed to take the log of
+    const n = rows.length,
+      out = { n, dropped: all.length - n, rows, lamT, lamF };
+    if (n < 6) return out;
+    // the columns: one level per round, then the factors (each axis but its reference), then the length
+    const facs = [];
+    for (const [ax, f] of Object.entries(this.FIT_AXES))
+      for (const k of [...new Set(rows.map(f))].sort())
+        if (k !== this.FIT_REF[ax]) facs.push({ ax, key: k, n: rows.filter((s) => f(s) === k).length });
+    const lw = rows.map((s) => Math.log(s.text.words)),
+      lw0 = this.quantile(lw, 0.5);
+    const p = n + facs.length + 1;
+    const X = rows.map((s, i) => {
+      const x = new Array(p).fill(0);
+      x[i] = 1;
+      facs.forEach((c, j) => (x[n + j] = this.FIT_AXES[c.ax](s) === c.key ? 1 : 0));
+      x[p - 1] = lw[i] - lw0;
+      return x;
+    });
+    const y = rows.map((s) => Math.log(s.eff));
+    // A = X'X + the penalties; b = X'y
+    const A = Array.from({ length: p }, () => new Array(p).fill(0)),
+      b = new Array(p).fill(0);
+    X.forEach((x, i) => {
+      const nz = x.map((v, j) => (v ? j : -1)).filter((j) => j >= 0);
+      for (const j of nz) {
+        b[j] += x[j] * y[i];
+        for (const k of nz) A[j][k] += x[j] * x[k];
+      }
+    });
+    const XtX = A.map((r) => r.slice());
+    for (let i = 0; i + 2 < n; i++) {
+      const d = [
+        [i, 1],
+        [i + 1, -2],
+        [i + 2, 1],
+      ];
+      for (const [j, a] of d) for (const [k, c] of d) A[j][k] += lamT * a * c;
+    }
+    for (let j = n; j < p; j++) A[j][j] += lamF;
+    const Ai = this.inverse(A);
+    if (!Ai) return out;
+    const beta = Ai.map((r) => r.reduce((a, v, k) => a + v * b[k], 0));
+    const fitted = X.map((x) => x.reduce((a, v, k) => a + v * beta[k], 0));
+    const rss = y.reduce((a, v, i) => a + (v - fitted[i]) ** 2, 0);
+    let edf = 0; // the model's effective number of parameters: the trace of A^-1 X'X
+    for (let j = 0; j < p; j++) for (let k = 0; k < p; k++) edf += Ai[j][k] * XtX[k][j];
+    const s2 = rss / Math.max(1, n - edf),
+      se = (j) => Math.sqrt(s2 * Ai[j][j]);
+    const Z = 1.96;
+    const fac = (j) => ({ eff: Math.exp(beta[j]), lo: Math.exp(beta[j] - Z * se(j)), hi: Math.exp(beta[j] + Z * se(j)) });
+    out.factors = facs.map((c, j) => ({ ...c, ...fac(n + j) }));
+    const L2 = Math.LN2; // the length: the factor for a text twice as long
+    out.length = { eff: Math.exp(beta[p - 1] * L2), lo: Math.exp((beta[p - 1] - Z * se(p - 1)) * L2), hi: Math.exp((beta[p - 1] + Z * se(p - 1)) * L2), words: Math.round(Math.exp(lw0)) };
+    // per round: your level (the reference round's effective speed at that point) and the round's own speed taken to
+    // the reference round (its factors divided out)
+    out.level = rows.map((s, i) => fac(i));
+    out.adj = rows.map((s, i) => Math.exp(y[i] - (fitted[i] - beta[i])));
+    out.edf = edf;
+    out.spread = Math.exp(Math.sqrt(s2)); // what varies from round to round, as a factor (1.2: about ±20 %)
+    return out;
+  },
+  // The inverse of a square matrix (Gauss-Jordan); null when it has none
+  inverse(M) {
+    const n = M.length,
+      a = M.map((r, i) => [...r, ...Array.from({ length: n }, (_, k) => (k === i ? 1 : 0))]);
+    for (let c = 0; c < n; c++) {
+      let piv = c;
+      for (let r = c + 1; r < n; r++) if (Math.abs(a[r][c]) > Math.abs(a[piv][c])) piv = r;
+      if (Math.abs(a[piv][c]) < 1e-12) return null;
+      [a[c], a[piv]] = [a[piv], a[c]];
+      const d = a[c][c];
+      for (let k = 0; k < 2 * n; k++) a[c][k] /= d;
+      for (let r = 0; r < n; r++) {
+        if (r === c || !a[r][c]) continue;
+        const f = a[r][c];
+        for (let k = 0; k < 2 * n; k++) a[r][k] -= f * a[c][k];
+      }
+    }
+    return a.map((r) => r.slice(n));
+  },
+  // How many first readings in each pair of values of two axes (FIT_AXES): { [a]: { [b]: n } }
+  cells(rows, ax, bx) {
+    const out = {};
+    for (const s of rows) {
+      const a = this.FIT_AXES[ax](s),
+        b = this.FIT_AXES[bx](s);
+      (out[a] = out[a] || {})[b] = (out[a][b] || 0) + 1;
+    }
+    return out;
+  },
+  // Each genre against itself: every first reading's effective speed as an index, 100 = the median of the genre's
+  // first NORMAL_MIN rounds; the rounds before that have none. { [genre]: [{ i, idx, med }] } (i: the round's place;
+  // med: the median of the genre's last NORMAL_MIN indices)
+  genreIndex(rows) {
+    const out = {};
+    const by = {};
+    rows.forEach((s, i) => (by[s.text.genre] = by[s.text.genre] || []).push({ i, v: s.eff }));
+    for (const [g, xs] of Object.entries(by)) {
+      if (xs.length <= this.NORMAL_MIN) continue;
+      const base = this.quantile(xs.slice(0, this.NORMAL_MIN).map((x) => x.v), 0.5);
+      if (!base) continue;
+      const pts = xs.slice(this.NORMAL_MIN).map((x) => ({ i: x.i, idx: (100 * x.v) / base }));
+      pts.forEach((p, k) => (p.med = this.quantile(pts.slice(Math.max(0, k + 1 - this.NORMAL_MIN), k + 1).map((x) => x.idx), 0.5)));
+      out[g] = pts;
+    }
+    return out;
+  },
+
   // A search drill: the median time a word took (words where the page was hidden left out), and the wrong taps
   drill(d) {
     const ms = d.targets.filter((x) => !x.away).map((x) => x.ms);

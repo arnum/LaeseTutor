@@ -26,8 +26,8 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 @ forstå over tusind ord
 
 2 combine | Hvad sker der med babyers evne til at høre sproglyde omkring ét års alderen?
-- De begynder at kunne høre lyde fra alle verdens sprog.
 + De bliver bedre til eget sprog og dårligere til andre.
+- De begynder at kunne høre lyde fra alle verdens sprog.
 - De bliver lige gode til lydene i alle de sprog, de hører.
 - De holder op med at foretrække deres mors stemme.
 @ Barnet bliver bedre til lydene i sit eget sprog og dårligere til dem, det ikke hører.
@@ -47,15 +47,15 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 @ Når babyerne så den samme voksne på en skærm, lærte de næsten ingenting.
 
 5 combine | Hvad konkluderer forskerne ud fra forsøget?
-- At babyer lærer bedst, når de hører mange sprog på én gang
 + At levende kontakt, hvor den voksne reagerer, er afgørende
+- At babyer lærer bedst, når de hører mange sprog på én gang
 - At kinesiske lyde er de sværeste for amerikanske babyer
 - At babyer skal lære sprog, før de er et år
 @ Den levende kontakt, hvor den voksne reagerer på barnet, ser ud til at være afgørende.
 
 6 word | Hvad betyder det, at et barn "pludrer"?
-- Det gentager de ord, det hører de voksne sige.
 + Det laver lyde, der ligner tale.
+- Det gentager de ord, det hører de voksne sige.
 - Det taler med sig selv, mens det leger.
 - Det blander to sprog sammen.
 @ svare, når barnet pludrer
@@ -75,8 +75,8 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 @ de bliver bedre til at skifte opmærksomhed
 
 9 interpret | Hvilket råd til forældre kan man udlede af hele teksten?
-- Vent med det andet sprog, til barnet kan det første.
 + Tal med barnet, og svar det, frem for at bruge en skærm.
+- Vent med det andet sprog, til barnet kan det første.
 - Lad barnet høre sange og film på mange sprog.
 - Ret barnet, når det blander sprogene sammen.
 

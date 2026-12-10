@@ -23,8 +23,8 @@ Ring straks 112, og sæt telefonen på højttaler. Start hjertemassage: Placer d
 Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en væg med et grønt skilt. Hjertestarteren fortæller selv med en stemme, hvad du skal gøre.
 ---
 1 find | Hvordan tjekker man, om personen er vågen?
-- Man mærker efter pulsen på halsen.
 + Man taler højt og ryster i skuldrene.
+- Man mærker efter pulsen på halsen.
 - Man løfter hagen og ser efter vejrtrækning.
 - Man klapper personen let på kinden.
 @ Gå hen til personen, og tal højt til vedkommende. Ryst forsigtigt i skuldrene.
@@ -37,15 +37,15 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 @ i op til ti sekunder
 
 3 word | Hvad betyder "aflåst sideleje"?
-- At personen ligger på ryggen med hovedet bøjet bagover
 + At personen ligger på siden, så kroppen ikke kan rulle
+- At personen ligger på ryggen med hovedet bøjet bagover
 - At personen ligger på maven med hovedet til siden
 - At personen sidder lænet op ad noget
 @ Det betyder, at personen ligger på siden med den øverste arm og det øverste ben bøjet, så kroppen ikke kan rulle.
 
 4 combine | Hvad er forskellen på, hvad du gør, når personen trækker vejret, og når den ikke gør?
-- Trækker personen vejret, giver du hjertemassage; ellers sideleje.
 + Trækker den vejret: sideleje; ellers 112 og hjertemassage.
+- Trækker personen vejret, giver du hjertemassage; ellers sideleje.
 - Trækker personen vejret, ringer du 112; ellers henter du en hjertestarter.
 - Der er ingen forskel: du ringer 112 og venter.
 @ Trækker personen vejret normalt, skal du lægge vedkommende i aflåst sideleje.
@@ -59,8 +59,8 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 @ Efter 30 tryk giver du to indblæsninger.
 
 6 combine | Hvorfor er det smart at sætte telefonen på højttaler?
-- Så den, der henter hjertestarteren, kan høre, hvad der sker.
 + Så du har hænderne fri og kan tale med 112.
+- Så den, der henter hjertestarteren, kan høre, hvad der sker.
 - Så personen kan høre en rolig stemme.
 - Så du kan høre hjertestarterens stemme samtidig.
 @ Ring straks 112, og sæt telefonen på højttaler.
@@ -88,7 +88,7 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 @ Du kan ikke gøre det forkert – kun at gøre ingenting er forkert.
 
 10 text | Hvorfor er teksten delt op med overskrifter?
-- For at vise, hvad der er vigtigst, og hvad der er mindre vigtigt
 + Så man hurtigt kan finde det næste skridt
+- For at vise, hvad der er vigtigst, og hvad der er mindre vigtigt
 - For at skille det, man skal vide, fra det, man skal gøre
 - For at vise, at der er flere måder at hjælpe på

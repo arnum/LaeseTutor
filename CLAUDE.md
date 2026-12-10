@@ -57,7 +57,9 @@ several texts) matters less than short, frequent rounds. One user, no profiles.
   the genres and levels, and run `python3 tools/texts.py --list` to see the mix.
 - Original texts only, never copied from a real test or a published source.
 - **Never rename or delete a published text** (the id is the file name; rounds point to it). A fix to a published text
-  is fine: its `rev` changes, and the review says the text was changed since the round.
+  is fine: its `rev` changes, and the review says the text was changed since the round. **But a fix never moves an
+  option, adds or removes one, or reorders a question's options or gaps:** a round stores an answer as the option's
+  index in the file, so the old answers would be judged against other options. Change an option's words in place.
 
 ## Releasing (only when the user says so)
 1. Set `APP_BUILD` in `web/js/build.js` (the date and a letter per release that day: `2026-12-09a`), and rename

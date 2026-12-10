@@ -37,22 +37,22 @@ Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige 
 @ G er rød
 
 3 combine | Hvorfor blev skalaen lavet om i 2021?
-- EU ville gøre det lettere at se forskel på farverne.
 + Næsten alle apparater var i de øverste klasser.
+- EU ville gøre det lettere at se forskel på farverne.
 - Apparaterne var begyndt at bruge mere strøm end før.
 - Plusserne gjorde mærket for svært at læse for kunderne.
 @ Men efterhånden var næsten alle apparater i de øverste klasser, og så kunne man ikke se forskel.
 
 4 word | Hvad betyder det, at klasse A er "bevidst holdt næsten tom"?
-- Næsten ingen fabrikker har ønsket at få klasse A.
 + Det er med vilje, at næsten ingen apparater er i den.
+- Næsten ingen fabrikker har ønsket at få klasse A.
 - Klasse A er kun for apparater, der ikke bruger strøm.
 - Apparater i klasse A er blevet fjernet fra butikkerne.
 @ Klassen A er bevidst holdt næsten tom
 
 5 combine | Hvorfor er tallet for kilowatttimer bedre at sammenligne med end bogstavet?
-- Tallet er nyere end bogstavet og mere præcist målt.
 + Tallet viser forbruget; bogstavet tager hensyn til størrelsen.
+- Tallet er nyere end bogstavet og mere præcist målt.
 - Bogstavet viser kun, hvor apparatet er lavet.
 - Tallet viser, hvad apparatet koster om året.
 @ Det tal er det bedste at sammenligne med.

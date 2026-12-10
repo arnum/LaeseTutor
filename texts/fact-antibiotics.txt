@@ -19,8 +19,8 @@ Jo mere antibiotika der bruges, desto hurtigere sker det. Derfor er det et probl
 Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler mod folkesundheden. Løsningen er dels at bruge antibiotika mindre og mere præcist, dels at udvikle nye typer. Det sidste er dog dyrt og tager mange år, og der er kommet få nye antibiotika på markedet de seneste årtier.
 ---
 1 find | Hvad opdagede Fleming på sin glasskål?
-- At svampen var vokset ind over bakterierne og havde dækket dem
 + At bakterierne omkring en skimmelsvamp var døde
+- At svampen var vokset ind over bakterierne og havde dækket dem
 - At bakterierne havde spist skimmelsvampen, mens han var væk
 - At bakterierne kun voksede de steder, hvor der ikke var svamp
 @ Rundt om svampen var bakterierne døde.
@@ -48,8 +48,8 @@ Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler
 @ Antibiotika gjorde det også muligt at lave store operationer
 
 5 word | Hvad betyder "resistente" i teksten?
-- Smittet med flere slags bakterier
 + I stand til at tåle medicinen
+- Smittet med flere slags bakterier
 - Svækket af medicinen
 - Hurtige til at formere sig
 @ modstandsdygtige, eller resistente
@@ -63,8 +63,8 @@ Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler
 @ Når man behandler en infektion med antibiotika, dør de fleste bakterier.
 
 7 combine | Hvorfor er det et problem at bruge antibiotika mod influenza?
-- Patienten bliver selv resistent og kan ikke behandles igen senere.
 + Det hjælper ikke mod virus, men øger risikoen for resistens.
+- Patienten bliver selv resistent og kan ikke behandles igen senere.
 - Influenza bliver kun værre, hvis man tager antibiotika.
 - Lægerne mangler så medicin til de patienter, der har brug for den.
 @ Jo mere antibiotika der bruges, desto hurtigere sker det.
@@ -77,8 +77,8 @@ Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler
 - For at vise, at Flemings advarsel førte til nye regler
 
 9 interpret | Hvorfor er det ikke nok bare at udvikle nye antibiotika?
-- Bakterierne er allerede resistente over for alle nye typer.
 + Det er dyrt og langsomt, og der kommer få nye.
+- Bakterierne er allerede resistente over for alle nye typer.
 - WHO mener, at man i stedet skal bruge mere antibiotika.
 - Nye typer virker kun mod virus og ikke mod bakterier.
 @ Det sidste er dog dyrt og tager mange år

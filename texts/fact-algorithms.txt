@@ -21,8 +21,8 @@ Virksomhederne bag appsene har en økonomisk interesse i din opmærksomhed, ford
 Man kan også selv tage styringen tilbage: søge aktivt efter det, man vil se, rydde sin historik eller sætte en tidsgrænse.
 ---
 1 word | Hvad er en algoritme ifølge teksten?
-- Et program, der samler alt, hvad brugeren gør, i en database
 + Et sæt regler, som en computer følger for at løse en opgave
+- Et program, der samler alt, hvad brugeren gør, i en database
 - Den del af appen, der viser reklamer til den enkelte bruger
 - En liste over de videoer, som flest brugere har set
 @ et sæt regler, som en computer følger for at løse en opgave
@@ -50,8 +50,8 @@ Man kan også selv tage styringen tilbage: søge aktivt efter det, man vil se, r
 @ Har du blot tøvet et par sekunder ved en video om et bestemt emne, kan algoritmen tolke det som interesse.
 
 5 combine | Hvorfor bliver indhold, der gør folk vrede, vist til mange?
-- Virksomhederne vil skabe debat om vigtige emner i samfundet.
 + Det får mange reaktioner.
+- Virksomhederne vil skabe debat om vigtige emner i samfundet.
 - Brugerne søger selv aktivt efter den slags indhold.
 - Det bliver delt videre af mange, der er enige i det.
 @ får ofte mange reaktioner – og bliver derfor vist til endnu flere

@@ -40,8 +40,8 @@ Isens efterladenskaber har haft betydning langt ud over landskabets udseende. Sm
 @ som geologerne kalder hovedopholdslinjen
 
 4 combine | Hvorfor er Vestjylland fladt?
-- Isen var tykkest i vest og pressede landet fladt under sig.
 + Smeltevandet lagde sand og grus ud i sletter.
+- Isen var tykkest i vest og pressede landet fladt under sig.
 - Havet dækkede området, længe efter at isen var smeltet.
 - Vinden har gennem tusinder af år blæst bakkerne væk.
 @ Isen nåede imidlertid aldrig ud over hele landet.

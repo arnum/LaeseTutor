@@ -57,15 +57,15 @@ Vil du selv se nordlys, så find et mørkt sted væk fra byens lys, og hold øje
 @ Solen sender hele tiden en strøm af små, elektrisk ladede partikler ud i rummet.
 
 6 word | Hvad er "nuancer"?
-- Striber af lys
 + Forskellige udgaver af en farve
+- Striber af lys
 - Lys, der blinker
 - Farver, der blandes
 @ blå og lilla nuancer
 
 7 combine | Hvorfor kunne man se nordlys i Danmark i maj 2024?
-- Det var en usædvanligt mørk og klar nat over hele landet.
 + En kraftig solstorm gjorde, at det kunne ses længere mod syd.
+- Det var en usædvanligt mørk og klar nat over hele landet.
 - Magnetfeltet var svagere end normalt over Danmark.
 - Solen var i den rolige del af sin cyklus på 11 år.
 @ Så kan nordlyset ses langt længere mod syd, også i Danmark. Det skete blandt andet i maj 2024

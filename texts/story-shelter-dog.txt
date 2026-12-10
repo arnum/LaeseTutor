@@ -45,8 +45,8 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 @ Den er allerede reserveret
 
 3 combine | Hvordan er Balder anderledes end de andre hunde?
-- Han er den eneste, der logrer.
 + Han gør ikke, men ligger og kigger.
+- Han er den eneste, der logrer.
 - Han er den eneste, der hopper op ad gitteret.
 - Han er den yngste på internatet.
 @ De gøede og hoppede op ad gitteret, da vi gik forbi.
@@ -60,8 +60,8 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 @ Hans ejer døde i foråret.
 
 5 interpret | Hvad fortæller det, at fortælleren "ikke kunne lade være med at kigge tilbage"?
-- At fortælleren har ondt af Balder, men stadig vil have en hvalp
 + At fortælleren er begyndt at holde af ham
+- At fortælleren har ondt af Balder, men stadig vil have en hvalp
 - At fortælleren er usikker på, om Balder er farlig
 - At fortælleren venter på, at forældrene kommer
 @ Jeg gik videre, men jeg kunne ikke lade være med at kigge tilbage.
@@ -74,15 +74,15 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 @ satte mig på hug
 
 7 interpret | Hvad betyder det, at Balder slikkede hånden "som om han spurgte om lov"?
-- At han var bange for at blive slået
 + At han ikke turde regne med noget
+- At han var bange for at blive slået
 - At han var vant til at få lov af sin ejer
 - At han ikke kunne lide at blive rørt ved
 @ som om han spurgte om lov
 
 8 interpret | Hvad har fortælleren forstået, når der bliver sagt "Men han har brug for os"?
-- At en gammel hund er lettere at passe end en hvalp
 + At det ikke kun handler om ens eget ønske
+- At en gammel hund er lettere at passe end en hvalp
 - At forældrene skal bestemme, hvilken hund de får
 - At Balder er bedre opdragen end en hvalp
 @ Men han har brug for os.

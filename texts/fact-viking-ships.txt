@@ -28,15 +28,15 @@ Kopierne bliver sejlet på rigtige togter. I 2007 sejlede en kopi af et stort la
 @ Vikingetiden varede fra omkring år 800 til 1050.
 
 2 word | Hvad betyder det, at skibene var "klinkbyggede"?
-- Plankerne lå kant mod kant og var tætnet med tjære.
 + Plankerne lå lidt over hinanden og var naglet sammen.
+- Plankerne lå kant mod kant og var tætnet med tjære.
 - Skroget var lavet af ét langt, udhulet træ.
 - Plankerne var bundet sammen med reb i stedet for søm.
 @ lå lidt over hinanden som tagsten og blev naglet sammen
 
 3 combine | Hvad var forskellen på et langskib og en knarr?
-- Langskibet blev brugt til handel, knarren til krig.
 + Langskibet var smalt og hurtigt, knarren bred og til varer.
+- Langskibet blev brugt til handel, knarren til krig.
 - Knarren kunne ros, mens langskibet kun kunne sejles.
 - Langskibet havde få mand om bord, knarren mange.
 @ Langskibene var smalle og hurtige

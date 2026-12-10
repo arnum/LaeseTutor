@@ -50,8 +50,8 @@ Da den vibrerede, gik der nogle sekunder, før hun turde vende den.
 @ Ingen grinede. Mathilde rejste sig og gik.
 
 5 combine | Hvorfor sagde Asta det, hun sagde?
-- Hun troede ikke på, at Mathilde ville blive valgt.
 + Hun var misundelig efter selv at være afvist.
+- Hun troede ikke på, at Mathilde ville blive valgt.
 - Hun ville selv gerne til castingen.
 - Hun ville have de andre til at grine.
 @ Hun havde selv søgt ind på teaterlinjen sidste år og var ikke blevet optaget.
@@ -65,27 +65,27 @@ Da den vibrerede, gik der nogle sekunder, før hun turde vende den.
 @ en snært af noget
 
 7 interpret | Hvad betyder det, at beskeden var "næsten for sandt"?
-- At den var for hård over for Mathilde
 + At den afslørede mere, end hun ville
+- At den var for hård over for Mathilde
 - At Mathilde ikke ville tro på den
 - At den lød, som om hun var ked af det
 @ Det var næsten for sandt.
 
 8 interpret | Hvad er Asta bange for, når hun tænker på ordet "fint"?
-- At Mathilde ikke svarer i flere dage
 + At Mathilde svarer høfligt, men er sur
+- At Mathilde ikke svarer i flere dage
 - At Mathilde viser beskeden til de andre
 - At Mathilde ikke forstår undskyldningen
 @ på den der kolde måde, man skriver "fint" på, når intet er fint
 
 9 text | Hvorfor nævner fortællingen præcise klokkeslæt?
-- For at vise, at det er sent, og Asta burde sove
 + For at vise, hvor længe Asta tøver
+- For at vise, at det er sent, og Asta burde sove
 - For at vise, hvor hurtigt Mathilde svarer
 - For at vise, at det er samme dag som castingen
 
 10 interpret | Hvad viser Mathildes svar?
-- At hun er glad, men ikke vil tale om det mere
 + At hun tilgiver og vil forstå Asta
+- At hun er glad, men ikke vil tale om det mere
 - At hun stadig er sur, men er høflig
 - At hun vil høre om teaterlinjen for at trøste Asta

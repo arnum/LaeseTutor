@@ -302,6 +302,13 @@ def app_run(b, url, name, size):
     report(pg.get_attribute("#chart", "data-hl") not in (None, "") and pg.locator(".glegend [aria-pressed='true']").count() == 1,
            tag + "a genre in the legend is picked out in the chart")
     report(pg.locator("text=Tid pr. spørgsmål").count() == 1, tag + "the statistics show the time per question for each category")
+    # the model (a proposal, #debug): it opens on these rounds, with its charts or with what it lacks
+    pg.evaluate("go('#debug')")
+    pg.wait_for_selector(".top h1:has-text('Model')")
+    shown = pg.locator(".card").count() >= 1 and (pg.locator("#lamT").count() == 1 or "mindst 6" in pg.inner_text("main"))
+    report(shown, tag + "the model opens on the rounds", pg.inner_text("main")[:200])
+    pg.evaluate("go('#stats')")
+    pg.wait_for_selector("#chart svg")
     pg.click(".top .back")
     pg.wait_for_selector(".tile[data-go='#search']")
     pg.click(".tile[data-go='#search']")

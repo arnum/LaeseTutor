@@ -26,15 +26,15 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 @ sjældent mere end en halv millimeter lange
 
 2 find | Hvor kan man finde bjørnedyr ifølge teksten?
-- I mos, i jord og i ferskvand
 + I mos, i havet, på bjerge og i isen
+- I mos, i jord og i ferskvand
 - På tage, i træer og i ørkenen
 - I havet, i søer og i varme kilder
 @ i mos, i havet, på bjerge og i isen på Antarktis
 
 3 combine | Hvorfor hedder dyret bjørnedyr?
-- Det går i hi ligesom en bjørn, når det bliver koldt.
 + Det ligner en lille bjørn.
+- Det går i hi ligesom en bjørn, når det bliver koldt.
 - Det er lige så stærkt som en bjørn i forhold til sin størrelse.
 - Det lever de samme kolde steder som isbjørne.
 @ så de minder lidt om en lille bjørn. Deraf navnet.
@@ -61,8 +61,8 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 @ kulde ned til næsten minus 273 grader
 
 7 combine | Hvad viste forsøget i rummet?
-- At bjørnedyr kan leve og få unger i rummet.
 + At mange overlevede ti dage i rummet.
+- At bjørnedyr kan leve og få unger i rummet.
 - At kun de bjørnedyr, der var beskyttet mod solen, overlevede.
 - At bjørnedyr kan klare rummet i årevis.
 @ i ti dage
@@ -76,8 +76,8 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 @ lufttomhed
 
 9 interpret | Hvorfor er forskerne interesserede i bjørnedyr?
-- De vil finde ud af, om der kan være liv på andre planeter.
 + De kan måske lære at opbevare medicin uden køleskab.
+- De vil finde ud af, om der kan være liv på andre planeter.
 - De vil bruge dem til at måle stråling i rummet.
 - De vil finde ud af, hvordan de kan leve så længe.
 @ kan man måske en dag bruge det til at opbevare medicin uden køleskab

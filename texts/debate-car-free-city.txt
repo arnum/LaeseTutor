@@ -35,15 +35,15 @@ Byer forandrer sig hele tiden. Spørgsmålet er ikke, om vores bymidte skal ænd
 @ Den største indvending kommer fra de handlende.
 
 4 combine | Hvorfor nævner Sofie Strøget?
-- For at vise, at butiksejerne hurtigt blev glade for gågaden
 + Ejerne var imod, men gaden blev en succes.
+- For at vise, at butiksejerne hurtigt blev glade for gågaden
 - For at vise, at gågader kun virker i store byer som København
 - For at vise, at Strøget har været gågade længere end andre gader
 @ Da Strøget i København blev gågade i 1962, var mange butiksejere rasende. I dag er det en af Nordens mest besøgte handelsgader.
 
 5 interpret | Hvad vil Sofie sige med sætningen om folk, der går, og folk, der kører?
-- At bilister ofte kører forbi butikkerne, fordi der ikke er plads
 + Fodgængere ser butikkerne; bilister leder efter parkering.
+- At bilister ofte kører forbi butikkerne, fordi der ikke er plads
 - At fodgængere og bilister handler i forskellige butikker
 - At bilister køber mere, fordi de kan bære flere ting
 @ Folk, der går, kigger ind ad vinduerne. Folk, der kører, kigger efter en parkeringsplads.
@@ -63,8 +63,8 @@ Byer forandrer sig hele tiden. Spørgsmålet er ikke, om vores bymidte skal ænd
 @ har lukket centrum for gennemkørende trafik
 
 8 combine | Hvordan forsøger Sofie at imødekomme dem, der har brug for bil?
-- Hun foreslår gratis parkering i centrum for ældre og handicappede.
 + Med p-huse, busser, adgang for ældre og morgenlevering.
+- Hun foreslår gratis parkering i centrum for ældre og handicappede.
 - Hun foreslår, at biler må køre i centrum om aftenen og natten.
 - Hun foreslår, at butikkerne selv må bestemme, om bilerne skal ind.
 @ Der skal være p-huse i kanten af centrum, gode busforbindelser, og ældre og handicappede skal kunne komme frem. Varebiler skal kunne levere om morgenen.

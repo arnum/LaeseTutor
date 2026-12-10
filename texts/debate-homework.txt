@@ -38,23 +38,23 @@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 @ men kun hvis opgaverne er gode og ikke for mange
 
 4 combine | Hvorfor gør lektier ifølge forfatteren forskellen mellem eleverne større?
-- De dygtige elever bliver hurtigere færdige med dem.
 + Ikke alle forældre kan hjælpe derhjemme.
+- De dygtige elever bliver hurtigere færdige med dem.
 - Nogle elever har ikke ro til at lave dem.
 - Lærerne retter ikke alles lektier lige grundigt.
 @ Lektier gør forskellen mellem eleverne større.
 @ Nogle børn har forældre, der har tid, overskud og viden til at hjælpe. Andre har ikke.
 
 5 combine | Hvordan svarer forfatteren på argumentet om, at eleverne skal lære at arbejde selvstændigt?
-- Han er uenig: børn lærer ikke selvstændighed af lektier.
 + Enig, men det kan læres lige så godt i skolen.
+- Han er uenig: børn lærer ikke selvstændighed af lektier.
 - Han er enig og vil derfor beholde nogle lektier.
 - Han mener, at selvstændighed læres bedst i fritiden.
 @ Det er jeg enig i. Men det kan de lære lige så godt i skolen
 
 6 interpret | Hvorfor begynder teksten med scenen ved køkkenbordet?
-- For at vise, at datterens matematikopgaver er for svære
 + Så læseren genkender problemet
+- For at vise, at datterens matematikopgaver er for svære
 - For at vise, at forfatteren selv har opgivet at hjælpe
 - For at vise, at lektierne tager for lang tid om aftenen
 @ Kender du billedet? Så er du ikke alene.
@@ -74,8 +74,8 @@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 @ der har tid, overskud og viden til at hjælpe
 
 9 interpret | Hvad mener forfatteren med, at fritid "ikke er spildtid"?
-- At børn lærer mere i fritiden end i skolen
 + At fritiden også er vigtig for børn
+- At børn lærer mere i fritiden end i skolen
 - At fritid er spild af tid
 - At kedsomhed skal undgås, så tiden ikke spildes
 @ Det er ikke spildtid.

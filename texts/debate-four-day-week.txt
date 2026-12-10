@@ -29,29 +29,29 @@ Jeg er enig i, at skoledagen skal blive bedre. Mere bevægelse, mere variation o
 @ det lyder jo forjættende
 
 3 interpret | Hvorfor nævner Henrik først fordelene ved forslaget?
-- Fordi han selv var for forslaget, før han tænkte over det
 + For at vise, at han forstår dem, der er for
+- Fordi han selv var for forslaget, før han tænkte over det
 - For at vise, at eleverne har gode argumenter, som han er enig i
 - Fordi det er dem, eleverne har skrevet til ham om
 @ En ekstra fridag hver uge, mere tid til familien, til fritidsjob og til at slappe af.
 
 4 combine | Hvorfor mener Henrik, at en firedagesuge giver længere skoledage?
-- Lærerne skal bruge fridagen på at forberede sig.
 + Det samme stof skal klemmes ind på fire dage.
+- Lærerne skal bruge fridagen på at forberede sig.
 - Eleverne skal have mere bevægelse hver dag.
 - Lektierne skal laves i skolen i stedet.
 @ Hvis den samme mængde undervisning skal klemmes ind på fire dage, bliver hver skoledag længere.
 
 5 find | Hvad siger forskningen i læring ifølge Henrik?
-- Lange skoledage giver bedre resultater, hvis der er pauser.
 + Små portioner over tid giver mere end store.
+- Lange skoledage giver bedre resultater, hvis der er pauser.
 - Elever lærer mest, når de har en fridag midt i ugen.
 - Trivsel betyder mere for læring end antallet af timer.
 @ Forskning i læring peger på, at små portioner fordelt over tid giver mere, end store portioner på én gang.
 
 6 combine | Hvorfor er en ekstra fridag ikke en gave for nogle elever?
-- De mister timer, de har brug for til de svære fag.
 + Skolen giver dem mad, en voksen og ro.
+- De mister timer, de har brug for til de svære fag.
 - De skal passe søskende, når der ikke er skole.
 - De har for langt til et fritidsjob.
 @ For nogle er skolen det sted, hvor de får et ordentligt måltid, en voksen, der lytter, og ro til at lave lektier.
@@ -78,7 +78,7 @@ Jeg er enig i, at skoledagen skal blive bedre. Mere bevægelse, mere variation o
 @ Men løsningen er at gøre de fem dage bedre, ikke at fjerne en af dem.
 
 10 text | Hvordan er argumentationen bygget op?
-- To problemer, forsøg fra udlandet og en konklusion for forslaget
 + Forståelse, to problemer, et modargument og et forslag
+- To problemer, forsøg fra udlandet og en konklusion for forslaget
 - Forslagets fordele, forslagets ulemper og en afstemning
 - Elevernes spørgsmål, forskningen og forfatterens tvivl

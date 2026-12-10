@@ -45,8 +45,8 @@ Hun så på ham længe. Så smilede hun.
 @ Filmen er ikke engang halvvejs.
 
 3 combine | Hvorfor løb Mikkel i stedet for at sove hos Jonas?
-- Jonas' forældre ville ikke have gæster.
 + Han havde lovet sin mor at tage bussen.
+- Jonas' forældre ville ikke have gæster.
 - Han havde ikke sine ting med til at sove.
 - Hans mor havde ringet efter ham.
 @ Han havde lovet sin mor at tage den. Han havde lovet det to gange.
@@ -59,8 +59,8 @@ Hun så på ham længe. Så smilede hun.
 @ der for længst var lukket
 
 5 interpret | Hvad fortæller det, at Mikkel "frøs alligevel", selv om det ikke var koldt?
-- At han var våd af regnen
 + At han havde det dårligt
+- At han var våd af regnen
 - At han var træt efter løbeturen
 - At han havde glemt sin jakke
 @ Det var ikke særlig koldt, men han frøs alligevel.
@@ -80,22 +80,22 @@ Hun så på ham længe. Så smilede hun.
 @ Det var pedellen, Erik
 
 8 combine | Hvorfor kender pedellen sikkert Mikkel?
-- Han bor også ude ved Engvej.
 + Han arbejder på Mikkels skole.
+- Han bor også ude ved Engvej.
 - Han kender Mikkels mor.
 - Han så Mikkel løbe forbi.
 @ forbi skolen, hvor der kun var lys i pedellens vindue
 @ Det var pedellen, Erik
 
 9 interpret | Hvorfor smiler moren til sidst?
-- Hun er lettet over, at han kom sikkert hjem.
 + Han siger sandheden, selv om han kunne lyve.
+- Hun er lettet over, at han kom sikkert hjem.
 - Hun kan se, at hunden har slikket ham.
 - Hun synes, det er sjovt, at han missede den.
 @ Nej, sagde han. Jeg missede den.
 
 10 text | Hvad handler fortællingen især om?
-- At holde det, man har lovet
 + Ærlighed og tillid mellem søn og mor
+- At holde det, man har lovet
 - Venlighed fra en fremmed
 - At komme for sent

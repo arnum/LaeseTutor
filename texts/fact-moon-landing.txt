@@ -33,15 +33,15 @@ Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. M
 @ omkring 600 millioner mennesker
 
 3 word | Hvad betyder "grynede" billeder?
-- Billeder i sort og hvid
 + Utydelige billeder med små prikker
+- Billeder i sort og hvid
 - Billeder, der hakker
 - Billeder taget langt væk fra
 @ På de grynede billeder
 
 4 combine | Hvorfor lovede Kennedy at lande et menneske på Månen?
-- Amerikanerne ville finde ud af, hvad Månen var lavet af.
 + Sovjetunionen var kommet først ud i rummet.
+- Amerikanerne ville finde ud af, hvad Månen var lavet af.
 - Sovjetunionen havde planer om at lande på Månen samme år.
 - Han ville vise, at USA havde verdens største raket.
 @ I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden, og i 1961 blev en sovjetisk kosmonaut det første menneske i rummet.
@@ -68,8 +68,8 @@ Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. M
 @ i cirka to en halv time
 
 8 combine | Hvorfor er fodsporene der sandsynligvis stadig?
-- Ingen har været på Månen siden 1972.
 + Der er ingen vind eller regn.
+- Ingen har været på Månen siden 1972.
 - Månens støv er hårdt som beton.
 - Landingsstedet er fredet.
 @ På Månen er der ingen luft og derfor heller ingen vind eller regn.

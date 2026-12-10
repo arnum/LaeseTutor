@@ -46,8 +46,8 @@ Vi spillede til efter midnat, selv om det var en skoledag.
 @ Batteriet var på 12 procent
 
 4 interpret | Hvad mener fortælleren med, at de "havde glemt, hvordan man er sammen uden en skærm"?
-- At de plejer at sidde hver for sig med deres telefoner
 + De plejer at samles om skærmen.
+- At de plejer at sidde hver for sig med deres telefoner
 - At de var irriterede over at gå glip af serien
 - At de var for trætte til at finde på noget
 @ Det var, som om vi havde glemt, hvordan man er sammen uden en skærm.
@@ -60,15 +60,15 @@ Vi spillede til efter midnat, selv om det var en skoledag.
 @ mor snød så åbenlyst
 
 6 combine | Hvad fik fortælleren at vide om mor under strømsvigtet?
-- At hun lærte olsen af sin far som barn
 + At hun voksede op på en gård med strømsvigt
+- At hun lærte olsen af sin far som barn
 - At hun altid snød i kort, da hun var barn
 - At hun var bange for mørke som barn
 @ Senere fortalte mor om dengang, hun var barn og boede på en gård, hvor strømmen gik hver vinter.
 
 7 interpret | Hvad ligger der i sætningerne "Hun havde aldrig fortalt det før. Jeg havde aldrig spurgt."?
-- At mor har gemt på en hemmelighed
 + At de ikke har talt rigtigt sammen
+- At mor har gemt på en hemmelighed
 - At fortælleren skammer sig over sin mor
 - At mor ikke kan lide at tale om sin barndom
 @ Hun havde aldrig fortalt det før. Jeg havde aldrig spurgt.
@@ -90,7 +90,7 @@ Vi spillede til efter midnat, selv om det var en skoledag.
 @ Så rejste Ida sig og slukkede for fjernsynet.
 
 10 text | Hvad er fortællingens tema?
-- At man skal være forberedt på et strømsvigt
 + At familien finder hinanden uden skærme
+- At man skal være forberedt på et strømsvigt
 - At gamle spil er sjovere end nye
 - At forældre har hemmeligheder for deres børn

@@ -60,15 +60,15 @@ Er du over 16 år og glad for at skrue på cykler? Så kan du blive frivillig hj
 @ Værkstedet er for unge mellem 12 og 18 år.
 
 6 find | Hvorfor skal du selv skrue på din cykel?
-- Mekanikerne er frivillige og må ikke reparere cykler.
 + Så du lærer det og kan klare det selv næste gang.
+- Mekanikerne er frivillige og må ikke reparere cykler.
 - Der er kun to mekanikere til mange cykler.
 - Så værkstedet kan holde det gratis.
 @ Sådan lærer du det bedst, og næste gang kan du klare det hjemme.
 
 7 word | Hvad betyder "indkøbspris" her?
-- En lav pris, fordi delene er brugte
 + Den pris, værkstedet selv har betalt
+- En lav pris, fordi delene er brugte
 - En særlig pris for unge under 18 år
 - Prisen, hvis man køber flere dele
 @ Det betyder, at vi ikke tjener noget på dem.
@@ -87,7 +87,7 @@ Er du over 16 år og glad for at skrue på cykler? Så kan du blive frivillig hj
 - For at vise, hvad de frivillige skal kunne
 
 10 text | Hvad er tekstens formål?
-- At skaffe flere frivillige mekanikere til værkstedet
 + At få unge til at bruge værkstedet
+- At skaffe flere frivillige mekanikere til værkstedet
 - At forklare, hvordan man selv reparerer sin cykel
 - At sælge billige reservedele til cykler

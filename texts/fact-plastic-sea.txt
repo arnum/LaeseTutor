@@ -28,8 +28,8 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 @ Det mest kendte område ligger i Stillehavet mellem Californien og Hawaii.
 
 2 combine | Hvorfor er det misvisende at kalde området en ø af affald?
-- Området er meget mindre, end de fleste tror.
 + Det er små stykker, der flyder spredt i vandet.
+- Området er meget mindre, end de fleste tror.
 - Det meste af affaldet ligger på havbunden.
 - Affaldet flytter sig hele tiden rundt med havstrømmene.
 @ Man kan ikke gå på den.
@@ -50,8 +50,8 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 @ så små, at man ikke kan se dem med det blotte øje
 
 5 find | Hvor er mikroplast fundet ifølge teksten?
-- I fisk, i drikkevand og i regnvand
 + På havbunden, i is fra Arktis og i dyr
+- I fisk, i drikkevand og i regnvand
 - I floder, i søer og i grundvandet
 - I havskum, i tang og på strandene
 @ den er fundet både i sand på havbunden, i is fra Arktis og i maven på fisk, muslinger og fugle

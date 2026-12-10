@@ -47,15 +47,15 @@ Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
 @ Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse.
 
 3 interpret | Hvad viser det, at Nour stod i døren "med sin jakke på"?
-- At hun var kommet for sent og havde haft travlt
 + At hun var usikker på at blive
+- At hun var kommet for sent og havde haft travlt
 - At hun var kold efter turen til skolen
 - At hun ikke vidste, hvor hun skulle hænge den
 @ som om hun ikke var sikker på, at hun ville blive
 
 4 combine | Hvorfor går Emma over til Nour?
-- De mangler en spiller til fodbold.
 + Hun husker selv at være ny.
+- De mangler en spiller til fodbold.
 - Hun sidder ved siden af hende i klassen.
 - Malthe har bedt hende hente Nour.
 @ Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse.
@@ -68,8 +68,8 @@ Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
 @ Hvordan hun havde talt de dage, hvor ingen sagde noget til hende. Det var blevet til elleve.
 
 6 word | Hvad betyder det, at Nour "trak på skuldrene"?
-- Hun sagde nej uden at sige det.
 + Hun ville ikke gøre noget stort ud af det.
+- Hun sagde nej uden at sige det.
 - Hun var flov over spørgsmålet.
 - Hun forstod ikke spørgsmålet.
 @ Nour trak på skuldrene.
@@ -89,8 +89,8 @@ Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
 @ de boede tre opgange fra hinanden
 
 9 interpret | Hvad takker Nour for til sidst?
-- At Emma fulgte hende hjem fra skole
 + At Emma tog hende med i fællesskabet
+- At Emma fulgte hende hjem fra skole
 - At Emma sagde hej til hende i timen
 - At Emma fik hende på Malthes hold
 @ Tak, sagde Nour, da de skiltes.

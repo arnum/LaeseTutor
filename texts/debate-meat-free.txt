@@ -17,8 +17,8 @@ Jeg er ikke imod grøntsager. Min mor laver tit vegetarlasagne, og den er rigtig
 Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevrådet. Og hvis det bliver til et ja, så lad os i det mindste få nogle ordentlige portioner.
 ---
 1 text | Hvad vil Oliver med sit indlæg?
-- Få flere vegetarretter i kantinen
 + Overbevise om, at kødfri mandag er dårligt
+- Få flere vegetarretter i kantinen
 - Få kantinen til at lave større portioner hver dag
 - Forklare, hvorfor kød er bedre for klimaet
 @ Jeg synes, det er en dårlig idé, og jeg vil forklare hvorfor.
@@ -38,8 +38,8 @@ Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevr�
 @ Vi har allerede en vegetarret hver dag.
 
 4 combine | Hvorfor er det et problem for Oliver, at han ikke bliver mæt?
-- Han har ikke penge til at købe ekstra mad.
 + Han spiller meget fodbold.
+- Han har ikke penge til at købe ekstra mad.
 - Han kan ikke lide bønnesalat.
 - Han skal have frokost før klokken elleve.
 @ Jeg spiller fodbold tre gange om ugen, og jeg har brug for meget energi.
@@ -52,8 +52,8 @@ Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevr�
 @ det er en dråbe i havet
 
 6 combine | Hvad er Olivers tre argumenter imod kødfri mandag?
-- Det smager dårligt, man bliver ikke mæt, og eleverne er ikke spurgt.
 + Ikke kantinens sag, ikke mæt, hjælper ikke klimaet.
+- Det smager dårligt, man bliver ikke mæt, og eleverne er ikke spurgt.
 - Der er allerede vegetarret, portionerne er små, og det er for dyrt.
 - Kantinen bestemmer for meget, maden er kedelig, og det hjælper ikke.
 @ For det første er det ikke kantinens opgave at bestemme, hvad vi spiser.
@@ -61,8 +61,8 @@ Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevr�
 @ For det tredje tror jeg ikke, at det hjælper klimaet ret meget.
 
 7 interpret | Hvorfor fortæller Oliver om sin mors vegetarlasagne?
-- For at foreslå, at kantinen laver den om mandagen
 + Han er ikke imod grønt, men imod beslutningen.
+- For at foreslå, at kantinen laver den om mandagen
 - For at vise, at han spiser grønt derhjemme hver uge
 - For at vise, at vegetarmad kan mætte en fodboldspiller
 @ Jeg er ikke imod grøntsager.

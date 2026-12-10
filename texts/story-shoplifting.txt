@@ -41,15 +41,15 @@ Jeg har tænkt på det svar mange gange siden.
 @ Det var først ude på fortovet, at jeg så det.
 
 3 combine | Hvordan forsvarer Liv sig?
-- Hun siger, at hun ville betale for den næste gang.
 + De har så mange, at de ikke opdager det.
+- Hun siger, at hun ville betale for den næste gang.
 - Hun siger, at alle andre gør det.
 - Hun siger, at den var for dyr at købe.
 @ De har tusindvis af dem. De opdager det aldrig.
 
 4 interpret | Hvad viser det, at fortælleren "nikkede de rigtige steder"?
-- At fortælleren er enig med det, Liv siger
 + At fortælleren lader, som om alt er normalt
+- At fortælleren er enig med det, Liv siger
 - At fortælleren gerne vil skifte emne
 - At fortælleren er bange for at blive opdaget
 @ Jeg nikkede de rigtige steder.
@@ -70,8 +70,8 @@ Jeg har tænkt på det svar mange gange siden.
 @ Og en anden del af mig var vred på hende
 
 7 interpret | Hvorfor tænker fortælleren på ekspedienten?
-- Ekspedienten kunne have set dem på kameraet.
 + Tyveriet rammer et rigtigt menneske.
+- Ekspedienten kunne have set dem på kameraet.
 - Ekspedienten havde været venlig over for Liv.
 - Fortælleren vil gå tilbage og sige det til ham.
 @ Jeg tænkte på ekspedienten, en ung fyr med træt blik
@@ -84,14 +84,14 @@ Jeg har tænkt på det svar mange gange siden.
 @ Og alligevel kunne jeg ikke helt genkende hende.
 
 9 interpret | Hvorfor tænker fortælleren mange gange på sit svar bagefter?
-- Fortælleren er glad for at have holdt venskabet.
 + Fortælleren sagde ikke det, der blev ment.
+- Fortælleren er glad for at have holdt venskabet.
 - Fortælleren er bange for, at Liv blev opdaget.
 - Fortælleren synes, læbestiften klædte Liv.
 @ Jeg har tænkt på det svar mange gange siden.
 
 10 text | Hvordan er fortællingen fortalt?
-- Af Liv, der ser tilbage
 + Af en jeg-fortæller, der ser tilbage
+- Af Liv, der ser tilbage
 - Af en jeg-fortæller, mens det sker
 - Af en fortæller, der ved alt

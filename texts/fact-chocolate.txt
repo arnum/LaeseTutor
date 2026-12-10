@@ -40,22 +40,22 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 @ Først skal bønnerne gære.
 
 4 combine | Hvad er forskellen på mørk chokolade og mælkechokolade?
-- Til mørk chokolade bliver bønnerne ristet længere.
 + Mælkechokolade har også mælkepulver i.
+- Til mørk chokolade bliver bønnerne ristet længere.
 - Mørk chokolade har ikke noget sukker i.
 - Mælkechokolade bliver lavet af andre bønner.
 @ Til mørk chokolade blander man massen med sukker. Til mælkechokolade kommer der også mælkepulver i.
 
 5 word | Hvad betyder det, at bønnerne skal "gære"?
-- De skal tørre langsomt i skyggen.
 + De skal ligge varmt et stykke tid og ændre smag.
+- De skal tørre langsomt i skyggen.
 - De skal ristes ved lav varme.
 - De skal skilles fra frugtmassen.
 @ Her bliver de varme, og smagen begynder at ændre sig.
 
 6 combine | Hvorfor dyrker man ikke kakao i Danmark?
-- Bønnerne kan ikke tørre i solen her.
 + Kakaotræet vokser kun i varme, fugtige lande.
+- Bønnerne kan ikke tørre i solen her.
 - Fabrikkerne ligger for langt væk.
 - Der er for lidt plads til de store træer.
 @ Det vokser kun i varme og fugtige lande tæt på ækvator.
@@ -68,8 +68,8 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 @ har den en mørk side
 
 8 interpret | Hvorfor hedder det sidste afsnit "Et bittert problem"?
-- Fordi afsnittet forklarer, hvorfor bønnerne smager bittert
 + Det leger med bønnernes smag og et alvorligt problem.
+- Fordi afsnittet forklarer, hvorfor bønnerne smager bittert
 - Fordi bønderne kun får råd til mørk chokolade
 - Fordi børnene på markerne ikke får chokolade
 

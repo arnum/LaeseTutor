@@ -53,8 +53,8 @@ Inden for EU kan du som udgangspunkt bruge din telefon, som du gør derhjemme. U
 @ 249 kr. om måneden. Kræver binding i seks måneder.
 
 5 word | Hvad betyder "binding"?
-- At prisen er låst, så den ikke kan stige
 + En periode, hvor man ikke kan opsige abonnementet
+- At prisen er låst, så den ikke kan stige
 - At ens forældre skal skrive under på aftalen
 - At man skal bruge en bestemt mængde data
 @ altså en periode, hvor du ikke kan opsige abonnementet
@@ -67,15 +67,15 @@ Inden for EU kan du som udgangspunkt bruge din telefon, som du gør derhjemme. U
 @ En lav introduktionspris kan stige markant, når kampagnen udløber.
 
 7 interpret | Hvad mener teksten om den gratis musiktjeneste?
-- Den gør Medium til det bedste køb.
 + Den er kun en fordel, hvis man ellers ville betale for den.
+- Den gør Medium til det bedste køb.
 - Den er et trick, som selskaberne bruger.
 - Den er grunden til, at Medium stiger i pris.
 @ men det er kun en fordel, hvis du ellers ville have betalt for tjenesten
 
 8 interpret | Hvem passer Mini bedst til?
-- En, der streamer musik på vej til skole hver dag
 + En, der mest bruger beskeder og sociale medier
+- En, der streamer musik på vej til skole hver dag
 - En, der vil være sikker på aldrig at løbe tør for data
 - En, der tit rejser uden for EU med familien
 @ Ser du kun beskeder og sociale medier, er et lille forbrug ofte nok.

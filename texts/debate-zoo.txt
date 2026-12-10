@@ -31,8 +31,8 @@ Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen fo
 @ moderne zoologiske haver gør mere godt end skade
 
 3 interpret | Hvorfor indrømmer Mette først, at kritikerne har ret i noget?
-- Hun er enig i, at nogle haver i Danmark bør lukke.
 + Det gør hende mere troværdig.
+- Hun er enig i, at nogle haver i Danmark bør lukke.
 - Hun vil vise, hvor meget zoo har ændret sig siden.
 - Hun vil have kritikerne til at besøge en zoo.
 @ Lad mig begynde med det, kritikerne har ret i.
@@ -52,8 +52,8 @@ Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen fo
 @ som næsten ikke kan trives i fangenskab
 
 6 combine | Hvad er formålet med avlsprogrammerne?
-- At få flere dyr, så zoo kan bytte med hinanden
 + At redde truede arter uden indavl
+- At få flere dyr, så zoo kan bytte med hinanden
 - At gøre dyrene klar til at leve i fangenskab
 - At få dyrene til at leve længere end i naturen
 @ samarbejder om avlsprogrammer, så de truede dyr ikke bliver for nært beslægtede
@@ -66,22 +66,22 @@ Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen fo
 @ den arabiske oryx, en antilope
 
 8 combine | Hvad viser eksemplet med oryxen?
-- At dyr lever længere i zoo end i naturen
 + At zoo kan bringe en udryddet art tilbage
+- At dyr lever længere i zoo end i naturen
 - At antiloper trives bedre i fangenskab end i naturen
 - At arter i Arabien er mere truede end andre
 @ Nogle arter fandtes slet ikke længere i naturen, men er blevet sat ud igen takket være zoo.
 @ som blev udryddet i naturen i 1970'erne
 
 9 interpret | Hvad mener Mette med "Man passer bedre på det, man kender og holder af"?
-- At dyrepasserne passer bedst på de dyr, de kender
 + At den, der har mødt dyrene, vil beskytte dem
+- At dyrepasserne passer bedst på de dyr, de kender
 - At børn skal have kæledyr for at lære om dyr
 - At biologer kun arbejder med dyr, de holder af
 @ Man passer bedre på det, man kender og holder af.
 
 10 text | Hvordan er indlægget bygget op?
-- Kritikernes argumenter, hendes svar og et krav om flere zoo
 + Holdning, modargumenter, argumenter og afslutning
+- Kritikernes argumenter, hendes svar og et krav om flere zoo
 - Fordele og ulemper og til sidst ingen konklusion
 - En historie om en skoleklasse og hvad den lærte

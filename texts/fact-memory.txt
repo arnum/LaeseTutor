@@ -28,8 +28,8 @@ Det praktiske råd er derfor at sprede læsningen ud over flere dage, at teste s
 @ typisk omkring fire til syv
 
 2 word | Forfatteren skriver, at hukommelsen ikke er "et arkiv". Hvad menes der?
-- Den kan ikke finde ting frem igen, når de først er gemt.
 + Den gemmer ikke alt ordnet og uforandret.
+- Den kan ikke finde ting frem igen, når de først er gemt.
 - Den har kun plads til få ting ad gangen.
 - Den gemmer kun det, der vækker følelser.
 @ Hukommelsen er nemlig ikke et arkiv, hvor alt bliver lagt på plads, men snarere et netværk, der hele tiden ombygges.
@@ -42,8 +42,8 @@ Det praktiske råd er derfor at sprede læsningen ud over flere dage, at teste s
 @ afhænger især af to ting: gentagelse og betydning
 
 4 combine | Hvorfor kan man huske en sang, man ikke har hørt i fem år? Brug forklaringerne i teksten.
-- Sange ligger i arbejdshukommelsen, der aldrig bliver tømt helt.
 + Man har hørt den tit, og den har måske vakt følelser.
+- Sange ligger i arbejdshukommelsen, der aldrig bliver tømt helt.
 - Melodier bliver gemt i søvnen, mens ord bliver glemt.
 - Sange er lettere at huske end stavelser uden mening.
 @ Information, vi bruger igen og igen, bliver styrket
@@ -64,8 +64,8 @@ Det praktiske råd er derfor at sprede læsningen ud over flere dage, at teste s
 @ Det meste glemmes inden for det første døgn
 
 7 combine | Hvorfor er det en dårlig idé at læse hele natten op til en prøve?
-- Arbejdshukommelsen kan kun rumme få ting, når man er træt.
 + Man går glip af søvnen, der flytter stoffet videre.
+- Arbejdshukommelsen kan kun rumme få ting, når man er træt.
 - Man glemmer det meste inden for det første døgn.
 - Man gentager stoffet for mange gange på én gang.
 @ Mens vi sover, gennemgår hjernen dagens indtryk og flytter noget af det til langtidshukommelsen.

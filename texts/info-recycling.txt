@@ -71,8 +71,8 @@ Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. 
 @ kan meget af det genanvendes, så det bliver til nye ting
 
 7 interpret | Hvorfor forklarer teksten, hvorfor pizzabakker ikke må komme i papspanden?
-- For at vise, at de fleste sorterer forkert
 + En regel er lettere at huske, når man kender grunden.
+- For at vise, at de fleste sorterer forkert
 - For at få folk til at skrabe madresterne af
 - Fordi pizzabakker er den hyppigste fejl i kommunen
 @ fordi fedtet ødelægger papfibrene

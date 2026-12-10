@@ -3,9 +3,18 @@
 Newest first. Each heading is the build: the date of the release and a letter per release that day. The settings show
 the build you have.
 
-## Next build
+## 2026-12-10a
 
 ### Added
+- **Model (forsøg)**, at the bottom of Statistik: a proposal for taking the mix of texts out of the effective speed,
+  shown on your own rounds. Each first reading is your level at that point times a factor for its genre, level,
+  technique, "Som i prøven" and length; each factor is learned from all rounds at once (not from cells of genre ×
+  technique, which hold too few rounds) and held near no difference until the rounds show one. Your level is a
+  smooth line through the rounds, so a factor cannot take up your progress. The page shows the raw and the cleaned
+  speed, the factors with their uncertainty, how many rounds each combination has, and each genre as an index
+  against itself. Why: an easy text or a cloze text pushes the effective speed up without you having got better.
+  It stores nothing and changes no other number; two sliders set how smooth the level is and how cautious the
+  factors are. Tested on made-up rounds with known factors: it finds them roughly, uncertain below about 40 rounds.
 - **40 new texts, 80 in all** (802 questions): 9 factual texts, 9 information, 8 debate, 8 stories and 6 cloze
   texts; 10 easy, 14 middle and 16 hard, so there are more hard ones to grow into. 15 have a click question, 9 an
   order question. Why: 40 texts last about six weeks at a round a day.
@@ -58,6 +67,11 @@ the build you have.
   til hjemmeskærm; Android: the install button, or the menu). Why: it opens full screen, and on an iPhone Safari may
   clear a website's data after a week without a visit, never a home screen app's. On an iPhone the app keeps its own
   data apart from Safari, so it says to export first if there are rounds. The ✕ hides it; Settings keeps it.
+
+### Fixed
+- Rounds from before the options were rewritten scored lower (100 % became about 60 %): the rewrite had moved the right
+  option to another place in 209 questions, and a round stores an answer as the option's place. The right options are
+  back where they were, so every old answer is judged as before; the rule against moving them is in CLAUDE.md.
 
 ### Changed (behind the scenes)
 - A drill's score moved into `SCORE` (`SCORE.drill`), with the week grouping and the comparison, so only `SCORE`

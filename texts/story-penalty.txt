@@ -53,8 +53,8 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 @ Træneren sagde i pausen, at man skal bestemme sig og ikke skifte.
 
 5 combine | Hvad får fortælleren til at tvivle i sidste øjeblik?
-- At målmanden hopper fra side til side
 + Synet af far og det, han har ofret
+- At målmanden hopper fra side til side
 - At dommeren fløjter, før fortælleren er klar
 - At holdet allerede har brændt et spark
 @ I samme øjeblik ser jeg min far på tribunen.
@@ -68,8 +68,8 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 @ alt det, han har ofret
 
 7 combine | Hvorfor scorede fortælleren alligevel?
-- Fortælleren sparkede i venstre hjørne, som det var øvet.
 + Målmanden gik til venstre, bolden til højre og ind via stolpen.
+- Fortælleren sparkede i venstre hjørne, som det var øvet.
 - Målmanden nåede bolden, men den gled ud af hænderne på ham.
 - Bolden ramte stolpen og sprang ind i ryggen på målmanden.
 @ Bolden flyver mod højre. Målmanden har kastet sig til venstre.
@@ -83,8 +83,8 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 @ foden drejer en anelse
 
 9 interpret | Hvad betyder det, at det er "lige meget" for faren, om målet var held?
-- Han ved ikke, at fortælleren havde planlagt et andet hjørne.
 + For ham betyder det mest, at fortælleren turde.
+- Han ved ikke, at fortælleren havde planlagt et andet hjørne.
 - Han er mest glad for, at holdet gik videre.
 - Han synes, held hører med til fodbold.
 @ og at det er lige meget for ham

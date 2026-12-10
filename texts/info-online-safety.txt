@@ -34,15 +34,15 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 @ En stærk adgangskode er lang.
 
 2 combine | Hvorfor skal man ikke bruge samme adgangskode flere steder?
-- Så er den lettere for andre at gætte.
 + Bliver én tjeneste hacket, kan de andre også blive det.
+- Så er den lettere for andre at gætte.
 - Tjenesterne kan se hinandens adgangskoder.
 - Så virker totrinsbekræftelsen ikke.
 @ Hvis én tjeneste bliver hacket, kan de andre ellers også blive det.
 
 3 word | Hvad er "totrinsbekræftelse"?
-- At man skal skrive sin adgangskode to gange
 + At man bruger sin adgangskode og en kode fra telefonen
+- At man skal skrive sin adgangskode to gange
 - At en voksen skal godkende, at man logger ind
 - At man skal svare på et hemmeligt spørgsmål
 @ Med totrinsbekræftelse skal du både bruge din adgangskode og en kode, du får på din telefon
@@ -76,8 +76,8 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 @ Er en besked mærkelig eller presserende
 
 8 find | Hvad vil svindlerne have dig til?
-- At sende dem billeder af dig selv
 + At klikke på et link og skrive din adgangskode
+- At sende dem billeder af dig selv
 - At slå totrinsbekræftelse fra
 - At dele deres opslag med dine venner
 @ De vil have dig til at klikke på et link og skrive din adgangskode.
@@ -91,7 +91,7 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 @ Brug en stærk adgangskode
 
 10 text | Hvordan er teksten bygget op?
-- En historie om en, der blev hacket, og hvad hun lærte
 + En indledning, fem nummererede råd og et sidste råd
+- En historie om en, der blev hacket, og hvad hun lærte
 - En liste med regler, som skolen har vedtaget
 - Spørgsmål fra unge og svar fra en ekspert

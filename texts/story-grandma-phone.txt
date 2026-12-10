@@ -32,8 +32,8 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 @ Mormor havde fået en ny telefon i fødselsdagsgave.
 
 2 interpret | Hvad viser det, at mormor kiggede på telefonen, "som om den kunne bide"?
-- At hun syntes, telefonen var grim
 + At hun var lidt bange for den
+- At hun syntes, telefonen var grim
 - At hun var sur over gaven
 - At hun ikke kunne se ordentligt
 @ som om den kunne bide
@@ -53,16 +53,16 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 @ kom hun til at tage et billede af sin egen næse
 
 5 combine | Hvorfor var det ikke helt sandt, at det havde taget fortælleren lang tid?
-- Fortælleren havde lært det af mormor.
 + Det tog kun en eftermiddag.
+- Fortælleren havde lært det af mormor.
 - Fortælleren kunne det stadig ikke helt.
 - Fortælleren havde lært det i skolen.
 @ Det tog også mig lang tid at lære det.
 @ Jeg havde lært det på en eftermiddag.
 
 6 combine | Hvor har fortælleren ordet "Igen" fra?
-- Fra sin mor, da fortælleren lærte at cykle
 + Fra mormor, da hun lærte fortælleren at strikke
+- Fra sin mor, da fortælleren lærte at cykle
 - Fra mormor, da hun lærte fortælleren at bage
 - Fra en lærer, da fortælleren lærte at læse
 @ Hun havde bare sagt: "Igen."
@@ -82,13 +82,13 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 @ tak for idag min skat. igen i morgen?
 
 9 interpret | Hvorfor er beskeden det fineste, fortælleren har fået hele ugen?
-- Fordi billedet af katten er sjovt
 + Mormor har lært det og vil ses igen.
+- Fordi billedet af katten er sjovt
 - Fordi mormor skriver "min skat" til fortælleren
 - Fordi det er første gang, mormor har sendt en besked
 
 10 text | Hvad handler fortællingen om?
-- En mormor, der ikke kan lide ny teknik
 + To generationer, der lærer hinanden noget
+- En mormor, der ikke kan lide ny teknik
 - Et barnebarn, der lærer at være ærlig
 - En fødselsdag, hvor gaven ikke passer

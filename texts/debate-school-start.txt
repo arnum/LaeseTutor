@@ -28,16 +28,16 @@ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan
 @ har stadig brug for omkring ni timers søvn
 
 3 combine | Hvorfor "går regnestykket ikke op"?
-- Skoledagen er for lang til, at eleverne kan nå at sove.
 + Unge bliver trætte sent, men skal tidligt op.
+- Skoledagen er for lang til, at eleverne kan nå at sove.
 - Eleverne bruger for lang tid på skærme om aftenen.
 - Bussen kører så tidligt, at eleverne skal op før seks.
 @ En 15-årig bliver typisk først træt sent på aftenen og har stadig brug for omkring ni timers søvn.
 @ Regnestykket går ikke op, når vækkeuret ringer kvart over seks.
 
 4 find | Hvilke erfaringer har man fra skoler i udlandet?
-- Eleverne får bedre karakterer og mere fritid.
 + Eleverne sover mere og er mere opmærksomme.
+- Eleverne får bedre karakterer og mere fritid.
 - Eleverne er gladere, men lærer det samme.
 - Eleverne går tidligere i seng om aftenen.
 @ Eleverne sover mere, kommer sjældnere for sent og er mere opmærksomme i timerne.
@@ -58,8 +58,8 @@ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan
 @ Men ingen af problemerne er uløselige.
 
 7 interpret | Hvorfor skriver avisen, at modstanderne har gode argumenter?
-- Fordi avisen er blevet i tvivl om forslaget
 + For at virke fair og mere overbevisende
+- Fordi avisen er blevet i tvivl om forslaget
 - Fordi modstanderne har skrevet til avisen
 - For at vise, at forslaget ikke kan gennemføres
 @ Modstanderne har gode argumenter, og dem skal man tage alvorligt.
@@ -72,8 +72,8 @@ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan
 @ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år.
 
 9 interpret | Hvad mener avisen med den sidste sætning?
-- At forsøget er billigt, fordi kun to skoler er med
 + At det er farligere at lade være end at prøve
+- At forsøget er billigt, fordi kun to skoler er med
 - At kommunen sparer penge, hvis eleverne sover mere
 - At forsøget kan blive dyrt, hvis det mislykkes
 @ Det koster ikke meget at prøve – men det kan koste meget at lade være.

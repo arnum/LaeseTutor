@@ -57,15 +57,15 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 @ jeg ventede, at han ville skælde ud
 
 6 word | Hvad er en "morgenkåbe"?
-- En varm jakke til at gå tur i om morgenen
 + En lang, blød kåbe til hjemmebrug
+- En varm jakke til at gå tur i om morgenen
 - Et tæppe, man tager om sig i kulde
 - En regnfrakke med hætte
 @ stod en gammel mand ude i sin indkørsel i morgenkåbe
 
 7 interpret | Hvorfor betyder avisbuddet så meget for den gamle mand?
-- Han vil have avisen, før han går på arbejde.
 + Han er nok ensom.
+- Han vil have avisen, før han går på arbejde.
 - Han er bange for, at avisen bliver stjålet.
 - Han er nysgerrig.
 @ Det er det første, jeg taler med nogen om hele dagen.
@@ -78,14 +78,14 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 @ Jeg havde tjent 85 kroner
 
 9 combine | Hvad har fortælleren besluttet sig for til sidst?
-- At stå tidligere op, så alle aviser når frem til 6.30
 + At være der kvart over seks
+- At stå tidligere op, så alle aviser når frem til 6.30
 - At tage en ny rute, der starter hos den gamle mand
 - At finde et job, der er mindre hårdt
 @ og på at jeg næste gang skulle være der kvart over seks
 
 10 text | Hvad handler fortællingen især om?
-- At det første job er hårdere, end man regner med
 + At et lille job kan betyde meget for en anden
+- At det første job er hårdere, end man regner med
 - At man skal komme til tiden, når man har et job
 - At man lærer meget af at tjene sine egne penge

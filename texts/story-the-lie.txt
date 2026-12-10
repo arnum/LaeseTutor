@@ -36,8 +36,8 @@ De stod lidt. Så begyndte de begge at grine.
 @ Han havde været hos sin moster i Vejle.
 
 2 combine | Hvorfor sagde Viktor ja til, at han havde været i Disney World?
-- Han ville gøre Frederik misundelig over sin ferie.
 + Alle kiggede, og han havde sagt Florida.
+- Han ville gøre Frederik misundelig over sin ferie.
 - Han troede, at Disney World lå i Vejle.
 - Frederik havde selv været der og spurgte ind.
 @ Han havde ikke planlagt den. Men alle kiggede på ham
@@ -50,8 +50,8 @@ De stod lidt. Så begyndte de begge at grine.
 @ Om aftenen googlede han Florida.
 
 4 interpret | Hvorfor blev det "lettere" at lyve?
-- Han begyndte selv at tro på historien.
 + Han havde flere detaljer, og folk lyttede.
+- Han begyndte selv at tro på historien.
 - Ingen i klassen havde selv været der.
 - Han havde øvet sig på historien hjemme.
 @ Hver gang nogen spurgte, havde han flere detaljer.
@@ -78,22 +78,22 @@ De stod lidt. Så begyndte de begge at grine.
 @ Men det blev også tungere.
 
 8 combine | Hvordan afslører Frederik, at historien ikke passer?
-- Han har set billeder fra Viktors moster i Vejle.
 + Ifølge hans fætter er der ingen tankstation.
+- Han har set billeder fra Viktors moster i Vejle.
 - Hans fætter siger, at der ikke er alligatorer i Orlando.
 - Han har selv været i Florida i efterårsferien.
 @ en tordenbyge så voldsom, at de måtte søge ly i en tankstation ved forlystelsesparken
 @ Han siger, at der ikke er nogen tankstation ved den park, du snakkede om.
 
 9 interpret | Hvorfor fortæller Frederik, at han heller aldrig har været i New York?
-- Han vil vise Viktor, at alle lyver af og til.
 + Han vil være lige så ærlig som Viktor.
+- Han vil vise Viktor, at alle lyver af og til.
 - Han vil gøre Viktor mindre flov over at blive afsløret.
 - Han vil have Viktor til at sige undskyld.
 @ Jeg har heller aldrig været i New York, sagde han.
 
 10 text | Hvad er fortællingens tema?
-- At venner skal kunne tilgive hinanden alt
 + At en løgn vokser, og sandheden befrier
+- At venner skal kunne tilgive hinanden alt
 - At man ikke skal skamme sig over en ferie derhjemme
 - At det er svært at være ny i en klasse

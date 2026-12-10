@@ -35,8 +35,8 @@ Det mærkelige er, at så klogt et dyr lever så kort. De fleste blæksprutter b
 @ to tredjedele af dem sidder i armene
 
 3 combine | Hvorfor kan en arm undersøge noget, mens hjernen holder øje med noget andet?
-- Blæksprutten har en lille hjerne i hver arm.
 + Armen har nok nerveceller til at bestemme selv.
+- Blæksprutten har en lille hjerne i hver arm.
 - Hvert af de tre hjerter styrer sine egne arme.
 - Armene har ingen knogler og kan derfor bevæge sig frit.
 @ to tredjedele af dem sidder i armene
@@ -57,8 +57,8 @@ Det mærkelige er, at så klogt et dyr lever så kort. De fleste blæksprutter b
 @ Snedig og nysgerrig
 
 6 combine | Hvilke to ting kan blæksprutten ændre ved sin hud?
-- Farven og størrelsen
 + Farven og overfladen
+- Farven og størrelsen
 - Mønsteret og tykkelsen
 - Formen og temperaturen
 @ Den kan skifte farve og mønster på under et sekund.

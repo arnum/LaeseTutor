@@ -65,8 +65,8 @@ Så næste gang en krage kigger på dig fra et tag, så husk, at den måske kigg
 @ De vidste altså, at de skulle bruge den senere.
 
 7 combine | Hvilke to forklaringer giver teksten på, at krager er kloge?
-- De bruger redskaber, og ungerne bliver længe hos de voksne.
 + Hjernen er tæt pakket, og de lever i grupper.
+- De bruger redskaber, og ungerne bliver længe hos de voksne.
 - Hjernen er stor, og de husker ansigter.
 - De kan planlægge, og de lever mange år.
 @ Kragens hjerne er lille, men den er tæt pakket med nerveceller.
@@ -83,7 +83,7 @@ Så næste gang en krage kigger på dig fra et tag, så husk, at den måske kigg
 @ Mange tænker på krager som larmende fugle
 
 10 text | Hvordan er teksten bygget op?
-- Som en beretning om ét forsøg fra start til slut
 + Indledning, afsnit med overskrifter og en afslutning
+- Som en beretning om ét forsøg fra start til slut
 - Som spørgsmål fra læsere og svar fra en forsker
 - Som en række råd om, hvordan man behandler krager
