@@ -1,0 +1,98 @@
+title: Sådan lejer du en bybike
+genre: info
+level: 3
+---
+Byens delecykler står klar på over 100 stationer i centrum og de nærmeste bydele. Du kan låne en cykel døgnet rundt og aflevere den på en hvilken som helst station. Her kan du læse, hvordan det foregår, og hvad det koster.
+
+## Kom i gang
+
+For at leje en cykel skal du være fyldt 15 år og have en profil i appen. Når du har oprettet profilen, scanner du koden på cyklens styr, og låsen åbner sig. Er du under 18, skal en forælder godkende din profil, før du kan låne.
+
+## Priser
+
+- Enkelttur: 10 kr. for de første 30 minutter, derefter 2 kr. pr. påbegyndt minut.
+- Månedskort: 99 kr. Alle ture under 30 minutter er gratis.
+- Studiekort: 69 kr. om måneden for elever og studerende. Kræver gyldigt studiebevis.
+
+## Aflevering
+
+Cyklen skal sættes i en ledig stander på en station, og låsen skal klikke. Tjek altid i appen, at turen er afsluttet. Hvis stationen er fuld, kan du forlænge turen med 15 minutter uden ekstra betaling og finde en anden station. Det gør du ved at trykke på "Fuld station" i appen.
+
+## Ansvar
+
+Du har ansvaret for cyklen, fra du låser den op, til turen er afsluttet. Bliver cyklen stjålet, fordi den ikke var låst, betaler du en afgift på 2.500 kr. Efterlader du cyklen uden for en station, opkræver vi 300 kr. for at hente den.
+
+## Fejl og skader
+
+Opdager du en fejl, før du kører, kan du melde den i appen og vælge en anden cykel uden at betale. Sker der en skade undervejs, skal du melde den, inden turen afsluttes.
+---
+1 find | Hvor gammel skal man være for at leje en cykel?
+- Mindst 12 år
++ Mindst 15 år
+- Mindst 16 år
+- Mindst 18 år
+@ skal du være fyldt 15 år
+
+2 combine | Hvad skal en 16-årig have i orden, før hun kan låne?
+- Et studiebevis og et månedskort
++ En profil i appen, som en forælder har godkendt
+- Et studiebevis og en profil i appen, som skolen har oprettet
+- Et månedskort, som en forælder har betalt
+@ Er du under 18, skal en forælder godkende din profil, før du kan låne.
+
+3 find | Hvad koster en enkelttur på 20 minutter?
++ 10 kr.
+- 2 kr.
+- 30 kr.
+- Ingenting
+@ Enkelttur: 10 kr. for de første 30 minutter
+
+4 combine | Hvad koster en enkelttur på 35 minutter?
+- 10 kr.
+- 12 kr.
++ 20 kr.
+- 70 kr.
+@ Enkelttur: 10 kr. for de første 30 minutter, derefter 2 kr. pr. påbegyndt minut.
+
+5 find | Hvad kræver studiekortet?
+- At man er under 18 år
+- At man har et månedskort i forvejen
++ Et gyldigt studiebevis
+- At man bor i centrum
+@ Kræver gyldigt studiebevis.
+
+6 find | Hvad gør man, hvis stationen er fuld?
+- Man stiller cyklen ved siden af stationen.
++ Man trykker "Fuld station" og får 15 minutter mere.
+- Man ringer til kundeservice.
+- Man afslutter turen og betaler 300 kr. for at få den hentet.
+@ kan du forlænge turen med 15 minutter uden ekstra betaling
+
+7 interpret | Hvorfor skal man tjekke appen efter afleveringen?
+- For at se, hvor den næste ledige cykel står
++ Fordi man har ansvaret, til turen er afsluttet
+- For at bedømme cyklen
+- Fordi låsen ofte ikke klikker, selv om cyklen står rigtigt
+@ Tjek altid i appen, at turen er afsluttet.
+@ Du har ansvaret for cyklen, fra du låser den op, til turen er afsluttet.
+
+8 combine | Hvornår skal man betale 2.500 kr.?
+- Når cyklen bliver skadet under turen
+- Når man efterlader cyklen uden for en station
++ Når cyklen bliver stjålet, fordi den ikke var låst
+- Når man mister sit studiebevis
+@ Bliver cyklen stjålet, fordi den ikke var låst, betaler du en afgift på 2.500 kr.
+
+9 word | Hvad betyder "opkræver" i teksten?
+- Tilbyder
++ Kræver betaling for
+- Giver rabat på prisen for
+- Leverer
+@ opkræver vi 300 kr.
+
+10 find | Hvad skal man gøre, hvis man opdager en fejl, før man kører?
+- Køre forsigtigt til nærmeste station
++ Melde den i appen og tage en anden cykel
+- Afslutte turen og betale for den
+- Melde den, når turen er slut
+@ Opdager du en fejl, før du kører, kan du melde den i appen og vælge en anden cykel uden at betale.

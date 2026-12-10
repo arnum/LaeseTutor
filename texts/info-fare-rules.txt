@@ -1,0 +1,91 @@
+title: Rejseregler: kontrol, afgift og klage
+genre: info
+level: 4
+---
+Når du rejser med regionens busser og lokaltog, skal du have gyldig billet, fra du stiger på, til du stiger af. Denne vejledning forklarer, hvad der sker ved en billetkontrol, og hvad du kan gøre, hvis du mener, at en kontrolafgift er givet med urette.
+
+## Hvad er en gyldig billet?
+
+En billet er gyldig, når den dækker hele rejsen, både i tid og i antal zoner. Rejser du på rejsekort, skal du checke ind, før du stiger på, og checke ud, når du er fremme. Har du glemt at checke ind, gælder rejsen som rejse uden billet, også selv om der er penge nok på kortet. En mobilbillet skal være købt og aktiveret, inden du stiger på. Det er ikke nok at begynde købet, når kontrolløren nærmer sig.
+
+## Ved kontrol
+
+Kontrolløren viser altid legitimation. Du skal fremvise din billet og, hvis du rejser på rabat, dokumentation for, at du har ret til den, fx et ungdomskort. Kan du ikke fremvise gyldig billet, får du en kontrolafgift på 750 kr. Er du under 15 år, er afgiften 375 kr. Afgiften skal betales inden for 14 dage.
+
+Har du glemt dit personlige periodekort, kan afgiften nedsættes til 100 kr., hvis du inden for 14 dage viser kortet i et kundecenter. Det gælder ikke for rejsekort uden personlige oplysninger.
+
+## Klage
+
+Mener du, at afgiften er givet med urette, kan du klage via hjemmesiden. Klagen skal være modtaget senest 30 dage efter kontrollen, og du skal vedlægge billetten eller et skærmbillede af den. Mens klagen behandles, skal afgiften ikke betales. Får du ikke medhold, har du igen 14 dage til at betale.
+
+Er du stadig uenig, kan du sende sagen videre til Ankenævnet for Bus, Tog og Metro. Det koster et mindre gebyr, som du får tilbage, hvis du får helt eller delvist medhold.
+---
+1 find | Hvornår skal man have gyldig billet?
+- Kun når der er kontrol i bussen
++ Fra man stiger på, til man stiger af
+- Fra man har købt billetten, til den udløber
+- Kun i de zoner, hvor der er lokaltog og ikke kun busser
+@ fra du stiger på, til du stiger af
+
+2 combine | Sofie har 200 kr. på sit rejsekort, men har glemt at checke ind. Hvad sker der ved en kontrol?
+- Hun skal blot checke ind med det samme.
+- Hun skal betale prisen for turen plus et lille gebyr.
++ Hun rejser uden billet og kan få en kontrolafgift.
+- Hun slipper, fordi der er penge nok på kortet.
+@ Har du glemt at checke ind, gælder rejsen som rejse uden billet, også selv om der er penge nok på kortet.
+@ Kan du ikke fremvise gyldig billet, får du en kontrolafgift
+
+3 find | Hvornår skal en mobilbillet være købt og aktiveret?
++ Inden man stiger på
+- Inden kontrolløren beder om at se den
+- Senest fem minutter efter, man er steget på
+- Inden man stiger af ved sin sidste station
+@ En mobilbillet skal være købt og aktiveret, inden du stiger på.
+
+4 word | Hvad betyder "med urette"?
+- Med vilje
+- For sent
++ Uden at det var rigtigt
+- Af en person uden legitimation
+@ en kontrolafgift er givet med urette
+
+5 find | Hvor stor er kontrolafgiften for en 14-årig?
+- 100 kr.
++ 375 kr.
+- 750 kr.
+- Den samme som for en voksen
+@ Er du under 15 år, er afgiften 375 kr.
+
+6 combine | Ahmed har glemt sit personlige periodekort. Hvad kan han gøre?
+- Klage, så afgiften falder bort, uden at han skal gøre mere
++ Vise kortet i et kundecenter inden for 14 dage og betale 100 kr.
+- Sende sagen direkte til ankenævnet
+- Intet, han skal betale 750 kr. inden for 14 dage
+@ Har du glemt dit personlige periodekort, kan afgiften nedsættes til 100 kr., hvis du inden for 14 dage viser kortet i et kundecenter.
+
+7 find | Hvad skal man vedlægge, når man klager?
+- Kontrollørens navn og nummer
++ Billetten eller et skærmbillede af den
+- En kvittering for, at afgiften er betalt
+- Et brev fra sine forældre
+@ du skal vedlægge billetten eller et skærmbillede af den
+
+8 interpret | Hvorfor står der, at afgiften ikke skal betales, mens klagen behandles?
++ Så man ikke skal betale for noget, der måske var en fejl
+- Så selskabet kan tjene mere ved at vente
+- Fordi klagen altid giver medhold
+- Fordi man ellers mister retten til at klage over afgiften
+@ Mens klagen behandles, skal afgiften ikke betales.
+
+9 find order | Sæt trinnene i den rækkefølge, de sker, hvis man er uenig i en afgift.
+= Man får en kontrolafgift
+= Man klager via hjemmesiden inden for 30 dage
+= Man får svar på sin klage
+= Man sender sagen til ankenævnet
+
+10 word | Hvad betyder "få medhold"?
+- At få sine penge tilbage med det samme
++ At få at vide, at man har ret
+- At få lov til at rejse gratis
+- At få en mildere straf, men stadig skulle betale
+@ Får du ikke medhold

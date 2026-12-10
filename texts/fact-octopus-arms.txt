@@ -1,0 +1,81 @@
+title: Otte arme, der tænker selv
+genre: fact
+level: 4
+---
+Hos de fleste dyr, vi kender, er hjernen kroppens kommandocentral. Den modtager oplysninger fra sanserne, træffer beslutninger og sender ordrer ud til musklerne. Blæksprutten passer dårligt ind i det billede. Den har omkring 500 millioner nerveceller, hvilket er på højde med en hund, men to tredjedele af dem sidder ikke i hovedet. De sidder i armene.
+
+Det betyder, at hver arm i et vist omfang kan fungere på egen hånd. Forskere har iagttaget, at en arm kan gribe efter et stykke mad og føre det mod munden, uden at resten af dyret ser ud til at være involveret. Selv en arm, der er blevet skilt fra kroppen, kan i en kort periode reagere på berøring og forsøge at gribe ting. Hjernen giver altså snarere overordnede anvisninger, mens armene selv tager sig af detaljerne.
+
+Armene har desuden en særlig evne til at sanse. Sugekopperne er dækket af tusindvis af receptorer, der både kan mærke og smage. Når en blæksprutte stikker en arm ind i en sprække mellem to sten, kan armen altså afgøre, om der gemmer sig en krabbe, før dyret overhovedet har set den.
+
+Den spredte opbygning rejser et vanskeligt spørgsmål: Hvordan undgår armene at komme i vejen for hinanden? En del af svaret er, at huden udskiller et stof, som forhindrer sugekopperne i at suge sig fast på dyrets egen krop. En anden del er, at armene er forbundet med en ring af nerver, så de kan udveksle signaler uden om hjernen.
+
+For forskere, der udvikler bløde robotter, er blæksprutten blevet en vigtig inspirationskilde. En robot, hvor hver del selv kan håndtere sine omgivelser, kræver mindre styring fra en central computer. Men blæksprutten minder os også om, at intelligens ikke nødvendigvis behøver at se ud som vores egen.
+---
+1 find | Hvor sidder de fleste af blækspruttens nerveceller?
+- I hovedet
++ I armene
+- I huden
+- I sugekopperne
+@ to tredjedele af dem sidder ikke i hovedet. De sidder i armene.
+
+2 combine | Hvorfor passer blæksprutten dårligt til billedet af hjernen som kommandocentral?
+- Fordi den har færre nerveceller end en hund
++ Fordi armene selv tager sig af meget af det, hjernen normalt styrer
+- Fordi den slet ikke har nogen hjerne i hovedet
+- Fordi dens sanser sidder i hovedet, men musklerne i armene
+@ Hjernen giver altså snarere overordnede anvisninger, mens armene selv tager sig af detaljerne.
+@ hver arm i et vist omfang kan fungere på egen hånd
+
+3 word | Hvad betyder "iagttaget" i teksten?
+- Bevist
++ Set og lagt mærke til
+- Forudsagt
+- Målt nøjagtigt med en maskine i et laboratorium
+@ Forskere har iagttaget
+
+4 find | Hvad kan en arm gøre, efter den er skilt fra kroppen?
+- Finde vej tilbage til dyret og vokse fast igen
+- Skifte farve for at skjule sig
++ Reagere på berøring og forsøge at gribe ting
+- Smage, om der er en krabbe i nærheden, men ikke røre den
+@ kan i en kort periode reagere på berøring og forsøge at gribe ting
+
+5 find | Hvad kan receptorerne på sugekopperne?
+- Kun mærke tryk og temperatur
++ Både mærke og smage
+- Se lys og mørke under vandet
+- Sende signaler direkte til de andre dyr
+@ receptorer, der både kan mærke og smage
+
+6 interpret | Hvad viser eksemplet med krabben i sprækken?
+- At blæksprutten helst jager om natten
+- At krabber er blækspruttens yndlingsmad, også når den kan vælge andet
++ At armen kan opdage byttet, før dyret har set det
+- At blæksprutten ser dårligt mellem sten
+@ kan armen altså afgøre, om der gemmer sig en krabbe, før dyret overhovedet har set den
+
+7 combine | Hvilke to ting sørger for, at armene ikke kommer i vejen for hinanden?
+- Hjernens ordrer og blækspruttens gode syn
+- Sugekopperne og de mange receptorer i huden
+- En ring af nerver og hjernens overordnede anvisninger
++ Et stof i huden og en ring af nerver
+@ huden udskiller et stof, som forhindrer sugekopperne i at suge sig fast på dyrets egen krop
+@ armene er forbundet med en ring af nerver
+
+8 word | Hvad betyder "udveksle signaler uden om hjernen"?
++ Sende beskeder direkte til hinanden, uden at hjernen er med
+- Sende alle beskeder gennem hjernen først
+- Lade være med at sende beskeder
+- Sende beskeder til hjernen hurtigere end normalt, så den kan nå at reagere
+@ så de kan udveksle signaler uden om hjernen
+
+9 interpret | Hvad mener forfatteren med den sidste sætning?
+- At blæksprutten er klogere end mennesker
+- At robotter snart bliver lige så kloge som dyr
++ At kloge dyr kan være indrettet helt anderledes end os
+- At man ikke kan måle intelligens hos dyr i havet
+@ intelligens ikke nødvendigvis behøver at se ud som vores egen
+
+10 text click | Klik på den sætning, der forklarer, hvorfor robotforskere er interesserede i blæksprutten.
+@ En robot, hvor hver del selv kan håndtere sine omgivelser

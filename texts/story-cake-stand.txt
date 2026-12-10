@@ -1,0 +1,90 @@
+title: Boden ved indgangen
+genre: story
+level: 3
+---
+Det var Noahs idé, at klassen skulle sælge kager til skolens forårsmarked for at tjene penge til lejrturen. Han havde stået op foran hele klassen og lovet, at de kunne tjene mindst tre tusind kroner. Alle havde klappet. Nu var det lørdag morgen, og Noah stod alene bag et bord med fire kager, en kasse kaffe og et skilt, der var faldet ned to gange.
+
+"Hvor er alle de andre?" spurgte hans mor, der havde kørt ham derhen.
+
+"De kommer," sagde Noah og så på sin telefon. Ingen havde skrevet.
+
+Den første time solgte han tre stykker kage. Den ene køber var hans egen bedstemor. Ved siden af ham havde 8.B en bod med vafler, og der var kø. Noah lod som om, han ikke lagde mærke til det.
+
+Kl. 11 kom Asta med en bradepande kanelsnegle. Hun sagde ikke undskyld for at komme sent, hun stillede bare sneglene frem og begyndte at råbe priserne ud, som om hun aldrig havde lavet andet. Lidt efter kom Malik og Freja, og så Oliver med en kagekone, der var så skæv, at folk stoppede op for at grine af den. Og så købte de et stykke.
+
+Ved middagstid var der også kø ved deres bod.
+
+Da markedet lukkede, talte de pengene. Det blev 1.840 kr. Ikke tre tusind, men mere end nogen havde regnet med kl. 10.
+
+"Undskyld, at jeg lovede for meget," sagde Noah.
+
+Asta trak på skuldrene. "Du lovede ikke for meget. Du var bare den eneste, der mødte til tiden."
+
+Noah vidste ikke helt, om det var en ros. Men han besluttede, at det var det.
+---
+1 find | Hvad skulle pengene fra kagesalget bruges til?
+- En ny fodboldbane
++ Klassens lejrtur
+- En gave til læreren
+- Forårsmarkedet næste år
+@ for at tjene penge til lejrturen
+
+2 interpret | Hvorfor står der, at alle "havde klappet"?
+- For at vise, at klassen var uenig med Noah
++ For at vise kontrasten til, at ingen mødte op
+- For at vise, at klassen var meget høflig over for læreren
+- For at vise, at Noah var bedst til matematik
+@ Alle havde klappet.
+
+3 find | Hvor mange stykker kage solgte Noah den første time?
+- Ét
++ Tre
+- Fire
+- Ingen
+@ Den første time solgte han tre stykker kage.
+
+4 interpret | Hvorfor "lod Noah som om, han ikke lagde mærke til" køen ved 8.B?
+- Fordi han ikke kunne lide vafler
++ Fordi det var pinligt, at der ikke var kø hos ham
+- Fordi han havde travlt med at sælge kaffe
+- Fordi han ikke kunne se den fra sin plads
+@ Noah lod som om, han ikke lagde mærke til det.
+
+5 find | Hvad havde Asta med?
+- Vafler
++ Kanelsnegle
+- En kagekone
+- Kaffe
+@ Kl. 11 kom Asta med en bradepande kanelsnegle.
+
+6 word | Hvad betyder "som om hun aldrig havde lavet andet"?
+- At hun var meget træt
++ At hun gjorde det helt naturligt og sikkert
+- At hun ikke vidste, hvad hun skulle gøre
+- At hun var vant til at sælge vafler på markeder hver weekend
+@ som om hun aldrig havde lavet andet
+
+7 combine | Hvorfor kom der kø ved klassens bod?
+- Fordi 8.B's bod lukkede tidligt
++ Fordi flere fra klassen kom, og Olivers skæve kage fik folk til at stoppe
+- Fordi Noah satte priserne ned
+- Fordi Noahs bedstemor fortalte alle om boden
+@ så skæv, at folk stoppede op for at grine af den
+@ Lidt efter kom Malik og Freja
+
+8 find | Hvor mange penge tjente de?
+- 3.000 kr.
++ 1.840 kr.
+- 1.480 kr.
+- 840 kr.
+@ Det blev 1.840 kr.
+
+9 interpret | Hvad mener Asta med sit svar til Noah?
+- At Noah burde skamme sig over sit løfte
++ At problemet var, at de andre kom for sent, ikke Noahs løfte
+- At de burde have solgt vafler i stedet
+- At hun selv ville have lovet mere
+@ Du lovede ikke for meget. Du var bare den eneste, der mødte til tiden.
+
+10 text click | Klik på den sætning, der viser, at Noah vælger at tage Astas ord positivt.
+@ Men han besluttede, at det var det.

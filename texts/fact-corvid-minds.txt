@@ -1,0 +1,84 @@
+title: Fuglen, der planlægger
+genre: fact
+level: 4
+---
+I mange år blev evnen til at planlægge fremtiden betragtet som noget særligt menneskeligt. Dyr, mente man, lever i nuet: De reagerer på sult, fare og lyst, men forestiller sig ikke, hvad de får brug for i morgen. Forskning i kragefugle har efterhånden gjort den opfattelse vanskelig at forsvare.
+
+Et kendt forsøg blev udført med ravne i Sverige. Fuglene lærte først, at et bestemt redskab kunne åbne en kasse med mad. Derefter blev kassen fjernet, og ravnene fik lov at vælge mellem forskellige genstande, blandt andet redskabet og en lille godbid. Mange af dem valgte redskabet frem for godbidden, selv om kassen først ville blive vist igen dagen efter. De gav altså afkald på en belønning nu for at få en større senere, hvilket kræver, at man kan forestille sig en situation, der endnu ikke findes.
+
+Skovskader, der gemmer tusindvis af nødder om efteråret, har vist en anden side af samme evne. I et forsøg i England blev fuglene skiftevis lukket ind i to rum om morgenen. I det ene fik de altid morgenmad, i det andet aldrig. Da de senere fik mad om aftenen, gemte de en uforholdsmæssig stor del i det rum, hvor der plejede at mangle mad. De handlede ikke ud fra den sult, de følte i øjeblikket, men ud fra en sult, de kunne forudse.
+
+Hvorfor netop kragefugle? En forklaring er, at deres hjerne i forhold til kroppens størrelse er usædvanlig stor, og at nervecellerne sidder tættere end hos pattedyr. En anden er levevisen. Fugle, der gemmer mad, lever i grupper og stjæler fra hinanden, har brug for at huske, forudse og snyde.
+
+Forskerne er dog ikke enige om, hvor langt sammenligningen med mennesker kan trækkes. Nogle mener, at fuglene blot har lært snævre regler, som virker i forsøgene. Andre fremhæver, at evnen dukker op i flere forskellige situationer, og at det taler for en mere generel form for planlægning. Uenigheden handler i sidste ende også om, hvad vi selv mener med at "tænke fremad".
+---
+1 find | Hvad mente man tidligere om dyrs forhold til fremtiden?
+- At kun pattedyr kunne planlægge flere dage frem
++ At de lever i nuet og ikke forestiller sig i morgen
+- At de planlægger, men glemmer det hurtigt
+- At de kun planlægger, når de er sultne
+@ Dyr, mente man, lever i nuet
+
+2 combine | Hvad viste ravneforsøget?
+- At ravne foretrækker redskaber frem for mad
+- At ravne hurtigt lærer at åbne kasser
++ At ravne kan vælge noget, de først får brug for senere
+- At ravne husker, hvor kassen stod, også dagen efter forsøget
+@ Mange af dem valgte redskabet frem for godbidden, selv om kassen først ville blive vist igen dagen efter.
+@ De gav altså afkald på en belønning nu for at få en større senere
+
+3 word | Hvad betyder "give afkald på"?
+- At bede om
++ At lade være med at tage
+- At gemme noget til en senere lejlighed
+- At dele med andre
+@ De gav altså afkald på en belønning nu
+
+4 find | Hvad gjorde skovskaderne med maden om aftenen?
+- De spiste den med det samme.
+- De delte den ligeligt mellem rummene.
++ De gemte mest i rummet, hvor der plejede at mangle mad.
+- De gemte den i det rum, hvor de altid fik morgenmad.
+@ gemte de en uforholdsmæssig stor del i det rum, hvor der plejede at mangle mad
+
+5 interpret | Hvorfor er skovskadeforsøget vigtigt for forskerne?
+- Det viser, at fuglene kan tælle nødder.
++ Det viser, at fuglene handler efter en kommende sult, ikke den nuværende.
+- Det viser, at fuglene foretrækker morgenmad.
+- Det viser, at fuglene kan kende forskel på to rum, selv efter flere dage.
+@ De handlede ikke ud fra den sult, de følte i øjeblikket, men ud fra en sult, de kunne forudse.
+
+6 word | Hvad betyder "uforholdsmæssig" i teksten?
++ Langt større, end man ville vente
+- Lidt mindre, end der var plads til
+- Præcis lige så stor som i det andet rum
+- Tilfældig og uden system
+@ en uforholdsmæssig stor del
+
+7 combine | Hvilke to forklaringer giver teksten på kragefuglenes evner?
+- Deres lange levetid og deres store vingefang
++ Deres hjerne og deres levevis
+- Deres gode syn og deres hukommelse
+- Deres træning i forsøgene og deres sult
+@ deres hjerne i forhold til kroppens størrelse er usædvanlig stor
+@ En anden er levevisen.
+
+8 find | Hvorfor har fugle, der lever i grupper og stjæler fra hinanden, brug for evnen?
+- For at finde vej om vinteren
++ For at huske, forudse og snyde
+- For at lære redskaber af hinanden
+- For at forsvare deres rede
+@ har brug for at huske, forudse og snyde
+
+9 interpret | Hvad mener forfatteren med den sidste sætning?
+- At forskerne snart bliver enige
+- At fuglene tænker mere end mennesker
++ At striden også handler om, hvordan vi forstår ordet planlægning
+- At forsøgene skal gentages med mennesker
+@ Uenigheden handler i sidste ende også om, hvad vi selv mener med at "tænke fremad".
+
+10 text | Hvordan er teksten bygget op?
+- Først forskernes uenighed, derefter forsøgene
++ Først en gammel opfattelse, så forsøg, der udfordrer den, og til sidst uenighed
+- Først en forklaring på hjernen, så to forsøg
+- Først et forsøg med skovskader, så et med ravne, og til sidst en forklaring på hjernen

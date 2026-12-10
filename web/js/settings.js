@@ -1,17 +1,27 @@
 // ---------- Settings: the font size, the speeds of the techniques, and the data (export, import, reset)
 const FONTS = [0.92, 1, 1.12, 1.26]; // the text's size, times the normal
-const DEFAULTS = { font: 1, variant: "normal", filter: { level: "", genre: "" }, pacerWpm: 200, skimWpm: 400, paceAuto: false, testOnly: false };
+const DEFAULTS = { font: 1, variant: "normal", filter: { level: "auto", genre: "" }, pacerWpm: 200, skimWpm: 400, paceAuto: false, testOnly: false, pacerPct: SCORE.PACE_PCT.pacer, skimPct: SCORE.PACE_PCT.skim };
+// The sliders: the fixed speed (words a minute) and, when following your læsetempo, the percentage of it
+const SLIDERS = {
+  pacerWpm: { min: 80, max: 600, step: 10, label: "Tempo: markørens fart", unit: "ord/min" },
+  skimWpm: { min: 100, max: 900, step: 25, label: "Overblik: tid til teksten, svarende til", unit: "ord/min" },
+  pacerPct: { min: 100, max: 200, step: 5, label: "Tempo: markørens fart", unit: "% af dit læsetempo" },
+  skimPct: { min: 120, max: 400, step: 10, label: "Overblik: tid til teksten, svarende til", unit: "% af dit læsetempo" },
+};
+const slider = (k, v) => {
+  const d = SLIDERS[k];
+  return `<label class="slide"><span>${d.label}: <b id="${k}">${v}</b> ${d.unit}</span><input type="range" data-k="${k}" min="${d.min}" max="${d.max}" step="${d.step}" value="${v}"></label>`;
+};
 
 // The speed Tempo or Overblik uses now: your own (from your normal læsetempo) when chosen and there is a normal yet,
 // else the fixed one set here
 function paceNow(variant, S = settings()) {
-  const a = S.paceAuto ? SCORE.autoPace(variant) : null;
-  if (a) return { wpm: a.wpm, auto: true, base: a.base };
+  const a = S.paceAuto ? SCORE.autoPace(variant, variant === "pacer" ? S.pacerPct : S.skimPct) : null;
+  if (a) return { wpm: a.wpm, auto: true, base: a.base, pct: a.pct };
   return { wpm: variant === "pacer" ? S.pacerWpm : S.skimWpm, auto: false, waiting: !!S.paceAuto };
 }
 function paceText(variant, p) {
-  const how = variant === "pacer" ? "10 % over" : "det dobbelte af";
-  if (p.auto) return `${p.wpm} ord/min, ${how} dit læsetempo (${p.base})`;
+  if (p.auto) return `${p.wpm} ord/min, ${p.pct} % af dit læsetempo (${p.base})`;
   if (p.waiting) return `${p.wpm} ord/min, fast, til du har et læsetempo (3 tekster, ikke lukkede)`;
   return `${p.wpm} ord/min, fast`;
 }
@@ -39,21 +49,20 @@ function settingsOpen() {
   <section class="card">
     <h2>Teknikkerne: fart</h2>
     <div class="choices" role="radiogroup" aria-label="Fart">${[
-      ["", "Fast fart", "Du vælger selv farten herunder."],
-      ["1", "Følg mit læsetempo", "Tempo går 10 % hurtigere, end du normalt læser; Overblik giver tid svarende til det dobbelte."],
+      ["", "Fast fart", "Du vælger ord pr. minut."],
+      ["1", "Følg mit læsetempo", "En procentdel af dit læsetempo, så farten følger med, når du bliver hurtigere."],
     ]
       .map(
         ([v, label, sub]) =>
-          `<button class="choice${(v === "1") === !!S.paceAuto ? " on" : ""}" role="radio" aria-checked="${(v === "1") === !!S.paceAuto}" data-pa="${v}"><span class="cl"><b>${label}</b><span>${sub}</span></span></button>`
+          `<button class="choice${(v === "1") === !!S.paceAuto ? " on" : ""}" role="radio" aria-checked="${(v === "1") === !!S.paceAuto}" data-pa="${v}"><span class="cl"><b>${label}</b>${sub ? `<span>${sub}</span>` : ""}</span></button>`
       )
       .join("")}</div>
-    <p class="sub">Nu: Tempo ${esc(paceText("pacer", paceNow("pacer", S)))}. Overblik ${esc(paceText("skim", paceNow("skim", S)))}.</p>
-    ${S.paceAuto ? "" : `<div class="row"><span>Tempo: markørens fart</span><span class="stepper"><button class="icon" data-k="pacerWpm" data-d="-10">−</button><b id="pacerWpm">${S.pacerWpm}</b><button class="icon" data-k="pacerWpm" data-d="10">+</button></span><span class="unit">ord/min</span></div>
-    <div class="row"><span>Overblik: tid til teksten, svarende til</span><span class="stepper"><button class="icon" data-k="skimWpm" data-d="-25">−</button><b id="skimWpm">${S.skimWpm}</b><button class="icon" data-k="skimWpm" data-d="25">+</button></span><span class="unit">ord/min</span></div>`}
+    ${(S.paceAuto ? ["pacerPct", "skimPct"] : ["pacerWpm", "skimWpm"]).map((k) => slider(k, S[k])).join("")}
+    <p class="sub" id="pacenow">Nu: Tempo ${esc(paceText("pacer", paceNow("pacer", S)))}. Overblik ${esc(paceText("skim", paceNow("skim", S)))}.</p>
   </section>
   <section class="card">
     <h2>Statistik</h2>
-    <p class="sub">Alt gemmes kun i denne browser (${kb} kB). Eksportér for at have en kopi eller flytte den til en anden enhed.</p>
+    <p class="sub">Gemt kun i denne browser (${kb} kB). Eksportér for at have en kopi eller flytte til en anden enhed.</p>
     <div class="actions left">
       <button class="btn" id="exp">Eksportér</button>
       <label class="btn">Importér<input type="file" id="imp" accept=".json,application/json" hidden></label>
@@ -61,9 +70,11 @@ function settingsOpen() {
     </div>
     <p class="sub" id="msg"></p>
   </section>
+  ${fakeHtml()}
   ${installHtml(true)}
   <section class="card"><p class="sub">LæseTutor · udgave ${APP_BUILD} · ${TEXTBANK.length} tekster</p></section>`;
   bindInstall(settingsOpen);
+  bindFake();
   main.querySelectorAll("[data-pa]").forEach(
     (b) =>
       (b.onclick = () => {
@@ -81,15 +92,15 @@ function settingsOpen() {
     saveSettings(S);
     settingsOpen();
   };
-  main.querySelectorAll(".stepper .icon").forEach(
-    (b) =>
-      (b.onclick = () => {
-        const k = b.dataset.k;
-        S[k] = Math.max(80, Math.min(900, S[k] + +b.dataset.d));
-        saveSettings(S);
-        $("#" + k).textContent = S[k];
-      })
-  );
+  main.querySelectorAll("input[type=range]").forEach((el) => {
+    const k = el.dataset.k;
+    el.oninput = () => {
+      S[k] = +el.value;
+      $("#" + k).textContent = S[k];
+      $("#pacenow").textContent = `Nu: Tempo ${paceText("pacer", paceNow("pacer", S))}. Overblik ${paceText("skim", paceNow("skim", S))}.`;
+    };
+    el.onchange = () => saveSettings(S);
+  });
   $("#exp").onclick = () => {
     const blob = new Blob([JSON.stringify(dataExport())], { type: "application/json" });
     const a = document.createElement("a");

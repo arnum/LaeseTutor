@@ -1,0 +1,79 @@
+title: De glemte bier
+genre: fact
+level: 3
+---
+Når der tales om bier, tænker de fleste på honningbien. Den bor i store bistader, laver honning og passes af biavlere. Men i Danmark findes der omkring 290 andre biarter, de såkaldte vilde bier. De fleste af dem lever alene og laver ikke honning. Alligevel er de mindst lige så vigtige for naturen.
+
+Vilde bier bestøver nemlig mange af de planter, som honningbien overser. Nogle arter er specialister og henter kun pollen fra én bestemt slags blomst. Humlebien kan flyve i koldere vejr end honningbien og bestøver derfor også tidligt om foråret. Når mange forskellige bier besøger en mark eller en have, bliver bestøvningen bedre, og planterne sætter flere frø og frugter.
+
+Desværre har mange af de vilde bier det svært. Omkring hver femte art er truet eller allerede forsvundet fra landet. Den største årsag er, at de mangler steder at bo og noget at spise. Mange arter graver deres reder i bar, solbeskinnet jord, og de har brug for blomster hele sæsonen. Pæne græsplæner, sprøjtede marker og ryddede grøftekanter giver hverken det ene eller det andet.
+
+Det kan virke oplagt at hjælpe ved at sætte flere bistader op. Men flere honningbier kan faktisk gøre det sværere for de vilde bier, fordi de konkurrerer om de samme blomster. En bistade kan rumme titusinder af bier, og de kan tømme et område for nektar og pollen.
+
+Den bedste hjælp er derfor ofte at lade naturen være lidt mere rodet. Et stykke græs, der ikke bliver slået, en bunke grene eller en skrænt med bar jord kan gøre en stor forskel. Det vigtigste er, at der er blomster fra det tidlige forår til sent på efteråret.
+---
+1 find | Hvor mange vilde biarter findes der omkring i Danmark?
+- Omkring 29
++ Omkring 290
+- Omkring 2.900
+- Omkring 29.000
+@ i Danmark findes der omkring 290 andre biarter
+
+2 combine | Hvordan adskiller de fleste vilde bier sig fra honningbien?
++ De lever alene og laver ikke honning.
+- De lever i store bistader uden biavlere.
+- De laver mindre honning end honningbien.
+- De kan kun flyve i varmt vejr.
+@ De fleste af dem lever alene og laver ikke honning.
+
+3 word | Hvad betyder det, at en bi er "specialist"?
+- At den er særlig god til at lave honning
+- At den kan flyve i koldt vejr
++ At den kun henter pollen fra én slags blomst
+- At den bliver passet af en biavler
+@ Nogle arter er specialister og henter kun pollen fra én bestemt slags blomst.
+
+4 find | Hvorfor kan humlebien bestøve tidligt om foråret?
+- Fordi den vågner før de andre bier
++ Fordi den kan flyve i koldere vejr
+- Fordi den bor i bar jord
+- Fordi den kun besøger forårsblomster
+@ Humlebien kan flyve i koldere vejr end honningbien
+
+5 find | Hvor stor en del af de vilde biarter er truet eller forsvundet?
+- Omkring halvdelen
+- Omkring hver tiende
++ Omkring hver femte
+- Omkring hver tredje
+@ Omkring hver femte art er truet eller allerede forsvundet fra landet.
+
+6 combine | Hvad mangler de vilde bier ifølge teksten?
+- Bistader og biavlere
++ Steder at bo og noget at spise
+- Varme og regn
+- Honning og pollen
+@ de mangler steder at bo og noget at spise
+
+7 interpret | Hvorfor nævner teksten pæne græsplæner og ryddede grøftekanter?
++ Som eksempler på steder, der hverken giver bo eller føde
+- Som eksempler på steder, hvor honningbien bor
+- Som eksempler på gode steder at sætte bistader op
+- Som eksempler på steder, hvor bierne bliver sprøjtet
+@ Pæne græsplæner, sprøjtede marker og ryddede grøftekanter giver hverken det ene eller det andet.
+
+8 combine | Hvorfor er flere bistader ikke nødvendigvis en hjælp?
+- Fordi honningbier spreder sygdomme til de vilde bier
++ Fordi honningbierne konkurrerer om de samme blomster
+- Fordi bistader tager pladsen fra blomsterne
+- Fordi biavlerne sprøjter markerne
+@ fordi de konkurrerer om de samme blomster
+
+9 text click | Klik på den sætning, der fortæller, hvad der er det vigtigste for bierne.
+@ Det vigtigste er, at der er blomster fra det tidlige forår til sent på efteråret.
+
+10 interpret | Hvad mener forfatteren med at lade naturen være "lidt mere rodet"?
+- At man skal holde op med at passe sin have
+- At man skal plante flere slags blomster i rækker
++ At man skal lade noget ligge og gro uden at rydde op
+- At man skal sætte bistader op mange forskellige steder
+@ Den bedste hjælp er derfor ofte at lade naturen være lidt mere rodet.

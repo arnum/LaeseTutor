@@ -1,0 +1,86 @@
+title: Lad børnene cykle selv
+genre: debate
+level: 3
+---
+Læserbrev af Thomas Bech, far til to
+
+Hver morgen holder der en lang række biler foran vores skole. Forældre sætter børn af, vender, bakker og kører igen, alt imens andre børn forsøger at komme frem på cykel imellem dem. Det er et paradoks: Mange forældre kører deres børn i skole, fordi de synes, trafikken er farlig, men det er netop bilerne, der gør den farlig.
+
+Jeg forstår godt ønsket om at passe på sine børn. Men jeg tror, vi passer så godt på dem, at vi tager noget fra dem. Et barn, der cykler selv, lærer at orientere sig, at vurdere trafikken og at klare sig, når noget går galt. Et barn, der altid bliver kørt, lærer at sidde på bagsædet.
+
+Der er også en sundhedsside af sagen. Sundhedsstyrelsen anbefaler, at børn bevæger sig mindst en time om dagen, og mange når det ikke. Turen til og fra skole er en nem måde at få en del af den bevægelse på, uden at det kræver ekstra tid i en travl hverdag. Flere lærere fortæller desuden, at børn, der har cyklet, er mere vågne i den første time.
+
+Nogle vil sige, at deres barn er for lille, eller at vejen er for farlig. Det kan være rigtigt, og ingen skal sende et barn ud på en vej, det ikke kan klare. Men så kan man starte med at cykle sammen, øve ruten og lade barnet køre det sidste stykke alene. Skolen og kommunen kan også gøre meget ved at lave bilfri zoner om morgenen og sikre krydsninger.
+
+Jeg foreslår, at vi på vores skole prøver en bilfri uge til foråret. Så kan vi se, hvordan det føles, når vejen foran skolen tilhører børnene igen.
+---
+1 find | Hvad ser skribenten hver morgen foran skolen?
+- En gruppe børn, der leger på vejen
++ En lang række biler, der sætter børn af
+- En skolepatrulje, der hjælper børnene over vejen
+- Mange cykler, der er låst forkert
+@ Hver morgen holder der en lang række biler foran vores skole.
+
+2 word | Hvad betyder "paradoks" i teksten?
+- En regel, som alle i trafikken skal følge, også børnene
++ Noget, der ser ud til at modsige sig selv
+- En farlig situation i trafikken
+- En løsning, som ingen har tænkt på
+@ Det er et paradoks
+
+3 combine | Hvorfor er det ifølge skribenten et paradoks, at forældre kører deres børn?
+- Fordi bilerne er dyrere end cykler
++ Fordi bilerne selv er det, der gør trafikken farlig
+- Fordi børnene alligevel kommer for sent
+- Fordi forældrene ikke selv kan lide at køre bil
+@ Mange forældre kører deres børn i skole, fordi de synes, trafikken er farlig
+@ det er netop bilerne, der gør den farlig
+
+4 interpret | Hvad mener skribenten med, at et barn, der bliver kørt, "lærer at sidde på bagsædet"?
+- At barnet lærer at køre bil tidligt
++ At barnet ikke lærer at klare sig selv
+- At barnet lærer at være høfligt i bilen
+- At barnet bliver bedre til at sove i bilen
+@ Et barn, der altid bliver kørt, lærer at sidde på bagsædet.
+
+5 find | Hvor meget bør børn bevæge sig ifølge Sundhedsstyrelsen?
+- En halv time om dagen
++ Mindst en time om dagen
+- To timer om ugen
+- Så meget de selv har lyst til
+@ børn bevæger sig mindst en time om dagen
+
+6 find | Hvad fortæller lærerne om børn, der har cyklet?
+- At de oftere kommer for sent
++ At de er mere vågne i den første time
+- At de er mere trætte om eftermiddagen
+- At de har sværere ved at sidde stille
+@ børn, der har cyklet, er mere vågne i den første time
+
+7 combine | Hvad foreslår skribenten til de forældre, der synes, vejen er for farlig?
+- At de skal flytte tættere på skolen
++ At de cykler med barnet og lader det køre det sidste stykke alene
+- At de skal klage til kommunen over vejen og kræve en ny cykelsti
+- At de skal lade barnet gå i stedet
+@ så kan man starte med at cykle sammen, øve ruten og lade barnet køre det sidste stykke alene
+
+8 word | Hvad betyder "bilfri zoner"?
++ Områder, hvor der ikke må køre biler
+- Parkeringspladser kun for forældre
+- Veje med lavere fart for biler
+- Steder ved skolen, hvor man kan leje cykler for en dag
+@ bilfri zoner om morgenen
+
+9 interpret | Hvordan er skribentens tone over for de forældre, der kører deres børn?
+- Vred og hånende
++ Forstående, men uenig
+- Ligeglad
+- Begejstret
+@ Jeg forstår godt ønsket om at passe på sine børn.
+
+10 text | Hvad vil skribenten opnå med læserbrevet?
+- At forbyde biler i hele byen
++ At få skolen til at prøve en bilfri uge
+- At få kommunen til at bygge en ny skole
+- At få forældrene til at købe nye cykler
+@ Jeg foreslår, at vi på vores skole prøver en bilfri uge til foråret.

@@ -8,10 +8,11 @@ const dbgName = (ax, k) =>
 const pct = (f) => (f >= 1 ? "+" : "−") + Math.round(Math.abs(f - 1) * 100) + " %";
 
 function debugOpen() {
-  const head = `<header class="top"><button class="btn back" data-go="#stats">‹ Statistik</button><h1>Model (forsøg)</h1></header>`;
+  const head = `<header class="top"><button class="btn back" data-go="#stats" aria-label="Statistik" title="Statistik">${ICONS.back}</button><h1>Model (forsøg)</h1></header>`;
   const f = SCORE.fit(DBG);
   if (!f.factors) {
-    main.innerHTML = `${head}<section class="card"><p>Modellen kræver mindst 6 første læsninger med et effektivt tempo. Du har ${f.n}.</p></section>`;
+    main.innerHTML = `${head}<section class="card"><p>Modellen kræver mindst 6 første læsninger med et effektivt tempo. Du har ${f.n}.</p></section>${dbgIntro(SCORE.introCompare())}`;
+    dbgIntroHover();
     return;
   }
   const rows = f.rows,
@@ -64,6 +65,8 @@ function debugOpen() {
     ${dbgIndex(rows)}
   </section>
 
+  ${dbgIntro(SCORE.introCompare())}
+
   <section class="card">
     <h2>Det modellen ikke kan</h2>
     <ul class="dbglist">
@@ -83,12 +86,62 @@ function debugOpen() {
     });
   slide("lamT", "lamT");
   slide("lamF", "lamF");
+  dbgIntroHover();
   main.querySelectorAll(".dbgchart").forEach((c) =>
     chartHover(c, c.nextElementSibling, (i) => {
       const s = rows[i];
       return `<b>${r0(s.eff)}</b> rå · <b>${r0(f.adj[i])}</b> renset<br>${esc(s.text.title)}<br><span class="sub">${esc(GENRES[s.text.genre])} · ${esc(LEVELS[s.text.level])} · ${esc(VARIANTS[s.variant]?.name || "")} · ${day(s.start)}</span>`;
     }, (i) => go("#review/" + rows[i].id))
   );
+}
+
+function dbgIntroHover() {
+  const rows = SCORE.firsts(),
+    c = $("#introchart");
+  if (c)
+    chartHover(c, c.nextElementSibling, (i) => {
+      const s = rows[i];
+      return `<b>${r0(s.eff)}</b> ord/min<br>${esc(s.text.title)}<br><span class="sub">${esc(LEVELS[s.text.level])} · ${day(s.start)}</span>`;
+    }, (i) => go("#review/" + rows[i].id));
+}
+// Whether Intro belongs in your normal: the first readings (Intro hollow), and your normal after each, with and
+// without the Intro texts, plus each level's medians. It does not need the model, so it shows from the first round.
+function dbgIntro(c) {
+  const lvRows = c.levels
+    .filter((l) => l.n)
+    .map((l) => `<tr><td>${esc(LEVELS[l.level])}</td><td>${l.n}</td><td>${r0(l.eff)}</td><td>${l.comp == null ? "—" : Math.round(l.comp * 100) + " %"}</td></tr>`)
+    .join("");
+  const nowW = c.withI[c.withI.length - 1],
+    nowO = c.without[c.without.length - 1];
+  let chart = "";
+  if (c.rows.length >= 2) {
+    const W = 640,
+      H = 210,
+      L = 34,
+      R = 86,
+      T = 10,
+      B = 24;
+    const ys = c.rows.map((s) => s.eff);
+    const { x, y, g } = dbgFrame(Math.max(...ys, 1), ys.length, W, H, L, R, T, B, "første læsninger");
+    const line = (v, cls, label) => {
+      const pts = v.map((m, i) => (m == null ? null : `${x(i)},${y(m)}`)).filter(Boolean);
+      const lastI = v.length - 1 - [...v].reverse().findIndex((m) => m != null);
+      return pts.length ? `<polyline class="${cls}" points="${pts.join(" ")}"/><text class="lbl" x="${x(lastI) + 8}" y="${y(v[lastI]) + 4}">${label}</text>` : "";
+    };
+    const dots = c.rows
+      .map((s, i) => `<circle class="${s.text.level < LEVEL_MIN ? "ipt intro" : "ipt"}" cx="${x(i)}" cy="${y(s.eff)}" r="4.5"/><circle class="hit" data-i="${i}" cx="${x(i)}" cy="${y(s.eff)}" r="10"/>`)
+      .join("");
+    chart = `<div class="chart" id="introchart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Effektivt tempo pr. første læsning, Intro hul, med dit normale med og uden Intro">${g}${dots}${line(c.withI, "nmw", "med Intro")}${line(c.without, "nmo", "uden Intro")}</svg></div><div class="tip" hidden></div>
+    <p class="sub"><svg class="key" viewBox="0 0 12 12"><circle class="ipt" cx="6" cy="6" r="4.5"/></svg> Let og op · <svg class="key" viewBox="0 0 12 12"><circle class="ipt intro" cx="6" cy="6" r="4.5"/></svg> Intro · stiplet: dit normale med Intro · fuld: uden.</p>`;
+  }
+  return `<section class="card">
+    <h2>Intro i dit normale?</h2>
+    <p class="sub">Dit normale tæller i dag alle første læsninger, også Intro. Her er det med og uden Intro (${c.nIntro} af ${c.rows.length} er Intro). Ligger linjerne langt fra hinanden, puster Intro tallet op.</p>
+    ${chart}
+    <table class="tbl"><thead><tr><th></th><th>Dit normale nu</th></tr></thead><tbody>
+      <tr><td>Med Intro</td><td>${r0(nowW)}</td></tr><tr><td>Uden Intro</td><td>${r0(nowO)}</td></tr></tbody></table>
+    ${lvRows ? `<table class="tbl"><thead><tr><th>Niveau</th><th>Runder</th><th>Eff. tempo</th><th>Forstået</th></tr></thead><tbody>${lvRows}</tbody></table><p class="sub">Midterværdier over alle dine første læsninger på niveauet.</p>` : ""}
+  </section>`;
 }
 
 function dbgTrend(v) {

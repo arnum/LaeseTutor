@@ -1,0 +1,88 @@
+title: Beskederne
+genre: story
+level: 4
+---
+Det var mormor, der havde lært sig at sende talebeskeder. Hun havde aldrig kunnet finde ud af de små bogstaver på skærmen, men en dag i det tidlige forår havde hun opdaget den lille mikrofon, og siden da var der kommet en strøm af dem. Lange, snakkende beskeder om fuglene på foderbrættet, om naboens hund, om en opskrift hun havde fundet i en gammel bog. Jonas lyttede til dem på vej i skole, halvt opmærksom, med lyden skruet ned.
+
+Om sommeren begyndte beskederne at ændre sig. Først var det bare små ting. Hun fortalte om den samme opskrift to gange i samme uge. Hun kaldte ham Peter, som var hans fars navn. Hun sluttede en besked midt i en sætning, og den næste dag nævnte hun det ikke.
+
+Hans mor talte om det i telefonen med en stemme, Jonas ikke kendte, lav og forsigtig, som om ordene kunne gå i stykker. Hun brugte ord som udredning og hukommelsesklinik, og når Jonas kom ind i køkkenet, skiftede hun emne.
+
+I oktober blev beskederne kortere. Til sidst kom der kun én om ugen, og den handlede altid om fuglene. "Mejserne er her igen," sagde hun. "Jeg har husket at give dem mad."
+
+Jonas begyndte at gemme beskederne. Han lagde dem i en mappe på telefonen og gav dem navne efter datoen. Han vidste ikke helt, hvorfor han gjorde det. Måske var det, fordi han havde opdaget, at han ikke længere kunne huske, hvordan hendes stemme lød, før den var blevet langsom.
+
+En aften i november sendte han selv en besked. Han havde aldrig gjort det før. Han fortalte om skolen, om en film han havde set, og om at han havde købt en pose solsikkekerner til sit eget vindue. "Der er ikke kommet nogen fugle endnu," sagde han. "Men jeg venter."
+
+Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
+---
+1 find | Hvad handlede mormorens første beskeder om?
+- Om hendes helbred og lægebesøg
++ Om fugle, naboens hund og en opskrift
+- Om Jonas' far, da han var barn
+- Om skolen, Jonas' lektier og hvad han havde lavet i weekenden
+@ Lange, snakkende beskeder om fuglene på foderbrættet, om naboens hund, om en opskrift
+
+2 interpret | Hvad fortæller det, at Jonas lyttede "halvt opmærksom, med lyden skruet ned"?
+- At han syntes, beskederne var pinlige
++ At han tog beskederne for givet
+- At han ikke kunne høre, hvad hun sagde
+- At han ikke kunne lide sin mormor
+@ Jonas lyttede til dem på vej i skole, halvt opmærksom, med lyden skruet ned.
+
+3 combine | Hvilke tegn viser, at mormor er ved at ændre sig?
+- Hun sender færre beskeder og holder op med at fodre fuglene.
++ Hun gentager sig selv, forveksler navne og stopper midt i sætninger.
+- Hun glemmer at svare og ringer i stedet.
+- Hun begynder at skrive i stedet for at tale.
+@ Hun fortalte om den samme opskrift to gange i samme uge. Hun kaldte ham Peter, som var hans fars navn.
+@ Hun sluttede en besked midt i en sætning
+
+4 interpret | Hvad viser beskrivelsen af morens stemme i telefonen?
+- At hun er vred på mormor
++ At hun er bekymret og vil skåne Jonas
+- At hun er forkølet
+- At hun ikke forstår, hvad lægen siger
+@ lav og forsigtig, som om ordene kunne gå i stykker
+@ og når Jonas kom ind i køkkenet, skiftede hun emne
+
+5 word | Hvad betyder "udredning" her?
+- En behandling, der helbreder sygdommen
++ En undersøgelse af, hvad der er galt
+- En samtale med familien
+- En plads på et plejehjem
+@ Hun brugte ord som udredning og hukommelsesklinik
+
+6 find | Hvad handlede beskederne om i oktober?
+- Om opskrifter
++ Om fuglene
+- Om naboens hund
+- Om Jonas' far
+@ Til sidst kom der kun én om ugen, og den handlede altid om fuglene.
+
+7 combine | Hvorfor begynder Jonas måske at gemme beskederne?
+- Fordi hans mor beder ham om det
+- Fordi han vil vise dem til lægen
++ Fordi han er bange for at glemme hendes stemme
+- Fordi han vil lave en film om hende til hendes næste fødselsdag
+@ Måske var det, fordi han havde opdaget, at han ikke længere kunne huske, hvordan hendes stemme lød, før den var blevet langsom.
+
+8 interpret | Hvad betyder det, at Jonas har købt solsikkekerner til sit eget vindue?
+- At han har fået en ny interesse for fugle
++ At han prøver at dele noget med mormor
+- At han vil hjælpe mormor med at fodre fuglene
+- At han keder sig om aftenen
+@ og om at han havde købt en pose solsikkekerner til sit eget vindue
+
+9 interpret | Hvad betyder den sidste sætning for historien?
+- At mormor er blevet rask igen
+- At Jonas ikke længere er bange
++ At Jonas' besked nåede hende, i hvert fald for en stund
+- At beskederne stopper helt nu
+@ Det var kort, og hun sagde hans navn rigtigt.
+
+10 text | Hvordan bruges fuglene i historien?
++ Som det, der binder Jonas og mormor sammen til sidst
+- Som en forklaring på mormors sygdom
+- Som et tegn på, at det er forår
+- Som noget, Jonas er bange for

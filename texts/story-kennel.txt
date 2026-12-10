@@ -1,0 +1,84 @@
+title: Bur nummer syv
+genre: story
+level: 4
+---
+Det var mors idé, at Ellen skulle være frivillig på internatet. Efter skilsmissen havde Ellen mest siddet på sit værelse, og mor havde læst et sted, at dyr var gode for den slags. Ellen havde trukket på skuldrene. Det var lettere end at diskutere.
+
+Den første lørdag viste en kvinde ved navn Birthe hende rundt. Der var gøen alle vegne, en lugt af våd hund og desinfektionsmiddel, og bag hvert gitter stod et dyr og så på hende, som om hun skyldte det noget. Kun hunden i bur nummer syv blev liggende. Den var grå om snuden og havde vendt ryggen mod gangen.
+
+"Det er Bølle," sagde Birthe. "Han er kommet tilbage to gange. Folk vil gerne have ham, indtil de har haft ham en uge."
+
+Ellen spurgte ikke hvorfor. Hun satte sig på gulvet uden for buret og blev siddende, mens Birthe gik videre. Bølle rørte sig ikke. Efter et kvarter rejste hun sig og gik.
+
+Det blev en vane. Hver lørdag gjorde hun sine opgaver, skyllede skåle, lagde tæpper sammen, og bagefter satte hun sig ved bur nummer syv. Hun sagde ingenting, og det gjorde han heller ikke. Den femte lørdag lå han med hovedet mod gitteret, da hun kom. Den syvende lagde han snuden mod hendes knæ gennem tremmerne og sukkede, som gamle hunde gør.
+
+En dag i marts stod der en familie ved buret. To børn og en far, der læste skiltet højt. Ellen mærkede noget stramme sig i brystet, som hun ikke havde ord for.
+
+"Han har brug for lang tid," sagde hun, før hun kunne nå at tænke. "Han tror ikke på, at folk bliver."
+
+Faren så på hende et øjeblik. Så nikkede han langsomt, som om han forstod mere, end hun havde sagt. Ellen gik ud i gården og stod længe i kulden. Om aftenen spurgte hun mor, om de kunne tale sammen. Ikke om hunden. Om alt det andet.
+---
+1 find | Hvorfor begyndte Ellen på internatet?
+- Fordi hun gerne ville have en hund
++ Fordi det var hendes mors idé
+- Fordi hendes skole krævede frivilligt arbejde
+- Fordi hendes far arbejdede der i weekenderne
+@ Det var mors idé, at Ellen skulle være frivillig på internatet.
+
+2 interpret | Hvad fortæller det om Ellen, at hun "havde trukket på skuldrene"?
+- At hun glædede sig meget til at begynde
++ At hun ikke havde kræfter til at sige imod
+- At hun var vred på sin mor over forslaget
+- At hun ikke forstod, hvad et internat var
+@ Ellen havde trukket på skuldrene. Det var lettere end at diskutere.
+
+3 find | Hvad gjorde Bølle, da Ellen så ham første gang?
+- Han gøede højere end de andre hunde.
+- Han kom hen til gitteret og snusede.
++ Han blev liggende med ryggen mod gangen.
+- Han gemte sig under et tæppe bagerst i buret.
+@ Kun hunden i bur nummer syv blev liggende.
+
+4 combine | Hvad har Bølle og Ellen til fælles?
+- De er begge nye på internatet og kender ingen.
++ De har begge oplevet, at nogen ikke blev.
+- De er begge bange for børn.
+- De har begge svært ved at tale med fremmede, men ikke med Birthe.
+@ Han er kommet tilbage to gange.
+@ Efter skilsmissen havde Ellen mest siddet på sit værelse
+
+5 word | Hvad betyder "Det blev en vane"?
++ Hun begyndte at gøre det hver gang.
+- Det blev svært at stoppe.
+- Det blev en del af hendes opgaver på internatet.
+- Hun gjorde det kun, når Birthe så det.
+@ Det blev en vane.
+
+6 find order | Sæt det, Bølle gør, i rækkefølge.
+= Han ligger med ryggen mod gangen.
+= Han ligger med hovedet mod gitteret.
+= Han lægger snuden mod hendes knæ.
+
+7 interpret | Hvorfor siger Ellen til familien, at Bølle "ikke tror på, at folk bliver"?
+- Fordi hun vil have Bølle for sig selv og ikke vil dele ham
++ Fordi hun også taler om sig selv
+- Fordi Birthe har bedt hende sige det til alle
+- Fordi familien virker uvenlig over for hunden
+@ Han tror ikke på, at folk bliver.
+
+8 interpret | Hvorfor nikker faren "som om han forstod mere, end hun havde sagt"?
+- Fordi han har læst det på skiltet
++ Fordi han fornemmer, at Ellen taler om mere end hunden
+- Fordi han allerede havde besluttet ikke at tage hunden
+- Fordi han kender Ellens mor
+@ som om han forstod mere, end hun havde sagt
+
+9 word | Hvad betyder "noget stramme sig i brystet"?
+- At hun får ondt af kulden
+- At hun er ved at blive syg
++ At hun mærker en stærk og ubehagelig følelse
+- At hun er glad på Bølles vegne og vil fejre det
+@ Ellen mærkede noget stramme sig i brystet
+
+10 text click | Klik på den sætning, der viser, at Ellen er ved at åbne sig.
+@ Om aftenen spurgte hun mor, om de kunne tale sammen.

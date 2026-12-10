@@ -1,0 +1,108 @@
+title: Lejrskole til Bornholm
+genre: info
+level: 3
+---
+Kære forældre og elever i 8.a og 8.b
+
+I uge 37 tager vi på lejrskole til Bornholm. Vi skal bo på Østerlars Lejrcenter, cykle en del af øen rundt og arbejde med øens natur og historie. Her er de praktiske oplysninger.
+
+## Afrejse og hjemkomst
+
+Vi mødes mandag kl. 6.45 ved skolens parkeringsplads. Bussen kører præcis kl. 7.00 og tager os til færgen i Ystad. Vi er hjemme igen fredag ca. kl. 16.30. Hvis færgen er forsinket, sender vi en besked i skolens app.
+
+## Cykler
+
+Alle skal medbringe en cykel i god stand med lys og lås. Cyklerne afleveres ved skolen fredagen før, så de kan blive kørt derover med lastbil. Har dit barn ikke en cykel, kan lejrcentret låne ud mod et depositum på 200 kr. Giv besked senest 1. september.
+
+## Pakkeliste
+
+- Sovepose, lagen og hovedpude
+- Regntøj og støvler
+- Cykelhjelm (skal bruges på alle cykelture)
+- Madpakke til mandag
+- Lommepenge: højst 150 kr.
+
+Mobiltelefoner må medbringes, men de bliver samlet ind om aftenen kl. 22 og udleveret igen ved morgenmaden.
+
+## Pris og betaling
+
+Turen koster 600 kr., som betales senest 15. august. Kommunen betaler resten. Hvis prisen er et problem, kan I kontakte skolens kontor, så finder vi en løsning.
+
+## Særlige hensyn
+
+Har dit barn allergi, tager medicin eller har andre særlige behov, skal I udfylde skemaet i appen. Det gælder også, selv om I har givet besked tidligere på året.
+
+Vi glæder os til en god uge.
+
+Venlig hilsen
+Mette og Jonas, klasselærere
+---
+1 find | Hvornår kører bussen mandag?
+- Kl. 6.45
++ Kl. 7.00
+- Kl. 7.15
+- Kl. 16.30
+@ Bussen kører præcis kl. 7.00
+
+2 interpret | Hvorfor skal eleverne mødes kl. 6.45, når bussen kører kl. 7.00?
+- Fordi færgen sejler kl. 7.00
++ For at bussen kan køre til tiden
+- Fordi cyklerne skal læsses på bussen
+- For at lærerne kan dele madpakker ud
+@ Vi mødes mandag kl. 6.45 ved skolens parkeringsplads. Bussen kører præcis kl. 7.00
+
+3 find | Hvordan får eleverne besked, hvis færgen er forsinket?
+- Med en sms fra lejrcentret
+- Med et opslag på skolens hjemmeside
++ Med en besked i skolens app
+- Med et opkald fra klasselærerne
+@ Hvis færgen er forsinket, sender vi en besked i skolens app.
+
+4 combine | Hvordan kommer cyklerne til Bornholm?
+- Eleverne tager dem med på færgen.
++ De afleveres ved skolen fredagen før og køres over med lastbil.
+- Bussen har dem med på et anhængerstativ.
+- Lejrcentret henter dem i Ystad.
+@ Cyklerne afleveres ved skolen fredagen før, så de kan blive kørt derover med lastbil.
+
+5 find | Hvad skal man gøre, hvis man vil låne en cykel af lejrcentret?
+- Betale 200 kr. i leje ved ankomsten
++ Give besked senest 1. september
+- Udfylde skemaet i appen
+- Skrive til lejrcentret i uge 37
+@ Giv besked senest 1. september.
+
+6 word | Hvad er et "depositum"?
+- Et gebyr, man betaler for at leje
++ Et beløb, man får tilbage, når tingen afleveres
+- En rabat for elever
+- En forsikring, der dækker, hvis cyklen bliver stjålet
+@ mod et depositum på 200 kr.
+
+7 find | Hvor mange lommepenge må eleverne højst have med?
+- 100 kr.
++ 150 kr.
+- 200 kr.
+- 600 kr.
+@ Lommepenge: højst 150 kr.
+
+8 combine | Hvornår har eleverne deres mobiltelefon på lejrskolen?
+- Kun på cykelturene
+- Hele døgnet, hvis de passer på den
++ Fra morgenmaden til kl. 22
+- Kun om aftenen efter kl. 22
+@ de bliver samlet ind om aftenen kl. 22 og udleveret igen ved morgenmaden
+
+9 interpret | Hvad vil lærerne sige med sætningen om skolens kontor?
+- At kontoret skal have pengene, ikke lærerne
++ At ingen skal blive hjemme, fordi de ikke har råd
+- At kommunen betaler hele turen for nogle elever
+- At prisen kan stige, hvis man betaler for sent
+@ Hvis prisen er et problem, kan I kontakte skolens kontor, så finder vi en løsning.
+
+10 combine | Hvorfor skal skemaet om særlige hensyn udfyldes, selv om man har sagt det før?
+- Fordi lejrcentret ikke kan læse skolens app
+- Fordi skemaet skal skrives under af lægen
++ Fordi oplysningerne skal gives igen til netop denne tur
+- Fordi beskeder fra tidligere på året er blevet slettet
+@ Det gælder også, selv om I har givet besked tidligere på året.

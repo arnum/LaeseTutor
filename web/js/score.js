@@ -151,14 +151,81 @@ const SCORE = {
     return s[lo] + (s[Math.ceil(i)] - s[lo]) * (i - lo);
   },
   // The speed of Tempo and Overblik when they follow your own reading: your normal læsetempo (first readings; a cloze
-  // text has none) times a factor: the pacer a little faster than you read, the overview twice as fast (TUNING.md)
-  PACE_FACTOR: { pacer: 1.1, skim: 2 },
-  autoPace(variant) {
+  // text has none) times a percentage set in Indstillinger (the defaults here: the pacer a little faster than you
+  // read, the overview twice as fast; TUNING.md)
+  PACE_PCT: { pacer: 110, skim: 200 },
+  autoPace(variant, pct = this.PACE_PCT[variant]) {
     const nm = this.normal(this.firsts().map((x) => x.wpmRead));
     if (!nm) return null;
     const step = variant === "pacer" ? 10 : 25;
-    const wpm = Math.round((nm.med * this.PACE_FACTOR[variant]) / step) * step;
-    return { wpm: Math.max(80, Math.min(900, wpm)), base: Math.round(nm.med) };
+    const wpm = Math.round((nm.med * pct) / 100 / step) * step;
+    return { wpm: Math.max(80, Math.min(900, wpm)), base: Math.round(nm.med), pct };
+  },
+  // The training calendar: the last `weeks` weeks, Monday first, each day with the finished rounds and the search
+  // drills begun on it (local time); days after today are marked future
+  calendar(weeks = 20) {
+    const key = (t) => new Date(t).toDateString(),
+      count = {};
+    const add = (t, k) => ((count[key(t)] = count[key(t)] || { rounds: 0, drills: 0 })[k]++);
+    for (const r of store.get("rounds", [])) if (r.done) add(r.start, "rounds");
+    for (const d of store.get("drills", [])) add(d.start, "drills");
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const first = new Date(today);
+    first.setDate(first.getDate() - ((first.getDay() + 6) % 7) - 7 * (weeks - 1)); // the Monday weeks-1 weeks back
+    const out = [];
+    for (let w = 0; w < weeks; w++) {
+      const week = [];
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(first);
+        d.setDate(first.getDate() + w * 7 + i);
+        const c = count[d.toDateString()] || { rounds: 0, drills: 0 };
+        week.push({ date: d.getTime(), ...c, n: c.rounds + c.drills, future: d > today });
+      }
+      out.push(week);
+    }
+    const past = out.flat().filter((d) => !d.future),
+      last28 = past.slice(-28);
+    return { weeks: out, days28: last28.filter((d) => d.n).length };
+  },
+  // Whether the Intro texts belong in your normal (TUNING.md): after each first reading your normal with them and
+  // without them, and per level the first readings' median effective speed and understanding
+  introCompare() {
+    const all = this.firsts(),
+      withI = [],
+      without = [],
+      rest = [];
+    all.forEach((s, i) => {
+      if (s.text.level >= LEVEL_MIN) rest.push(s.eff);
+      withI.push(this.normal(all.slice(0, i + 1).map((x) => x.eff))?.med ?? null);
+      without.push(s.text.level >= LEVEL_MIN ? this.normal(rest)?.med ?? null : without[i - 1] ?? null);
+    });
+    const levels = Object.keys(LEVELS).map((l) => {
+      const xs = all.filter((s) => s.text.level === +l);
+      return { level: +l, n: xs.length, eff: this.quantile(xs.map((x) => x.eff), 0.5), comp: this.quantile(xs.map((x) => Math.max(0, x.comp)), 0.5) };
+    });
+    return { rows: all, withI, without, levels, nIntro: all.length - all.filter((s) => s.text.level >= LEVEL_MIN).length };
+  },
+  // "Efter evne": the level your understanding is at now, as a staircase over your first readings (oldest first),
+  // starting at the test's level. Only Normal and Spørgsmål først count (Overblik and Tempo press the understanding
+  // down on purpose), and only rounds at the level you are at. After ABILITY.n of them: the median understanding at
+  // or above ABILITY.up moves you a level up, at or below ABILITY.down a level down (never below LEVEL_MIN).
+  ABILITY: { n: 3, up: 0.8, down: 0.5 },
+  ability() {
+    const A = this.ABILITY,
+      top = Math.max(...Object.keys(LEVELS).map(Number));
+    let level = LEVEL_TEST,
+      win = [];
+    for (const s of this.firsts()) {
+      if (s.text.level !== level || (s.variant !== "normal" && s.variant !== "qfirst")) continue;
+      win.push(Math.max(0, s.comp));
+      if (win.length < A.n) continue;
+      const med = this.quantile(win.slice(-A.n), 0.5);
+      if (med >= A.up && level < top) (level++, (win = []));
+      else if (med <= A.down && level > LEVEL_MIN) (level--, (win = []));
+    }
+    const last = win.slice(-A.n);
+    return { level, n: last.length, med: last.length ? this.quantile(last, 0.5) : null };
   },
   // Your normal: the median of the last n values and their middle half ("typically lo to hi")
   normal(vals, n = this.NORMAL_N) {
@@ -223,7 +290,7 @@ const SCORE = {
   // technique), and pulled towards no difference (lamF) until the rounds show one. Your level is a line through the
   // rounds, pulled towards straight (lamT), so it follows your progress and a factor cannot take it up.
   // The reference round, whose factors are all 1: Fagtekst, Middel, Normal, all questions, the median length.
-  FIT_REF: { genre: "fact", level: "2", variant: "normal", test: "all" },
+  FIT_REF: { genre: "fact", level: String(LEVEL_TEST), variant: "normal", test: "all" },
   FIT_AXES: {
     genre: (s) => s.text.genre,
     level: (s) => String(s.text.level),

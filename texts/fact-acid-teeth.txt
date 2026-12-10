@@ -1,0 +1,82 @@
+title: Syren, der tærer på tænderne
+genre: fact
+level: 3
+---
+Når man taler om sodavand og tænder, tænker de fleste på sukker. Sukker er da også et problem, fordi bakterierne i munden lever af det og danner syre, der kan give huller. Men selv sukkerfri sodavand kan skade tænderne. Forklaringen er, at drikken i sig selv er sur.
+
+Tændernes yderste lag hedder emalje. Det er det hårdeste stof i kroppen, men det har en svaghed: Det tåler ikke syre. Syren tærer på emaljen: Når man drikker noget surt, opløses en lille smule af den. Det kaldes syreskader eller erosion, og i modsætning til huller skyldes det ikke bakterier.
+
+Til daglig sørger spyttet for at beskytte tænderne. Det skyller syren væk og hjælper emaljen med at genopbygge sig selv. Det tager dog tid. Hvis man tager en tår sodavand hvert femte minut gennem en hel eftermiddag, får spyttet aldrig ro til at gøre sit arbejde, og tænderne er i angreb hele tiden. Det er derfor ikke kun mængden, men også måden, man drikker på, der betyder noget.
+
+Syreskader udvikler sig langsomt, og man mærker dem sjældent i starten. Senere kan tænderne blive gullige, fordi emaljen bliver så tynd, at det gule lag nedenunder skinner igennem. Tænderne kan også blive følsomme over for kulde og varme.
+
+Tandlægerne har nogle enkle råd. Drik sure drikke til et måltid frem for at tage små tårer over lang tid. Brug sugerør, så drikken ikke skyller rundt om tænderne. Og vent med at børste tænder en halv time efter, at du har drukket noget surt. Det lyder måske mærkeligt, men lige efter er emaljen blød, og så kan tandbørsten slide mere af den.
+
+Det bedste råd er dog det mest kedelige: Vand er det eneste, tænderne aldrig tager skade af.
+---
+1 find | Hvorfor kan sukkerfri sodavand også skade tænderne?
+- Fordi den indeholder skjult sukker, som bakterierne lever af
++ Fordi drikken i sig selv er sur
+- Fordi den gør spyttet tykkere
+- Fordi den er kold og giver følsomme tænder
+@ Forklaringen er, at drikken i sig selv er sur.
+
+2 word | Hvad betyder "emalje" i teksten?
+- Det gule lag inde i tanden
++ Tændernes yderste og hårdeste lag
+- Et stof i spyttet, der beskytter tænderne
+- En slags tandpasta, man får hos tandlægen
+@ Tændernes yderste lag hedder emalje.
+
+3 combine | Hvad er forskellen på huller og syreskader?
+- Huller kommer af syre, syreskader af sukker.
++ Huller skyldes bakterier, syreskader skyldes sure drikke.
+- Huller gør ondt, syreskader kan man ikke se.
+- Der er ingen forskel, de skyldes begge bakterier i munden.
+@ bakterierne i munden lever af det og danner syre, der kan give huller
+@ i modsætning til huller skyldes det ikke bakterier
+
+4 find | Hvad gør spyttet for tænderne?
+- Det fjerner det gule lag, så tænderne bliver hvide igen.
++ Det skyller syren væk og hjælper emaljen med at genopbygge sig.
+- Det gør sodavanden mindre sur, før man synker den.
+- Det dræber alle bakterier i munden efter hvert måltid.
+@ Det skyller syren væk og hjælper emaljen med at genopbygge sig selv.
+
+5 interpret | Hvorfor er det skadeligt at tage en tår hvert femte minut?
+- Fordi man så drikker mere sodavand i alt
++ Fordi spyttet aldrig når at beskytte tænderne
+- Fordi drikken bliver varm og mere sur
+- Fordi bakterierne får mere sukker, end de kan nå at spise
+@ får spyttet aldrig ro til at gøre sit arbejde
+
+6 find | Hvorfor kan tænderne blive gullige?
+- Fordi sodavanden farver dem
++ Fordi emaljen bliver tynd, så det gule lag skinner igennem
+- Fordi bakterierne lægger sig som et gult lag uden på tænderne og farver dem
+- Fordi man børster for lidt efter at have drukket sodavand
+@ fordi emaljen bliver så tynd, at det gule lag nedenunder skinner igennem
+
+7 word | Hvad betyder "tærer på" i teksten?
++ Langsomt slider eller ødelægger
+- Farver gule
+- Giver smerter
+- Gør tænderne stærkere med tiden, ligesom spyttet gør
+@ Syren tærer på emaljen
+
+8 combine | Hvorfor skal man vente med at børste tænder efter en sur drik?
+- Fordi tandpastaen virker dårligt sammen med syre
+- Fordi spyttet så ikke kan nå at skylle syren væk
++ Fordi emaljen er blød lige efter og kan slides af børsten
+- Fordi man ellers får mere syre ind i munden
+@ vent med at børste tænder en halv time efter
+@ lige efter er emaljen blød, og så kan tandbørsten slide mere af den
+
+9 text click | Klik på den sætning, der giver tekstens vigtigste råd.
+@ Vand er det eneste, tænderne aldrig tager skade af.
+
+10 text | Hvad er tekstens formål?
+- At få læseren til at holde op med at gå til tandlæge
++ At forklare, hvordan sure drikke skader tænderne, og hvad man kan gøre
+- At sælge en bestemt slags sukkerfri sodavand
+- At fortælle om en tandlæges hverdag på en travl klinik i en stor by med mange børn

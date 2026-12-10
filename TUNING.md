@@ -28,9 +28,15 @@ end. Per search drill: each word, its time, the wrong taps, and whether the page
   quite different number, and then your normal varies more than it should. Options: leave cloze texts out of the
   normal, give them a normal of their own, or a factor per genre. Check: the median per genre once each has 5 first
   readings, against the spread within one genre.
-- **Tempo and Overblik following your speed: 1.1 × and 2 × your normal læsetempo.** Is 10 % over enough to train
-  speed without losing the understanding, and is twice your speed right for an overview? Check: understanding in
-  pacer rounds against normal ones, at each factor, and how often the speed is turned down during a round.
+- **Tempo and Overblik following your speed: 110 % and 200 % of your normal læsetempo by default,** now a slider.
+  The user found 110 % too slow: perhaps the normal læsetempo (normal rounds, read carefully) is below what you can
+  read. Check: the percentage the user settles on, understanding in pacer rounds against normal ones at it, and how
+  often the speed is changed during a round.
+- **Should Intro count in "dit normale"?** Today it does. Intro texts are easier, so they may lift the normal.
+  Check: "Intro i dit normale?" on the model page (#debug): the normal with and without Intro, once there are rounds
+  at both.
+- **"Efter evne": 3 rounds, up at 80 %, down at 50 % understanding.** Check: whether it settles on a level or jumps
+  between two, and whether understanding at the level it picks stays between the limits.
 - **Time per question in the question phase.** It counts from a question shown until you leave it; reading the text
   again to answer counts in. A question returned to later adds its time. Check: whether the questions skipped and
   returned to take much longer.

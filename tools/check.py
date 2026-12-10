@@ -171,8 +171,10 @@ def app_run(b, url, name, size):
     pg.goto(url)
     pg.wait_for_selector("#new")
     tag = f"[{name}] "
-    n_texts = pg.evaluate("TEXTBANK.length")
-    report(f"{n_texts} ulæste" in pg.inner_text("body"), tag + "the home screen opens")
+    n_texts = pg.evaluate("TX.unread(settings().filter).length")
+    report(pg.evaluate("settings().filter.level") == "auto" and pg.evaluate("SCORE.ability().level") == pg.evaluate("LEVEL_TEST")
+           and f"{n_texts} ulæste" in pg.inner_text("body"),
+           tag + "the home screen opens with Efter evne chosen, at the test's level before any round")
     fits(pg, tag + "the home screen fits one screen")
 
     # the new round's choices, on their own screen
@@ -183,8 +185,12 @@ def app_run(b, url, name, size):
     pg.click(".choice[data-g='genre'][data-v='debate']")
     report(pg.evaluate("JSON.stringify([settings().variant, settings().filter])") == '["pacer",{"level":"3","genre":"debate"}]'
            and pg.inner_text(".startbar .sub").startswith(
-               "Ulæste tekster: %d af dit valg" % pg.evaluate("TX.unread({level: '3', genre: 'debate'}).length")),
+               "%d ulæste" % pg.evaluate("TX.unread({level: '3', genre: 'debate'}).length")),
            tag + "the technique, level and kind are chosen on the new round's screen")
+    pg.click(".choice[data-g='level'][data-v='auto']")
+    report(pg.evaluate("settings().filter.level") == "auto"
+           and pg.evaluate("TX.unread({level: 'auto', genre: 'debate'}).every((t) => t.level === SCORE.ability().level)"),
+           tag + "Efter evne picks texts at the level SCORE.ability() finds")
     pg.click(".choice[data-g='variant'][data-v='normal']")
     pg.click(".seg [data-v='']")
     pg.click(".choice[data-g='genre'][data-v='']")
@@ -302,11 +308,21 @@ def app_run(b, url, name, size):
     report(pg.get_attribute("#chart", "data-hl") not in (None, "") and pg.locator(".glegend [aria-pressed='true']").count() == 1,
            tag + "a genre in the legend is picked out in the chart")
     report(pg.locator("text=Tid pr. spørgsmål").count() == 1, tag + "the statistics show the time per question for each category")
+    today = pg.locator("#cal rect.cal.today")
+    report(today.count() == 1 and "c0" not in (today.get_attribute("class") or ""),
+           tag + "the training calendar marks today as a day with training")
     # the model (a proposal, #debug): it opens on these rounds, with its charts or with what it lacks
     pg.evaluate("go('#debug')")
     pg.wait_for_selector(".top h1:has-text('Model')")
     shown = pg.locator(".card").count() >= 1 and (pg.locator("#lamT").count() == 1 or "mindst 6" in pg.inner_text("main"))
     report(shown, tag + "the model opens on the rounds", pg.inner_text("main")[:200])
+    report("Intro i dit normale?" in pg.inner_text("main") and pg.locator("#introchart .ipt").count() == played + 1,
+           tag + "the model page shows your normal with and without Intro")
+    fake = pg.evaluate("""(() => { const h = fakeHistory({ weeks: 4, days: 4, wpm: 160, gain: 2 });
+        const ss = h.rounds.map((r) => SCORE.round(r));
+        return [FAKE_ON, h.rounds.length, ss.every((x) => x && x.eff > 0 && x.n > 0), h.drills.every((d) => SCORE.drill(d).n > 0)]; })()""")
+    report(fake[1] > 0 and fake[2] and fake[3], tag + "an artificial history (localhost only) scores like real rounds",
+           f"on localhost {fake[0]}, {fake[1]} rounds, all scored {fake[2]}, drills {fake[3]}")
     pg.evaluate("go('#stats')")
     pg.wait_for_selector("#chart svg")
     pg.click(".top .back")

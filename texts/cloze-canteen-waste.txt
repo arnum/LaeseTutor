@@ -1,0 +1,17 @@
+title: Det, der ender i spanden
+genre: cloze
+level: 4
+---
+Hver dag smider en almindelig skolekantine kilovis af mad ud. Noget af det er rester fra tallerkenerne, men en overraskende stor del er mad, der aldrig er blevet {{serveret|spist|købt}}. Den blev lavet i for store mængder, fordi køkkenet ikke vidste, hvor mange der ville komme.
+
+For køkkenpersonalet er det et svært regnestykke. Laver de for lidt, risikerer de, at eleverne går {{sultne|mætte|hjem}} fra disken. Laver de for meget, ender overskuddet i affaldsspanden. Da de fleste helst vil undgå klager, bliver der som regel lavet for meget, og spildet bliver en fast {{udgift|indtægt|gave}} for skolen.
+
+En kantine på en skole i Aarhus besluttede at gøre noget ved problemet. I en måned vejede personalet alt det, der blev smidt ud, og skrev det op på en tavle ved udgangen. Tallene var {{ubehagelige|opmuntrende|ligegyldige}} at se på, men de gav eleverne et billede af, hvor meget det drejede sig om.
+
+Derefter blev der indført en række {{ændringer|forbud|fester}}. Eleverne kunne bestille deres mad dagen før via en app, så køkkenet vidste, hvor meget der skulle laves. Tallerkenerne blev mindre, og det blev tilladt at hente en ekstra portion, hvis man stadig var {{sulten|mæt|træt}}. Rester fra dagen før blev brugt i nye retter, fx i supper og sandwich.
+
+Efter et halvt år var spildet faldet med næsten {{halvdelen|alt|intet}}. Det sparede skolen penge, som blev brugt på bedre råvarer. Samtidig fortalte flere elever, at de tænkte mere over, hvor meget de tog, også når de spiste {{hjemme|ude|alene}}.
+
+Erfaringen viser, at madspild sjældent skyldes ligegyldighed. Det skyldes oftere, at ingen har overblik over, hvor meget der {{forsvinder|kommer|koster}}. Når tallene bliver synlige, bliver det lettere at handle.
+
+Ideen er nu ved at {{brede|lukke|holde}} sig til andre skoler i kommunen.

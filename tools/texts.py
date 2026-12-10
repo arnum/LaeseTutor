@@ -119,8 +119,8 @@ def parse(path):
             errs.append(f"header has no {k}")
     if meta.get("genre") and meta["genre"] not in GENRES:
         errs.append(f"genre {meta['genre']!r} is not one of {GENRES}")
-    if meta.get("level") and meta["level"] not in ("1", "2", "3"):
-        errs.append("level is 1, 2 or 3")
+    if meta.get("level") and meta["level"] not in ("1", "2", "3", "4"):
+        errs.append("level is 1, 2, 3 or 4")
 
     # body: blocks (paragraph, heading, list item), each a list of sentences
     blocks = []

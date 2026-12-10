@@ -1,13 +1,13 @@
 // ---------- The round: read a text and answer its questions. This screen shows and asks; REC records what happens;
 // SCORE judges it afterwards. Nothing is judged during the round.
 const VARIANTS = {
-  normal: { name: "Normal", about: "Læs teksten, og svar bagefter. Teksten kan ses, mens du svarer." },
-  qfirst: { name: "Spørgsmål først", about: "Se spørgsmålene, før du læser. Så ved du, hvad du leder efter." },
+  normal: { name: "Normal", about: "Læs teksten, og svar bagefter." },
+  qfirst: { name: "Spørgsmål først", about: "Se spørgsmålene først, så ved du, hvad du leder efter." },
   skim: {
     name: "Overblik",
-    about: "Kort tid til teksten: få overblikket fra overskrifter og første linjer. Detaljerne finder du, når du svarer.",
+    about: "Kort tid til teksten: få overblikket, og find detaljerne, når du svarer.",
   },
-  pacer: { name: "Tempo", about: "En markering går linje for linje i et jævnt tempo. Hold trit, og spring ikke tilbage." },
+  pacer: { name: "Tempo", about: "En markør går linje for linje i et jævnt tempo. Hold trit." },
 };
 
 let RS = null; // the round on screen: { t, phase, qi, picks, showText, lay, timers }
@@ -228,7 +228,7 @@ function questionShow() {
       : "";
   $("#rfoot").innerHTML = `${textBtn}<button class="btn" id="prev" aria-label="Forrige spørgsmål" title="Forrige spørgsmål"${
     k === 1 ? " disabled" : ""
-  }>‹</button><button class="btn primary" id="act">${last ? "Oversigt" : "Næste"}</button>`;
+  }>${ICONS.back}</button><button class="btn primary" id="act">${last ? "Oversigt" : "Næste"}</button>`;
   if (textBtn)
     $("#tog").onclick = () => {
       RS.showText = !RS.showText;
@@ -285,7 +285,7 @@ function overviewShow() {
     done = list.filter((j) => r.ans[j] != null).length;
   document.querySelectorAll("#text .s.chosen").forEach((s) => s.classList.remove("chosen"));
   $("#qpane").innerHTML = `${qnavHtml(list, r, null)}<p class="qnum">Oversigt</p>
-    <p class="hint">Tryk på et spørgsmål for at svare eller rette. Aflever, når du er færdig.</p>
+    <p class="hint">Tryk på et spørgsmål for at svare eller rette, og aflever, når du er færdig.</p>
     <ol class="qlist">${list
       .map(
         (j, k) =>
@@ -460,9 +460,13 @@ function pacerSpeed(d) {
   $("#wpm").textContent = r.pace;
   if ($("#pacenowv")) $("#pacenowv").textContent = r.pace;
   if ($("#pacefrom")) $("#pacefrom").textContent = "justeret af dig";
-  if (r.paceAuto) return; // following your læsetempo: the fixed speed in the settings stays as it is
+  // Kept for the next round: the fixed speed, or, when following your læsetempo, the percentage of it this gives
   const S = settings();
-  S.pacerWpm = r.pace;
+  if (!r.paceAuto) S.pacerWpm = r.pace;
+  else {
+    const a = SCORE.autoPace("pacer");
+    if (a) S.pacerPct = Math.max(100, Math.min(200, Math.round((r.pace / a.base) * 20) * 5));
+  }
   saveSettings(S);
 }
 

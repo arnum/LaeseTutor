@@ -1,0 +1,15 @@
+title: Biblioteket, der ikke ville dø
+genre: cloze
+level: 3
+---
+For tyve år siden spåede mange, at bibliotekerne ville {{forsvinde|vokse|flytte}}. Når alle kunne finde viden på internettet og læse bøger på en skærm, hvem skulle så gå på biblioteket? Men sådan er det ikke gået. Mange steder kommer der i dag flere {{besøgende|bøger|ansatte}} end før.
+
+Forklaringen er, at bibliotekerne har ændret sig. De er ikke længere kun et sted, hvor man {{låner|køber|sælger}} bøger. De er blevet et mødested, hvor man kan læse lektier, spille brætspil, gå til foredrag eller bare sidde et sted, hvor det ikke koster {{noget|meget|lidt}} at være.
+
+Det sidste er vigtigere, end man skulle tro. I mange byer er der næsten ingen steder, hvor man kan opholde sig uden at købe noget. Caféer og butikker vil have kunder, men biblioteket er {{åbent|lukket|dyrt}} for alle. Det gælder både studerende, der mangler ro, ældre, der føler sig ensomme, og familier, der har brug for et sted at være på en regnvejrsdag.
+
+Flere biblioteker er også blevet såkaldte "åbne biblioteker". Det betyder, at man kan komme ind med sit {{sundhedskort|kørekort|busbillet}} tidligt om morgenen og sent om aftenen, selv om der ikke er personale. Det gør det {{lettere|sværere|dyrere}} for folk, der arbejder i dagtimerne.
+
+Men bøgerne er ikke forsvundet. Udlånet af papirbøger er faldet, men det er langt fra {{stoppet|steget|begyndt}}. Især børnebøger og romaner bliver stadig lånt i stort tal. Samtidig låner flere e-bøger og lydbøger via bibliotekets app.
+
+Bibliotekarernes arbejde har {{ændret|stoppet|samlet}} sig tilsvarende. De hjælper i dag lige så ofte med at udfylde en ansøgning på nettet som med at finde en bog. Måske er det netop det, der har reddet bibliotekerne: at de ikke har holdt fast i, hvad de var, men i {{hvem|hvad|hvor}} de er til for.

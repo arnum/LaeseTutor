@@ -3,6 +3,45 @@
 Newest first. Each heading is the build: the date of the release and a letter per release that day. The settings show
 the build you have.
 
+## 2026-12-10b
+
+### Changed
+- **The levels are named after the test: Intro, Let, Middel and Svær.** The user found that the old "Svær" matches
+  the real test and the old "Let" is too easy to practise on. So the old levels are now Intro, Let and Middel (the
+  same texts, the same rounds), and a new level, Svær, is above the test. "Alle" means Let and up, and Intro is read only when chosen. The model's standard round is now Middel.
+- **Tempo and Overblik's speed is set with a slider.** The fixed speed in words a minute, or, when following your
+  læsetempo, the percentage of it (Tempo 100–200 %, Overblik 120–400 %; 110 % and 200 % as before by default). The
+  user found 110 % too slow. Turning the marker up or down during a round now keeps the percentage for the next one.
+- **Less text, and icon buttons.** The back button and "previous question" are a drawn chevron, like the settings'
+  gear, instead of a typed "‹". The explanations under choices and charts that only said what the name already says
+  are cut to one short line (the new round's screen, Statistik, Indstillinger, the review). "Vælg" on the home
+  screen is an icon too: the sliders, which the settings had; the settings now have a gear.
+
+### Added
+- **An artificial history, on localhost only.** In Indstillinger, when the app runs from a local server: rounds and
+  search drills over a chosen number of weeks, with a reader who gets a little better each week, to try the
+  statistics and the model without real data. It replaces the rounds and drills in that browser's localhost storage
+  (the published app's data is apart), and each record is marked fake.
+- **A training calendar on Statistik.** A square a day for the last 20 weeks, coloured by how many rounds and search
+  drills you did (0, 1, 2, 3, 4 and more), and how many of the last 28 days you trained. To keep the momentum visible.
+- **"Intro i dit normale?" on the model page.** Your normal after each first reading with and without the Intro
+  texts, as two lines over the rounds (Intro hollow), and each level's median effective speed and understanding. For
+  deciding whether Intro should count in your normal; it shows from the first round, before the model has enough.
+- **"Efter evne": the level follows your understanding, and is the default.** It starts at Middel; after 3 first
+  readings at the level (Normal or Spørgsmål først), a median understanding of 80 % or more moves it a level up,
+  50 % or less a level down (never below Let). Computed from the rounds each time, so it can be tuned later. The new
+  round's screen shows the level it is at and why. A level chosen before is kept.
+- **24 new texts** (104 in all), 13 at Middel and 11 at Svær, on topics from the Intro texts: who earns on
+  chocolate, corvids that plan, wild bees, a city bike share, a school camp, a tax on meat, screen time, a missed stop,
+  grandma's voice messages, the library, the referee shortage, a swim club's rules, an octopus's arms, free school
+  meals, fare rules and fines, a dog at the shelter, food waste in the canteen, how Copenhagen got its cycle tracks
+  back, acid and teeth, ordering in the canteen's app, a new girl in class, cycling to school alone, the pancake's
+  history and a bake sale.
+
+### Fixed
+- **No text selection in the app.** A hurried click that dragged a little on PC selected text instead of choosing the
+  answer. Now nothing selects; the text, the options and the buttons only respond to clicks and taps.
+
 ## 2026-12-10a
 
 ### Added

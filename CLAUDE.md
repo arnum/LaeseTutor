@@ -54,7 +54,8 @@ several texts) matters less than short, frequent rounds. One user, no profiles.
 
 ## Texts
 - 40 to start; the user asks for more when the home screen warns (10 unread left). Write them in batches, spread over
-  the genres and levels, and run `python3 tools/texts.py --list` to see the mix.
+  the genres, at Middel and Svær (the user found Middel matches the test; Intro is too easy and gets no more
+  texts), and run `python3 tools/texts.py --list` to see the mix.
 - Original texts only, never copied from a real test or a published source.
 - **Never rename or delete a published text** (the id is the file name; rounds point to it). A fix to a published text
   is fine: its `rev` changes, and the review says the text was changed since the round. **But a fix never moves an
@@ -76,4 +77,4 @@ several texts) matters less than short, frequent rounds. One user, no profiles.
 - **Dit normale** (your normal): the median of your last 10 first readings, "typisk lo–hi" the middle half.
 - **Teknik** (technique): Normal, Spørgsmål først, Overblik, Tempo. **Søg**: the scanning drill.
 - **Kategori**: Find, Sammenhold, Fortolk, Ord, Teksten. **Genre**: Fagtekst, Information, Debat, Fortælling,
-  Lukket tekst. **Niveau**: Let, Middel, Svær.
+  Lukket tekst. **Niveau**: Intro, Let, Middel (the test's level), Svær (above the test); **Efter evne** (the default) follows your understanding (`SCORE.ability`).

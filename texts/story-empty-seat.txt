@@ -1,0 +1,87 @@
+title: Den tomme stol
+genre: story
+level: 3
+---
+Pladsen ved siden af Laura havde været tom, siden Sara flyttede til Odense i sommerferien. Laura havde lagt sin taske på stolen, så det ikke så så tomt ud. Det var ikke, fordi hun savnede Sara hele tiden. Men hun savnede at have nogen at se på, når læreren sagde noget dumt.
+
+Så en mandag i oktober stod der en ny pige i døren. Hun havde en for stor jakke på og holdt sin skoletaske med begge hænder, som om nogen kunne finde på at tage den.
+
+"Det er Mira," sagde Jens, deres lærer. "Hun kommer fra Esbjerg. Mira, du kan sidde ved Laura."
+
+Laura tog sin taske ned på gulvet. Mira satte sig uden at sige noget. Hun lugtede af en anden slags vaskepulver.
+
+Hele den første uge talte Mira næsten ikke. Hun svarede, når hun blev spurgt, men aldrig mere end nødvendigt. I frikvartererne stod hun ved cykelstativet og så på sin telefon. Nogle af de andre kaldte hende stum, ikke så hun kunne høre det, men næsten.
+
+Om fredagen havde de matematik, og Jens skrev en opgave på tavlen, som ingen kunne løse. Laura sukkede højt. Ved siden af hende skrev Mira noget i hjørnet af sit hæfte og skubbede det diskret over mod hende. Det var svaret, og det var rigtigt.
+
+Laura så på hende. Mira så ned i bordet, men hendes mundvige trak sig en lille smule opad.
+
+Da Jens lidt efter sagde noget om, at "det jo var en let opgave," vendte Laura sig mod Mira og himlede med øjnene. Mira himlede tilbage.
+
+Om mandagen lå der ingen taske på stolen.
+---
+1 find | Hvorfor var pladsen ved siden af Laura tom?
+- Fordi Laura gerne ville sidde alene
++ Fordi Sara var flyttet til Odense
+- Fordi læreren havde flyttet Sara til et andet bord
+- Fordi den nye pige var syg den første dag
+@ siden Sara flyttede til Odense i sommerferien
+
+2 interpret | Hvorfor lagde Laura sin taske på stolen?
+- Fordi hun ikke havde plads på gulvet
++ Så det ikke så tomt ud
+- For at holde pladsen til Sara, hvis hun kom tilbage
+- For at ingen andre skulle sætte sig
+@ så det ikke så så tomt ud
+
+3 combine | Hvad savnede Laura mest ved Sara?
+- At de cyklede hjem sammen efter skole
++ At have nogen at dele en mening med i timerne
+- At Sara hjalp hende med lektierne
+- At Sara altid havde slik med
+@ hun savnede at have nogen at se på, når læreren sagde noget dumt
+
+4 interpret | Hvad fortæller det om Mira, at hun holdt tasken "med begge hænder"?
++ At hun var usikker og på vagt
+- At tasken var meget tung
+- At hun var vred over at skulle skifte skole
+- At hun havde noget dyrt i tasken
+@ holdt sin skoletaske med begge hænder, som om nogen kunne finde på at tage den
+
+5 find | Hvor var Mira i frikvartererne den første uge?
+- I klassen sammen med læreren
+- På fodboldbanen med de andre
++ Ved cykelstativet
+- På biblioteket
+@ I frikvartererne stod hun ved cykelstativet
+
+6 word | Hvad betyder "diskret" i teksten?
+- Hurtigt og hårdt
++ Stille, så andre ikke lagde mærke til det
+- Med et smil
+- Uden at vide, om svaret var rigtigt
+@ skubbede det diskret over mod hende
+
+7 find order | Sæt begivenhederne i den rækkefølge, de sker.
+= Mira kommer ind i klassen.
+= Mira står ved cykelstativet i frikvartererne.
+= Mira skubber svaret over til Laura.
+= Pigerne himler med øjnene sammen.
+
+8 interpret | Hvad betyder det, at Miras "mundvige trak sig en lille smule opad"?
+- At hun var ked af det
++ At hun smilede lidt
+- At hun var ved at grine af Laura
+- At hun ikke forstod, hvad der skete
+@ hendes mundvige trak sig en lille smule opad
+
+9 combine | Hvorfor er det vigtigt, at Mira "himlede tilbage"?
+- Det viser, at hun også synes, opgaven var let.
++ Det viser, at hun nu er med i Lauras fællesskab.
+- Det viser, at hun gerne vil drille læreren.
+- Det viser, at hun ikke kan lide Laura.
+@ vendte Laura sig mod Mira og himlede med øjnene. Mira himlede tilbage.
+@ hun savnede at have nogen at se på, når læreren sagde noget dumt
+
+10 text click | Klik på den sætning, der viser, at Laura har taget imod Mira.
+@ Om mandagen lå der ingen taske på stolen.

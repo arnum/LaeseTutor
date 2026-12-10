@@ -76,12 +76,18 @@ function statsOpen() {
     .join("");
 
   const chip = (v, label) => `<button class="chip${lv === String(v) ? " on" : ""}" data-v="${v}">${esc(label)}</button>`;
+  const cal = SCORE.calendar();
   main.innerHTML = `${topBar("Statistik")}
+  <section class="card">
+    <h2>Træning</h2>
+    <p class="sub">Runder og søg-øvelser pr. dag. Trænet ${cal.days28} af de sidste 28 dage.</p>
+    <div class="chart" id="cal">${calHeat(cal.weeks)}</div><div class="tip" id="caltip" hidden></div>
+  </section>
   <section class="card">
     <p class="sub">${rounds.length} runder · ${read} af ${TEXTBANK.length} tekster læst · ${drills.length} søg-øvelser · ${Math.round(activeAll / 60000)} min. i alt</p>
     <h2>Effektivt tempo</h2>
-    <p class="sub">Ord pr. minut for hele runden (læsning og svar), ganget med hvor meget du forstod. Højere er bedre. Kun første gang, du læser en tekst, tæller.</p>
-    <div class="chips small" id="lv">${chip("", "Alle niveauer")}${[1, 2, 3].map((l) => chip(l, LEVELS[l])).join("")}</div>
+    <p class="sub">Ord pr. minut for hele runden, ganget med hvor meget du forstod. Kun nye tekster tæller.</p>
+    <div class="chips small" id="lv">${chip("", "Alle niveauer")}${Object.keys(LEVELS).map((l) => chip(l, LEVELS[l])).join("")}</div>
     ${
       firsts.length
         ? `<div class="chart" id="chart">${normChart(effs, {
@@ -107,7 +113,7 @@ function statsOpen() {
   ${
     drills.length
       ? `<section class="card"><h2>Søg</h2>
-    <p class="sub">Sekunder pr. ord, du skal finde (midterværdien i hver øvelse). Lavere er bedre.</p>
+    <p class="sub">Sekunder pr. ord, du skal finde. Lavere er bedre.</p>
     ${dsv.length ? `<div class="chart" id="schart">${normChart(dys, { floor: 1, fmt: r1, x: "øvelser", aria: "Sekunder pr. ord i hver søg-øvelse, med dit normale" })}</div><div class="tip" id="stip" hidden></div>` : ""}
     <p>${dn ? `Dit normale: <b>${r1(dn.med)}</b> sek. pr. ord, typisk ${r1(dn.lo)}–${r1(dn.hi)}.` : `Når du har lavet ${SCORE.NORMAL_MIN} øvelser, står dit normale her.`}</p>
     <p class="sub">${trendText(dys, (n) => `lavet ${n} øvelser`, r1, "down")}</p>
@@ -124,13 +130,13 @@ function statsOpen() {
   }
   ${
     catRows
-      ? `<section class="card"><h2>Pr. slags spørgsmål</h2><p class="sub">Rigtige svar: dine seneste ${CN} af hver slags.</p>${catRows}
+      ? `<section class="card"><h2>Pr. slags spørgsmål</h2><p class="sub">Rigtige svar, dine seneste ${CN} af hver slags</p>${catRows}
     <h3>Tid pr. spørgsmål</h3>
-    <p class="sub">Sekunder fra spørgsmålet vises, til du går videre (midterværdien af dine seneste ${CN}), mod de ${CN} før. Lavere er hurtigere. Hver slags sammenlignes kun med sig selv: Sammenhold tager altid længere tid end Find. Kun spørgsmålene efter teksten, ikke de lukkede tekster.</p>
+    <p class="sub">Sekunder pr. spørgsmål, dine seneste ${CN} mod de ${CN} før. Hver slags måles kun mod sig selv.</p>
     <table class="tbl"><thead><tr><th>Slags</th><th>Spørgsmål</th><th>Sek.</th><th>Før → nu</th></tr></thead><tbody>${catSpeed}</tbody></table></section>`
       : ""
   }
-  ${varRows ? `<section class="card"><h2>Teknikkerne</h2><p class="sub">Midterværdien for runderne med hver teknik. Læsetempo: ord pr. minut, mens du læste teksten.</p>
+  ${varRows ? `<section class="card"><h2>Teknikkerne</h2><p class="sub">Midterværdier. Læsetempo: kun mens du læste.</p>
     <table class="tbl"><thead><tr><th>Teknik</th><th>Runder</th><th>Effektivt tempo</th><th>Rigtige</th><th>Læsetempo</th></tr></thead><tbody>${varRows}</tbody></table></section>` : ""}
   ${all.length >= 6 ? `<div class="actions"><button class="btn" data-go="#debug">Model (forsøg): renset for tekstblandingen ›</button></div>` : ""}
   ${list ? `<section class="card"><h2>Runderne</h2><table class="tbl click"><thead><tr><th>Dato</th><th>Tekst</th><th>Rigtige</th><th>Eff. tempo</th></tr></thead><tbody>${list}</tbody></table></section>` : ""}`;
@@ -162,10 +168,52 @@ function statsOpen() {
     },
     (i) => go("#review/" + firsts[i].id)
   );
+  const calDays = cal.weeks.flat();
+  chartHover($("#cal"), $("#caltip"), (i) => {
+    const d = calDays[i],
+      when = new Date(d.date).toLocaleDateString("da-DK", { weekday: "long", day: "numeric", month: "long" });
+    const what = [d.rounds ? `${d.rounds} ${d.rounds === 1 ? "runde" : "runder"}` : "", d.drills ? `${d.drills} søg` : ""].filter(Boolean).join(", ");
+    return `<b>${what || "Ingen træning"}</b><br><span class="sub">${when}</span>`;
+  });
   chartHover($("#schart"), $("#stip"), (i) => {
     const d = dsv[i];
     return `<b>${r1(d.med / 1000)}</b> sek. pr. ord · ${d.miss} forkerte tryk<br>${d.text ? esc(d.text.title) : ""}<br><span class="sub">${day(d.start)}</span>`;
   });
+}
+
+// The training calendar (SCORE.calendar): a column a week, Monday at the top; the colour says 0, 1, 2, 3 or 4 and more
+// (rounds and drills together), and the legend says it in numbers, so it never rests on colour alone
+const CAL_STEPS = ["0", "1", "2", "3", "4+"];
+function calHeat(weeks) {
+  const C = 15,
+    G = 3,
+    L = 22,
+    T = 16,
+    W = L + weeks.length * (C + G),
+    H = T + 7 * (C + G) + 26;
+  let g = "",
+    lastM = -1;
+  ["M", "", "O", "", "F", "", "S"].forEach((d, i) => d && (g += `<text class="ax" x="${L - 6}" y="${T + i * (C + G) + C - 3}" text-anchor="end">${d}</text>`));
+  weeks.forEach((wk, w) => {
+    const m = new Date(wk[0].date).getMonth();
+    if (m !== lastM && w < weeks.length - 1)
+      g += `<text class="ax" x="${L + w * (C + G)}" y="${T - 5}">${new Date(wk[0].date).toLocaleDateString("da-DK", { month: "short" })}</text>`;
+    lastM = m;
+    wk.forEach((d, i) => {
+      if (d.future) return;
+      const x = L + w * (C + G),
+        y = T + i * (C + G),
+        k = w * 7 + i;
+      g += `<rect class="cal c${Math.min(d.n, 4)}${d.date === new Date().setHours(0, 0, 0, 0) ? " today" : ""}" x="${x}" y="${y}" width="${C}" height="${C}" rx="3"/><rect class="hit" data-i="${k}" x="${x}" y="${y}" width="${C + G}" height="${C + G}"/>`;
+    });
+  });
+  const ly = T + 7 * (C + G) + 8;
+  g += `<text class="ax" x="${W - CAL_STEPS.length * (C + 14) - 4}" y="${ly + C - 3}" text-anchor="end">pr. dag</text>`;
+  CAL_STEPS.forEach((t, i) => {
+    const x = W - (CAL_STEPS.length - i) * (C + 14);
+    g += `<rect class="cal c${i}" x="${x}" y="${ly}" width="${C}" height="${C}" rx="3"/><text class="ax" x="${x + C + 3}" y="${ly + C - 3}">${t}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Træningskalender: runder og søg-øvelser pr. dag de sidste ${weeks.length} uger">${g}</svg>`;
 }
 
 // The verdict on a comparison (SCORE.compare): progress only when the change is beyond what varies anyway.
@@ -287,7 +335,7 @@ function genreLegend(firsts) {
     })
     .join("");
   return `<div class="glegend" role="group" aria-label="Teksttyperne: midterværdi og antal; tryk for at fremhæve">${items}</div>
-    <p class="sub">Tallet er teksttypens midterværdi (ord/min), det lille tal hvor mange tekster. Tryk på en type for at fremhæve den.</p>`;
+    <p class="sub">Midterværdi og antal tekster. Tryk på en type for at fremhæve den.</p>`;
 }
 
 // The tooltip on a chart's dots (html(i) fills it); a tap on a dot opens open(i), when given

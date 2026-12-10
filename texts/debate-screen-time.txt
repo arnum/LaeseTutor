@@ -1,0 +1,82 @@
+title: Lad os selv styre skærmtiden
+genre: debate
+level: 3
+---
+Af Malik, 8.c
+
+Hjemme hos mange af mine venner er der faste regler for skærmtid. To timer om dagen, ingen telefon efter kl. 21, ingen spil på hverdage. Jeg forstår godt, hvorfor forældre laver de regler. De er bekymrede for søvn, lektier og koncentration. Men jeg mener, at faste grænser virker dårligere end at lære os at styre det selv.
+
+For det første siger et antal timer ikke ret meget. To timer, hvor jeg ser videoer om programmering eller snakker med min fætter i Pakistan, er noget helt andet end to timer, hvor jeg scroller uden at tænke. En regel, der kun tæller minutter, behandler det hele ens.
+
+For det andet lærer vi ikke noget af at blive kontrolleret. Om tre-fire år flytter mange af os hjemmefra eller begynder på gymnasiet, og så er der ingen, der slukker routeren. Hvis vi aldrig har øvet os i at mærke, hvornår nok er nok, står vi pludselig alene med problemet.
+
+Nogle forældre vil sige, at teenagere ikke kan styre sig selv, og at telefonerne er lavet til at holde på os. Det sidste er rigtigt. Men det er netop derfor, vi skal lære at gennemskue det, mens der stadig er voksne omkring os, der kan hjælpe.
+
+Mit forslag er, at familier laver aftaler i stedet for regler. Man kan fx aftale, at telefonen ikke er med ved spisebordet, og at man en gang om ugen snakker om, hvordan det går. Hvis aftalerne ikke holder, kan man stramme op. Men man skal starte med at give os tillid.
+---
+1 find | Hvad er forældrenes grund til at lave regler ifølge Malik?
+- At telefoner er dyre
++ At de er bekymrede for søvn og lektier
+- At de selv bruger for meget tid på skærme
+- At skolen har bedt dem om at holde øje med lektierne
+@ De er bekymrede for søvn, lektier og koncentration.
+
+2 find | Hvad mener Malik om faste grænser?
+- At de er for slappe
+- At de kun bør gælde på hverdage og aldrig i weekenderne
++ At de virker dårligere end at lære at styre det selv
+- At de skal laves af skolen
+@ Men jeg mener, at faste grænser virker dårligere end at lære os at styre det selv.
+
+3 interpret | Hvad vil Malik vise med eksemplet om programmering og fætteren?
+- At han bruger mest tid på nyttige ting
++ At den samme tid kan bruges meget forskelligt
+- At videoer om programmering er bedre end at spille spil
+- At han savner sin familie i Pakistan
+@ En regel, der kun tæller minutter, behandler det hele ens.
+
+4 word | Hvad betyder "scroller" her?
+- Skriver beskeder
++ Bladrer ned gennem indhold på skærmen
+- Spiller spil
+- Lukker telefonen
+@ hvor jeg scroller uden at tænke
+
+5 combine | Hvorfor er det ifølge Malik et problem, hvis man aldrig selv har øvet sig?
+- Fordi forældrene bliver trætte af at kontrollere
++ Fordi man står alene med det, når man flytter
+- Fordi gymnasiet har strengere regler for telefoner i timerne
+- Fordi man ikke kan sætte routeren op selv
+@ Om tre-fire år flytter mange af os hjemmefra eller begynder på gymnasiet, og så er der ingen, der slukker routeren.
+@ står vi pludselig alene med problemet
+
+6 interpret | Hvad mener Malik med, at der "ingen er, der slukker routeren"?
+- At internettet bliver bedre på gymnasiet
++ At ingen voksne vil styre ens skærmtid længere
+- At man skal betale sit eget internet
+- At routeren er for svær at slukke for dem, der ikke bor hjemme
+@ så er der ingen, der slukker routeren
+
+7 combine | Hvilket modargument giver Malik delvist ret?
++ At telefonerne er lavet til at holde på brugerne
+- At teenagere slet ikke kan styre sig selv uden hjælp
+- At skærmtid ødelægger søvnen
+- At aftaler er sværere at holde end regler
+@ telefonerne er lavet til at holde på os. Det sidste er rigtigt.
+
+8 find | Hvad er Maliks forslag?
+- At skærmtid skal tælles i minutter
+- At telefonerne skal afleveres kl. 21
++ At familier laver aftaler i stedet for regler
+- At teenagere selv bestemmer alt
+@ Mit forslag er, at familier laver aftaler i stedet for regler.
+
+9 find | Hvad skal der ske, hvis aftalerne ikke holder?
+- Så skal telefonen tages helt fra én.
++ Så kan man stramme op.
+- Så skal man tilbage til faste regler for altid.
+- Så skal skolen hjælpe.
+@ Hvis aftalerne ikke holder, kan man stramme op.
+
+10 text click | Klik på den sætning, hvor Malik viser, at han forstår forældrene.
+@ Jeg forstår godt, hvorfor forældre laver de regler.

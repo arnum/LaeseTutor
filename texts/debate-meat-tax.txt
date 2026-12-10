@@ -1,0 +1,86 @@
+title: En afgift på kød er den ærligste pris
+genre: debate
+level: 4
+---
+Af Ida Holm, gymnasieelev
+
+Når jeg køber en pakke hakket oksekød, betaler jeg for kødet, emballagen og butikkens avance. Jeg betaler ikke for den udledning af drivhusgasser, som produktionen har forårsaget, selv om den regning før eller siden skal betales af nogen. Det er i bund og grund urimeligt, og derfor bør Danmark indføre en klimaafgift på kød, der er differentieret efter, hvor meget de enkelte varer belaster klimaet.
+
+Argumentet er ikke, at kød er forkert at spise. Argumentet er, at prisen lyver. Oksekød udleder mange gange mere end kylling, og kylling mere end bønner, men det kan man ikke se på prisskiltet. Så længe skadelige varer er kunstigt billige, er det urealistisk at forvente, at forbrugerne af egen drift vælger anderledes. Vi har allerede afgifter på tobak og sukker af samme grund, og ingen kalder dem et forbud.
+
+Den mest udbredte indvending er, at afgiften rammer socialt skævt. En familie med et stramt budget mærker en dyrere kødpakke langt mere end en familie med god økonomi. Indvendingen er berettiget, men den er et argument for at indrette afgiften klogt, ikke for at undlade den. Provenuet kan sendes tilbage som en grøn check til alle husstande eller bruges til at gøre frugt og grønt billigere. Så vil de fleste familier med lave indkomster faktisk få flere penge mellem hænderne, end afgiften koster dem.
+
+Andre frygter for landbruget. Men landbruget tilpasser sig allerede efter markedet, og en forudsigelig afgift, der indfases over nogle år, giver landmændene tid til at omstille sig. Det er en usikker fremtid, der skader erhvervet, ikke en klar plan.
+
+Vi kan blive ved med at lade, som om klimaregningen ikke eksisterer. Eller vi kan lade prisen fortælle sandheden og give folk muligheden for at handle på den.
+---
+1 find | Hvad foreslår Ida?
+- Et forbud mod oksekød i offentlige køkkener
++ En klimaafgift på kød, der afhænger af hvor meget varen belaster
+- En ens afgift på alle fødevarer fra landbruget
+- En mærkning af kød med dets udledning
+@ derfor bør Danmark indføre en klimaafgift på kød, der er differentieret efter, hvor meget de enkelte varer belaster klimaet
+
+2 word | Hvad betyder "differentieret" i teksten?
++ Forskellig fra vare til vare
+- Lagt på i flere omgange
+- Betalt af producenterne
+- Lige stor for alle varer, uanset hvor de kommer fra
+@ der er differentieret efter
+
+3 interpret | Hvad mener Ida med, at "prisen lyver"?
+- At butikkerne tager for meget for kødet
+- At der står noget andet på pakken, end der er i den
++ At prisen ikke viser, hvad varen koster klimaet
+- At kød er dyrere, end man tror
+@ Argumentet er, at prisen lyver.
+@ men det kan man ikke se på prisskiltet
+
+4 combine | Hvorfor nævner Ida afgifterne på tobak og sukker?
+- For at vise, at de afgifter ikke har fået folk til at ændre vaner
++ For at vise, at en afgift ikke er det samme som et forbud
+- For at foreslå, at de skal sættes ned
+- For at vise, at staten mangler penge
+@ Vi har allerede afgifter på tobak og sukker af samme grund, og ingen kalder dem et forbud.
+
+5 find | Hvad er ifølge Ida den mest udbredte indvending?
+- At landbruget vil miste arbejdspladser
+- At forbrugerne bare vil køre over grænsen og købe kødet i udlandet
++ At afgiften rammer familier med stramt budget hårdest
+- At afgiften ikke vil ændre, hvad folk spiser
+@ Den mest udbredte indvending er, at afgiften rammer socialt skævt.
+
+6 combine | Hvordan vil Ida undgå, at afgiften rammer skævt?
+- Ved at fritage familier med børn
++ Ved at give pengene tilbage eller gøre frugt og grønt billigere
+- Ved kun at lægge afgift på oksekød
+- Ved at indføre afgiften langsomt over nogle år, så priserne stiger lidt ad gangen
+@ Provenuet kan sendes tilbage som en grøn check til alle husstande eller bruges til at gøre frugt og grønt billigere.
+
+7 word | Hvad er "provenuet"?
+- Prisen på kødet
++ De penge, afgiften bringer ind
+- Den mængde kød, der bliver solgt
+- Udledningen fra produktionen
+@ Provenuet kan sendes tilbage
+
+8 interpret | Hvordan bruger Ida indvendingen om social skævhed?
++ Hun giver den ret, men vender den til et argument for en klog afgift.
+- Hun afviser den som forkert.
+- Hun mener, at den er vigtigere end klimaet.
+- Hun foreslår, at afgiften kun skal gælde de rigeste.
+@ Indvendingen er berettiget, men den er et argument for at indrette afgiften klogt, ikke for at undlade den.
+
+9 combine | Hvad er ifølge Ida det, der virkelig skader landbruget?
+- Afgiften på kød
+- At folk spiser mindre kød
++ Usikkerhed om fremtiden
+- Konkurrence fra udlandet
+@ Det er en usikker fremtid, der skader erhvervet, ikke en klar plan.
+
+10 text | Hvad gør Ida i det sidste afsnit?
+- Hun indrømmer, at forslaget har svagheder.
+- Hun opsummerer modargumenterne.
++ Hun stiller to veje op og lægger op til at vælge sin.
+- Hun foreslår en ny løsning.
+@ Vi kan blive ved med at lade, som om klimaregningen ikke eksisterer.

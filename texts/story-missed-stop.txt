@@ -1,0 +1,92 @@
+title: Endestationen
+genre: story
+level: 3
+---
+Sofie vågnede ved, at bussen holdt stille. Motoren var slukket, og lyset i loftet var blevet skarpt og hvidt. Hun rettede sig op i sædet og så ud ad vinduet. Ingen huse, ingen gadelygter. Kun en stor, tom plads og et skilt, hvor der stod "Endestation".
+
+Hun havde ellers lovet sig selv ikke at lukke øjnene. Træningen havde været hård, og varmen i bussen havde gjort hende tung i hovedet. Nu var hendes stoppested for længst passeret.
+
+Chaufføren kom gående ned gennem midtergangen. Han var ældre, med grå skæg og en kaffekop i hånden.
+"Så er vi her," sagde han. "Skulle du ikke af et sted?"
+"Jo," sagde Sofie. "Ved skolen i Viby."
+Han nikkede langsomt, som om han havde hørt det før. "Det er tyve minutter den anden vej."
+
+Sofie tog telefonen frem. Fire procent strøm. Hun tænkte på sin mor, der havde sagt, at hun skulle skrive, når hun var på vej. Det havde hun ikke gjort.
+
+"Kører du tilbage?" spurgte hun.
+"Om et kvarter. Jeg skal have min pause." Han satte sig på sædet over for hende og pustede på kaffen. "Du kan sidde her. Det er koldere udenfor, end det ser ud."
+
+Hun skrev hurtigt til sin mor: Faldt i søvn i bussen. Kommer lidt senere. Er okay. Så gik skærmen sort.
+
+De sad i stilhed. Chaufføren fortalte, at hans datter også havde spillet håndbold, og at hun engang var faldet i søvn på netop denne rute. "Hun endte et sted langt værre end her," sagde han og smilede for første gang.
+
+Da bussen endelig holdt ved hendes stoppested, stod hendes mor allerede på fortovet med armene over kors. Sofie gjorde sig klar til at blive skældt ud. Men moren sagde ingenting. Hun krammede hende bare lidt for længe.
+---
+1 find | Hvad ser Sofie, da hun kigger ud ad vinduet?
+- Sit eget stoppested, lige uden for skolen i Viby
++ En tom plads og et skilt med "Endestation"
+- Skolen i Viby
+- Sin mor på fortovet
+@ Kun en stor, tom plads og et skilt, hvor der stod "Endestation".
+
+2 combine | Hvorfor faldt Sofie i søvn?
+- Hun havde sovet dårligt om natten.
++ Træningen havde været hård, og der var varmt i bussen.
+- Hun kedede sig, fordi telefonen var død.
+- Turen hjem fra træningen var meget længere end normalt.
+@ Træningen havde været hård, og varmen i bussen havde gjort hende tung i hovedet.
+
+3 interpret | Hvad fortæller det, at chaufføren nikker "som om han havde hørt det før"?
+- At han kender Sofie i forvejen
++ At det sker tit, at nogen sover forbi deres stop
+- At han ikke tror på hende
+- At han er træt af at køre den samme rute hver eneste aften
+@ Han nikkede langsomt, som om han havde hørt det før.
+
+4 find | Hvor meget strøm har Sofie på telefonen?
+- Ingen
++ Fire procent
+- Fjorten procent
+- Fyrre procent
+@ Fire procent strøm.
+
+5 combine | Hvorfor er Sofie urolig for sin mor?
+- Moren har ventet på hende ved træningen.
++ Hun har ikke skrevet, sådan som hun havde lovet.
+- Moren har ringet mange gange.
+- Hun skulle have været hjemme til aftensmad for længe siden.
+@ Hun tænkte på sin mor, der havde sagt, at hun skulle skrive, når hun var på vej. Det havde hun ikke gjort.
+
+6 interpret | Hvorfor fortæller chaufføren om sin datter?
+- For at skælde Sofie ud
++ For at vise, at det kan ske for alle
+- For at få tiden til at gå hurtigere
+- For at forklare, hvorfor han kører bussen
+@ hun engang var faldet i søvn på netop denne rute
+
+7 word | Hvad betyder det, at moren står "med armene over kors"?
+- At hun fryser
++ At hun ser utålmodig eller streng ud
+- At hun vinker til Sofie
+- At hun er glad
+@ med armene over kors
+
+8 interpret | Hvad viser morens kram til sidst?
+- At hun er vred, men ikke vil vise det
++ At hun har været bekymret og er lettet
+- At hun ikke har set beskeden
+- At hun vil skælde ud senere
+@ Hun krammede hende bare lidt for længe.
+
+9 find order | Sæt begivenhederne i den rækkefølge, de sker.
+= Chaufføren kommer ned gennem bussen
+= Sofie skriver til sin mor
+= Telefonen går sort
+= Chaufføren fortæller om sin datter
+
+10 text | Hvordan ændrer chaufføren sig i løbet af historien?
+- Fra venlig til irriteret
++ Fra kort og tavs til mere åben
+- Fra streng til ligeglad
+- Han ændrer sig ikke
+@ smilede for første gang

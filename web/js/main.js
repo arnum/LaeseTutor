@@ -5,12 +5,14 @@ let main;
 const layoutNow = () => (window.innerWidth >= 900 ? "split" : "tabs");
 // Navigation is buttons, never links: any element with data-go="#screen" goes there (one listener, in main below)
 const topBar = (title) =>
-  `<header class="top"><button class="btn back" data-go="#home">‹ Forsiden</button><h1>${esc(title)}</h1></header>`;
+  `<header class="top"><button class="btn back" data-go="#home" aria-label="Forsiden" title="Forsiden">${ICONS.back}</button><h1>${esc(title)}</h1></header>`;
 // The home screen's tiles' icons: drawn in the accent colour, one stroke width
 const ICONS = {
+  choose: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h10M17 7h4M3 17h4M11 17h10"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>`,
+  back: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>`,
   search: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>`,
   stats: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 20v-6M11 20V6M16 20v-9M21 20V9"/></svg>`,
-  settings: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h10M17 7h4M3 17h4M11 17h10"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>`,
+  settings: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9,9.9L21.6,10.4L21.6,13.6L18.9,14.1A7.2,7.2 0 0 1 18.4,15.4L18.4,15.4L19.9,17.6L17.6,19.9L15.4,18.4A7.2,7.2 0 0 1 14.1,18.9L14.1,18.9L13.6,21.6L10.4,21.6L9.9,18.9A7.2,7.2 0 0 1 8.6,18.4L8.6,18.4L6.4,19.9L4.1,17.6L5.6,15.4A7.2,7.2 0 0 1 5.1,14.1L5.1,14.1L2.4,13.6L2.4,10.4L5.1,9.9A7.2,7.2 0 0 1 5.6,8.6L5.6,8.6L4.1,6.4L6.4,4.1L8.6,5.6A7.2,7.2 0 0 1 9.9,5.1L9.9,5.1L10.4,2.4L13.6,2.4L14.1,5.1A7.2,7.2 0 0 1 15.4,5.6L15.4,5.6L17.6,4.1L19.9,6.4L18.4,8.6A7.2,7.2 0 0 1 18.9,9.9Z"/><circle cx="12" cy="12" r="3"/></svg>`,
 };
 const tile = (to, icon, label, sub) =>
   `<button class="tile" data-go="${to}">${ICONS[icon]}<b>${esc(label)}</b><span>${sub}</span></button>`;
@@ -70,10 +72,10 @@ function homeOpen() {
     nm = SCORE.normal(firsts.map((x) => x.eff));
   let warn = "";
   if (!unreadAll)
-    warn = `Alle ${TEXTBANK.length} tekster er læst. Nye runder tæller ikke med i målingen, før der kommer flere tekster.`;
+    warn = `Alle tekster fra ${LEVELS[LEVEL_MIN]} og op er læst. Nye runder tæller ikke med i målingen, før der kommer flere tekster.`;
   else if (unreadAll <= TEXT_WARN)
     warn = `Kun ${unreadAll} ulæste ${unreadAll === 1 ? "tekst" : "tekster"} tilbage. Bed om flere i god tid: en tekst tæller kun første gang.`;
-  const choice = [VARIANTS[S.variant].name, S.filter.level ? LEVELS[S.filter.level] : "", S.filter.genre ? GENRES[S.filter.genre] : "", S.testOnly ? "Som i prøven" : ""]
+  const choice = [VARIANTS[S.variant].name, levelName(S.filter.level), S.filter.genre ? GENRES[S.filter.genre] : "", S.testOnly ? "Som i prøven" : ""]
     .filter(Boolean)
     .join(" · ");
   main.innerHTML = `
@@ -85,7 +87,7 @@ function homeOpen() {
   ${warn ? `<section class="card warn"><p>${warn}</p></section>` : ""}
   <section class="card">
     <div class="nrhead"><div><h2>Ny runde</h2><p class="sub">${esc(choice)} · ${unread} ulæste${S.filter.level || S.filter.genre ? ` af ${unreadAll}` : ""}</p></div>
-      <button class="btn" data-go="#setup">Vælg ›</button></div>
+      <button class="btn ic" data-go="#setup" aria-label="Vælg teknik, niveau og teksttype" title="Vælg teknik, niveau og teksttype">${ICONS.choose}</button></div>
     <button class="btn ${busy ? "" : "primary "}big" id="new">Start</button>
   </section>
   <nav class="tiles">
@@ -104,12 +106,19 @@ function homeOpen() {
     };
 }
 
+// The level's name for the home screen: "Efter evne (Middel)" when it follows your understanding
+function levelName(lv) {
+  if (lv === "auto") return `${LEVEL_AUTO} (${LEVELS[SCORE.ability().level]})`;
+  return lv ? LEVELS[lv] : "";
+}
+
 // The next round's choices, one section each: the technique, the level, the kind of text. Each level and kind says
 // how many unread texts it has (with the other choice as it is). Kept in the settings, so Start on the home screen
 // uses them.
 function setupOpen() {
   const S = settings(),
-    f = S.filter;
+    f = S.filter,
+    ab = SCORE.ability();
   const n = (level, genre) => TX.unread({ level, genre }).length;
   const on = (a, b) => String(a) === String(b);
   const row = (g, v, label, sub, count, cur) =>
@@ -120,32 +129,34 @@ function setupOpen() {
   <section class="card">
     <h2>Teknik</h2>
     <div class="choices" role="radiogroup" aria-label="Teknik">${Object.entries(VARIANTS)
-      .map(([k, v]) => row("variant", k, v.name, v.about + (k === "pacer" || k === "skim" ? ` Fart: ${paceText(k, paceNow(k, S))}.` : ""), null, S.variant))
+      .map(([k, v]) => row("variant", k, v.name, v.about, null, S.variant))
       .join("")}</div>
   </section>
   <section class="card">
     <h2>Niveau</h2>
-    <div class="seg" role="radiogroup" aria-label="Niveau">${seg("", "Alle")}${[1, 2, 3].map((l) => seg(l, LEVELS[l])).join("")}</div>
+    <div class="choices" role="radiogroup" aria-label="Efter evne">${row("level", "auto", LEVEL_AUTO, `Nu: ${LEVELS[ab.level]}. Går op eller ned efter, hvor meget du forstår.`, n("auto", f.genre), f.level)}</div>
+    <div class="seg" role="radiogroup" aria-label="Niveau">${seg("", "Alle")}${Object.keys(LEVELS).map((l) => seg(l, LEVELS[l])).join("")}</div>
+    <p class="sub">${esc(LEVELS[LEVEL_TEST])} svarer til prøven, ${esc(LEVELS[LEVEL_TEST + 1])} er over. Alle: ${esc(LEVELS[LEVEL_MIN])} og op.</p>
   </section>
   <section class="card">
     <h2>Teksttype</h2>
-    <div class="choices" role="radiogroup" aria-label="Teksttype">${row("genre", "", "Alle typer", "Skiftevis, så du får dem alle", n(f.level, ""), f.genre)}${Object.entries(GENRES)
+    <div class="choices" role="radiogroup" aria-label="Teksttype">${row("genre", "", "Alle typer", "Skiftevis", n(f.level, ""), f.genre)}${Object.entries(GENRES)
       .map(([k, v]) => row("genre", k, v, GENRE_ABOUT[k], n(f.level, k), f.genre))
       .join("")}</div>
   </section>
   <section class="card">
     <h2>Spørgsmål</h2>
-    <div class="choices" role="radiogroup" aria-label="Spørgsmål">${row("test", "", "Alle spørgsmål", "Også klik i teksten, ordforklaringer og spørgsmål, der kræver viden uden for teksten", null, S.testOnly ? "1" : "")}${row(
+    <div class="choices" role="radiogroup" aria-label="Spørgsmål">${row("test", "", "Alle spørgsmål", "Også klik i teksten, ordforklaringer og viden udefra", null, S.testOnly ? "1" : "")}${row(
       "test",
       "1",
       "Som i prøven",
-      "Kun spørgsmål, som teksten selv svarer på. Hullerne i en lukket tekst er med.",
+      "Kun det, teksten selv svarer på",
       null,
       S.testOnly ? "1" : ""
     )}</div>
   </section>
   <div class="startbar"><button class="btn primary big" id="start">Start</button>
-    <p class="sub">Ulæste tekster: ${n(f.level, f.genre)}${f.level || f.genre ? ` af dit valg (${TX.unread().length} i alt)` : ` af ${TEXTBANK.length}`}</p></div>`;
+    <p class="sub">${n(f.level, f.genre)} ulæste</p></div>`;
   main.querySelectorAll("[data-g]").forEach(
     (b) =>
       (b.onclick = () => {

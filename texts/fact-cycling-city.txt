@@ -1,0 +1,84 @@
+title: Hvordan byen fik sine cykelstier tilbage
+genre: fact
+level: 4
+---
+I dag bliver København ofte fremhævet som en af verdens bedste cykelbyer. Det er let at tro, at det altid har været sådan, men historien er mere kringlet. Cyklen har nemlig været tæt på at forsvinde fra byens gader.
+
+I første halvdel af 1900-tallet var cyklen arbejderens transportmiddel. Den var billig, hurtig og krævede ingen benzin, og i 1930'erne var der morgener, hvor titusindvis af cyklister fyldte de store indfaldsveje. Efter Anden Verdenskrig ændrede billedet sig. Velstanden voksede, og bilen blev et symbol på frihed og fremskridt. Byplanlæggerne gav bilerne plads, og flere cykelstier blev inddraget til parkering eller ekstra vognbaner. Antallet af cyklister faldt markant gennem 1950'erne og 1960'erne.
+
+Vendepunktet kom i 1970'erne. Oliekrisen i 1973 gjorde benzinen dyr, og regeringen indførte bilfri søndage for at spare på energien. Samtidig voksede en bevægelse af borgere, der var trætte af trafikulykker, støj og forurening. De demonstrerede for flere og sikrere cykelstier, og presset virkede. Politikerne begyndte at investere i cykeltrafik, først forsigtigt og siden i større stil.
+
+En vigtig erfaring var, at cyklister ikke kun skal have plads, men også føle sig trygge. Derfor blev der bygget stier, der er hævet over vejbanen og adskilt fra bilerne med en kantsten. Senere fulgte grønne bølger, hvor lyskurvene er indstillet efter cyklisternes fart, og broer, der kun er for cyklister og fodgængere.
+
+Alligevel er udviklingen ikke uden problemer. På de travleste strækninger er cykelstierne nu så fyldte, at der opstår kø, og konflikterne mellem hurtige og langsomme cyklister er blevet flere. Det viser, at succes også kan skabe nye udfordringer. Københavns historie handler derfor ikke om en by, der altid har elsket cyklen, men om en by, der valgte den til igen.
+---
+1 find | Hvem brugte især cyklen i første halvdel af 1900-tallet?
++ Arbejderne
+- Byplanlæggerne
+- De rige familier med store huse uden for byen
+- Turisterne
+@ var cyklen arbejderens transportmiddel
+
+2 combine | Hvorfor faldt antallet af cyklister efter Anden Verdenskrig?
+- Fordi benzinen blev for dyr at købe
++ Fordi bilen blev et symbol, og bilerne fik mere plads
+- Fordi der kom for mange trafikulykker
+- Fordi cykelstierne var for smalle og fyldte med kø
+@ bilen blev et symbol på frihed og fremskridt
+@ flere cykelstier blev inddraget til parkering eller ekstra vognbaner
+
+3 word | Hvad betyder "kringlet" i teksten?
+- Kort og let at forstå
++ Ikke lige ud, med mange drejninger
+- Trist og fuld af ulykker
+- Ukendt for de fleste, også for dem, der cykler i byen hver dag
+@ historien er mere kringlet
+
+4 find | Hvad gjorde regeringen efter oliekrisen?
+- Den byggede broer kun for cyklister.
+- Den gjorde benzinen billigere for arbejderne.
++ Den indførte bilfri søndage.
+- Den forbød biler i centrum.
+@ regeringen indførte bilfri søndage
+
+5 combine | Hvilke to ting fik politikerne til at satse på cyklen i 1970'erne?
+- Turismen og byens mange broer
++ Oliekrisen og borgere, der demonstrerede
+- Krigen og de stigende huspriser
+- De grønne bølger og de hævede stier
+@ Oliekrisen i 1973 gjorde benzinen dyr
+@ De demonstrerede for flere og sikrere cykelstier, og presset virkede.
+
+6 interpret | Hvorfor blev cykelstierne hævet over vejbanen?
+- For at gøre plads til flere biler på vejen
+- For at regnvandet kunne løbe af
++ For at cyklisterne skulle føle sig trygge
+- For at cyklisterne kunne køre hurtigere end bilerne
+@ cyklister ikke kun skal have plads, men også føle sig trygge
+
+7 word | Hvad er en "grøn bølge" i teksten?
+- En park langs cykelstien
++ Lyskurve, der er indstillet efter cyklisternes fart
+- En kampagne for mere miljøvenlig trafik
+- En bro kun for cyklister og fodgængere over havnen i centrum af byen
+@ grønne bølger, hvor lyskurvene er indstillet efter cyklisternes fart
+
+8 find | Hvilket nyt problem nævner teksten?
+- At bilerne igen får mere plads
++ At der opstår kø på de travleste cykelstier
+- At turisterne ikke tør cykle
+- At stierne er for dyre at vedligeholde, når de bliver slidt af de mange cykler
+@ cykelstierne nu så fyldte, at der opstår kø
+
+9 interpret | Hvad er tekstens pointe i den sidste sætning?
+- At København altid har været en cykelby
+- At københavnerne ikke kan lide biler
++ At cyklen kom tilbage, fordi byen valgte den
+- At andre byer bør kopiere København uden at tænke sig om
+@ en by, der valgte den til igen
+
+10 text order | Sæt tekstens perioder i den rækkefølge, de bliver beskrevet.
+= Cyklen som arbejderens transportmiddel
+= Bilen får mere plads
+= Oliekrise og demonstrationer
+= Nye problemer med kø på stierne

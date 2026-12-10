@@ -1,0 +1,96 @@
+title: Svømmeklubbens regler for medlemskab
+genre: info
+level: 4
+---
+Disse regler gælder for alle medlemmer af svømmeklubben fra 1. januar. Ved at melde dig ind accepterer du reglerne. Er du under 18 år, er det dine forældre, der accepterer dem på dine vegne.
+
+## Indmeldelse og kontingent
+
+Kontingentet betales for et halvt år ad gangen, enten 1. januar eller 1. juli. Melder du dig ind midt i en periode, betaler du kun for de resterende måneder. Der betales et indmeldelsesgebyr på 100 kr., som ikke refunderes. Søskende får 25 % rabat på kontingentet for barn nummer to og derefter.
+
+## Udmeldelse
+
+Udmeldelse skal ske skriftligt i medlemssystemet med mindst en måneds varsel til udgangen af en periode. Det betyder, at du skal melde dig ud senest 30. november, hvis du ikke vil betale for foråret. Betalt kontingent tilbagebetales ikke, heller ikke hvis du stopper midt i perioden, medmindre du kan dokumentere langvarig sygdom.
+
+## Træning og hold
+
+Du bliver placeret på et hold efter alder og niveau. Trænerne vurderer i løbet af sæsonen, om du skal rykkes op. Ønsker du selv at skifte hold, skal du tale med din træner, før du kontakter kontoret. Holdene har et begrænset antal pladser, og der kan være venteliste.
+
+## Opførsel
+
+Klubben forventer, at medlemmer viser hensyn over for hinanden, trænerne og svømmehallens øvrige gæster. Det er ikke tilladt at tage billeder eller film i omklædningsrummene. Overtrædelser kan føre til en advarsel og i gentagne eller grove tilfælde til udelukkelse fra klubben. Udelukkelse giver ikke ret til tilbagebetaling af kontingent.
+
+## Stævner
+
+Deltagelse i stævner er frivillig, men kræver trænerens godkendelse. Startgebyrer til stævner er ikke dækket af kontingentet og opkræves særskilt.
+---
+1 find | Hvem accepterer reglerne for et medlem på 14 år?
+- Medlemmet selv
++ Medlemmets forældre
+- Medlemmets træner
+- Klubbens kontor, når indmeldelsen er modtaget
+@ Er du under 18 år, er det dine forældre, der accepterer dem på dine vegne.
+
+2 combine | Hvad betaler man, hvis man melder sig ind 1. april?
+- Kontingent for hele foråret og et gebyr på 100 kr.
++ Kontingent for de resterende måneder og et gebyr på 100 kr.
+- Kun kontingent for de resterende måneder
+- Kun et gebyr på 100 kr. indtil 1. juli
+@ Melder du dig ind midt i en periode, betaler du kun for de resterende måneder.
+@ Der betales et indmeldelsesgebyr på 100 kr.
+
+3 word | Hvad betyder det, at gebyret "ikke refunderes"?
+- At det ikke skal betales
++ At man ikke får det tilbage
+- At det kun betales én gang
+- At det kan deles med søskende
+@ som ikke refunderes
+
+4 combine | En familie har tre børn i klubben. Hvem får rabat?
+- Kun det yngste barn
++ Barn nummer to og tre
+- Alle tre børn
+- Ingen, rabatten gælder kun for to børn
+@ Søskende får 25 % rabat på kontingentet for barn nummer to og derefter.
+
+5 find | Hvornår skal man senest melde sig ud for ikke at betale for foråret?
+- 1. november
++ 30. november
+- 31. december
+- 1. januar
+@ du skal melde dig ud senest 30. november, hvis du ikke vil betale for foråret
+
+6 combine | Hvornår kan man få betalt kontingent tilbage?
+- Når man melder sig ud midt i perioden
+- Når man bliver udelukket fra klubben
++ Når man kan dokumentere langvarig sygdom
+- Når man skifter til et andet hold
+@ Betalt kontingent tilbagebetales ikke, heller ikke hvis du stopper midt i perioden, medmindre du kan dokumentere langvarig sygdom.
+
+7 find | Hvad skal man gøre først, hvis man vil skifte hold?
+- Skrive til kontoret
++ Tale med sin træner
+- Skrive sig på ventelisten
+- Melde sig ud og ind igen
+@ Ønsker du selv at skifte hold, skal du tale med din træner, før du kontakter kontoret.
+
+8 word | Hvad betyder "udelukkelse" her?
+- En midlertidig pause fra træningen
+- En skriftlig advarsel
++ At man ikke længere må være medlem
+- At man skal skifte hold
+@ til udelukkelse fra klubben
+
+9 interpret | Hvad vil klubben sikre sig med reglen om billeder i omklædningsrummene?
+- At svømmehallens udstyr ikke bliver beskadiget
++ At ingen bliver fotograferet uden tøj eller uden at vide det
+- At træningen ikke bliver forstyrret af telefoner
+- At klubben selv har ret til alle billeder
+@ Det er ikke tilladt at tage billeder eller film i omklædningsrummene.
+
+10 combine | Hvad koster det ekstra at deltage i et stævne?
+- Ingenting, det er dækket af kontingentet
+- Et nyt indmeldelsesgebyr
++ Et startgebyr, som opkræves for sig
+- 25 % af kontingentet
+@ Startgebyrer til stævner er ikke dækket af kontingentet og opkræves særskilt.

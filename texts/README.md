@@ -38,7 +38,8 @@ The text. Paragraphs are separated by a blank line.
 = third step
 ```
 
-- **Header:** `title`, `genre` and `level` (1 easy, 2 middle, 3 hard: the text and its questions together).
+- **Header:** `title`, `genre` and `level` (the text and its questions together): 1 Intro (too easy to practise on;
+  read only when chosen), 2 Let, 3 Middel (the test's own level), 4 Svær (above the test). New texts are 3 or 4.
 - **Genres:** `fact` (fagtekst: articles, explanations), `info` (information: leaflets, rules, guides, programmes),
   `debate` (debat: letters to the editor, columns, editorials), `story` (fortælling: short stories, extracts), `cloze`
   (lukket tekst).

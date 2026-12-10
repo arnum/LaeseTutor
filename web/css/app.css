@@ -62,6 +62,10 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.45; }
+/* an app, not a page: no text selection, so a hurried click that drags a little still answers instead of selecting */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+img, svg { -webkit-user-drag: none; }
+input, textarea { -webkit-user-select: text; user-select: text; }
 #main { max-width: 46rem; margin: 0 auto; padding: 0 16px 2rem; }
 a { color: var(--accent); }
 h1, h2, h3 { line-height: 1.25; }
@@ -69,7 +73,9 @@ h1, h2, h3 { line-height: 1.25; }
 /* the top bar and the cards */
 .top { display: flex; align-items: center; gap: 0.75rem; padding: 1rem 0 0.4rem; }
 .top h1 { font-size: 1.35rem; margin: 0; flex: 1; }
-.btn.back { flex: none; padding: 0.4rem 0.85rem; font-size: 0.95rem; }
+.btn.back { flex: none; padding: 0.45rem; line-height: 0; }
+#prev { line-height: 0; padding: 0.55rem 0.75rem; }
+#prev svg, .btn.back svg { width: 24px; height: 24px; fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* the home screen: fits one phone screen. The app's name and the settings' gear, the round in progress, a new round,
    a tile for Søg and Statistik (side by side, also on a phone) */
@@ -82,10 +88,11 @@ h1, h2, h3 { line-height: 1.25; }
 .nrhead h2 { margin: 0 0 0.1rem; }
 .nrhead .sub { margin: 0; }
 .nrhead .btn { flex: none; padding: 0.4rem 0.85rem; }
+.nrhead .btn.ic { padding: 0.45rem; }
 .nrhead + .btn.big { margin-top: 0.75rem; }
 .hero > div { flex: 1; min-width: 0; }
-.btn.gear { flex: none; align-self: flex-start; padding: 0.45rem; line-height: 0; }
-.btn.gear svg { width: 24px; height: 24px; fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn.gear, .btn.ic { flex: none; align-self: flex-start; padding: 0.45rem; line-height: 0; }
+.btn.gear svg, .btn.ic svg { width: 24px; height: 24px; fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin: 0.75rem 0; }
 .tile { font: inherit; color: var(--ink); text-align: left; display: grid; grid-template-columns: auto 1fr; column-gap: 0.7rem; row-gap: 0.1rem; align-items: center; align-content: start; padding: 0.8rem 0.85rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; cursor: pointer; min-width: 0; }
 .tile:hover { border-color: var(--accent); background: var(--hover); }
@@ -109,7 +116,7 @@ h1, h2, h3 { line-height: 1.25; }
 .cl { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .cl span { color: var(--ink-2); font-size: 0.85rem; line-height: 1.35; }
 .cn { flex: none; color: var(--ink-2); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
-.seg { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
 .seg button { font: inherit; color: var(--ink); display: flex; flex-direction: column; align-items: center; gap: 0.1rem; padding: 0.55rem 0.25rem; border: 0; border-left: 1px solid var(--line); background: var(--bg-2); cursor: pointer; }
 .seg button:first-child { border-left: 0; }
 .seg button span { font-size: 0.75rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
@@ -254,6 +261,9 @@ li.bad > .ra:first-of-type { color: var(--bad); }
 /* settings */
 .row { display: flex; align-items: center; gap: 0.6rem; margin: 0.5rem 0; flex-wrap: wrap; }
 .row > span:first-child { flex: 1; min-width: 12rem; }
+.slide { display: grid; gap: 0.3rem; margin: 0.8rem 0; }
+.slide input { width: 100%; accent-color: var(--accent); }
+.slide b { font-variant-numeric: tabular-nums; }
 .stepper { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 10px; }
 .stepper b { min-width: 3ch; text-align: center; font-variant-numeric: tabular-nums; }
 .unit { color: var(--ink-2); font-size: 0.85rem; }
@@ -280,6 +290,21 @@ li.bad > .ra:first-of-type { color: var(--bad); }
 .chart .hit { fill: transparent; cursor: pointer; }
 .tip { position: absolute; z-index: 3; width: 220px; padding: 0.45rem 0.6rem; font-size: 0.85rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14); pointer-events: none; }
 .tip[hidden] { display: none; }
+/* the training calendar: one hue, light to dark (0 is the empty surface) */
+.cal { stroke: none; }
+.cal.c0 { fill: var(--bg-2); stroke: var(--line); stroke-width: 1; }
+.cal.c1 { fill: color-mix(in srgb, var(--accent) 30%, var(--bg-2)); }
+.cal.c2 { fill: color-mix(in srgb, var(--accent) 55%, var(--bg-2)); }
+.cal.c3 { fill: color-mix(in srgb, var(--accent) 78%, var(--bg-2)); }
+.cal.c4 { fill: var(--accent); }
+.cal.today { stroke: var(--ink); stroke-width: 1.5; }
+#cal { max-width: 560px; }
+/* Intro in your normal (#debug): Intro hollow, the normal with Intro dashed, without it solid */
+.ipt { fill: var(--accent); stroke: var(--surface); stroke-width: 1.5; }
+.ipt.intro { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+.nmw, .nmo { fill: none; stroke: var(--ink); stroke-width: 2; }
+.nmw { stroke-dasharray: 5 4; stroke: var(--ink-2); }
+svg.key { width: 0.8em; height: 0.8em; vertical-align: -0.05em; }
 
 @media (max-width: 520px) {
   .tpane, .qpane { padding-left: 16px; padding-right: 16px; }

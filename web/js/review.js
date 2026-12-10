@@ -69,15 +69,15 @@ function reviewOpen(id) {
       ${cloze ? "" : `<div><b>${fmt(s.wpmRead)}</b><span>Læsetempo, ord/min</span></div>`}
       <div><b>${fmt(s.eff)}</b><span>Effektivt tempo, ord/min</span></div>
     </div>
-    <p class="sub">${cloze ? "" : "Læsetempo: mens du læste teksten. "}Effektivt tempo: hele runden, ganget med hvor meget du forstod.</p>
+    <p class="sub">Effektivt tempo: hele runden, ganget med hvor meget du forstod.</p>
     <p class="place">${place}</p>
-    ${(r.skip || []).length ? `<p class="sub">Som i prøven: ${r.skip.length} spørgsmål var ikke med (klik i teksten, ordforklaring eller viden uden for teksten).</p>` : ""}
+    ${(r.skip || []).length ? `<p class="sub">Som i prøven: ${r.skip.length} spørgsmål udeladt.</p>` : ""}
     ${r.rev !== t.rev ? `<p class="sub">Teksten er rettet, siden runden blev læst.</p>` : ""}
   </section>
   ${qsHtml ? `<section class="card"><h2>Spørgsmålene</h2><ol class="rev">${qsHtml}</ol></section>` : ""}
   <section class="card">
     <h2>${cloze ? "Hullerne" : "Teksten"}</h2>
-    ${cloze ? "" : `<p class="sub">${pieces.length ? "Det gule er stederne, hvor svarene på dem, du fik forkert, står." : "Alle svar var rigtige."}</p>`}
+    ${cloze ? "" : `<p class="sub">${pieces.length ? "Det gule er, hvor svarene på dem, du fik forkert, står." : "Alle svar var rigtige."}</p>`}
     <div class="text review">${textHtml(t, textOpts)}</div>
   </section>
   <div class="actions"><button class="btn primary" id="again">Ny runde</button><button class="btn" id="home">Forsiden</button></div>`;

@@ -8,7 +8,7 @@ Published as GitHub Pages from `web/` (see Deploy).
 
 ## What it does
 - **A round:** one text (about 200–300 words), then its questions. Five genres as in the test: factual text, information
-  (brochure, guide), debate, story, and the cloze text (choose the word that fits each gap). Three levels.
+  (brochure, guide), debate, story, and the cloze text (choose the word that fits each gap). Four levels: Intro, Let, Middel (the test's level) and Svær; by default the level follows your understanding ("Efter evne").
 - **Four question kinds:** multiple choice, click a sentence in the text, put events in order, fill a gap. Each
   question has a category: Find (it stands in the text), Sammenhold (it takes two places), Fortolk (between the
   lines), Ord (a word as used here), Teksten (the text as a whole).
@@ -37,6 +37,8 @@ Plain scripts, no build step, loaded in order by `web/index.html`; each file own
 | `web/js/round.js` | the round screen: the phases, the questions, the techniques, pause |
 | `web/js/review.js`, `stats.js`, `search.js`, `settings.js` | the other screens |
 | `web/js/main.js` | the router (`#home`, `#setup`, `#round`, `#review/<id>`, `#stats`, `#search`, `#settings`), the home screen (it fits one phone screen) and the new round's choices |
+| `web/js/debug.js` | `#debug`, the model page (a proposal), and Intro in your normal |
+| `web/js/fake.js` | on localhost only: an artificial history in Indstillinger, for trying the statistics |
 | `web/js/install.js` | on a phone in the browser: how to put the app on the home screen |
 | `web/sw.js` | the service worker: network first, the cache when offline |
 | `tools/texts.py` | parses and checks the texts and writes the bank |

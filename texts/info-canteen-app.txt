@@ -1,0 +1,99 @@
+title: Ny bestillingsordning i kantinen
+genre: info
+level: 3
+---
+Fra mandag den 6. januar skal al mad i kantinen bestilles i skolens app. Den nye ordning skal give kortere kø og mindre madspild. Her kan du læse, hvordan den virker.
+
+## Sådan bestiller du
+
+Åbn appen, og vælg "Kantine". Du kan se menuen for hele ugen og bestille op til fem dage frem. Bestillingen skal være afgivet senest kl. 9.00 samme dag. Bestiller du efter kl. 9.00, kan du kun vælge mellem dagens sandwich og salat, så længe lager haves.
+
+Når du har bestilt, får du en kode i appen. Koden viser du ved disken, når du henter din mad.
+
+## Betaling
+
+Du betaler med det beløb, der står på din konto i appen. Dine forældre kan sætte penge ind via linket i appen. Er der ikke penge nok på kontoen, bliver bestillingen ikke gennemført, og du får en besked om det.
+
+## Afbestilling
+
+Du kan afbestille indtil kl. 9.00 samme dag og få pengene tilbage på kontoen. Afbestiller du senere, eller henter du ikke maden, bliver beløbet ikke tilbagebetalt. Maden bliver i stedet givet til elever i fritidsklubben om eftermiddagen.
+
+## Afhentning
+
+Maden kan hentes i spisefrikvarteret fra kl. 11.30 til 12.15. 7. klasse og 8. klasse henter ved den venstre disk, 9. klasse og 10. klasse ved den højre.
+
+## Allergi og særlige behov
+
+Har du allergi, skal en forælder skrive det i appen under "Profil". Retter, der ikke passer til dig, vil så være markeret med et rødt symbol. Er du i tvivl, så spørg personalet ved disken.
+
+Har du spørgsmål til ordningen, kan du skrive til kantinen via appen.
+---
+1 find | Hvorfor indfører skolen den nye ordning?
+- For at gøre maden billigere for alle
++ For at få kortere kø og mindre madspild
+- For at få flere elever til at spise i kantinen
+- For at forældrene kan se, hvad deres børn spiser
+@ Den nye ordning skal give kortere kø og mindre madspild.
+
+2 find | Hvor langt frem kan man bestille?
+- To dage
+- Tre dage
++ Fem dage
+- En hel måned
+@ bestille op til fem dage frem
+
+3 combine | Malte bestiller kl. 9.30. Hvad kan han få?
+- Han kan få alle retter fra ugens menu.
++ Han kan kun få sandwich eller salat, hvis der er flere.
+- Han kan ikke få noget mad den dag.
+- Han kan få dagens varme ret, hvis han betaler ekstra.
+@ Bestiller du efter kl. 9.00, kan du kun vælge mellem dagens sandwich og salat, så længe lager haves.
+
+4 word | Hvad betyder "så længe lager haves"?
++ Så længe der er nogen tilbage
+- Så længe kantinen har åbent
+- Så længe man har penge på kontoen
+- Så længe man har bestilt dagen før
+@ så længe lager haves
+
+5 find | Hvad skal man vise ved disken?
+- Sit elevkort
+- En kvittering fra sine forældre
++ Koden i appen
+- Sit navn og sin klasse
+@ Koden viser du ved disken
+
+6 combine | Hvad sker der, hvis man bestiller, men glemmer at hente maden?
+- Man får pengene tilbage næste dag.
+- Maden bliver gemt til dagen efter.
++ Man mister pengene, og maden går til fritidsklubben.
+- Man får en advarsel i appen og kan ikke bestille igen.
+@ henter du ikke maden, bliver beløbet ikke tilbagebetalt
+@ Maden bliver i stedet givet til elever i fritidsklubben om eftermiddagen.
+
+7 find | Hvor henter en elev i 9. klasse sin mad?
+- Ved den venstre disk
++ Ved den højre disk
+- Ved køkkendøren
+- I fritidsklubben
+@ 9. klasse og 10. klasse ved den højre
+
+8 interpret | Hvorfor skal en forælder skrive allergien i appen?
+- Fordi eleverne ikke må bruge appen selv
++ Så retter, der ikke passer, bliver markeret
+- Så kantinen kan lave en særlig menu til hver elev
+- Så maden bliver billigere for elever med allergi
+@ Retter, der ikke passer til dig, vil så være markeret med et rødt symbol.
+
+9 word | Hvad betyder "afbestille"?
+- Bestille noget mere
++ Trække sin bestilling tilbage
+- Bestille på andres vegne
+- Betale for sin bestilling
+@ Du kan afbestille indtil kl. 9.00 samme dag
+
+10 text | Hvem er teksten skrevet til?
+- Kantinens personale
+- Kommunens politikere
++ Skolens elever
+- Leverandører af mad

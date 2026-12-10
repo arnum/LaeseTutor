@@ -1,0 +1,82 @@
+title: Et måltid er ikke en gave, men en investering
+genre: debate
+level: 4
+---
+Af Karen Lund, skoleleder
+
+I mange lande er det en selvfølge, at eleverne får et varmt måltid mad i skolen. I Danmark er madpakken stadig normen, og forslag om gratis skolemad bliver ofte afvist med to korte sætninger: Det er for dyrt, og det er forældrenes ansvar. Jeg vil argumentere for, at begge sætninger er forkerte, eller i hvert fald for enkle.
+
+Lad mig begynde med ansvaret. Langt de fleste forældre gør, hvad de kan, men en travl hverdag, en stram økonomi eller manglende overskud sætter grænser. Hver morgen møder jeg elever, der kommer i skole uden mad eller med en pakke, der ikke kan holde dem mætte til eftermiddagen. Det er ikke et spørgsmål om dårlige forældre. Det er et spørgsmål om, at børn ikke selv har valgt de vilkår, de vokser op under.
+
+Dernæst prisen. Ja, et dagligt måltid til alle elever koster et betydeligt beløb. Men vi betaler allerede, blot et andet sted. Sultne børn lærer mindre, de bliver hurtigere urolige, og de har sværere ved at følge med. Den regning dukker op senere i form af ekstra støtte, dårligere uddannelse og i sidste ende lavere indtjening. Når man regner det hele med, er det ikke indlysende, at skolemad er den dyre løsning.
+
+Kritikere vil indvende, at pengene bør målrettes de børn, der har mest brug for det. Det lyder fornuftigt, men erfaringerne fra andre lande viser, at ordninger kun for de fattigste ofte bliver stigmatiserende. Børn, der spiser "den gratis mad", bliver set som anderledes, og nogle vælger at gå sultne hellere end at blive udstillet. Når alle spiser det samme, forsvinder den skam.
+
+Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og om et fællesskab, hvor man sidder ved samme bord. Det er ikke en gave til forældrene. Det er en investering i børnene.
+---
+1 find | Hvilke to sætninger bruges ifølge skribenten ofte imod gratis skolemad?
+- Det er usundt, og eleverne kan ikke lide maden.
++ Det er for dyrt, og det er forældrenes ansvar.
+- Det tager tid fra undervisningen, og køkkenerne er for små.
+- Det fungerer kun i udlandet, og danske børn foretrækker madpakker.
+@ Det er for dyrt, og det er forældrenes ansvar.
+
+2 interpret | Hvorfor skriver skribenten "eller i hvert fald for enkle"?
+- For at vise, at hun selv er i tvivl om sin holdning
++ For at gøre det klart, at hun ikke afviser modstandernes argumenter helt
+- For at gøre grin med dem, der er imod skolemad
+- For at undskylde, at indlægget er så langt og indviklet
+@ eller i hvert fald for enkle
+
+3 combine | Hvad mener skribenten om forældrenes ansvar?
+- At mange forældre er ligeglade med deres børns mad
+- At forældrene bør betale for skolemaden
++ At forældre kan have gode grunde til, at madpakken ikke slår til
+- At ansvaret alene ligger hos børnene selv, når de er store nok
+@ en travl hverdag, en stram økonomi eller manglende overskud sætter grænser
+@ Det er ikke et spørgsmål om dårlige forældre.
+
+4 word | Hvad betyder "overskud" i teksten?
+- Penge, der er tilbage sidst på måneden
++ Kræfter og energi til mere end det nødvendige
+- Mad, der bliver tilovers efter aftensmaden
+- Tid, man har fri fra arbejde og skole
+@ manglende overskud sætter grænser
+
+5 find | Hvad sker der ifølge skribenten med sultne børn?
+- De bliver syge oftere og bliver hjemme fra skole.
++ De lærer mindre og bliver hurtigere urolige.
+- De spiser for meget, når de kommer hjem.
+- De bliver bedre til at klare sig selv.
+@ Sultne børn lærer mindre, de bliver hurtigere urolige
+
+6 interpret | Hvad mener skribenten med "vi betaler allerede, blot et andet sted"?
+- At forældrene allerede betaler for skolemad i dag
++ At sult koster samfundet penge senere
+- At skolerne bruger for mange penge på andre ting end mad
+- At madpakker er dyrere end skolemad
+@ Men vi betaler allerede, blot et andet sted.
+
+7 word | Hvad betyder "stigmatiserende"?
+- Sundt og nærende for børn, der vokser og skal kunne koncentrere sig
+- Dyrt at drive og svært at styre
++ Noget, der giver et mærke af at være anderledes
+- Noget, der kun virker i de fattigste lande
+@ ordninger kun for de fattigste ofte bliver stigmatiserende
+
+8 combine | Hvorfor er skribenten imod skolemad kun til de fattigste børn?
+- Fordi de fattigste børn ikke vil have skolemad
+- Fordi det bliver dyrere end mad til alle
++ Fordi børnene kan skamme sig og hellere gå sultne
+- Fordi det er svært at finde ud af, hvem der er fattige
+@ nogle vælger at gå sultne hellere end at blive udstillet
+@ Når alle spiser det samme, forsvinder den skam.
+
+9 text click | Klik på den sætning, hvor skribenten giver modstanderne delvis ret.
+@ Det lyder fornuftigt
+
+10 text | Hvordan er indlægget bygget op?
++ Hun nævner modargumenterne og svarer på dem et ad gangen.
+- Hun fortæller en historie om en elev og slutter med et spørgsmål.
+- Hun opremser fakta om andre lande uden at tage stilling.
+- Hun skriver først om prisen, derefter om sundheden og til sidst om lærerne.
