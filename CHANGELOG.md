@@ -3,7 +3,7 @@
 Newest first. Each heading is the build: the date of the release and a letter per release that day. The settings show
 the build you have.
 
-## Next build
+## 2026-12-16a
 
 ### Added
 - **Eight new Svær texts** (112 in all): placebo, deep-sea mining, night trains, surveillance cameras, blood
