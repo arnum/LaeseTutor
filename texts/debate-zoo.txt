@@ -1,6 +1,8 @@
 title: Zoo er en del af løsningen
 genre: debate
 level: 2
+source: https://www.iucnredlist.org/species/1652/50181615  (arabisk oryx udryddet i naturen i 1970'erne, genudsat fra 1982)
+note: mange arter lever længere i zoo (Tidière m.fl. 2016): ikke slået op
 ---
 Af Mette Lund, biolog
 
@@ -31,9 +33,9 @@ Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen fo
 @ moderne zoologiske haver gør mere godt end skade
 
 3 interpret | Hvorfor indrømmer Mette først, at kritikerne har ret i noget?
-+ Det gør hende mere troværdig.
++ Hun vil virke mere troværdig.
 - Hun er enig i, at nogle haver i Danmark bør lukke.
-- Hun vil vise, hvor meget zoo har ændret sig siden.
+- Hun er blevet i tvivl om, hvorvidt zoo gør mere godt end skade.
 - Hun vil have kritikerne til at besøge en zoo.
 @ Lad mig begynde med det, kritikerne har ret i.
 
@@ -48,14 +50,15 @@ Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen fo
 + Have det godt
 - Overleve
 - Vokse sig store
-- Føle sig hjemme
+- Blive tamme
 @ som næsten ikke kan trives i fangenskab
 
 6 combine | Hvad er formålet med avlsprogrammerne?
-+ At redde truede arter uden indavl
++ At bevare sjældne dyrearter og samtidig undgå indavl
 - At få flere dyr, så zoo kan bytte med hinanden
 - At gøre dyrene klar til at leve i fangenskab
 - At få dyrene til at leve længere end i naturen
+@ Endnu vigtigere er arbejdet med at redde truede arter.
 @ samarbejder om avlsprogrammer, så de truede dyr ikke bliver for nært beslægtede
 
 7 find | Hvad er en arabisk oryx?
@@ -66,7 +69,7 @@ Zoo er ikke perfekt. Men lukker vi dem, mister vi et vigtigt redskab i kampen fo
 @ den arabiske oryx, en antilope
 
 8 combine | Hvad viser eksemplet med oryxen?
-+ At zoo kan bringe en udryddet art tilbage
++ At zoo kan give naturen en forsvundet art tilbage
 - At dyr lever længere i zoo end i naturen
 - At antiloper trives bedre i fangenskab end i naturen
 - At arter i Arabien er mere truede end andre

@@ -1,6 +1,6 @@
 title: Lejrskole til Bornholm
 genre: info
-level: 3
+level: 2
 ---
 Kære forældre og elever i 8.a og 8.b
 
@@ -8,11 +8,11 @@ I uge 37 tager vi på lejrskole til Bornholm. Vi skal bo på Østerlars Lejrcent
 
 ## Afrejse og hjemkomst
 
-Vi mødes mandag kl. 6.45 ved skolens parkeringsplads. Bussen kører præcis kl. 7.00 og tager os til færgen i Ystad. Vi er hjemme igen fredag ca. kl. 16.30. Hvis færgen er forsinket, sender vi en besked i skolens app.
+Vi mødes mandag kl. 6.45 ved skolens parkeringsplads. Bussen kører præcis kl. 7.00 og venter ikke på nogen. Den tager os til færgen i Ystad. Vi er hjemme igen fredag ca. kl. 16.30. Hvis færgen er forsinket, sender vi en besked i skolens app.
 
 ## Cykler
 
-Alle skal medbringe en cykel i god stand med lys og lås. Cyklerne afleveres ved skolen fredagen før, så de kan blive kørt derover med lastbil. Har dit barn ikke en cykel, kan lejrcentret låne ud mod et depositum på 200 kr. Giv besked senest 1. september.
+Alle skal medbringe en cykel i god stand med lys og lås. Cyklerne afleveres ved skolen fredagen før, så de kan blive kørt derover med lastbil. Har dit barn ikke en cykel, kan lejrcentret låne ud mod et depositum på 200 kr., som I får tilbage, når cyklen afleveres. Giv besked senest 1. september.
 
 ## Pakkeliste
 
@@ -30,26 +30,27 @@ Turen koster 600 kr., som betales senest 15. august. Kommunen betaler resten. Hv
 
 ## Særlige hensyn
 
-Har dit barn allergi, tager medicin eller har andre særlige behov, skal I udfylde skemaet i appen. Det gælder også, selv om I har givet besked tidligere på året.
+Har dit barn allergi, tager medicin eller har andre særlige behov, skal I udfylde skemaet i appen. Det gælder også, selv om I har givet besked tidligere på året, for lærerne skal have oplysningerne med på turen.
 
 Vi glæder os til en god uge.
 
 Venlig hilsen
 Mette og Jonas, klasselærere
 ---
-1 find | Hvornår kører bussen mandag?
-- Kl. 6.45
-+ Kl. 7.00
-- Kl. 7.15
-- Kl. 16.30
+1 combine | Hvor mange minutter før bussen kører, skal eleverne være ved skolen mandag?
+- 5 minutter
++ 15 minutter
+- 30 minutter
+- 45 minutter
+@ Vi mødes mandag kl. 6.45 ved skolens parkeringsplads.
 @ Bussen kører præcis kl. 7.00
 
-2 interpret | Hvorfor skal eleverne mødes kl. 6.45, når bussen kører kl. 7.00?
+2 find | Hvorfor skal eleverne mødes kl. 6.45, når bussen kører kl. 7.00?
 - Fordi færgen sejler kl. 7.00
-+ For at bussen kan køre til tiden
++ Fordi bussen kører, også selv om nogen mangler
 - Fordi cyklerne skal læsses på bussen
 - For at lærerne kan dele madpakker ud
-@ Vi mødes mandag kl. 6.45 ved skolens parkeringsplads. Bussen kører præcis kl. 7.00
+@ Bussen kører præcis kl. 7.00 og venter ikke på nogen.
 
 3 find | Hvordan får eleverne besked, hvis færgen er forsinket?
 - Med en sms fra lejrcentret
@@ -58,18 +59,19 @@ Mette og Jonas, klasselærere
 - Med et opkald fra klasselærerne
 @ Hvis færgen er forsinket, sender vi en besked i skolens app.
 
-4 combine | Hvordan kommer cyklerne til Bornholm?
+4 find | Hvordan kommer cyklerne til Bornholm?
 - Eleverne tager dem med på færgen.
-+ De afleveres ved skolen fredagen før og køres over med lastbil.
-- Bussen har dem med på et anhængerstativ.
++ En lastbil kører dem over, når de er stillet ved skolen om fredagen.
+- Bussen har dem med på et stativ bagpå, når den kører mod færgen i Ystad.
 - Lejrcentret henter dem i Ystad.
 @ Cyklerne afleveres ved skolen fredagen før, så de kan blive kørt derover med lastbil.
 
-5 find | Hvad skal man gøre, hvis man vil låne en cykel af lejrcentret?
-- Betale 200 kr. i leje ved ankomsten
-+ Give besked senest 1. september
-- Udfylde skemaet i appen
-- Skrive til lejrcentret i uge 37
+5 combine | Sofie har ingen cykel. Hvad skal hendes forældre gøre?
+- Låne en cykel af skolen og hente den fredagen før
++ Sige til senest 1. september og lægge et beløb, de får igen
+- Udfylde skemaet om særlige hensyn i appen
+- Give besked senest 1. september og betale 200 kr. i leje
+@ kan lejrcentret låne ud mod et depositum på 200 kr., som I får tilbage, når cyklen afleveres.
 @ Giv besked senest 1. september.
 
 6 word | Hvad er et "depositum"?
@@ -86,7 +88,7 @@ Mette og Jonas, klasselærere
 - 600 kr.
 @ Lommepenge: højst 150 kr.
 
-8 combine | Hvornår har eleverne deres mobiltelefon på lejrskolen?
+8 find | Hvornår har eleverne deres mobiltelefon på lejrskolen?
 - Kun på cykelturene
 - Hele døgnet, hvis de passer på den
 + Fra morgenmaden til kl. 22
@@ -100,9 +102,9 @@ Mette og Jonas, klasselærere
 - At prisen kan stige, hvis man betaler for sent
 @ Hvis prisen er et problem, kan I kontakte skolens kontor, så finder vi en løsning.
 
-10 combine | Hvorfor skal skemaet om særlige hensyn udfyldes, selv om man har sagt det før?
+10 find | Hvorfor skal skemaet om særlige hensyn udfyldes, selv om man har sagt det før?
 - Fordi lejrcentret ikke kan læse skolens app
 - Fordi skemaet skal skrives under af lægen
-+ Fordi oplysningerne skal gives igen til netop denne tur
++ Fordi lærerne skal kende dem på lejrskolen
 - Fordi beskeder fra tidligere på året er blevet slettet
-@ Det gælder også, selv om I har givet besked tidligere på året.
+@ for lærerne skal have oplysningerne med på turen

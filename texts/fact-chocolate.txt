@@ -1,12 +1,17 @@
 title: Fra bønne til chokolade
 genre: fact
 level: 1
+source: https://www.cargill.com/food-beverage/na/from-bean-to-bar  (en kakaofrugt har typisk 20-50 bønner)
+note: frugtens størrelse ('aflang, lidt ligesom en lille melon', ca. 15-30 cm) er almen viden, ikke slået op her
+source: https://www.fao.org/3/ad220e/AD220E06.htm  (gæring i bunker under bananblade, omkring en uge)
+note: 'omkring 40 bønner' er et rundt tal inden for kildens 20-50
+note: Vestafrika (Elfenbenskysten og Ghana) som største producent: se fact-cocoa-farmers
 ---
 Chokolade kommer fra kakaotræet. Det vokser kun i varme og fugtige lande tæt på ækvator. I dag dyrkes det meste kakao i Vestafrika, især i Elfenbenskysten og Ghana.
 
 ## Frugten og bønnerne
 
-Kakaotræet får store frugter, der hænger direkte på stammen. En frugt er cirka lige så stor som en fodbold, bare aflang. Inde i frugten ligger 30 til 50 bønner i en hvid, sødlig frugtmasse. Bønnerne smager bittert og slet ikke af chokolade, når de bliver plukket.
+Kakaotræet får store frugter, der hænger direkte på stammen. En frugt er aflang, lidt ligesom en lille melon. Inde i frugten ligger omkring 40 bønner i en hvid, sødlig frugtmasse. Bønnerne smager bittert og slet ikke af chokolade, når de bliver plukket.
 
 ## Sådan bliver smagen til
 
@@ -25,12 +30,12 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 - I Mellemamerika
 @ I dag dyrkes det meste kakao i Vestafrika
 
-2 find | Hvor mange bønner er der i en kakaofrugt?
-- 10 til 20
-- 20 til 30
-+ 30 til 50
-- 50 til 80
-@ ligger 30 til 50 bønner
+2 find | Hvor mange bønner er der ifølge teksten i en kakaofrugt?
+- Omkring 10
+- Omkring 20
++ Omkring 40
+- Omkring 80
+@ ligger omkring 40 bønner
 
 3 find order | Sæt trinnene i den rigtige rækkefølge.
 = Bønnerne gærer under bananblade.
@@ -44,7 +49,8 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 - Til mørk chokolade bliver bønnerne ristet længere.
 - Mørk chokolade har ikke noget sukker i.
 - Mælkechokolade bliver lavet af andre bønner.
-@ Til mørk chokolade blander man massen med sukker. Til mælkechokolade kommer der også mælkepulver i.
+@ Til mørk chokolade blander man massen med sukker.
+@ Til mælkechokolade kommer der også mælkepulver i.
 
 5 word | Hvad betyder det, at bønnerne skal "gære"?
 + De skal ligge varmt et stykke tid og ændre smag.
@@ -53,7 +59,7 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 - De skal skilles fra frugtmassen.
 @ Her bliver de varme, og smagen begynder at ændre sig.
 
-6 combine | Hvorfor dyrker man ikke kakao i Danmark?
+6 interpret | Hvorfor dyrker man ikke kakao i Danmark?
 + Kakaotræet vokser kun i varme, fugtige lande.
 - Bønnerne kan ikke tørre i solen her.
 - Fabrikkerne ligger for langt væk.
@@ -64,21 +70,22 @@ Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tje
 - At bønnerne smager bittert, når de bliver plukket
 + At der er noget dårligt forbundet med den
 - At den mørke chokolade er den mest solgte
-- At chokolade ikke er sund at spise
+- At chokoladen bliver mørk, når bønnerne ristes
 @ har den en mørk side
 
 8 interpret | Hvorfor hedder det sidste afsnit "Et bittert problem"?
-+ Det leger med bønnernes smag og et alvorligt problem.
++ Fordi det leger med bønnernes smag og et alvorligt problem
 - Fordi afsnittet forklarer, hvorfor bønnerne smager bittert
 - Fordi bønderne kun får råd til mørk chokolade
 - Fordi børnene på markerne ikke får chokolade
 
-9 find | Hvad skal mærkerne på chokoladen vise?
-- At der ikke har arbejdet børn på markerne
-+ At bønderne har fået en fair betaling
-- At bønnerne er dyrket uden sprøjtegift
-- At chokoladen er lavet i Europa
-@ at bønderne har fået en fair betaling
+9 combine | Hvorfor findes der mærker på chokoladen?
+- Fordi mørk chokolade er sundere end mælkechokolade
++ Fordi bønderne ofte får en dårlig løn
+- Fordi bønnerne skal være dyrket uden sprøjtegift
+- Fordi chokoladen skal vise, at den er lavet i Europa
+@ Mange kakaobønder tjener meget lidt.
+@ Derfor findes der mærker på chokoladen, som skal vise, at bønderne har fået en fair betaling.
 
 10 text | Hvad vil forfatteren have læseren til i det sidste afsnit?
 - At spise mindre chokolade for at hjælpe børnene

@@ -1,29 +1,33 @@
 title: Fuglen, der planlægger
 genre: fact
 level: 4
+source: https://www.npr.org/sections/thetwo-way/2017/07/13/537040868/ravens-surprise-scientists-by-showing-they-can-plan  (ravneforsøget i Sverige, Kabadayi & Osvath 2017: redskab valgt frem for godbid, op til 17 timer før)
+source: https://lup.lub.lu.se/record/f008a0f7-c3d5-4b99-9541-09863619803d  (Lunds universitet: samme forsøg)
+source: https://www.nature.com/articles/nature05575  (Raby m.fl. 2007, Cambridge: skovskader gemmer mad i 'ingen morgenmad'-rummet)
+source: https://www.pnas.org/doi/10.1073/pnas.1517131113  (Olkowicz m.fl. 2016: fugles nerveceller sidder tættere end pattedyrs)
+note: kritikken af ravneforsøget (Hampton m.fl.) svarer til tekstens 'snævre regler'
 ---
 I mange år blev evnen til at planlægge fremtiden betragtet som noget særligt menneskeligt. Dyr, mente man, lever i nuet: De reagerer på sult, fare og lyst, men forestiller sig ikke, hvad de får brug for i morgen. Forskning i kragefugle har efterhånden gjort den opfattelse vanskelig at forsvare.
 
 Et kendt forsøg blev udført med ravne i Sverige. Fuglene lærte først, at et bestemt redskab kunne åbne en kasse med mad. Derefter blev kassen fjernet, og ravnene fik lov at vælge mellem forskellige genstande, blandt andet redskabet og en lille godbid. Mange af dem valgte redskabet frem for godbidden, selv om kassen først ville blive vist igen dagen efter. De gav altså afkald på en belønning nu for at få en større senere, hvilket kræver, at man kan forestille sig en situation, der endnu ikke findes.
 
-Skovskader, der gemmer tusindvis af nødder om efteråret, har vist en anden side af samme evne. I et forsøg i England blev fuglene skiftevis lukket ind i to rum om morgenen. I det ene fik de altid morgenmad, i det andet aldrig. Da de senere fik mad om aftenen, gemte de en uforholdsmæssig stor del i det rum, hvor der plejede at mangle mad. De handlede ikke ud fra den sult, de følte i øjeblikket, men ud fra en sult, de kunne forudse.
+En lille amerikansk kragefugl, der gemmer mad til senere, har vist en anden side af samme evne. I et forsøg i England blev fuglene skiftevis lukket ind i to rum om morgenen. I det ene fik de altid morgenmad, i det andet aldrig. Da de senere fik mad om aftenen, gemte de en uforholdsmæssig stor del i det rum, hvor der plejede at mangle mad. De handlede ikke ud fra den sult, de følte i øjeblikket, men ud fra en sult, de kunne forudse.
 
-Hvorfor netop kragefugle? En forklaring er, at deres hjerne i forhold til kroppens størrelse er usædvanlig stor, og at nervecellerne sidder tættere end hos pattedyr. En anden er levevisen. Fugle, der gemmer mad, lever i grupper og stjæler fra hinanden, har brug for at huske, forudse og snyde.
+Hvorfor netop kragefugle? En forklaring er, at deres hjerne i forhold til kroppens størrelse er usædvanlig stor, og at nervecellerne sidder tættere end hos pattedyr. En anden er levevisen. Når fugle gemmer mad, lever i grupper og stjæler fra hinanden, har de brug for at huske, forudse og snyde.
 
 Forskerne er dog ikke enige om, hvor langt sammenligningen med mennesker kan trækkes. Nogle mener, at fuglene blot har lært snævre regler, som virker i forsøgene. Andre fremhæver, at evnen dukker op i flere forskellige situationer, og at det taler for en mere generel form for planlægning. Uenigheden handler i sidste ende også om, hvad vi selv mener med at "tænke fremad".
 ---
-1 find | Hvad mente man tidligere om dyrs forhold til fremtiden?
-- At kun pattedyr kunne planlægge flere dage frem
-+ At de lever i nuet og ikke forestiller sig i morgen
-- At de planlægger, men glemmer det hurtigt
-- At de kun planlægger, når de er sultne
-@ Dyr, mente man, lever i nuet
+1 text | Hvorfor begynder teksten med den gamle opfattelse af dyr?
+- For at vise, at den stadig gælder for de fleste pattedyr
++ For at have noget, som forsøgene kan udfordre
+- For at forklare, hvorfor forsøgene blev lavet i Sverige
+- For at vise, at dyr ikke kan planlægge, når de er sultne
 
 2 combine | Hvad viste ravneforsøget?
 - At ravne foretrækker redskaber frem for mad
 - At ravne hurtigt lærer at åbne kasser
 + At ravne kan vælge noget, de først får brug for senere
-- At ravne husker, hvor kassen stod, også dagen efter forsøget
+- At ravne foretrækker en lille belønning nu frem for en stor senere
 @ Mange af dem valgte redskabet frem for godbidden, selv om kassen først ville blive vist igen dagen efter.
 @ De gav altså afkald på en belønning nu for at få en større senere
 
@@ -34,19 +38,21 @@ Forskerne er dog ikke enige om, hvor langt sammenligningen med mennesker kan tr�
 - At dele med andre
 @ De gav altså afkald på en belønning nu
 
-4 find | Hvad gjorde skovskaderne med maden om aftenen?
-- De spiste den med det samme.
-- De delte den ligeligt mellem rummene.
-+ De gemte mest i rummet, hvor der plejede at mangle mad.
-- De gemte den i det rum, hvor de altid fik morgenmad.
-@ gemte de en uforholdsmæssig stor del i det rum, hvor der plejede at mangle mad
-
-5 interpret | Hvorfor er skovskadeforsøget vigtigt for forskerne?
-- Det viser, at fuglene kan tælle nødder.
-+ Det viser, at fuglene handler efter en kommende sult, ikke den nuværende.
-- Det viser, at fuglene foretrækker morgenmad.
-- Det viser, at fuglene kan kende forskel på to rum, selv efter flere dage.
+4 combine | Hvad har de to forsøg til fælles?
+- I begge skulle fuglene bruge et redskab.
+- I begge fik fuglene mad om morgenen.
++ I begge handlede fuglene efter et behov, de endnu ikke havde.
+- I begge tog fuglene den største belønning med det samme.
+@ De gav altså afkald på en belønning nu for at få en større senere
 @ De handlede ikke ud fra den sult, de følte i øjeblikket, men ud fra en sult, de kunne forudse.
+
+5 interpret | Hvor sikker er teksten på, at kragefugle kan planlægge som mennesker?
+- Den regner det for bevist, fordi begge forsøg viser det.
++ Den mener, forsøgene peger på det, men at sagen er omstridt.
+- Den afviser det, fordi fuglene kun har lært snævre regler.
+- Den regner det for sikkert hos ravne, men ikke hos de små kragefugle.
+@ har efterhånden gjort den opfattelse vanskelig at forsvare
+@ Forskerne er dog ikke enige om, hvor langt sammenligningen med mennesker kan trækkes.
 
 6 word | Hvad betyder "uforholdsmæssig" i teksten?
 + Langt større, end man ville vente
@@ -55,24 +61,24 @@ Forskerne er dog ikke enige om, hvor langt sammenligningen med mennesker kan tr�
 - Tilfældig og uden system
 @ en uforholdsmæssig stor del
 
-7 combine | Hvilke to forklaringer giver teksten på kragefuglenes evner?
-- Deres lange levetid og deres store vingefang
-+ Deres hjerne og deres levevis
-- Deres gode syn og deres hukommelse
-- Deres træning i forsøgene og deres sult
+7 combine | Hvad er forskellen på tekstens to forklaringer på kragefuglenes evner?
+- Den ene handler om deres syn, den anden om deres hukommelse
++ Den ene handler om kroppen, den anden om måden, de lever på
+- Den ene handler om forsøgene, den anden om fuglenes sult
+- Den ene handler om ravne, den anden om de små kragefugle
 @ deres hjerne i forhold til kroppens størrelse er usædvanlig stor
 @ En anden er levevisen.
 
-8 find | Hvorfor har fugle, der lever i grupper og stjæler fra hinanden, brug for evnen?
-- For at finde vej om vinteren
-+ For at huske, forudse og snyde
-- For at lære redskaber af hinanden
-- For at forsvare deres rede
-@ har brug for at huske, forudse og snyde
+8 find | Hvorfor kan levevisen forklare kragefuglenes evner?
+- Fordi fugle i grupper lærer at bruge redskaber af hinanden
++ Fordi det at gemme og stjæle mad kræver, at man husker og forudser
+- Fordi det at gemme mad kræver, at man kan finde vej om vinteren
+- Fordi fugle i store grupper skal kunne forsvare deres rede
+@ Når fugle gemmer mad, lever i grupper og stjæler fra hinanden, har de brug for at huske, forudse og snyde.
 
 9 interpret | Hvad mener forfatteren med den sidste sætning?
 - At forskerne snart bliver enige
-- At fuglene tænker mere end mennesker
+- At striden mest handler om, hvordan forsøgene blev lavet
 + At striden også handler om, hvordan vi forstår ordet planlægning
 - At forsøgene skal gentages med mennesker
 @ Uenigheden handler i sidste ende også om, hvad vi selv mener med at "tænke fremad".
@@ -81,4 +87,4 @@ Forskerne er dog ikke enige om, hvor langt sammenligningen med mennesker kan tr�
 - Først forskernes uenighed, derefter forsøgene
 + Først en gammel opfattelse, så forsøg, der udfordrer den, og til sidst uenighed
 - Først en forklaring på hjernen, så to forsøg
-- Først et forsøg med skovskader, så et med ravne, og til sidst en forklaring på hjernen
+- Først et forsøg med kragefugle i to rum, så et med ravne, og til sidst en forklaring på hjernen

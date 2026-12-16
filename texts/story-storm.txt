@@ -1,6 +1,7 @@
 title: Stormnat
 genre: story
 level: 2
+note: Færgen til Rønne er fiktion; ankomst kl. 23 er ikke tjekket mod en aktuel fartplan (Ystad-Rønne tager ca. 80 min). Historien bygger ikke på det.
 ---
 Færgen skulle have lagt til i Rønne klokken 23. Klokken var 23.40, og vi var stadig langt ude på havet. Højttaleren havde sagt noget om hårdt vejr og forsinkelse, og derefter ikke mere.
 
@@ -48,7 +49,7 @@ Jeg har tænkt på ham mange gange siden. Ikke på stormen, men på ham. Det er 
 + Fortælleren var for urolig til at læse.
 - Skibet gyngede, så bogen gled ned.
 - Lyset flakkede i stormen.
-- Fortælleren var søsyg og svimmel.
+- Fortælleren var lige så søvnig som Anton.
 @ men bogstaverne gled rundt på siden
 
 5 interpret | Hvorfor beskriver fortælleren både en dame, der beder, og en mand, der spiser?
@@ -58,11 +59,12 @@ Jeg har tænkt på ham mange gange siden. Ikke på stormen, men på ham. Det er 
 - For at vise, at de var de eneste vågne
 
 6 combine | Hvorfor hjalp det fortælleren at se på manden?
-+ Hans ro gjorde fortælleren tryg.
++ Han var så rolig, at fortælleren blev tryg.
 - Han fortalte, at det snart ville være overstået.
 - Han forklarede, hvordan en færge holdes oven vande.
 - Han tog sig af mor og Anton.
 @ så længe han spiste roligt videre, kunne der ikke ske noget
+@ En mand i arbejdstøj spiste en sandwich, som om han sad i sit eget køkken.
 
 7 find | Hvor ofte har manden sejlet turen?
 - Hver uge i seks år
@@ -85,5 +87,5 @@ Jeg har tænkt på ham mange gange siden. Ikke på stormen, men på ham. Det er 
 - At hun ikke var bange
 @ Mor åbnede øjnene og lagde posen fra sig, ubrugt.
 
-10 text click | Klik på den sætning, der siger, hvad fortællingen i virkeligheden handler om.
+10 text click | Klik på den sætning, hvor fortælleren flytter fokus fra stormen til manden.
 @ Ikke på stormen, men på ham.

@@ -1,0 +1,87 @@
+title: Kameraet ser alt, men forstår intet
+genre: debate
+level: 4
+source: https://www.ojp.gov/ncjrs/virtual-library/abstracts/cctv-surveillance-crime-prevention-40-year-systematic-review-meta  (Piza m.fl. 2019: kameraer virker mest på parkeringspladser og mod biltyveri)
+source: https://www.ojp.gov/ncjrs/virtual-library/abstracts/effects-improved-street-lighting-crime-systematic-review  (Welsh & Farrington 2008: bedre gadebelysning mindsker kriminalitet)
+note: 'bedre dokumentation' er kun belagt for belysning; natbusser, betjente og natteravne er skribentens påstand
+---
+Af Mads Vinther, gymnasielærer
+
+Efter et par voldsomme episoder i byens centrum foreslår et flertal i byrådet nu, at der opsættes overvågningskameraer på alle større pladser og i nattelivsgaderne. Forslaget er formuleret i tryghedens navn, og det er svært at være imod tryghed. Alligevel vil jeg advare mod at tro, at flere kameraer er det samme som mere sikkerhed.
+
+For det første er effekten mindre, end man skulle tro. Undersøgelser fra flere lande viser, at kameraer kan mindske tyverier fra parkerede biler, men har langt mindre betydning for vold. Den, der i affekt slår ud efter en anden en lørdag nat, standser sjældent op for at tænke på et kamera på en lygtepæl. Kameraerne kan hjælpe politiet med at finde gerningsmanden bagefter, men det er en ringe trøst for den, der allerede er blevet slået ned.
+
+For det andet koster overvågningen noget, som ikke står i budgettet. Når vi ved, at vi bliver filmet, opfører vi os anderledes. Det er netop meningen med kameraerne, men virkningen rammer ikke kun dem, der har ondt i sinde. Den unge, der vil demonstrere, eller den, der bare vil være i fred, ændrer også adfærd. Et samfund, hvor alle hele tiden er under opsyn, er ikke nødvendigvis tryggere. Det er bare mere kontrolleret.
+
+Tilhængerne vil sige, at den, der intet har at skjule, intet har at frygte. Det argument holder kun, så længe dem, der har adgang til optagelserne, altid handler fornuftigt, og så længe reglerne for, hvad optagelserne må bruges til, aldrig bliver ændret. Historien giver ikke grund til at tage det for givet.
+
+Hvis byrådet vil gøre noget ved volden, findes der tiltag, som har bedre dokumentation: bedre belysning, flere natbusser, så folk ikke strander i centrum, og flere betjente og natteravne på gaderne. Mennesker kan gribe ind, før det går galt. Et kamera kan kun se til.
+---
+1 interpret | Hvordan fremstiller skribenten viden om, hvad kameraer kan?
+- Som sin egen fornemmelse
++ Som noget, undersøgelser har vist
+- Som noget, forskerne er uenige om
+- Som noget, politiet har fortalt ham
+@ Undersøgelser fra flere lande viser
+
+2 interpret | Hvorfor skriver skribenten, at "det er svært at være imod tryghed"?
+- For at vise, at han selv er utryg, når han går i byen om natten
++ For at vise, at forslaget bruger et ord, alle kan lide
+- For at indrømme, at han egentlig er enig i forslaget
+- For at gøre grin med byrådets politikere
+@ Forslaget er formuleret i tryghedens navn, og det er svært at være imod tryghed.
+
+3 combine | Hvorfor virker kameraer ifølge skribenten dårligt mod netop den vold, byrådet vil bekæmpe?
+- Fordi kameraerne mest hænger ved parkerede biler
++ Fordi vold ofte sker i affekt, hvor ingen tænker på et kamera
+- Fordi politiet ikke når at se optagelserne igennem
+- Fordi optagelserne er for utydelige om natten
+@ Efter et par voldsomme episoder i byens centrum
+@ Den, der i affekt slår ud efter en anden en lørdag nat, standser sjældent op for at tænke på et kamera på en lygtepæl.
+
+4 word | Hvad betyder "i affekt"?
+- Med vilje og efter en plan
++ I et øjeblik med stærke følelser
+- Under påvirkning af alkohol eller stoffer
+- Sammen med andre
+@ Den, der i affekt slår ud efter en anden
+
+5 interpret | Hvad mener skribenten med, at overvågningen koster noget, "som ikke står i budgettet"?
+- At kameraerne bliver dyrere, end byrådet har regnet med
++ At folk mister frihed, fordi de ændrer deres opførsel
+- At politiet skal bruge mange timer på at se alle optagelserne igennem
+- At kameraerne skal udskiftes oftere, end man tror
+@ Når vi ved, at vi bliver filmet, opfører vi os anderledes.
+
+6 combine | Hvorfor mener skribenten ikke, at et overvåget samfund nødvendigvis er tryggere?
+- Fordi kameraerne ofte går i stykker
++ Fordi alle ændrer adfærd, og kontrol ikke er tryghed
+- Fordi de kriminelle bare flytter til andre gader uden kameraer
+- Fordi optagelserne bliver slettet efter kort tid
+@ virkningen rammer ikke kun dem, der har ondt i sinde
+@ Det er bare mere kontrolleret.
+
+7 text | Hvad gør afsnit 4 i teksten?
+- Det giver tilhængerne ret i, at kun kriminelle har noget at frygte
++ Det viser, at tilhængernes argument bygger på noget, man ikke kan regne med
+- Det forklarer, hvorfor kameraer virker dårligt mod vold
+- Det foreslår regler for, hvem der må se optagelserne
+@ Det argument holder kun, så længe dem, der har adgang til optagelserne, altid handler fornuftigt
+
+8 interpret | Hvad mener skribenten med "Historien giver ikke grund til at tage det for givet"?
+- At kameraer har eksisteret i meget lang tid
++ At magthavere før har misbrugt oplysninger
+- At kameraer tidligere har vist sig ikke at virke
+- At man aldrig kan forudsige, hvor og hvornår volden vil ske
+@ Historien giver ikke grund til at tage det for givet.
+
+9 combine | Hvad kan skribentens egne forslag, som kameraerne ikke kan?
+- De er billigere end kameraer.
++ De kan forhindre volden, før den sker.
+- De hjælper politiet med at finde gerningsmanden bagefter.
+- De får folk til at ændre adfærd.
+@ bedre belysning, flere natbusser, så folk ikke strander i centrum, og flere betjente og natteravne på gaderne
+@ Mennesker kan gribe ind, før det går galt.
+
+10 text click | Klik på den sætning, hvor skribenten første gang siger sin egen holdning.
+@ Alligevel vil jeg advare mod at tro, at flere kameraer er det samme som mere sikkerhed.

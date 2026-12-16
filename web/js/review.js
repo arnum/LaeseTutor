@@ -66,10 +66,9 @@ function reviewOpen(id) {
     <p class="sub">${esc(t.title)} · ${esc(GENRES[t.genre])} · ${esc(LEVELS[t.level])} · ${esc(VARIANTS[r.variant].name)}</p>
     <div class="nums">
       <div><b>${clock(s.activeMs)}</b><span>Tid</span></div>
-      ${cloze ? "" : `<div><b>${fmt(s.wpmRead)}</b><span>Læsetempo, ord/min</span></div>`}
-      <div><b>${fmt(s.eff)}</b><span>Effektivt tempo, ord/min</span></div>
+      ${cloze ? "" : `<div><b>${fmt(s.wpmRead)}</b><span>Læsetempo: ord/min, mens du læste</span></div>`}
+      <div><b>${fmt(s.eff)}</b><span>Effektivt tempo: ord/min, gange forstået</span></div>
     </div>
-    <p class="sub">Effektivt tempo: hele runden, ganget med hvor meget du forstod.</p>
     <p class="place">${place}</p>
     ${(r.skip || []).length ? `<p class="sub">Som i prøven: ${r.skip.length} spørgsmål udeladt.</p>` : ""}
     ${r.rev !== t.rev ? `<p class="sub">Teksten er rettet, siden runden blev læst.</p>` : ""}

@@ -1,16 +1,22 @@
 title: Hajen, der måske blev født under Christian 4.
 genre: fact
 level: 2
+source: https://pubmed.ncbi.nlm.nih.gov/27516602/  (Nielsen m.fl. 2016: mindst 272 år, den største 392 ± 120 år; kønsmoden ved ca. 156 år)
+source: https://scholar.uwindsor.ca/glierpub/385  (Watanabe m.fl. 2012: svømmer ca. 0,34 m/s, godt 1 km/t)
+note: '150 år' er afrundet fra 156 ± 22; 'omkring 400 år' er det mest sandsynlige skøn (95 %: 272-512)
+note: Christian 4. regerede 1588-1648; ca. 400 år før 2016 er omkring 1616
+note: den største haj i undersøgelsen var 502 cm, så 'kan blive over fem meter'; væksten på omkring en centimeter om året og temperaturen under fire grader er ikke slået op her
+note: spørgsmål 5 regner fra 2016; hajerne blev fanget lidt før, så fødselsåret er et skøn
 ---
 I det iskolde vand omkring Grønland svømmer et dyr, som kan blive ældre end noget andet hvirveldyr på jorden. Det er grønlandshajen.
 
-Grønlandshajen bliver over fem meter lang, men den bevæger sig utroligt langsomt. Den svømmer med en fart på under en kilometer i timen, og den vokser kun omkring en centimeter om året. Den lever på dybt vand, hvor temperaturen ofte er under fire grader, og det er netop kulden, der gør, at alt i dens krop går så langsomt.
+Grønlandshajen kan blive over fem meter lang, men den bevæger sig utroligt langsomt. Den svømmer med en fart på kun godt en kilometer i timen, og den vokser kun omkring en centimeter om året. Den lever på dybt vand, hvor temperaturen ofte er under fire grader, og det er netop kulden, der gør, at alt i dens krop går så langsomt.
 
 ## Svaret lå i øjnene
 
 I mange år kunne ingen sige, hvor gamle hajerne blev. Hajer har ingen knogler med årringe, som man kan tælle. I 2016 fandt en gruppe forskere, ledet af danske Julius Nielsen, en løsning. De undersøgte øjelinsen, som begynder at dannes, før hajen bliver født, og som ikke ændrer sig senere. Ved at måle et bestemt stof i linsen kunne de beregne, hvornår hajen var født.
 
-Resultatet overraskede alle. Den ældste haj i undersøgelsen var mindst 272 år gammel og måske helt op til omkring 400 år. Den kan altså have været ung, mens Christian 4. var konge i Danmark. Forskerne mener også, at hajerne først kan få unger, når de er omkring 150 år.
+Resultatet overraskede alle. Den ældste haj i undersøgelsen var mindst 272 år gammel og sandsynligvis omkring 400 år. Den kan altså have været ung, mens Christian 4. var konge i Danmark. Forskerne mener også, at hajerne først kan få unger, når de er omkring 150 år.
 
 ## Et sårbart liv
 
@@ -19,38 +25,40 @@ Netop fordi hajerne vokser så langsomt, er de sårbare. Mange grønlandshajer b
 Grønlandshajens kød er i øvrigt giftigt, når det er frisk. På Island laver man det alligevel om til en spise ved at lade det gære i flere måneder.
 ---
 1 find | Hvor hurtigt svømmer grønlandshajen?
-+ Under en kilometer i timen
++ Godt en kilometer i timen
 - Omkring fem kilometer i timen
 - Godt to kilometer i timen
 - Omkring fire kilometer i timen
-@ Den svømmer med en fart på under en kilometer i timen
+@ Den svømmer med en fart på kun godt en kilometer i timen
 
-2 find | Hvad er grunden til, at alt i hajens krop går langsomt?
-- At den er over fem meter lang
-+ Kulden i vandet
-- At den lever på meget dybt vand
-- Dens alder
-@ det er netop kulden, der gør, at alt i dens krop går så langsomt
+2 combine | Hvor længe kan den ældste haj sandsynligvis have kunnet få unger?
+- Omkring 150 år
++ Omkring 250 år
+- Omkring 400 år
+- Omkring 550 år
+@ sandsynligvis omkring 400 år
+@ når de er omkring 150 år
 
-3 combine | Hvorfor var det svært at finde ud af, hvor gamle hajerne blev?
+3 find | Hvorfor var det svært at finde ud af, hvor gamle hajerne blev?
 + De har ingen knogler med årringe.
 - De lever så dybt, at man sjældent fanger dem levende.
 - De vokser lige meget hvert år hele livet.
 - Ingen havde fulgt en haj, fra den blev født.
 @ Hajer har ingen knogler med årringe, som man kan tælle.
 
-4 combine | Hvorfor kunne øjelinsen vise hajens alder?
+4 find | Hvorfor kunne øjelinsen vise hajens alder?
 + Den dannes før fødslen og ændrer sig ikke.
 - Den vokser en lille smule hvert eneste år.
 - Den har tynde lag, som man kan tælle.
 - Den bliver mere uklar, jo ældre hajen bliver.
 @ som begynder at dannes, før hajen bliver født, og som ikke ændrer sig senere
 
-5 find | Hvor gammel var den ældste haj mindst?
-- 150 år
-+ 272 år
-- 400 år
-- 216 år
+5 combine | Hvornår blev den ældste haj i undersøgelsen senest født, hvis man regner fra det år, gåden blev løst?
+- Omkring 1866
++ Omkring 1744
+- Omkring 1616
+- Omkring 1800
+@ I 2016 fandt en gruppe forskere
 @ mindst 272 år gammel
 
 6 word | Hvad betyder "sårbare" her?
@@ -60,12 +68,11 @@ Grønlandshajens kød er i øvrigt giftigt, når det er frisk. På Island laver 
 - Sjældne og svære at finde
 @ er de sårbare
 
-7 combine | Hvorfor kan en bestand af grønlandshajer ikke hurtigt komme sig?
+7 find | Hvorfor kan en bestand af grønlandshajer ikke hurtigt komme sig?
 + De skal være omkring 150 år, før de får unger.
 - Hajernes kød er giftigt, så de bliver ikke fisket bevidst.
 - Vandet omkring Grønland bliver hele tiden varmere.
 - Hajerne svømmer for langsomt til at finde føde.
-@ når de er omkring 150 år
 @ Når det tager 150 år at blive voksen, kan en bestand ikke hurtigt komme sig
 
 8 word | Hvad betyder det at lade kød "gære"?

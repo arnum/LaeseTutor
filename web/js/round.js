@@ -153,7 +153,7 @@ function roundShow() {
 // The speed of Tempo or Overblik, said plainly: how fast, where it comes from, and the overview's time
 function paceHint(t, r) {
   if (r.variant !== "pacer" && r.variant !== "skim") return "";
-  const from = r.paceAuto ? "følger dit læsetempo" : "fast fart, sat i Indstillinger";
+  const from = r.paceAuto ? "følger dit læsetempo" : "fast fart, til du har et læsetempo";
   const time = r.variant === "skim" ? ` Tid til teksten: ${Math.round((t.words / r.pace) * 60)} sek.` : "";
   return `<p class="pacenow">Fart: <b><span id="pacenowv">${r.pace}</span> ord/min</b> (<span id="pacefrom">${from}</span>).${time}</p>`;
 }
@@ -462,10 +462,11 @@ function pacerSpeed(d) {
   if ($("#pacefrom")) $("#pacefrom").textContent = "justeret af dig";
   // Kept for the next round: the fixed speed, or, when following your læsetempo, the percentage of it this gives
   const S = settings();
-  if (!r.paceAuto) S.pacerWpm = r.pace;
+  const lim = PACE_SLIDERS.pacer[r.paceAuto ? "auto" : "fixed"];
+  if (!r.paceAuto) S.pacerWpm = Math.max(lim.min, Math.min(lim.max, r.pace));
   else {
     const a = SCORE.autoPace("pacer");
-    if (a) S.pacerPct = Math.max(100, Math.min(200, Math.round((r.pace / a.base) * 20) * 5));
+    if (a) S.pacerPct = Math.max(lim.min, Math.min(lim.max, Math.round((r.pace / a.base) * 20) * 5));
   }
   saveSettings(S);
 }

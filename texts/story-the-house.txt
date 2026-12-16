@@ -1,0 +1,90 @@
+title: Huset ved fjorden
+genre: story
+level: 4
+---
+Det var Kasper, der foreslog, at de skulle sælge. Han sagde det allerede i bilen på vej fra begravelsen, mens regnen trommede på taget, og ingen af dem havde sagt noget i tyve kilometer. "Ingen af os bor her jo," sagde han. "Og huset forfalder, hvis ingen passer det."
+
+Ida svarede ikke. Hun så ud på fjorden, der lå grå og flad bag de nøgne træer, og tænkte på alle de somre, hvor farfar havde stået på broen og råbt, at aftensmaden var klar, selv om den aldrig var klar, før han selv havde spist et par af kartoflerne.
+
+I weekenden kørte de derud for at rydde op. Kasper havde lånt en trailer og kom med sorte affaldssække og en liste. Han arbejdede sig metodisk gennem rummene: tøj til genbrug, papirer til skraldespanden, møbler til mægleren. Ida gik efter ham og tog ting op af sækkene igen. En kop uden hank. En stak gamle søkort. Et krus med farfars initialer, ridset med en kniv.
+
+"Du kan ikke beholde det hele," sagde Kasper til sidst. Der var noget træt i hans stemme, noget, hun ikke havde hørt før.
+
+"Det er ikke det," sagde hun. "Det er bare, at du gør det, som om det var hvem som helst."
+
+Han stod længe med en sæk i hånden. Så satte han sig på trappen, og hun så, at hans skuldre rystede. Hun havde ikke set ham græde, siden de var børn.
+
+"Nogen er nødt til at gøre det," sagde han, uden at se op. "Hvis jeg holder op med at lave lister, så ..."
+
+Han gjorde ikke sætningen færdig.
+
+Ida satte sig ved siden af ham. Fjorden var begyndt at blive blå, nu hvor skyerne drev væk. Efter et stykke tid rakte hun ham kruset med initialerne. Han tog det og lagde det ikke i sækken.
+---
+1 find | Hvornår foreslog Kasper at sælge huset?
+- Da de ryddede op i weekenden
++ Da de kørte fra begravelsen
+- Da de stod på broen ved fjorden
+- Da mægleren havde set huset
+@ Han sagde det allerede i bilen på vej fra begravelsen
+
+2 interpret | Hvad fortæller minderne om farfar på broen mest om Idas forhold til huset?
+- At hun mest husker farfar som en, der snød lidt
++ At huset er fuldt af gode minder for hende
+- At hun gerne vil bo i huset selv
+- At hun ikke husker særlig meget fra somrene i huset
+@ tænkte på alle de somre, hvor farfar havde stået på broen og råbt
+
+3 word | Hvad betyder "metodisk" i teksten?
+- Langsomt og forsigtigt
++ Efter en fast plan, trin for trin
+- Hurtigt og uden at tænke sig om først
+- Sammen med en anden
+@ Han arbejdede sig metodisk gennem rummene
+
+4 text | Gennem hvis øjne oplever læseren historien?
+- Kaspers
+- Farfars
++ Idas
+- En fortællers, der kender begges tanker
+@ Hun så ud på fjorden, der lå grå og flad bag de nøgne træer, og tænkte på
+
+5 combine | Hvad har kruset, kop uden hank og søkortene til fælles?
+- De er alle noget, Kasper vil beholde.
++ De er ikke meget værd, men minder om farfar.
+- De skal alle sælges sammen med huset.
+- De er alle gamle og ødelagte.
+@ En kop uden hank. En stak gamle søkort. Et krus med farfars initialer
+@ tænkte på alle de somre, hvor farfar havde stået på broen
+
+6 interpret | Hvad mener Ida med "som om det var hvem som helst"?
+- At Kasper behandler hende som en fremmed
++ At Kasper rydder op uden at vise følelser
+- At Kasper har glemt, hvem farfar var
+- At Kasper vil sælge huset til den første, der byder
+@ Det er bare, at du gør det, som om det var hvem som helst.
+
+7 interpret | Hvad forstår Ida, da Kasper sætter sig på trappen?
+- At han er træt af at arbejde
++ At listerne er hans måde at klare sorgen på
+- At han har fortrudt, at han ville sælge
+- At han vil have hende til at gøre resten af oprydningen alene
+@ Hvis jeg holder op med at lave lister, så ...
+
+8 combine | Hvad betyder det, at Kasper ikke lægger kruset i sækken?
+- At han har glemt sin liste
++ At han nu tillader sig at beholde et minde
+- At han vil give kruset til mægleren
+- At han giver Ida ret i, at de skal beholde det hele
+@ Han tog det og lagde det ikke i sækken.
+@ Du kan ikke beholde det hele
+
+9 combine | Hvordan ændrer vejret sig i historien, og hvad kan det betyde?
+- Det begynder at regne, ligesom de bliver uenige.
++ Det går fra regn til blå fjord, ligesom stemningen letter.
+- Det bliver mørkt, fordi de har ryddet op hele dagen.
+- Det er gråt hele tiden, fordi sorgen ikke går over.
+@ mens regnen trommede på taget
+@ Fjorden var begyndt at blive blå, nu hvor skyerne drev væk.
+
+10 text click | Klik på den sætning, hvor Ida giver Kasper et minde om farfar.
+@ Efter et stykke tid rakte hun ham kruset med initialerne.

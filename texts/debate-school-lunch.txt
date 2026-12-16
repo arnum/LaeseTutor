@@ -1,6 +1,7 @@
 title: Giv os mad i skolen
 genre: debate
 level: 1
+note: gratis skolemad til alle i Finland (siden 1948) og Sverige (lovfæstet 1997, udbredt længe før): almen viden, ikke slået op
 ---
 Af Amira, 8.a
 
@@ -48,23 +49,24 @@ Jeg håber, at politikerne lytter. Giv os mad i skolen. Så skal vi nok give jer
 - Danmark og Sverige
 @ I Sverige og Finland har alle elever fået gratis skolemad i mange år.
 
-5 combine | Hvad har lærerne i de lande oplevet?
+5 find | Hvad har lærerne i de lande oplevet?
 + Eleverne er roligere og koncentrerer sig længere.
 - Eleverne er gladere og får bedre karakterer.
 - Eleverne spiser også sundere derhjemme.
 - Eleverne kommer sjældnere for sent.
 @ eleverne er mere rolige og kan holde koncentrationen længere om eftermiddagen
 
-6 combine | Hvorfor mener Amira, at skolemad er mere retfærdigt?
+6 combine | Hvorfor er skolemad ifølge Amira mere retfærdigt for børn fra familier med lidt tid eller penge?
 + Alle får det samme, så ingen skammer sig.
 - Forældrene sparer penge til madpakker.
 - Alle elever skal spise på samme tid.
 - Skolen kan selv bestemme, hvad der er sundt.
+@ Nogle familier har ikke tid eller penge til at lave en god madpakke hver dag.
 @ Når alle får det samme at spise, er der ingen, der skal skamme sig over deres mad, og ingen, der går sultne rundt.
 
-7 find | Hvilke to modargumenter nævner Amira?
-+ At det er dyrt, og at det er forældrenes ansvar
-- At det er dyrt, og at eleverne ikke vil spise maden
+7 combine | Hvilke to modargumenter nævner Amira?
++ At det koster for meget, og at maden er forældrenes opgave
+- At det koster for meget, og at eleverne ikke vil spise maden
 - At det er forældrenes ansvar, og at madpakker er sundere
 - At det tager tid fra timerne, og at det er dyrt
 @ Nogle siger, at det er for dyrt.

@@ -1,6 +1,10 @@
 title: Fire dage er ikke nok
 genre: debate
-level: 3
+level: 2
+source: https://www.rand.org/pubs/research_reports/RRA373-1.html  (RAND 2021: firedagesuge, høj tilfredshed, eleverne gik fagligt mindre frem end med fem dage)
+source: https://www.edweek.org/leadership/the-4-day-school-week-what-research-shows-about-the-alternative-schedule/2026/04  (forskningen er blandet)
+source: https://newsroom.iza.org/en/archive/research/how-four-day-school-weeks-affect-student-achievement  (Thompson, Oregon: lavere resultater end med fem dage, især for lavindkomstelever i læsning)
+note: 'små portioner fordelt over tid' = spacing-effekten, almen forskningsviden
 ---
 Af Henrik Vestergaard, skoleleder
 
@@ -10,7 +14,7 @@ Det første problem er tiden. Eleverne skal stadig lære det samme. Hvis den sam
 
 Det andet problem er de elever, der har mest brug for skolen. For nogle er skolen det sted, hvor de får et ordentligt måltid, en voksen, der lytter, og ro til at lave lektier. For dem er en ekstra fridag ikke en gave. Den kan være en dag alene foran en skærm eller i et hjem med problemer.
 
-Tilhængerne henviser til forsøg i udlandet, hvor elever og lærere har været glade for ordningen. Men når man ser nærmere på resultaterne, er billedet blandet. Trivslen stiger ofte i starten, men nogle steder er de faglige resultater faldet, især for de svageste elever.
+Tilhængerne henviser til forsøg i udlandet, hvor elever og lærere har været glade for ordningen. Men når man ser nærmere på resultaterne, er billedet blandet. Trivslen er ofte høj, men flere undersøgelser viser, at eleverne lærer mindre, end de ville have gjort med fem skoledage, især elever fra familier med få penge.
 
 Jeg er enig i, at skoledagen skal blive bedre. Mere bevægelse, mere variation og færre spildte minutter. Men løsningen er at gøre de fem dage bedre, ikke at fjerne en af dem.
 ---
@@ -35,43 +39,45 @@ Jeg er enig i, at skoledagen skal blive bedre. Mere bevægelse, mere variation o
 - Fordi det er dem, eleverne har skrevet til ham om
 @ En ekstra fridag hver uge, mere tid til familien, til fritidsjob og til at slappe af.
 
-4 combine | Hvorfor mener Henrik, at en firedagesuge giver længere skoledage?
-+ Det samme stof skal klemmes ind på fire dage.
+4 combine | Hvorfor vil en firedagesuge ifølge Henrik forværre det, mange elever klager over i forvejen?
++ Der er lige så meget at nå, så hver dag bliver længere.
 - Lærerne skal bruge fridagen på at forberede sig.
 - Eleverne skal have mere bevægelse hver dag.
 - Lektierne skal laves i skolen i stedet.
-@ Hvis den samme mængde undervisning skal klemmes ind på fire dage, bliver hver skoledag længere.
+@ Eleverne skal stadig lære det samme.
+@ Og de lange skoledage er netop det, mange elever klager over i forvejen.
 
 5 find | Hvad siger forskningen i læring ifølge Henrik?
-+ Små portioner over tid giver mere end store.
++ Lidt ad gangen giver mere end meget på én gang.
 - Lange skoledage giver bedre resultater, hvis der er pauser.
 - Elever lærer mest, når de har en fridag midt i ugen.
 - Trivsel betyder mere for læring end antallet af timer.
 @ Forskning i læring peger på, at små portioner fordelt over tid giver mere, end store portioner på én gang.
 
 6 combine | Hvorfor er en ekstra fridag ikke en gave for nogle elever?
-+ Skolen giver dem mad, en voksen og ro.
++ De får mad, en voksen og ro i skolen.
 - De mister timer, de har brug for til de svære fag.
 - De skal passe søskende, når der ikke er skole.
 - De har for langt til et fritidsjob.
 @ For nogle er skolen det sted, hvor de får et ordentligt måltid, en voksen, der lytter, og ro til at lave lektier.
+@ For dem er en ekstra fridag ikke en gave.
 
 7 word | Hvad betyder det, at billedet er "blandet"?
 + At resultaterne både er gode og dårlige
 - At resultaterne er usikre, fordi forsøgene var små
-- At resultaterne er forskellige fra land til land
+- At resultaterne kun gælder for de svageste elever
 - At der er for få resultater til at sige noget
 @ er billedet blandet
 
 8 find | Hvad er der sket med de faglige resultater nogle steder i udlandet?
 - De er steget i starten og så faldet.
-+ De er faldet, især for de svageste.
++ De er lavere end med fem dage, især for de fattigste.
 - De er faldet, især for de dygtigste.
 - De er steget sammen med trivslen.
-@ nogle steder er de faglige resultater faldet, især for de svageste elever
+@ eleverne lærer mindre, end de ville have gjort med fem skoledage, især elever fra familier med få penge
 
-9 interpret | Hvad er Henriks egen løsning?
-+ At gøre de fem dage bedre
+9 find | Hvad er Henriks egen løsning?
++ At forbedre den skoleuge, vi allerede har
 - At prøve firedagesugen på nogle få skoler
 - At gøre fredagen til en kortere skoledag
 - At give flere lektier

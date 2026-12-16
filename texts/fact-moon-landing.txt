@@ -1,12 +1,16 @@
 title: Fodspor på Månen
 genre: fact
 level: 2
+source: https://www.guinnessworldrecords.com/world-records/66931-largest-tv-audience-space-event  (anslået 600 millioner tv-seere)
+source: https://www.nasa.gov/wp-content/uploads/static/history/SP-4214/ch9-5.html  (månevandringen varede 2 timer, 31 minutter og 40 sekunder)
+note: seertallet er et skøn; andre kilder siger 500-700 millioner
+note: Sputnik 1957, Gagarin 1961, Kennedys løfte 1961 og tolv mennesker på Månen til 1972 er almen historie, ikke slået op her
 ---
 Den 20. juli 1969 sad omkring 600 millioner mennesker foran deres fjernsyn. På de grynede billeder kunne de se en mand i hvid dragt klatre ned ad en stige og sætte foden på Månen. Manden hed Neil Armstrong, og han sagde de berømte ord: "Det er et lille skridt for et menneske, men et kæmpe spring for menneskeheden."
 
 ## Kapløbet
 
-Månelandingen var afslutningen på et kapløb mellem USA og Sovjetunionen. I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden, og i 1961 blev en sovjetisk kosmonaut det første menneske i rummet. USA's præsident John F. Kennedy lovede derfor samme år, at amerikanerne ville lande et menneske på Månen, før årtiet var omme.
+Månelandingen var afslutningen på et kapløb mellem USA og Sovjetunionen. I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden. I 1961 blev en sovjetisk kosmonaut det første menneske i rummet. USA's præsident John F. Kennedy lovede derfor samme år, at amerikanerne ville lande et menneske på Månen, før årtiet var omme.
 
 ## Rejsen
 
@@ -18,12 +22,14 @@ På Månen er der ingen luft og derfor heller ingen vind eller regn. De fodspor,
 
 Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. Men nu planlægger USA og andre lande at sende mennesker tilbage, og denne gang er målet at bygge en station, hvor man kan bo i længere tid.
 ---
-1 find | Hvornår landede de første mennesker på Månen?
-- Den 20. juli 1961
-+ Den 20. juli 1969
-- Den 20. juli 1957
-- Den 20. juli 1972
+1 combine | Hvor mange år gik der fra Kennedys løfte, til det blev opfyldt?
+- Fire år
++ Otte år
+- Tolv år
+- Femten år
 @ Den 20. juli 1969
+@ I 1961 blev en sovjetisk kosmonaut det første menneske i rummet
+@ Kennedy lovede derfor samme år
 
 2 find | Hvor mange mennesker så med i fjernsynet?
 - Omkring 60 millioner
@@ -33,7 +39,7 @@ Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. M
 @ omkring 600 millioner mennesker
 
 3 word | Hvad betyder "grynede" billeder?
-+ Utydelige billeder med små prikker
++ Billeder, der er utydelige og prikkede
 - Billeder i sort og hvid
 - Billeder, der hakker
 - Billeder taget langt væk fra
@@ -44,7 +50,8 @@ Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. M
 - Amerikanerne ville finde ud af, hvad Månen var lavet af.
 - Sovjetunionen havde planer om at lande på Månen samme år.
 - Han ville vise, at USA havde verdens største raket.
-@ I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden, og i 1961 blev en sovjetisk kosmonaut det første menneske i rummet.
+@ I 1957 havde Sovjetunionen sendt den første satellit i kredsløb om Jorden. I 1961 blev en sovjetisk kosmonaut det første menneske i rummet.
+@ Kennedy lovede derfor samme år
 
 5 word | Hvad betyder "før årtiet var omme"?
 + Før de ti år var gået
@@ -55,7 +62,7 @@ Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. M
 
 6 find | Hvad lavede Michael Collins, mens de andre var på Månen?
 - Han tog billeder fra stigen ved landingsfartøjet.
-+ Han blev i rumskibet, der kredsede om Månen.
++ Han ventede i kredsløb om Månen.
 - Han fulgte landingen fra kontrolrummet på Jorden.
 - Han samlede sten nær landingsstedet.
 @ blev den tredje, Michael Collins, i rumskibet, der kredsede om Månen
@@ -67,11 +74,11 @@ Frem til 1972 gik i alt tolv mennesker på Månen. Siden har ingen været der. M
 - Cirka seks timer
 @ i cirka to en halv time
 
-8 combine | Hvorfor er fodsporene der sandsynligvis stadig?
-+ Der er ingen vind eller regn.
-- Ingen har været på Månen siden 1972.
+8 find | Hvorfor er fodsporene der sandsynligvis stadig?
++ Der er intet vejr, der kan slette dem.
+- Astronauterne dækkede dem til, før de rejste.
 - Månens støv er hårdt som beton.
-- Landingsstedet er fredet.
+- Astronauterne trådte dybt ned i støvet.
 @ På Månen er der ingen luft og derfor heller ingen vind eller regn.
 
 9 interpret | Hvad mente Armstrong med "et kæmpe spring for menneskeheden"?

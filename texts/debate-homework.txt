@@ -1,6 +1,8 @@
 title: Lad lektierne blive i skolen
 genre: debate
 level: 2
+note: 'lektier gør forskellen mellem eleverne større' er skribentens påstand, ikke slået op
+source: https://doi.org/10.3102/00346543076001001  (Cooper m.fl. 2006: næsten ingen effekt af lektier for de yngste, nogen effekt for de ældste)
 ---
 Af Morten Lind, far til to skolebørn
 
@@ -24,7 +26,7 @@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 @ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 
 2 find | Hvad siger forskningen ifølge forfatteren om lektier til de mindste elever?
-+ De har næsten ingen effekt.
++ De gør næppe en forskel for dem.
 - De virker kun, hvis forældrene hjælper.
 - De virker godt.
 - De gør forskellen mellem eleverne mindre.
@@ -32,7 +34,7 @@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 
 3 find | Hvornår kan lektier have en effekt for de ældste elever?
 - Hvis forældrene har tid til at hjælpe
-+ Hvis opgaverne er gode og ikke for mange
++ Hvis der er få, men gode opgaver
 - Hvis de laves i en lektiecafé
 - Hvis eleverne selv vælger dem
 @ men kun hvis opgaverne er gode og ikke for mange
@@ -46,14 +48,15 @@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 @ Nogle børn har forældre, der har tid, overskud og viden til at hjælpe. Andre har ikke.
 
 5 combine | Hvordan svarer forfatteren på argumentet om, at eleverne skal lære at arbejde selvstændigt?
-+ Enig, men det kan læres lige så godt i skolen.
++ Han er enig, men det kan læres lige så godt i skolen.
 - Han er uenig: børn lærer ikke selvstændighed af lektier.
 - Han er enig og vil derfor beholde nogle lektier.
 - Han mener, at selvstændighed læres bedst i fritiden.
-@ Det er jeg enig i. Men det kan de lære lige så godt i skolen
+@ Det er jeg enig i.
+@ Men det kan de lære lige så godt i skolen
 
 6 interpret | Hvorfor begynder teksten med scenen ved køkkenbordet?
-+ Så læseren genkender problemet
++ For at få læseren til at genkende problemet fra sin egen hverdag
 - For at vise, at datterens matematikopgaver er for svære
 - For at vise, at forfatteren selv har opgivet at hjælpe
 - For at vise, at lektierne tager for lang tid om aftenen
@@ -74,9 +77,9 @@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 @ der har tid, overskud og viden til at hjælpe
 
 9 interpret | Hvad mener forfatteren med, at fritid "ikke er spildtid"?
-+ At fritiden også er vigtig for børn
++ At tid uden skole også er med til at forme børn
 - At børn lærer mere i fritiden end i skolen
-- At fritid er spild af tid
+- At fritiden er vigtigere end skolen
 - At kedsomhed skal undgås, så tiden ikke spildes
 @ Det er ikke spildtid.
 

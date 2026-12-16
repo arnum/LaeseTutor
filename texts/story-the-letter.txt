@@ -1,0 +1,94 @@
+title: Brevet i kommoden
+genre: story
+level: 3
+note: Frimærket er udenlandsk, så den unge dronning passer med et brev fra før ca. 1975 (danske frimærker viste kong Frederik 9. indtil 1972).
+---
+Brevet lå i den nederste skuffe i mormors kommode, under en stak duge, der lugtede af lavendel og loft. Konvolutten var gulnet og havde et frimærke fra et andet land med en dronning, der så meget ung ud. Den var adresseret til mormor, men ikke med hendes efternavn. Det var hendes pigenavn.
+
+"Skal vi ikke bare smide det ud?" spurgte mor fra døråbningen. Hun havde sagt det samme om alt i lejligheden i to dage, og hendes stemme var blevet tynd af det.
+
+Selma vendte konvolutten. Den var aldrig blevet åbnet.
+
+Hun vidste ikke, hvorfor hun puttede den i lommen i stedet for i sækken. Måske var det frimærket. Måske var det, at mormor havde gemt den i over halvtreds år uden at læse den, og at det måtte betyde noget, uden at Selma kunne sige hvad.
+
+Om aftenen sad hun længe med den på sengen. Hun kunne åbne den. Ingen ville vide det. Afsenderen var sikkert også død, og mormor var begravet for en uge siden. Alligevel føltes det forkert, som at læse en dagbog, man har fundet i en andens taske.
+
+Hun tænkte på mormor, der altid havde sagt, at man ikke skal grave i det, der er lagt til side. Selma havde troet, at det handlede om havearbejde.
+
+Næste morgen gav hun mor brevet. Mor så længe på navnet på konvolutten, og noget i hendes ansigt flyttede sig.
+
+"Jeg kendte ikke det navn," sagde hun stille. "Jeg mener, jeg vidste godt, hun hed det engang. Men jeg har aldrig set det skrevet."
+
+De sad ved køkkenbordet med brevet imellem sig. Ingen af dem rakte ud efter det. Til sidst rejste mor sig og lagde det tilbage i skuffen, under dugene, og skubbede skuffen langsomt i.
+
+"Hun bestemte selv," sagde hun. Selma nikkede. Det var første gang i to dage, at mor ikke lød træt.
+---
+1 find | Hvor fandt Selma brevet?
+- I en sæk med affald
++ I en dugskuffe
+- I mormors dagbog
+- I en kasse på loftet
+@ Brevet lå i den nederste skuffe i mormors kommode
+
+2 combine | Hvad var mærkeligt ved konvolutten?
+- Den var skrevet med mormors egen håndskrift og aldrig sendt.
++ Den var uåbnet og sendt til mormors pigenavn.
+- Den havde intet frimærke og ingen afsender.
+- Den var åbnet og lukket igen mange gange.
+@ Det var hendes pigenavn.
+@ Den var aldrig blevet åbnet.
+
+3 interpret | Hvad fortæller det om mor, at hendes stemme "var blevet tynd"?
+- At hun har talt så meget, at hun er ved at blive hæs
++ At de to dage i lejligheden har slidt hende op
+- At hun er vred på Selma
+- At hun ikke kan lide mormors ting
+@ hendes stemme var blevet tynd af det
+
+4 word | Hvad betyder "pigenavn" i teksten?
+- Et kælenavn fra barndommen
++ Efternavnet fra før brylluppet
+- Et navn, man kun bruger, når man skriver breve
+- Navnet på en veninde
+@ Det var hendes pigenavn.
+
+5 interpret | Hvorfor føles det forkert for Selma at åbne brevet?
+- Fordi hun er bange for, hvad der står i det
++ Fordi brevet er mormors private sag
+- Fordi mor har forbudt hende at åbne det
+- Fordi hun ikke kan læse den gamle håndskrift
+@ som at læse en dagbog, man har fundet i en andens taske
+
+6 combine | Hvad forstår Selma nu ved mormors ord om ikke at "grave i det, der er lagt til side"?
+- At mormor kun talte om at passe sin have
++ At ordene også handlede om det, mormor holdt for sig selv
+- At mormor ville have hjælp i haven
+- At mormor ikke kunne lide gamle ting
+@ man ikke skal grave i det, der er lagt til side
+@ Selma havde troet, at det handlede om havearbejde.
+
+7 interpret | Hvad betyder det, at "noget i hendes ansigt flyttede sig"?
+- At mor bliver sur
++ At mor bliver berørt af noget, hun ikke havde ventet
+- At mor er ved at grine
+- At mor bliver flov over at have glemt mormors navn
+@ noget i hendes ansigt flyttede sig
+
+8 find order | Sæt begivenhederne i rækkefølge.
+= Selma finder brevet under dugene.
+= Selma tager brevet med i sin lomme.
+= Selma giver mor brevet.
+= Mor lægger brevet tilbage i skuffen.
+
+9 interpret | Hvad mener mor med "Hun bestemte selv"?
+- At mormor bestemte alt i familien
++ At de vil respektere mormors valg
+- At mormor selv havde skrevet brevet
+- At mor er vred over mormors hemmelighed
+@ Hun bestemte selv
+
+10 text | Hvad handler historien mest om?
+- Om at finde ud af, hvem der skrev et gammelt brev
++ Om at respektere, at et menneske havde noget for sig selv
+- Om at rydde op efter en begravelse så hurtigt som muligt
+- Om at en familie bør kende hinandens hemmeligheder

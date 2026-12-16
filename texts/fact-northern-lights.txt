@@ -1,6 +1,10 @@
 title: Når himlen danser
 genre: fact
 level: 2
+source: https://www.mpg.de/27066456/new-clues-on-the-origin-of-red-auroras  (grønt fra ilt ved ca. 100 km, rødt fra ilt ved ca. 300 km)
+source: https://www.dlr.de/en/research-and-transfer/featured-topics/space-weather/the-aurora-a-spectacular-display-in-polar-skies  (grønt nordlys i 100-120 km; kvælstof giver blå og violette farver)
+source: https://videnskab.dk/rummet/nordlys-i-maj-2024-var-maaske-det-vildeste-i-500-aar/  (nordlys over Danmark i maj 2024)
+note: 'mellem 100 og 300 kilometer' er afrundet; nordlys kan nå højere op
 ---
 En kold vinternat i Nordnorge kan himlen pludselig blive fyldt med grønne bølger af lys, der flytter sig som gardiner i vinden. Det er nordlys, og det er et af naturens smukkeste syn. Men hvad er det egentlig, man ser?
 
@@ -41,12 +45,13 @@ Vil du selv se nordlys, så find et mørkt sted væk fra byens lys, og hold øje
 - 30 til 100 kilometer over jorden
 @ mellem 100 og 300 kilometer over jorden
 
-4 find | Hvad giver det grønne lys?
-+ Ilt
-- Kvælstof
-- Solvinden
-- Brint
-@ Ilt giver det grønne lys
+4 combine | Hvorfor ses nordlys oftest i Nordnorge, på Island og i Grønland?
++ Fordi partiklerne kan slippe ind i luften nær polerne
+- Fordi ilten kun lyser grønt så langt mod nord
+- Fordi solvinden kun rammer den nordlige halvkugle
+- Fordi magnetfeltet holder partiklerne væk dér
+@ omkring de magnetiske poler kan nogle af partiklerne trænge ind i atmosfæren
+@ Nordlys ses oftest i et bælte omkring polerne
 
 5 find order | Sæt trinnene i den rækkefølge, de sker.
 = Solen sender ladede partikler ud.
@@ -68,10 +73,11 @@ Vil du selv se nordlys, så find et mørkt sted væk fra byens lys, og hold øje
 - Det var en usædvanligt mørk og klar nat over hele landet.
 - Magnetfeltet var svagere end normalt over Danmark.
 - Solen var i den rolige del af sin cyklus på 11 år.
-@ Så kan nordlyset ses langt længere mod syd, også i Danmark. Det skete blandt andet i maj 2024
+@ Så kan nordlyset ses langt længere mod syd, også i Danmark.
+@ Det skete blandt andet i maj 2024
 
 8 find | Hvad hedder fænomenet på den sydlige halvkugle?
-- Polarlys
+- Antarktislys
 + Sydlys
 - Solstorm
 - Sydpolslys

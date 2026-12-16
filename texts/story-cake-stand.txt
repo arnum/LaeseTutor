@@ -1,8 +1,8 @@
 title: Boden ved indgangen
 genre: story
-level: 3
+level: 2
 ---
-Det var Noahs idé, at klassen skulle sælge kager til skolens forårsmarked for at tjene penge til lejrturen. Han havde stået op foran hele klassen og lovet, at de kunne tjene mindst tre tusind kroner. Alle havde klappet. Nu var det lørdag morgen, og Noah stod alene bag et bord med fire kager, en kasse kaffe og et skilt, der var faldet ned to gange.
+Det var Noahs idé, at klassen skulle sælge kager til skolens forårsmarked for at tjene penge til lejrturen. Han havde stået op foran hele klassen og lovet, at de kunne tjene mindst tre tusind kroner. Alle havde klappet. Nu var det lørdag morgen, og Noah stod alene bag et bord med fire kager, en termokande kaffe og et skilt, der var faldet ned to gange.
 
 "Hvor er alle de andre?" spurgte hans mor, der havde kørt ham derhen.
 
@@ -33,7 +33,7 @@ Noah vidste ikke helt, om det var en ros. Men han besluttede, at det var det.
 - For at vise, at klassen var uenig med Noah
 + For at vise kontrasten til, at ingen mødte op
 - For at vise, at klassen var meget høflig over for læreren
-- For at vise, at Noah var bedst til matematik
+- For at vise, at Noah havde forberedt sin tale godt
 @ Alle havde klappet.
 
 3 find | Hvor mange stykker kage solgte Noah den første time?
@@ -61,12 +61,12 @@ Noah vidste ikke helt, om det var en ros. Men han besluttede, at det var det.
 - At hun var meget træt
 + At hun gjorde det helt naturligt og sikkert
 - At hun ikke vidste, hvad hun skulle gøre
-- At hun var vant til at sælge vafler på markeder hver weekend
+- At hun havde solgt kager på mange markeder før
 @ som om hun aldrig havde lavet andet
 
 7 combine | Hvorfor kom der kø ved klassens bod?
 - Fordi 8.B's bod lukkede tidligt
-+ Fordi flere fra klassen kom, og Olivers skæve kage fik folk til at stoppe
++ Fordi de andre kom og fik folk til at stoppe op
 - Fordi Noah satte priserne ned
 - Fordi Noahs bedstemor fortalte alle om boden
 @ så skæv, at folk stoppede op for at grine af den
@@ -79,12 +79,13 @@ Noah vidste ikke helt, om det var en ros. Men han besluttede, at det var det.
 - 840 kr.
 @ Det blev 1.840 kr.
 
-9 interpret | Hvad mener Asta med sit svar til Noah?
+9 combine | Hvad mener Asta med sit svar, når man tænker på, hvordan dagen begyndte?
 - At Noah burde skamme sig over sit løfte
-+ At problemet var, at de andre kom for sent, ikke Noahs løfte
-- At de burde have solgt vafler i stedet
-- At hun selv ville have lovet mere
++ At det var de andre, der svigtede, ikke Noahs løfte
+- At Noah havde lovet mere, end klassen kunne nå
+- At Noah selv kom for sent til boden
 @ Du lovede ikke for meget. Du var bare den eneste, der mødte til tiden.
+@ Noah stod alene bag et bord med fire kager
 
 10 text click | Klik på den sætning, der viser, at Noah vælger at tage Astas ord positivt.
 @ Men han besluttede, at det var det.

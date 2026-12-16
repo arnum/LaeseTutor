@@ -17,10 +17,10 @@ En aften i november sendte han selv en besked. Han havde aldrig gjort det før. 
 Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
 ---
 1 find | Hvad handlede mormorens første beskeder om?
-- Om hendes helbred og lægebesøg
-+ Om fugle, naboens hund og en opskrift
+- Om fuglene og hukommelsesklinikken
++ Om fugle, hunden ved siden af og madlavning
 - Om Jonas' far, da han var barn
-- Om skolen, Jonas' lektier og hvad han havde lavet i weekenden
+- Om Jonas' mor og om, hvad de skulle lave i juleferien
 @ Lange, snakkende beskeder om fuglene på foderbrættet, om naboens hund, om en opskrift
 
 2 interpret | Hvad fortæller det, at Jonas lyttede "halvt opmærksom, med lyden skruet ned"?
@@ -53,18 +53,19 @@ Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
 - En plads på et plejehjem
 @ Hun brugte ord som udredning og hukommelsesklinik
 
-6 find | Hvad handlede beskederne om i oktober?
-- Om opskrifter
-+ Om fuglene
-- Om naboens hund
-- Om Jonas' far
-@ Til sidst kom der kun én om ugen, og den handlede altid om fuglene.
+6 interpret | Hvor sikker er historien på, hvorfor Jonas gemmer beskederne?
+- Sikker, for Jonas siger det selv til mormor
++ Usikker, for Jonas ved det ikke helt selv
+- Sikker, for mor forklarer det i køkkenet
+- Usikker, for beskederne er blevet slettet
+@ Han vidste ikke helt, hvorfor han gjorde det. Måske var det
 
-7 combine | Hvorfor begynder Jonas måske at gemme beskederne?
+7 combine | Hvorfor begynder Jonas at gemme beskederne, som han før lyttede til med lyden skruet ned?
 - Fordi hans mor beder ham om det
 - Fordi han vil vise dem til lægen
 + Fordi han er bange for at glemme hendes stemme
-- Fordi han vil lave en film om hende til hendes næste fødselsdag
+- Fordi han vil kunne svare på dem, når han får tid i weekenden
+@ halvt opmærksom, med lyden skruet ned
 @ Måske var det, fordi han havde opdaget, at han ikke længere kunne huske, hvordan hendes stemme lød, før den var blevet langsom.
 
 8 interpret | Hvad betyder det, at Jonas har købt solsikkekerner til sit eget vindue?
@@ -75,9 +76,9 @@ Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
 @ og om at han havde købt en pose solsikkekerner til sit eget vindue
 
 9 interpret | Hvad betyder den sidste sætning for historien?
-- At mormor er blevet rask igen
+- At mormor husker bedre, når det er Jonas, der sender beskeder
 - At Jonas ikke længere er bange
-+ At Jonas' besked nåede hende, i hvert fald for en stund
++ At mormor for en stund var helt til stede over for Jonas
 - At beskederne stopper helt nu
 @ Det var kort, og hun sagde hans navn rigtigt.
 
@@ -85,4 +86,4 @@ Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
 + Som det, der binder Jonas og mormor sammen til sidst
 - Som en forklaring på mormors sygdom
 - Som et tegn på, at det er forår
-- Som noget, Jonas er bange for
+- Som det eneste, mormor stadig kan huske

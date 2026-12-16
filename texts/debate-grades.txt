@@ -1,6 +1,7 @@
 title: Karakterer gør os ikke klogere
 genre: debate
 level: 3
+source: https://doi.org/10.1111/j.2044-8279.1988.tb00874.x  (Butler 1988: kun kommentarer giver mere læring end kommentarer plus karakter)
 ---
 Af Freja, 9.b
 
@@ -10,12 +11,12 @@ Mit første argument handler om læring. Når jeg får et 7-tal, ved jeg ikke, h
 
 Mit andet argument handler om trivsel. Rigtig mange unge føler et stort præstationspres, og tallet følger os overalt. Vi sammenligner os med hinanden, og nogle får ondt i maven, før de får en opgave tilbage. Jeg kender elever, der hellere vil lade være med at aflevere end risikere et dårligt tal.
 
-Nogle vil sige, at karakterer forbereder os på livet, hvor vi også bliver vurderet. Men vi er 14 og 15 år. Vi skal først lære at lære, og så kan vi blive målt bagefter. Andre siger, at karakterer motiverer. Det gør de måske for dem, der i forvejen får høje karakterer. Men for mange andre virker de modsat.
+Nogle vil sige, at karakterer forbereder os på livet, hvor vi også bliver vurderet. Men vi er 15 og 16 år. Vi skal først lære at lære, og så kan vi blive målt bagefter. Andre siger, at karakterer motiverer. Det gør de måske for dem, der i forvejen får høje karakterer. Men for mange andre virker de modsat.
 
 Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have det at vide på en måde, der hjælper os videre.
 ---
 1 find | Hvad vil Freja have?
-+ Ingen karakterer, undtagen ved afgangsprøverne
++ At karaktererne afskaffes, undtagen ved afgangsprøverne
 - At alle karakterer afskaffes, også ved afgangsprøverne
 - At karaktererne kun gives ved afslutningen af hvert skoleår
 - At eleverne selv vælger, om de vil have karakter
@@ -50,23 +51,23 @@ Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have de
 - At skulle sammenligne sig med andre
 @ føler et stort præstationspres
 
-6 combine | Hvilket eksempel giver Freja på, at karakterer kan skade trivslen?
+6 find | Hvilket eksempel giver Freja på, at frygten for et dårligt tal kan få elever til at give op?
 + Nogle afleverer hellere ikke end at få et dårligt tal.
 - Nogle elever sammenligner deres tal i frikvarteret.
 - Nogle elever får ondt i maven før prøverne.
 - Nogle elever snyder for at få bedre karakterer.
 @ Jeg kender elever, der hellere vil lade være med at aflevere end risikere et dårligt tal.
 
-7 find | Hvilke to modargumenter nævner Freja?
-+ At de forbereder til livet og motiverer
-- At de er retfærdige, og at de motiverer
-- At de forbereder til livet, og at forældrene vil have dem
+7 combine | Hvilke to modargumenter nævner Freja?
++ At de gør os klar til voksenlivet, og at de giver lyst til at yde
+- At de gør os klar til voksenlivet, og at de er retfærdige
+- At de giver lyst til at yde, og at forældrene vil have dem
 - At de gør det let at sammenligne elever, og at de motiverer
 @ Nogle vil sige, at karakterer forbereder os på livet
 @ Andre siger, at karakterer motiverer.
 
 8 interpret | Hvordan svarer Freja på, at karakterer motiverer?
-+ Måske for de dygtigste, men ikke for mange andre.
++ Hun siger, at de mest motiverer de dygtigste.
 - Hun siger, at ingen bliver motiveret af et tal.
 - Hun er enig, men mener, at trivslen er vigtigere.
 - Hun siger, at feedback motiverer endnu mere.
@@ -79,5 +80,5 @@ Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os. Vi skal bare have de
 - Ændres
 @ skal afskaffes
 
-10 text click | Klik på den sætning, hvor Freja gør det klart, at hun ikke er imod at vide, hvordan man klarer sig.
+10 text click | Klik på den sætning, hvor Freja siger, hvad hun ikke mener.
 @ Jeg siger ikke, at vi ikke skal vide, hvordan vi klarer os.

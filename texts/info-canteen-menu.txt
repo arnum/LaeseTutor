@@ -52,26 +52,27 @@ Har du ønsker til menuen? Læg en seddel i den grønne kasse ved udgangen. Hver
 - 38 kr.
 @ Tomatsuppe med brød, 25 kr.
 
-3 combine | Hvilken dag er retten vegansk?
+3 find | Hvilken dag er retten vegansk?
 - Mandag
 - Tirsdag
 + Onsdag
 - Torsdag
 @ Suppen er vegansk.
 
-4 combine | Hvilken dag skal man passe på, hvis man ikke tåler nødder?
+4 find | Hvilken dag skal man passe på, hvis man ikke tåler nødder?
 + Mandag
 - Tirsdag
 - Onsdag
 - Torsdag
 @ Indeholder gluten og nødder (pesto).
 
-5 find | Hvad koster fredagsbuffeten?
-- 35 kr.
+5 combine | Hvad koster fredagsbuffeten med et stykke frugt til?
+- 45 kr.
 + 40 kr.
 - 38 kr.
-- Den er gratis.
+- 35 kr.
 @ Vælg tre ting fra disken, 40 kr.
+@ Frugt er altid gratis om fredagen.
 
 6 combine | Hvad koster en fuldkornsbolle med ost og et stykke frugt om tirsdagen?
 - 15 kr.
@@ -81,11 +82,11 @@ Har du ønsker til menuen? Læg en seddel i den grønne kasse ved udgangen. Hver
 @ Fuldkornsbolle med ost, 15 kr.
 @ Frugt, 5 kr.
 
-7 find | Hvordan kan man ikke betale?
+7 find | Hvilken betaling tager kantinen ikke imod?
 - Med elevkort
 - Med MobilePay
 + Med kontanter
-- Med både elevkort og MobilePay
+- Med MobilePay efter klokken 12
 @ Vi tager ikke imod kontanter.
 
 8 word | Hvad betyder det at lave mad "fra bunden"?

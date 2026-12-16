@@ -1,6 +1,9 @@
 title: Det lille dyr, der ikke vil dø
 genre: fact
 level: 2
+source: https://www.esa.int/Our_Activities/Human_Spaceflight/Research/Tiny_animals_survive_exposure_to_space  (FOTON-M3, september 2007: tørrede bjørnedyr i rummet; lufttomheden var ikke et problem; selve missionen varede 12 dage)
+source: https://cordis.europa.eu/article/id/29839-water-bears-survive-space-environment-study-shows  (Jönsson m.fl. 2008, Current Biology: 10 dages udsættelse; lufttomhed alene klarede de; høj dødelighed med solens stråling, men nogle overlevede og fik unger)
+note: tålegrænserne (næsten -273 grader, over 100 grader kort tid, stråling) og 'over tusind arter' er almen zoologi, ikke slået op her
 ---
 Hvis du tager en klump mos fra et tag og lægger den i vand, er der en god chance for, at du med et mikroskop kan finde et af verdens sejeste dyr: bjørnedyret.
 
@@ -14,7 +17,7 @@ Som en tørret tønde kan bjørnedyret tåle kulde ned til næsten minus 273 gra
 
 ## En tur i rummet
 
-I 2007 sendte forskere tørrede bjørnedyr med en satellit ud i rummet. Her var de udsat for rummets kulde, lufttomhed og stråling fra solen i ti dage. Da de kom tilbage til jorden og fik vand, vågnede mange af dem op igen. Nogle fik endda unger bagefter.
+I 2007 sendte forskere tørrede bjørnedyr med en satellit ud i rummet. Her var de i ti dage udsat for rummets kulde og lufttomhed, og nogle af dem også for solens stråling. Da de kom tilbage til jorden og fik vand, vågnede de fleste op igen. Lufttomheden klarede de fint, men kun få af dem, der fik solens fulde stråling, overlevede. Nogle fik endda unger bagefter.
 
 Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskytter deres celler, kan man måske en dag bruge det til at opbevare medicin uden køleskab.
 ---
@@ -25,15 +28,15 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 - To millimeter
 @ sjældent mere end en halv millimeter lange
 
-2 find | Hvor kan man finde bjørnedyr ifølge teksten?
-+ I mos, i havet, på bjerge og i isen
+2 find | Hvilke steder nævner teksten, hvor bjørnedyr lever?
++ I havet, på land og på isen ved Sydpolen
 - I mos, i jord og i ferskvand
 - På tage, i træer og i ørkenen
 - I havet, i søer og i varme kilder
 @ i mos, i havet, på bjerge og i isen på Antarktis
 
-3 combine | Hvorfor hedder dyret bjørnedyr?
-+ Det ligner en lille bjørn.
+3 find | Hvorfor hedder dyret bjørnedyr?
++ Det ser ud som en bitte bjørn.
 - Det går i hi ligesom en bjørn, når det bliver koldt.
 - Det er lige så stærkt som en bjørn i forhold til sin størrelse.
 - Det lever de samme kolde steder som isbjørne.
@@ -53,20 +56,21 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 - At kroppen næsten bliver frosset
 @ stofskiftet går næsten i stå
 
-6 find | Hvor koldt kan et tørret bjørnedyr tåle?
-- Minus 100 grader
-- Næsten minus 173 grader
-+ Næsten minus 273 grader
-- Minus 73 grader
-@ kulde ned til næsten minus 273 grader
+6 combine | Hvad skal der til, for at et bjørnedyr kan tåle ekstrem kulde?
+- At det er vådt og kan bevæge sig
+- At det har spist meget først
++ At det er udtørret og har gemt benene
+- At det er i lufttomhed
+@ Når mosset tørrer ud, trækker bjørnedyret benene ind og ruller sig sammen til en lille tønde.
+@ Som en tørret tønde kan bjørnedyret tåle kulde ned til næsten minus 273 grader
 
 7 combine | Hvad viste forsøget i rummet?
-+ At mange overlevede ti dage i rummet.
++ At mange tålte turen og kom til live igen.
 - At bjørnedyr kan leve og få unger i rummet.
-- At kun de bjørnedyr, der var beskyttet mod solen, overlevede.
+- At bjørnedyrene klarede solens stråling bedre end lufttomheden.
 - At bjørnedyr kan klare rummet i årevis.
 @ i ti dage
-@ vågnede mange af dem op igen
+@ vågnede de fleste op igen
 
 8 word | Hvad betyder "lufttomhed"?
 + At der ikke er nogen luft
@@ -76,7 +80,7 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 @ lufttomhed
 
 9 interpret | Hvorfor er forskerne interesserede i bjørnedyr?
-+ De kan måske lære at opbevare medicin uden køleskab.
++ De vil finde en måde at holde medicin frisk uden køl.
 - De vil finde ud af, om der kan være liv på andre planeter.
 - De vil bruge dem til at måle stråling i rummet.
 - De vil finde ud af, hvordan de kan leve så længe.

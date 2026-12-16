@@ -74,7 +74,11 @@ function dataExport() {
   return out;
 }
 
+// The app runs from a local server (the developer's): only there may the artificial history (fake.js) exist
+const LOCAL_DEV = typeof location !== "undefined" && /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+
 // An import joins the file's rounds and drills with those here, each once (by id). Returns how many were new.
+// Artificial records (fake: true) come in only on a local server, so they can never reach the real history.
 function dataImport(d) {
   if (!d || d.app !== "LaeseTutor") throw new Error("Filen er ikke en eksport fra LæseTutor.");
   if ((d.dataV || 0) > DATA_V) throw new Error("Filen er fra en nyere udgave af appen. Genindlæs siden først.");
@@ -84,11 +88,19 @@ function dataImport(d) {
     if (!e || !Array.isArray(d[e])) continue;
     const here = store.get(k, []),
       ids = new Set(here.map((x) => x.id));
-    const add = d[e].filter((x) => x && x.id && !ids.has(x.id));
+    const add = d[e].filter((x) => x && x.id && !ids.has(x.id) && (LOCAL_DEV || !x.fake));
     store.set(k, here.concat(add).sort((a, b) => a.start - b.start));
     added[k] = add.length;
   }
   return added;
+}
+
+// The artificial records here (fake.js), how many; and removing them, leaving the real ones
+function dataFake() {
+  return ["rounds", "drills"].reduce((n, k) => n + store.get(k, []).filter((x) => x.fake).length, 0);
+}
+function dataDropFake() {
+  for (const k of ["rounds", "drills"]) store.set(k, store.get(k, []).filter((x) => !x.fake));
 }
 
 function dataReset() {

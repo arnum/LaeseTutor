@@ -1,6 +1,8 @@
 title: Løgnen
 genre: story
 level: 2
+note: Der ligger tankstationer på Walt Disney Worlds område (bl.a. ved Magic Kingdom), men ikke inde i selve parkerne; derfor "inde i".
+source: https://www.wdwinfo.com/Transportation/gasstations.htm  (tankstationer på Disneys område, uden for parkerne)
 ---
 Det startede som en lille løgn. Da de andre i klassen fortalte om deres sommerferie, sagde Viktor, at han havde været i Florida. Han havde været hos sin moster i Vejle.
 
@@ -8,13 +10,13 @@ Det var bare en sætning. Han havde ikke planlagt den. Men alle kiggede på ham,
 
 Om aftenen googlede han Florida. Han lærte, at der var alligatorer i sumpene, og at det regnede næsten hver eftermiddag om sommeren. Han lærte navnene på forlystelserne. Næste dag kunne han fortælle om dem, som om han havde siddet i dem.
 
-Det mærkelige var, at det blev lettere. Hver gang nogen spurgte, havde han flere detaljer. Han fortalte om en alligator, der havde ligget lige ved siden af en parkeringsplads. Om en tordenbyge så voldsom, at de måtte søge ly i en tankstation ved forlystelsesparken. Folk lyttede. Det havde de ikke gjort før.
+Det mærkelige var, at det blev lettere. Hver gang nogen spurgte, havde han flere detaljer. Han fortalte om en alligator, der havde ligget lige ved siden af en parkeringsplads. Om en tordenbyge så voldsom, at de måtte søge ly i en tankstation inde i forlystelsesparken. Folk lyttede. Det havde de ikke gjort før.
 
 Men det blev også tungere. Han kunne ikke invitere nogen hjem, for så ville de se, at der ikke var nogen souvenirs. Han blev nervøs, hver gang hans mor talte med andre forældre.
 
 En dag i december kom Frederik hen til ham i frikvarteret.
 
-– Min fætter bor i Orlando, sagde han. Han siger, at der ikke er nogen tankstation ved den park, du snakkede om.
+– Min fætter bor i Orlando, sagde han. Han siger, at der ikke er nogen tankstation inde i den park, du snakkede om.
 
 Viktor mærkede, hvordan det blev varmt i ansigtet. Han kunne fortsætte. Han kunne sige, at Frederiks fætter tog fejl. Han havde svaret klar.
 
@@ -41,6 +43,7 @@ De stod lidt. Så begyndte de begge at grine.
 - Han troede, at Disney World lå i Vejle.
 - Frederik havde selv været der og spurgte ind.
 @ Han havde ikke planlagt den. Men alle kiggede på ham
+@ sagde Viktor, at han havde været i Florida
 
 3 find | Hvordan fandt Viktor ud af noget om Florida?
 + Han googlede det.
@@ -65,13 +68,13 @@ De stod lidt. Så begyndte de begge at grine.
 
 6 interpret | Hvad viser det, at Viktor blev nervøs, når hans mor talte med andre forældre?
 + Han var bange for at blive opdaget.
-- Han var bange for, at hun ville fortælle om Vejle.
+- Han var flov over, at hun talte så meget.
 - Han skammede sig over, at de ikke havde råd til at rejse.
 - Han vidste ikke, hvad hun havde fortalt dem.
 @ Han blev nervøs, hver gang hans mor talte med andre forældre.
 
 7 word | "Men det blev også tungere." Hvad betyder "tungere" her?
-+ Sværere at bære på
++ Mere svært at bære på
 - Mere kedeligt
 - Mere besværligt
 - Mere pinligt
@@ -82,13 +85,13 @@ De stod lidt. Så begyndte de begge at grine.
 - Han har set billeder fra Viktors moster i Vejle.
 - Hans fætter siger, at der ikke er alligatorer i Orlando.
 - Han har selv været i Florida i efterårsferien.
-@ en tordenbyge så voldsom, at de måtte søge ly i en tankstation ved forlystelsesparken
-@ Han siger, at der ikke er nogen tankstation ved den park, du snakkede om.
+@ en tordenbyge så voldsom, at de måtte søge ly i en tankstation inde i forlystelsesparken
+@ Han siger, at der ikke er nogen tankstation inde i den park, du snakkede om.
 
 9 interpret | Hvorfor fortæller Frederik, at han heller aldrig har været i New York?
-+ Han vil være lige så ærlig som Viktor.
++ Han svarer på Viktors ærlighed med sin egen.
 - Han vil vise Viktor, at alle lyver af og til.
-- Han vil gøre Viktor mindre flov over at blive afsløret.
+- Han vil have Viktor til at føle sig skyldig.
 - Han vil have Viktor til at sige undskyld.
 @ Jeg har heller aldrig været i New York, sagde han.
 

@@ -28,9 +28,10 @@ end. Per search drill: each word, its time, the wrong taps, and whether the page
   quite different number, and then your normal varies more than it should. Options: leave cloze texts out of the
   normal, give them a normal of their own, or a factor per genre. Check: the median per genre once each has 5 first
   readings, against the spread within one genre.
-- **Tempo and Overblik following your speed: 110 % and 200 % of your normal læsetempo by default,** now a slider.
-  The user found 110 % too slow: perhaps the normal læsetempo (normal rounds, read carefully) is below what you can
-  read. Check: the percentage the user settles on, understanding in pacer rounds against normal ones at it, and how
+- **Tempo and Overblik following your speed: 120 % and 200 % of your normal læsetempo by default** (Tempo was
+  110 %, which the user found too slow). The base is now the læsetempo of own-pace rounds only (Normal, Spørgsmål
+  først), so paced rounds no longer feed their own speed. Perhaps the normal læsetempo (read carefully) is still below
+  what you can read. Check: the percentage the user settles on, understanding in pacer rounds against normal ones at it, and how
   often the speed is changed during a round.
 - **Should Intro count in "dit normale"?** Today it does. Intro texts are easier, so they may lift the normal.
   Check: "Intro i dit normale?" on the model page (#debug): the normal with and without Intro, once there are rounds

@@ -37,12 +37,13 @@ Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevr�
 - De kan få vegetarlasagne.
 @ Vi har allerede en vegetarret hver dag.
 
-4 combine | Hvorfor er det et problem for Oliver, at han ikke bliver mæt?
-+ Han spiller meget fodbold.
+4 combine | Hvorfor var den lille portion bønnesalat et særligt problem for Oliver?
++ Han træner tit og skal spise sig mæt.
 - Han har ikke penge til at købe ekstra mad.
 - Han kan ikke lide bønnesalat.
 - Han skal have frokost før klokken elleve.
 @ Jeg spiller fodbold tre gange om ugen, og jeg har brug for meget energi.
+@ fik vi en lille portion bønnesalat
 
 5 word | Hvad betyder "en dråbe i havet"?
 + Så lidt, at det ikke betyder noget
@@ -52,7 +53,7 @@ Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevr�
 @ det er en dråbe i havet
 
 6 combine | Hvad er Olivers tre argumenter imod kødfri mandag?
-+ Ikke kantinens sag, ikke mæt, hjælper ikke klimaet.
++ Kantinen skal ikke vælge, vi bliver sultne, og klimaet vinder lidt.
 - Det smager dårligt, man bliver ikke mæt, og eleverne er ikke spurgt.
 - Der er allerede vegetarret, portionerne er små, og det er for dyrt.
 - Kantinen bestemmer for meget, maden er kedelig, og det hjælper ikke.
@@ -61,7 +62,7 @@ Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevr�
 @ For det tredje tror jeg ikke, at det hjælper klimaet ret meget.
 
 7 interpret | Hvorfor fortæller Oliver om sin mors vegetarlasagne?
-+ Han er ikke imod grønt, men imod beslutningen.
++ For at vise, at han ikke er imod grønt, men imod beslutningen
 - For at foreslå, at kantinen laver den om mandagen
 - For at vise, at han spiser grønt derhjemme hver uge
 - For at vise, at vegetarmad kan mætte en fodboldspiller
@@ -81,5 +82,5 @@ Mit forslag er derfor: Spørg eleverne. Lad os stemme om kødfri mandag i elevr�
 - Blive vænnet til
 @ Hvorfor skal alle andre tvinges til det?
 
-10 interpret click | Klik på den sætning, der viser, at Oliver måske kan gå med til en kødfri mandag.
+10 interpret click | Klik på den sætning, hvor Oliver siger, hvad han vil have, hvis eleverne stemmer for kødfri mandag.
 @ Og hvis det bliver til et ja

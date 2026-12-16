@@ -1,6 +1,10 @@
 title: Kragens kloge hoved
 genre: fact
 level: 1
+source: https://www.npr.org/sections/thetwo-way/2017/07/13/537040868/ravens-surprise-scientists-by-showing-they-can-plan  (ravne lærte at åbne en kasse med en sten og valgte den dagen efter)
+source: https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces  (Marzluffs maskeforsøg i Seattle; krager, der ikke var fanget, skældte også ud)
+note: Ny Kaledonien-kragen laver kroge af forgrenede kviste; 'bøjer kviste til kroge' er en forenkling
+note: 'op til et år' om ungernes læretid er fra almen viden, ikke slået op her
 ---
 Mange tænker på krager som larmende fugle, der roder i skraldespande. Men forskere har fundet ud af, at krager hører til de klogeste dyr på jorden.
 
@@ -26,14 +30,14 @@ Så næste gang en krage kigger på dig fra et tag, så husk, at den måske kigg
 - At trække grene ned, så de kan nå bærrene
 + At fiske larver ud af træstammer
 - At åbne nødder, som de ikke kan knække
-- At hive fisk op af vandet
+- At fiske larver op af jorden
 @ bruger dem til at fiske larver ud af hullerne i træstammer
 
 2 find | Hvordan lærer ungerne at lave redskaber?
 + Ved at se på de voksne
 - Ved at prøve sig frem
 - Ved at lege med søskende
-- De kan det fra fødslen
+- Ved et medfødt instinkt
 @ Ungerne lærer det ved at se på de voksne.
 
 3 word | Hvad betyder "i årevis"?
@@ -48,17 +52,18 @@ Så næste gang en krage kigger på dig fra et tag, så husk, at den måske kigg
 - At de unge krager havde set forskerne fange de andre
 - At krager er bange for alle mennesker med masker
 - At de unge krager havde fået en ring om benet
-@ unge krager, som aldrig selv var blevet fanget, også skreg af masken. De havde lært af de andre.
+@ unge krager, som aldrig selv var blevet fanget, også skreg af masken.
+@ De havde lært af de andre.
 
 5 find | Hvad brugte ravnene stenen til?
 - At knække nødder, der lå i kassen
 - At slå på kassen, så forskerne kom
-+ At åbne en kasse med mad
++ At komme ind til maden i en kasse
 - At bytte den for mad med de andre
 @ til at åbne en kasse med mad
 
 6 interpret | Hvorfor valgte ravnene stenen dagen efter?
-+ De regnede med at skulle bruge den.
++ De ventede, at de ville få brug for den.
 - Stenen lignede den mad, de havde fået dagen før.
 - Forskerne havde lagt mad ved siden af stenen.
 - De andre ting var for tunge at løfte.
@@ -83,7 +88,7 @@ Så næste gang en krage kigger på dig fra et tag, så husk, at den måske kigg
 @ Mange tænker på krager som larmende fugle
 
 10 text | Hvordan er teksten bygget op?
-+ Indledning, afsnit med overskrifter og en afslutning
++ Som en indledning, afsnit med overskrifter og en afslutning
 - Som en beretning om ét forsøg fra start til slut
 - Som spørgsmål fra læsere og svar fra en forsker
 - Som en række råd om, hvordan man behandler krager

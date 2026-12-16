@@ -1,6 +1,9 @@
 title: Bierne og blomsterne
 genre: fact
 level: 1
+source: https://www.biavl.dk/wp-content/uploads/2020/12/Faktaark_Bifamilien-1.pdf  (Danmarks Biavlerforening: op til 60.000 bier om sommeren; én dronning lægger æggene)
+note: at de fleste frugttræer behøver insekter, og at vilde bier er gået tilbage, er almen viden, ikke slået op her
+note: dansen: retningen viser retningen til maden, og hvor længe logredansen varer, viser afstanden
 ---
 Når du spiser et æble, kan du takke en bi. De fleste frugttræer kan nemlig ikke lave frugt, uden at et insekt hjælper dem. Det kaldes bestøvning, og honningbien er en af de vigtigste hjælpere.
 
@@ -10,9 +13,9 @@ En blomst har et fint, gult pulver, som hedder pollen. For at en blomst kan bliv
 
 ## Et samfund i kassen
 
-Honningbier lever i store samfund. Om sommeren kan der bo op til 50.000 bier i én bistade. Der er kun én dronning, og hun lægger alle æggene. De fleste andre bier er arbejdere. De samler nektar, passer larverne og holder boet rent. Af nektaren laver bierne honning, som er deres mad om vinteren.
+Honningbier lever i store samfund. Om sommeren kan der bo op til 60.000 bier i én bistade. Der er kun én dronning, og hun lægger alle æggene. De fleste andre bier er arbejdere. De samler nektar, passer larverne og holder boet rent. Af nektaren laver bierne honning, som er deres mad om vinteren.
 
-Bierne kan også tale sammen på en særlig måde. Når en bi har fundet mange blomster, flyver den hjem og laver en dans. Dansens retning og fart fortæller de andre bier, hvor maden er.
+Bierne kan også tale sammen på en særlig måde. Når en bi har fundet mange blomster, flyver den hjem og laver en dans. Dansens retning og længde fortæller de andre bier, hvor maden er.
 
 ## Bierne har det svært
 
@@ -30,9 +33,9 @@ Du kan selv hjælpe. Lad et hjørne af haven gro vildt, eller så blomster, som 
 2 find | Hvor mange bier kan der bo i én bistade om sommeren?
 - Op til 5.000
 - Op til 15.000
-+ Op til 50.000
++ Op til 60.000
 - Op til 500.000
-@ op til 50.000 bier i én bistade
+@ op til 60.000 bier i én bistade
 
 3 combine | Hvordan kommer pollen fra én blomst over til en anden?
 + Det sætter sig i biens hår og falder af ved den næste.

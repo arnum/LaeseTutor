@@ -1,6 +1,7 @@
 title: Er e-sport overhovedet sport?
 genre: debate
 level: 3
+note: skydning og bueskydning er olympiske discipliner; flere hundrede handlinger i minuttet (APM) hos professionelle: almen viden
 ---
 Klumme af Lars Bøgh, idrætslærer
 
@@ -31,24 +32,26 @@ Måske er spørgsmålet derfor forkert stillet. I stedet for at diskutere, om e-
 @ Sport handler om sved, muskler og frisk luft
 
 3 combine | Hvorfor nævner forfatteren skydning og bueskydning?
-+ De er olympiske uden at kræve kondition.
++ For at vise, at de er olympiske uden at kræve kondition
 - For at vise, at de kræver mere præcision end e-sport
 - For at vise, at de også er blevet populære blandt unge
 - For at vise, at de heller ikke er rigtig sport
+@ Det er korrekt, at en e-sportsudøver ikke løber ti kilometer i løbet af en kamp.
 @ Men skydning og bueskydning er olympiske discipliner, og de kræver heller ikke kondition.
 
 4 find | Hvilke egenskaber træner en dygtig gamer ifølge teksten?
 - Taktik, hurtighed og samarbejde under pres
-+ Præcision, reaktionsevne og koncentration
++ Træfsikkerhed, hurtige reflekser og fokus
 - Reaktionsevne, udholdenhed og overblik
 - Koncentration, kondition og præcision
 @ præcision, reaktionsevne og koncentration under pres
 
-5 combine | Hvorfor træner mange e-sportshold også løb og styrke?
-+ En sund krop giver en skarpere hjerne.
-- Sportspsykologerne kræver det af spillerne.
-- De skal kunne sidde stille i mange timer.
-- Så de kan kaldes sport på lige fod med fodbold.
+5 combine | Hvordan svarer oplysningen om løb og styrke på den første lejrs syn på sport?
++ De bedste gamere træner også kroppen, fordi det hjælper tankerne.
+- De bedste gamere får lige så meget frisk luft som fodboldspillere.
+- De bedste gamere træner kroppen for at ligne rigtige atleter.
+- De bedste gamere har mere kondition end skytter.
+@ Sport handler om sved, muskler og frisk luft
 @ fordi en sund krop giver en skarpere hjerne
 
 6 interpret | Hvordan har forfatterens holdning udviklet sig?
@@ -58,13 +61,14 @@ Måske er spørgsmålet derfor forkert stillet. I stedet for at diskutere, om e-
 - Han har hele tiden været i tvivl om spørgsmålet.
 @ Selv har jeg længe hørt til den første lejr. Men jo mere jeg har undersøgt sagen, desto mindre sikker er jeg blevet.
 
-7 combine | Hvilket argument imod e-sport kan forfatteren ikke afvise?
-+ At firmaerne bag spillene kan ændre reglerne.
-- At spillerne ikke får nok frisk luft og bevægelse
-- At præmiesummerne gør unge mere optaget af penge
-- At der ikke findes foreninger for e-sport
+7 combine | Hvorfor minder e-sport ifølge forfatteren mere om underholdning end om en forening?
++ Fordi spillenes ejere kan lave turneringerne om, når det tjener deres salg
+- Fordi spillerne ikke får nok frisk luft og bevægelse
+- Fordi præmiesummerne er større end i fodbold
+- Fordi der ikke findes foreninger for e-sport
 @ Bag de fleste e-sportsturneringer står de virksomheder, som ejer spillene.
 @ De kan ændre reglerne fra den ene dag til den anden, hvis det gavner salget.
+@ Det minder mere om underholdningsindustri end om en forening, hvor medlemmerne selv bestemmer.
 
 8 word | Hvad betyder det, at lærerværelset "deler sig i to lejre"?
 + Lærerne har to forskellige meninger.
@@ -80,5 +84,5 @@ Måske er spørgsmålet derfor forkert stillet. I stedet for at diskutere, om e-
 - At man er usikker på svaret
 @ Den ene lejr himler med øjnene
 
-10 interpret click | Klik på den sætning, hvor forfatteren foreslår at stille et andet spørgsmål i stedet.
+10 interpret click | Klik på den sætning, hvor forfatteren foreslår et andet spørgsmål end det, debatten plejer at stille.
 @ burde vi spørge, hvad vi vil have ud af det

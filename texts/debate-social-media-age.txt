@@ -1,8 +1,11 @@
 title: Hæv aldersgrænsen til 15
 genre: debate
 level: 2
+source: https://bornsvilkar.dk/wp-content/uploads/2024/05/Boern-og-unges-liv-paa-sociale-medier_enkeltsidet.pdf  (94 % af børn i 4. og 7. klasse havde profil før 13 år)
+note: 'mange unge fortæller selv, at de bruger mere tid på telefonen, end de har lyst til': ikke slået op
+source: https://via.ritzau.dk/pressemeddelelse/15141645/nu-kommer-aldersgraense-regering-og-aftalepartier-saetter-hardt-ind-mod-sociale-medier  (aftalen fra nov. 2025 om 15 år; derfor er lederen dateret foråret 2025)
 ---
-Leder
+Leder, foråret 2025
 
 De fleste sociale medier har en aldersgrænse på 13 år. Alligevel viser undersøgelser, at langt de fleste danske børn har en profil, før de fylder 13. Grænsen bliver ikke håndhævet, og ingen ser ud til at tage den alvorligt. Det er på tide, at politikerne griber ind og hæver aldersgrænsen til 15 år, og at den bliver kontrolleret for alvor.
 
@@ -22,7 +25,7 @@ Selvfølgelig skal der også mere til: undervisning i digital dannelse i skolen 
 @ De fleste sociale medier har en aldersgrænse på 13 år.
 
 2 find | Hvad vil lederen have?
-+ En grænse på 15 år, der bliver kontrolleret
++ At grænsen bliver hævet til 15 år og kontrolleret
 - At grænsen bliver hævet til 15 år, men uden kontrol
 - At grænsen på 13 år bliver kontrolleret bedre
 - At forældrene skal give lov, før man fylder 15
@@ -35,18 +38,19 @@ Selvfølgelig skal der også mere til: undervisning i digital dannelse i skolen 
 - Den bliver ændret hele tiden.
 @ Grænsen bliver ikke håndhævet
 
-4 combine | Hvad går det ifølge teksten ud over, når medierne holder på opmærksomheden?
+4 find | Hvad går det ifølge teksten ud over, når medierne holder på opmærksomheden?
 + Søvn, koncentration og tid til venner
 - Søvnen, karaktererne og forholdet til forældrene
 - Koncentrationen, kropsidealerne og fritiden
 - Lektierne, søvnen og sporten
 @ Det går ud over søvnen, koncentrationen og tiden til venner og fritidsinteresser.
 
-5 interpret | Hvorfor stiller lederen spørgsmålet om voksne, der ikke kan lægge telefonen?
-+ Hvis voksne ikke kan, kan børn heller ikke.
+5 combine | Hvorfor stiller lederen spørgsmålet om voksne, der ikke kan lægge telefonen?
++ For at sige, at børn heller ikke kan, når voksne ikke kan
 - For at sige, at forældrene skal være bedre forbilleder
 - For at foreslå en aldersgrænse for voksne også
 - For at vise, at telefonen ikke er farlig for voksne
+@ Mange unge fortæller selv, at de bruger mere tid på telefonen, end de har lyst til.
 @ hvordan kan vi så forvente, at en elleveårig kan?
 
 6 word | Hvad betyder "hensigter"?
@@ -68,7 +72,8 @@ Selvfølgelig skal der også mere til: undervisning i digital dannelse i skolen 
 - Børn, der snyder, skal have deres profil lukket.
 - Forældrene har ikke tid til at sætte grænser.
 - Kontrollen bliver så god, at ingen kan snyde.
-@ Det er svært for den enkelte familie at sige nej, når alle andre i klassen må. En lov flytter presset væk fra forældrene og børnene.
+@ Det er svært for den enkelte familie at sige nej, når alle andre i klassen må.
+@ En lov flytter presset væk fra forældrene og børnene.
 
 9 text outside | Hvad er en leder?
 + Et indlæg med avisens egen holdning
@@ -76,5 +81,5 @@ Selvfølgelig skal der også mere til: undervisning i digital dannelse i skolen 
 - En nyhed om en ny lov
 - Et indlæg skrevet af en politiker
 
-10 text click | Klik på den sætning, hvor lederen siger, at et forbud ikke er nok alene.
+10 text click | Klik på den sætning, hvor lederen nævner, hvad der skal til ud over en aldersgrænse.
 @ Selvfølgelig skal der også mere til

@@ -1,6 +1,8 @@
 title: Leder: Lad de store elever møde klokken ni
 genre: debate
 level: 2
+source: https://www.science.org/doi/10.1126/sciadv.aau6200  (Seattle 2018: senere mødetid gav mere søvn, færre forsinkelser, bedre opmærksomhed)
+note: unges senere døgnrytme og behov for ca. 9 timers søvn (8-10 t): almen søvnforskning, ikke slået op
 ---
 Hver morgen klokken otte sidder tusindvis af teenagere i landets klasselokaler og forsøger at holde øjnene åbne. Det er ikke, fordi de er dovne. Det er, fordi deres krop er indstillet på et andet tidspunkt.
 
@@ -36,7 +38,7 @@ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan
 @ Regnestykket går ikke op, når vækkeuret ringer kvart over seks.
 
 4 find | Hvilke erfaringer har man fra skoler i udlandet?
-+ Eleverne sover mere og er mere opmærksomme.
++ Eleverne får mere søvn og følger bedre med.
 - Eleverne får bedre karakterer og mere fritid.
 - Eleverne er gladere, men lærer det samme.
 - Eleverne går tidligere i seng om aftenen.
@@ -72,7 +74,7 @@ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år. Så kan
 @ Vi foreslår, at kommunen starter med et forsøg på to skoler i et år.
 
 9 interpret | Hvad mener avisen med den sidste sætning?
-+ At det er farligere at lade være end at prøve
++ At det er mere risikabelt at vente end at prøve
 - At forsøget er billigt, fordi kun to skoler er med
 - At kommunen sparer penge, hvis eleverne sover mere
 - At forsøget kan blive dyrt, hvis det mislykkes

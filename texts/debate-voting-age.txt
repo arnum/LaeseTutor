@@ -1,6 +1,8 @@
 title: Giv 16-årige stemmeret
 genre: debate
 level: 3
+source: https://doi.org/10.1016/j.electstud.2012.01.007  (Wagner, Johann & Kritzinger 2012: 16-årige i Østrig (siden 2007) stemmer lige så meget efter egne holdninger)
+note: at første valg danner vane (Franklin 2004 m.fl.): almen valgforskning, ikke slået op
 ---
 Af Amira Haddad, formand for elevrådet på Bakkeskolen
 
@@ -36,7 +38,7 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 @ siden 2007
 
 4 combine | Hvordan svarer forfatteren på, at 16-årige ikke er modne nok?
-+ Modenhed følger ikke alderen.
++ Hun siger, at alder ikke viser, hvor moden man er.
 - Hun indrømmer det, men mener, at de lærer det ved at stemme.
 - Hun foreslår, at unge tager en prøve i politik.
 - Hun siger, at 16-årige er mere modne end mange voksne.
@@ -44,7 +46,7 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 @ Vi kræver ikke, at voksne består en prøve, før de får lov at stemme.
 
 5 combine | Hvorfor er 16 år ifølge forfatteren et godt tidspunkt at stemme første gang?
-+ Man bor hjemme og kan tale om valget i skolen.
++ Man har stadig familie og lærere tæt på, når man skal stemme.
 - Unge er mere interesserede i politik som 16-årige.
 - Man har endnu ikke gæld at tænke på.
 - Man har mere tid, før man får et job.
@@ -55,13 +57,13 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 + At det kan blive glemt
 - At det kan blive en skuffelse
 - At man kan stemme forkert
-- At man ikke kan nå at stemme
+- At man stemmer på et parti, man ikke kender
 @ og det første valg risikerer at drukne
 
 7 interpret | Hvorfor stiller forfatteren spørgsmålet "Hvorfor skal unge så bevise noget først?"
-+ Så læseren selv ser, at kravet er urimeligt
++ For at få læseren til selv at se, at kravet er urimeligt
 - Fordi hun vil have politikerne til at svare hende
-- For at vise, at unge allerede har bevist nok
+- For at vise, at de unge for længst har vist, hvad de kan
 - For at foreslå, at voksne også skal bevise noget
 @ Hvorfor skal unge så bevise noget først?
 
@@ -73,7 +75,7 @@ Ingen påstår, at alle 16-årige vil stemme klogt. Det gør alle voksne heller 
 @ førstegangsvælgere
 
 9 interpret | Hvad er forfatterens syn på demokrati i sidste afsnit?
-+ De, der lever med beslutningerne, skal være med.
++ At alle, som rammes af en beslutning, skal have indflydelse på den
 - At alle bør stemme klogt, også de voksne
 - At de unges stemmer er de vigtigste, fordi de skal leve længst
 - At demokrati kræver, at man følger med i politik

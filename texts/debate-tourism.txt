@@ -1,6 +1,8 @@
 title: Når byen bliver en kulisse
 genre: debate
-level: 3
+level: 2
+source: https://ansa.it/english/news/general_news/2022/08/11/venice-population-falls-below-50000-for-first-time_faccce8c-6ea9-4da9-9b9a-9722d6551576.html  (Venedigs gamle bydel ca. 50.000 fastboende)
+note: entré til Venedig (2024) og 'Tourists go home' i Barcelona: almen nyhedsviden, ikke slået op
 ---
 Klumme af Anders Kjær, rejseskribent
 
@@ -38,25 +40,26 @@ Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster a
 @ omkring 50.000 fastboende i den gamle bydel
 
 4 word | Hvad betyder "kulisse" i teksten?
-+ Noget, der ser ægte ud, men er tomt indeni
++ Noget ægte udenpå, men tomt indeni
 - En by fuld af gamle bygninger
 - En by, der kun har åbent om sommeren
-- Et sted, hvor alle bare tager billeder af hinanden
+- En souvenirbutik i en gammel bygning
 @ kun en kulisse, som turisterne går rundt i
 
-5 combine | Hvorfor bliver lejligheder lavet om til ferieboliger?
+5 find | Hvorfor bliver lejligheder lavet om til ferieboliger?
 + Det betaler sig bedre.
 - Familierne flytter, fordi der er for meget støj.
 - Turisterne vil hellere bo i lejligheder end hoteller.
 - Byen giver tilskud til ferieboliger.
 @ Lejlighederne bliver lavet om til ferieboliger, fordi det kan betale sig bedre end at leje ud til familier.
 
-6 combine | Hvorfor demonstrerer lokale ifølge Anders?
-+ De har ikke råd til at bo i byen.
+6 combine | Hvordan hænger ferieboligerne sammen med, at de lokale demonstrerer?
++ De har ikke råd til husleje, når boligerne går til turister.
 - De er trætte af støjen og affaldet fra turisterne.
 - De vil have, at turisterne betaler entré.
 - De har mistet deres arbejde, da sæsonen sluttede.
 @ Det er, fordi de ikke længere har råd til at bo i deres egen by.
+@ Lejlighederne bliver lavet om til ferieboliger
 
 7 find | Hvad indrømmer Anders, at turismen skaber?
 + Arbejdspladser og penge

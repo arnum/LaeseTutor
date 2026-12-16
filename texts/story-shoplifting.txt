@@ -40,8 +40,8 @@ Jeg har tænkt på det svar mange gange siden.
 - Ved stoppestedet
 @ Det var først ude på fortovet, at jeg så det.
 
-3 combine | Hvordan forsvarer Liv sig?
-+ De har så mange, at de ikke opdager det.
+3 find | Hvordan forsvarer Liv sig?
++ Hun siger, at de har så mange, at de ikke opdager det.
 - Hun siger, at hun ville betale for den næste gang.
 - Hun siger, at alle andre gør det.
 - Hun siger, at den var for dyr at købe.
@@ -62,16 +62,16 @@ Jeg har tænkt på det svar mange gange siden.
 @ Indeni kørte det rundt.
 
 6 combine | Hvilke to modsatte følelser har fortælleren over for Liv?
-+ Både imponeret og vred
++ Både fascineret og vred
 - Både bange og jaloux
 - Både skuffet og ligeglad
 - Både stolt og flov
 @ Det værste var, at en del af mig var imponeret.
 @ Og en anden del af mig var vred på hende
 
-7 interpret | Hvorfor tænker fortælleren på ekspedienten?
-+ Tyveriet rammer et rigtigt menneske.
-- Ekspedienten kunne have set dem på kameraet.
+7 interpret | Hvad er vigtigst ved, at fortælleren tænker på ekspedienten, "en ung fyr med træt blik"?
++ Fortælleren tænker på et menneske, ikke bare en butik.
+- Ekspedienten havde set ud, som om han kendte dem.
 - Ekspedienten havde været venlig over for Liv.
 - Fortælleren vil gå tilbage og sige det til ham.
 @ Jeg tænkte på ekspedienten, en ung fyr med træt blik
@@ -83,15 +83,16 @@ Jeg har tænkt på det svar mange gange siden.
 - Liv havde ikke set fortælleren i lang tid.
 @ Og alligevel kunne jeg ikke helt genkende hende.
 
-9 interpret | Hvorfor tænker fortælleren mange gange på sit svar bagefter?
-+ Fortælleren sagde ikke det, der blev ment.
+9 combine | Hvorfor tænker fortælleren mange gange på sit svar bagefter?
++ Fortælleren godkendte tyveriet med sit svar.
 - Fortælleren er glad for at have holdt venskabet.
 - Fortælleren er bange for, at Liv blev opdaget.
-- Fortælleren synes, læbestiften klædte Liv.
+- Fortælleren lovede Liv at holde tyveriet hemmeligt.
 @ Jeg har tænkt på det svar mange gange siden.
+@ Og alligevel kunne jeg ikke helt genkende hende.
 
-10 text | Hvordan er fortællingen fortalt?
-+ Af en jeg-fortæller, der ser tilbage
-- Af Liv, der ser tilbage
-- Af en jeg-fortæller, mens det sker
-- Af en fortæller, der ved alt
+10 text | Hvad opnår fortællingen ved at være fortalt af fortælleren selv?
++ Læseren oplever tvivlen inde i fortælleren.
+- Læseren får at vide, hvad Liv tænker.
+- Læseren ser, hvad ekspedienten opdagede.
+- Læseren hører hele venskabets historie.

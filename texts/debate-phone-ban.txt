@@ -35,18 +35,18 @@ Jeg ved godt, at ikke alle er enige med mig. Men jeg håber, at flere skoler vil
 @ Nu, efter et halvt år, vil jeg sige det højt
 
 4 combine | Hvilke to forbedringer fortæller Ida om?
-+ Mere snak i frikvarteret, bedre koncentration
++ Mere snak i frikvartererne og bedre koncentration i timerne
 - Færre konflikter i klassen og bedre karakterer til alle
 - Mere søvn om natten og bedre koncentration i timerne
 - Flere venner i andre klasser og mere ro i timerne
 @ Nu spiller vi kort, går en tur eller bare snakker.
 @ Nu kan jeg koncentrere mig meget længere
 
-5 combine | Hvad svarer Ida dem, der siger, at forældre skal kunne få fat i deres børn?
-+ De kan ringe til skolens kontor.
+5 find | Hvad svarer Ida dem, der siger, at forældre skal kunne få fat i deres børn?
++ De kan ringe til kontoret på skolen.
 - De kan skrive til lærerne i frikvarteret.
 - Eleverne må tjekke mobilen i frokostpausen.
-- De kan sende en besked til klassens skab.
+- De kan ringe til Ida i frikvarteret.
 @ Men de kan bare ringe til skolens kontor, sådan som man gjorde før i tiden.
 
 6 interpret | "Vi var sammen, men vi snakkede ikke." Hvad mener Ida?
@@ -56,12 +56,13 @@ Jeg ved godt, at ikke alle er enige med mig. Men jeg håber, at flere skoler vil
 - De var for generte til at tale sammen.
 @ Vi var sammen, men vi snakkede ikke.
 
-7 interpret | Hvordan har Idas holdning til systemet ændret sig?
+7 combine | Hvordan har Idas holdning til systemet ændret sig?
 + Hun var sur, men er nu glad for det.
 - Hun var glad i starten, men er nu blevet i tvivl.
 - Hun er stadig imod det.
 - Hun var ligeglad i starten, men er nu blevet glad.
 @ Mange af os var sure i starten.
+@ Det er det bedste, der er sket for min klasse.
 
 8 word | Hvad betyder "koncentrere sig"?
 - At arbejde hurtigt
@@ -77,5 +78,5 @@ Jeg ved godt, at ikke alle er enige med mig. Men jeg håber, at flere skoler vil
 - For at bede de uenige om at skrive deres eget indlæg
 @ Jeg ved godt, at ikke alle er enige med mig.
 
-10 text click | Klik på den sætning, der siger, hvad Ida vil overbevise læseren om.
+10 text click | Klik på den sætning, hvor Ida første gang siger sin holdning til systemet.
 @ Det er det bedste, der er sket for min klasse.

@@ -1,6 +1,9 @@
 title: Hvor bliver plastikken af?
 genre: fact
 level: 2
+source: https://oceanservice.noaa.gov/facts/garbagepatch.html  (NOAA: affaldsområdet ligger mellem Hawaii og Californien; ingen ø, mest små stykker)
+note: 'flere millioner tons om året' svarer til de gængse skøn (ca. 1-12 mio. t), ikke slået op her
+note: noget mikroplast flyder, så teksten skriver 'meget mikroplast synker'
 ---
 Hvert år havner flere millioner tons plastik i verdens have. Noget af det kan man se: flasker, poser og fiskenet, der skyller op på strandene. Men det meste forsvinder fra overfladen. Forskere har længe undret sig over, hvor det bliver af.
 
@@ -12,7 +15,7 @@ Alligevel kan forskerne kun finde en lille del af den plastik, som de regner med
 
 ## Plastik forsvinder ikke – den bliver mindre
 
-Plastik nedbrydes ikke som et æbleskrog. Sol, salt og bølger får den i stedet til at smuldre til mindre og mindre stykker. Til sidst bliver stykkerne så små, at man ikke kan se dem med det blotte øje. Det kaldes mikroplast. Mikroplast synker, og den er fundet både i sand på havbunden, i is fra Arktis og i maven på fisk, muslinger og fugle.
+Plastik nedbrydes ikke som et æbleskrog. Sol, salt og bølger får den i stedet til at smuldre til mindre og mindre stykker. Til sidst bliver stykkerne så små, at man ikke kan se dem med det blotte øje. Det kaldes mikroplast. Meget mikroplast synker, og den er fundet både i sand på havbunden, i is fra Arktis og i maven på fisk, muslinger og fugle.
 
 Det er her, problemet bliver vores eget. Når vi spiser fisk og skaldyr, kan vi også få mikroplast i os. Forskerne ved endnu ikke præcist, hvad det betyder for vores helbred.
 
@@ -23,12 +26,12 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 1 find | Hvor ligger det mest kendte område med plastik i havet?
 - I Atlanterhavet ud for Vestafrika
 + I Stillehavet mellem Californien og Hawaii
-- I Det Indiske Ocean syd for Indien
-- I Stillehavet mellem Japan og Filippinerne
+- I Det Indiske Ocean mellem Afrika og Australien
+- I Stillehavet mellem Hawaii og Japan
 @ Det mest kendte område ligger i Stillehavet mellem Californien og Hawaii.
 
-2 combine | Hvorfor er det misvisende at kalde området en ø af affald?
-+ Det er små stykker, der flyder spredt i vandet.
+2 find | Hvorfor er det misvisende at kalde området en ø af affald?
++ Det er småbidder, der ikke hænger sammen.
 - Området er meget mindre, end de fleste tror.
 - Det meste af affaldet ligger på havbunden.
 - Affaldet flytter sig hele tiden rundt med havstrømmene.
@@ -37,7 +40,7 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 
 3 find | Hvad får ifølge teksten plastik til at smuldre?
 - Bakterier, kulde og salt
-+ Sol, salt og bølger
++ Sollys, saltvand og bølgernes slag
 - Sand, sten og strøm
 - Vind, regn og is
 @ Sol, salt og bølger får den i stedet til at smuldre
@@ -50,17 +53,18 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 @ så små, at man ikke kan se dem med det blotte øje
 
 5 find | Hvor er mikroplast fundet ifølge teksten?
-+ På havbunden, i is fra Arktis og i dyr
-- I fisk, i drikkevand og i regnvand
++ I sand på havbunden, i is fra Arktis og i dyr
+- I fisk, i muslinger og i regnvand
 - I floder, i søer og i grundvandet
 - I havskum, i tang og på strandene
 @ den er fundet både i sand på havbunden, i is fra Arktis og i maven på fisk, muslinger og fugle
 
-6 combine | Hvordan kan mikroplast ende i mennesker?
+6 combine | Hvordan kan plastik, man ikke kan se, ende i mennesker?
 - Gennem havluften, når man går ved stranden
-+ Gennem fisk og skaldyr, man spiser
++ Gennem dyr fra havet, der har spist dem
 - Gennem huden, når man bader i havet
 - Gennem engangsplastik, man drikker af
+@ så små, at man ikke kan se dem med det blotte øje
 @ i maven på fisk, muslinger og fugle
 @ Når vi spiser fisk og skaldyr, kan vi også få mikroplast i os.
 
@@ -78,12 +82,13 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 - Ikke bevist
 @ men det er misvisende
 
-9 interpret | Hvorfor sammenligner forfatteren plastik med et æbleskrog?
+9 combine | Hvorfor sammenligner forfatteren plastik med et æbleskrog?
 - For at vise, at plastik og madaffald ofte bliver smidt ud sammen
 + For at vise, at plastik ikke forsvinder, som naturligt affald gør
 - For at vise, at plastik også bliver spist af dyr i havet
 - For at vise, at plastik nedbrydes langsomt, men til sidst forsvinder
 @ Plastik nedbrydes ikke som et æbleskrog.
+@ Sol, salt og bølger får den i stedet til at smuldre til mindre og mindre stykker.
 
 10 text outside | Hvilken slags tekst er det?
 - En nyhedsartikel om en ny opdagelse

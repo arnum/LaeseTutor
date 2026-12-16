@@ -38,6 +38,13 @@ The text. Paragraphs are separated by a blank line.
 = third step
 ```
 
+**Sources and notes.** A header may also have `source:` lines (a URL, then in brackets what it backs) and `note:`
+lines (a doubt, a simplification, background), as many as needed. They document the text and never reach the app or
+its bank, and adding or changing them leaves the rev alone, so old rounds are not marked as read in another version.
+Every checkable fact in a fact, debate or info text should have a source; a claim without a reliable one gets a note.
+`--list` shows how many sources each text has.
+
+
 - **Header:** `title`, `genre` and `level` (the text and its questions together): 1 Intro (too easy to practise on;
   read only when chosen), 2 Let, 3 Middel (the test's own level), 4 Svær (above the test). New texts are 3 or 4.
 - **Genres:** `fact` (fagtekst: articles, explanations), `info` (information: leaflets, rules, guides, programmes),
@@ -64,11 +71,45 @@ The text. Paragraphs are separated by a blank line.
 ## Writing a text
 
 - Original texts only: never a real exam text or a copy of a published one.
-- 200 to 350 words (the 80 so far are 204 to 317) and about 10 questions, so a round takes about five minutes; the tool warns outside 200 to 450. A cloze text: 10 to 12 gaps.
+- 200 to 350 words and about 10 questions, so a round takes about five minutes; the tool warns outside 200 to 450. A cloze text: 8 gaps or more, about 10 is best.
 - A mix like the exam's: about 3 find, 2 combine, 2 interpret, 2 word and 1 text; stories lean to interpret,
   information texts to find. About half the texts have one click question; some have an order question.
 - Wrong options are plausible: they use words from the text, or are true of the text but do not answer the
   question. No "all of the above", no trick negations.
 - The right option does not stand out by its length or its wording. It may be the longest in at most 3 of a text's
   questions, and the shortest in at most 3 (`tools/texts.py` warns), and the wrong ones are plausible: near misses from the text, not jokes.
-- `python3 tools/texts.py --list` shows each text's words, LIX and its questions per category.
+- **One frame per question.** All options start the same way (the same opening word, or all sentences, or all
+  noun phrases) and all end with or all without a full stop. The right option is never the only one that differs in
+  frame, in a hedge (måske, nok, i hvert fald, delvis) or in register. Balance length inside the frame, never by
+  changing the frame or padding a wrong option. `tools/texts.py` warns when the right option alone breaks it.
+- **Ask about meaning, not wording.** The right option says the text's point in other words; it does not copy the
+  sentence the answer is in. At least one wrong option uses the text's own words from a neighbouring place. A stem
+  does not repeat the key words of the answer's sentence, and a click stem names what the sentence does ("hvor
+  skribenten giver modparten ret"), not what it says.
+- **Judge the options together, not one at a time.** If only the right option is said in other words (or only it is
+  about feelings, or only it is a full sentence), that is the tell turned round: at least one wrong option is said in
+  other words too, in the same frame. `tools/texts.py` warns when the right option lifts two content words in a row
+  from its `@` while no wrong option uses the text's words, and when it alone avoids them.
+- **Combine means two places.** A combine question has an `@` for each place it puts together (the tool warns at one).
+  Test it: cover each `@` in turn; if the question can still be answered from the other alone, it is find. A second
+  `@` that only repeats the stem's premise does not count.
+- **Every wrong option is wrong for a reason** a careful but hasty reader could fall for: the literal reading, a fact
+  from elsewhere in the text that does not answer this question, cause and effect swapped, an over-generalisation, or
+  general knowledge the text contradicts. For each, you can point to the place in the text that rules it out; if you
+  cannot, it is not wrong, rewrite it. Check it against every rule and fact in the text, not only the `@` (an
+  exception elsewhere can make it right), and against the text's own headings. A wrong option about a feeling or a
+  motive is contradicted by a sentence you can name; "it is not the most likely reading" is not enough. An over-reading claims something the text never says, never a stronger form of
+  the right answer. Every stem names its scope ("mest", "i denne scene").
+- **A level is set by its questions, not its words.** LIX and rare words are not difficulty. Middel (the test) asks
+  for some combining and interpreting with near-miss options. Svær asks more of the reader, not of their vocabulary:
+  at least three questions that need two paragraphs or an unstated premise, questions on the writer's stance and on
+  how sure the text is ("tyder på" or "viser"), on what a paragraph does, and wrong options that are true in the text
+  but answer another question. Text pairs on one topic at two levels must not share questions.
+- **Facts are checked and sourced.** Every number, date, study and real rule is checked against a reliable source
+  (official bodies, research, lex.dk) and named in a `source:` line; a doubt or a rounding goes in a `note:`. Invented
+  details belong to invented senders (a made-up school, company or club), never to a real institution.
+- **Solve it blind before it is published.** `python3 tools/blind.py make OUT id …` writes the text with its options
+  shuffled and no key; a reader who has not seen the file answers every question and names every other option they
+  could defend. `python3 tools/blind.py check OUT` lists each answer that differs from the key and each doubt: fix
+  those, and solve the changed questions again.
+- `python3 tools/texts.py --list` shows each text's words, LIX, its questions per category and its sources.

@@ -1,6 +1,6 @@
 title: Den tomme stol
 genre: story
-level: 3
+level: 2
 ---
 Pladsen ved siden af Laura havde været tom, siden Sara flyttede til Odense i sommerferien. Laura havde lagt sin taske på stolen, så det ikke så så tomt ud. Det var ikke, fordi hun savnede Sara hele tiden. Men hun savnede at have nogen at se på, når læreren sagde noget dumt.
 
@@ -27,14 +27,14 @@ Om mandagen lå der ingen taske på stolen.
 - Fordi den nye pige var syg den første dag
 @ siden Sara flyttede til Odense i sommerferien
 
-2 interpret | Hvorfor lagde Laura sin taske på stolen?
+2 find | Hvorfor lagde Laura sin taske på stolen?
 - Fordi hun ikke havde plads på gulvet
 + Så det ikke så tomt ud
 - For at holde pladsen til Sara, hvis hun kom tilbage
 - For at ingen andre skulle sætte sig
 @ så det ikke så så tomt ud
 
-3 combine | Hvad savnede Laura mest ved Sara?
+3 interpret | Hvad savnede Laura mest ved Sara?
 - At de cyklede hjem sammen efter skole
 + At have nogen at dele en mening med i timerne
 - At Sara hjalp hende med lektierne
@@ -68,12 +68,13 @@ Om mandagen lå der ingen taske på stolen.
 = Mira skubber svaret over til Laura.
 = Pigerne himler med øjnene sammen.
 
-8 interpret | Hvad betyder det, at Miras "mundvige trak sig en lille smule opad"?
+8 combine | Hvad viser Miras smil, når man tænker på hendes første uge?
 - At hun var ked af det
-+ At hun smilede lidt
++ At hun var ved at føle sig tryg
 - At hun var ved at grine af Laura
 - At hun ikke forstod, hvad der skete
 @ hendes mundvige trak sig en lille smule opad
+@ Hele den første uge talte Mira næsten ikke.
 
 9 combine | Hvorfor er det vigtigt, at Mira "himlede tilbage"?
 - Det viser, at hun også synes, opgaven var let.
@@ -83,5 +84,5 @@ Om mandagen lå der ingen taske på stolen.
 @ vendte Laura sig mod Mira og himlede med øjnene. Mira himlede tilbage.
 @ hun savnede at have nogen at se på, når læreren sagde noget dumt
 
-10 text click | Klik på den sætning, der viser, at Laura har taget imod Mira.
+10 text click | Klik på den sætning, der viser, at Laura nu regner med, at Mira bliver ved siden af hende.
 @ Om mandagen lå der ingen taske på stolen.

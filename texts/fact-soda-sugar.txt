@@ -1,6 +1,11 @@
 title: Sukker i flasken
 genre: fact
 level: 1
+source: https://www.coca-cola.com/dk/da/brands/coca-cola  (10,6 g sukker pr. 100 ml, altså 53 g i en halv liter)
+source: https://www.who.int/publications/i/Item/9789241549028  (WHO 2015: under 10 % af energien fra frit sukker, helst under 5 %)
+note: WHO taler om 'frit sukker' (tilsat sukker plus sukker i honning og juice); teksten forenkler til 'tilsat sukker'
+note: '13 sukkerknalder' regner med ca. 4 g pr. knald
+note: '50 gram om dagen for en teenager' svarer til 10 % af ca. 2000 kcal; teenagere har ofte et højere behov
 ---
 En halv liter sodavand smager af sommer og fest. Men den indeholder også meget sukker. I en almindelig cola på en halv liter er der cirka 53 gram sukker. Det svarer til omkring 13 sukkerknalder.
 
@@ -47,12 +52,13 @@ Det handler ikke om aldrig at drikke sodavand. Det handler om at vide, hvad man 
 @ cirka 53 gram sukker
 @ For en teenager svarer det til cirka 50 gram om dagen.
 
-4 find | Hvorfor er sukker i drikke værre end sukker i kage?
+4 combine | Hvorfor kan sukker i drikke give for mange kalorier?
 - Det skader tænderne mere.
-+ Det mætter næsten ikke.
++ Det mætter ikke, så man spiser lige så meget som ellers.
 - Det bliver hurtigere optaget.
 - Der er mere af det.
 @ Men sukker i drikke mætter næsten ikke.
+@ Man får derfor mange kalorier uden at spise mindre af noget andet.
 
 5 word | Hvad er "tandemaljen"?
 + Det hårde lag yderst på tænderne
@@ -68,7 +74,7 @@ Det handler ikke om aldrig at drikke sodavand. Det handler om at vide, hvad man 
 - Honning
 @ Light-sodavand er sødet med sødestoffer i stedet for sukker.
 
-7 combine | Hvorfor kan light-sodavand stadig skade tænderne?
+7 find | Hvorfor kan light-sodavand stadig skade tænderne?
 + Den er sur.
 - Sødestofferne giver bakterierne mad.
 - Den indeholder stadig lidt sukker.

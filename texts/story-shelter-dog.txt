@@ -8,7 +8,7 @@ Der var mange hunde. De gøede og hoppede op ad gitteret, da vi gik forbi. En li
 
 – Den er allerede reserveret, sagde damen, der viste os rundt. Hun hed Bente og havde hundehår på hele trøjen.
 
-I det sidste bur lå en stor, grå hund med hovedet på poterne. Den gøede ikke. Den kiggede bare på os med brune øjne.
+I det sidste bur lå en stor, sort hund med hovedet på poterne. Den gøede ikke. Den kiggede bare på os med brune øjne.
 
 – Det er Balder, sagde Bente. Han er otte år. Hans ejer døde i foråret. Han har været her længst af dem alle.
 
@@ -53,7 +53,7 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 @ Den gøede ikke. Den kiggede bare på os med brune øjne.
 
 4 find | Hvorfor er Balder på internatet?
-+ Hans ejer døde.
++ Han har mistet sin ejer.
 - Hans ejer flyttede til udlandet.
 - Han blev fundet alene i en skov.
 - Hans ejer havde ikke tid til ham.
@@ -61,7 +61,7 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 
 5 interpret | Hvad fortæller det, at fortælleren "ikke kunne lade være med at kigge tilbage"?
 + At fortælleren er begyndt at holde af ham
-- At fortælleren har ondt af Balder, men stadig vil have en hvalp
+- At fortælleren er ked af, at terrieren var reserveret
 - At fortælleren er usikker på, om Balder er farlig
 - At fortælleren venter på, at forældrene kommer
 @ Jeg gik videre, men jeg kunne ikke lade være med at kigge tilbage.
@@ -80,19 +80,20 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 - At han ikke kunne lide at blive rørt ved
 @ som om han spurgte om lov
 
-8 interpret | Hvad har fortælleren forstået, når der bliver sagt "Men han har brug for os"?
+8 combine | Hvad har fortælleren forstået, når der bliver sagt "Men han har brug for os"?
 + At det ikke kun handler om ens eget ønske
 - At en gammel hund er lettere at passe end en hvalp
 - At forældrene skal bestemme, hvilken hund de får
 - At Balder er bedre opdragen end en hvalp
 @ Men han har brug for os.
+@ Jeg ville have en hvalp. En lille, blød en, der kunne sove i min seng.
 
-9 combine | Hvorfor sov Balder ikke i fortællerens seng?
+9 find | Hvorfor sov Balder ikke i fortællerens seng?
 + Han var for stor.
 - Han var for gammel.
 - Mor ville ikke have det.
 - Han ville ikke.
 @ Han var for stor.
 
-10 text click | Klik på den sætning, der viser, at Balder og fortælleren allerede er knyttet til hinanden.
+10 text click | Klik på den sætning, der viser, at Balder og fortælleren er knyttet til hinanden, da de er kommet hjem.
 @ hver gang jeg rakte hånden ud, var han der

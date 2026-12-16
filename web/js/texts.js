@@ -39,9 +39,20 @@ const TX = {
   notInTest(q) {
     return !!q.outside || q.kind === "click" || (q.cat === "word" && q.kind !== "gap");
   },
-  // f.level: a level, "" for all from LEVEL_MIN up, or "auto" for the level SCORE.ability() finds ("Efter evne")
+  // f.level: a level, "" for all from LEVEL_MIN up, or "auto" for "Efter evne": the level SCORE.ability() finds or,
+  // when its texts (of the kind chosen) are all read, the nearest level with unread ones, the one below first
   level(f) {
-    return f && f.level === "auto" ? String(SCORE.ability().level) : f && f.level;
+    return f && f.level === "auto" ? String(this.auto(f.genre).level) : f && f.level;
+  },
+  auto(genre) {
+    const want = SCORE.ability().level,
+      seen = this.seen();
+    const has = (l) => TEXTBANK.some((t) => t.level === l && !seen.has(t.id) && (!genre || t.genre === genre));
+    const top = Math.max(...Object.keys(LEVELS).map(Number));
+    const order = [want];
+    for (let d = 1; d <= top; d++) order.push(want - d, want + d);
+    const level = order.find((l) => l >= LEVEL_MIN && l <= top && has(l));
+    return { level: level || want, want, readAll: !!level && level !== want };
   },
   fits(t, f, lv = this.level(f)) {
     return (!f || !f.genre || t.genre === f.genre) && (lv ? t.level === +lv : t.level >= LEVEL_MIN);

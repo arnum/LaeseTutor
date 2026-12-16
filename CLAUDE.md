@@ -61,6 +61,8 @@ several texts) matters less than short, frequent rounds. One user, no profiles.
   is fine: its `rev` changes, and the review says the text was changed since the round. **But a fix never moves an
   option, adds or removes one, or reorders a question's options or gaps:** a round stores an answer as the option's
   index in the file, so the old answers would be judged against other options. Change an option's words in place.
+  The same goes for click questions, which store a sentence's index: keep the click target and the number of
+  sentences before it.
 
 ## Releasing (only when the user says so)
 1. Set `APP_BUILD` in `web/js/build.js` (the date and a letter per release that day: `2026-12-09a`), and rename

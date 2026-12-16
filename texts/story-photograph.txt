@@ -1,6 +1,6 @@
 title: Fotografiet
 genre: story
-level: 3
+level: 4
 ---
 Billedet hænger stadig på køleskabet hos min mor, holdt fast af en magnet formet som en citron. Det er taget den sommer, jeg fyldte tolv, på stranden ved Løkken. Vi står alle fire på række: min mor, min far, min storesøster Ditte og mig. Vi smiler. Det er det, alle lægger mærke til, når de ser det. Sikke en glad familie.
 
@@ -23,30 +23,30 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 - Den sommer, Ditte fyldte tolv
 @ Det er taget den sommer, jeg fyldte tolv
 
-2 find | Hvad holder billedet fast på køleskabet?
-- En magnet formet som en appelsin
-+ En magnet formet som en citron
-- En magnet formet som en sol
-- En magnet fra Løkken
-@ holdt fast af en magnet formet som en citron
+2 interpret | Hvor sikker er fortælleren på, hvad mor mente med "Fordi det er et godt billede"?
+- Fortælleren ved det, fordi mor har forklaret det.
++ Fortælleren gætter og er ikke sikker.
+- Fortælleren er sikker, fordi billedet hænger der endnu.
+- Fortælleren tror, mor mente præcis det, hun sagde.
+@ Jeg tror, hun mente noget andet. Måske
 
 3 combine | Hvilke detaljer på billedet antyder, at familien ikke var så glad, som den ser ud?
-+ Afstanden mellem forældrene og blikket op på far
++ At forældrene står adskilt, og at fortælleren holder øje med far
 - At Ditte ikke smiler, og at far kigger væk
 - At mor står lidt fremme, og at far ser træt ud
-- At ingen kigger ind i kameraet
+- At hele familien ser væk fra fotografen
 @ Der er en hånds bredde mellem min mor og min far.
 @ jeg kigger ikke ind i kameraet, men op på min far, som om jeg vil sikre mig, at han stadig er der
 
 4 interpret | Hvad betyder det, at "billedet har erstattet dagen"?
-+ Fortælleren husker kun billedet, ikke dagen.
++ Fortælleren har kun papirbilledet tilbage, ikke selve oplevelsen.
 - Fortælleren vil hellere huske billedet end dagen.
 - Billedet viser dagen bedre, end den var.
 - Fortælleren har glemt, hvem der tog billedet.
 @ efterhånden har billedet erstattet dagen
 
-5 combine | Omtrent hvor gammel var fortælleren, da faren flyttede ud?
-+ Tolv eller tretten år
+5 combine | Hvor gammel var fortælleren, da faren flyttede ud?
++ Tolv år
 - Elleve år
 - Otte år
 - Fjorten år
@@ -67,8 +67,8 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 - Pinlige øjeblikke
 @ Der var ingen dramatiske scener som i film.
 
-8 interpret | Hvorfor står moren "med ryggen til", da hun svarer?
-+ Måske vil hun skjule sine følelser.
+8 interpret | Hvad er den mest sandsynlige grund til, at moren står "med ryggen til", da hun svarer?
++ Hun vil skjule sine følelser.
 - Hun har travlt med maden og hører ikke efter.
 - Hun synes, spørgsmålet er dumt.
 - Hun vil ikke vække gamle skænderier.
@@ -81,8 +81,8 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 - At man skal nyde øjeblikket, mens det er der
 @ Og at et sekund også tæller.
 
-10 text | Hvordan er fortællingen fortalt?
-+ Af en jeg-fortæller, der ser tilbage
-- Af en jeg-fortæller, mens det sker
-- Af moren, der ser tilbage
-- Af en fortæller, der ved alt
+10 text | Hvorfor er det vigtigt for fortællingen, at fortælleren ser tilbage på billedet som ældre?
++ Fordi fortælleren nu kan se det, ingen lagde mærke til dengang
+- Fordi fortælleren husker dagen på stranden helt præcist
+- Fordi moren har fortalt fortælleren, hvad der skete den dag
+- Fordi fortælleren vil forklare, hvorfor faren flyttede ud

@@ -53,14 +53,15 @@ Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
 - At hun ikke vidste, hvor hun skulle hænge den
 @ som om hun ikke var sikker på, at hun ville blive
 
-4 combine | Hvorfor går Emma over til Nour?
+4 combine | Hvad er den egentlige grund til, at Emma går over til Nour?
 + Hun husker selv at være ny.
 - De mangler en spiller til fodbold.
 - Hun sidder ved siden af hende i klassen.
 - Malthe har bedt hende hente Nour.
 @ Hun tænkte på, da hun selv var flyttet til byen i fjerde klasse.
+@ Emma kiggede på Malthe og så på hegnet. Så gik hun over til Nour.
 
-5 combine | Hvor mange dage gik der, før nogen talte med Emma, da hun var ny?
+5 find | Hvor mange dage gik der, før nogen talte med Emma, da hun var ny?
 - Fire
 - Syv
 + Elleve
@@ -88,12 +89,13 @@ Nour svarede ikke. Hun smilede bare og gik ind ad sin dør.
 - I samme gade
 @ de boede tre opgange fra hinanden
 
-9 interpret | Hvad takker Nour for til sidst?
+9 combine | Hvad takker Nour for til sidst, når man tænker på hendes første frikvarter?
 + At Emma tog hende med i fællesskabet
 - At Emma fulgte hende hjem fra skole
 - At Emma sagde hej til hende i timen
 - At Emma fik hende på Malthes hold
 @ Tak, sagde Nour, da de skiltes.
+@ I frikvarteret stod Nour ved hegnet alene.
 
 10 word | Hvad betyder det, at pigerne "skiltes"?
 - De blev uvenner.

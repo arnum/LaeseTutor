@@ -1,6 +1,7 @@
 title: Velkommen til Naturmuseet
 genre: info
 level: 2
+note: asteroiden for 66 millioner år siden er almindelig lærebogsviden, ikke slået op; museet og alle priser er opfundne
 ---
 Naturmuseet i Vejbæk fortæller historien om livet på jorden, fra de første encellede organismer til nutidens dyr og planter. Museet ligger i Parkgade 12, fem minutters gang fra banegården.
 
@@ -63,14 +64,14 @@ Museets café i stueetagen serverer frokost, kage og kaffe. I butikken kan du k�
 @ Fra den 1. marts til den 31. oktober
 
 5 find | Hvad handler særudstillingen om?
-+ Asteroiden, der ramte jorden
++ Et nedslag fra rummet for 66 millioner år siden
 - De første encellede organismer på jorden
 - Dinosaurer, der levede i Danmark
 - Fossiler fra havet omkring Vejbæk
 @ særudstillingen om asteroiden, der ramte jorden for 66 millioner år siden
 
 6 combine | Hvad koster det for en skoleklasse at komme på et forløb med en formidler?
-+ 600 kr.
++ 600 kr. for hele klassen
 - 600 kr. plus 40 kr. pr. elev
 - 100 kr. pr. elev
 - 600 kr. plus entré for læreren
@@ -84,18 +85,18 @@ Museets café i stueetagen serverer frokost, kage og kaffe. I butikken kan du k�
 - En person, der bestiller besøg for skoler
 @ Vi tilbyder også forløb med en af vores formidlere.
 
-8 combine | Hvorfor må man ikke bruge blitz?
-+ Lyset kan skade de gamle genstande.
+8 find | Hvorfor må man ikke bruge blitz?
++ Blitzen kan ødelægge de gamle ting.
 - Det forstyrrer de andre gæster i udstillingen.
 - Det giver genskin i glasmontrerne.
 - Museet sælger selv billeder af udstillingen.
 @ da lyset kan skade de gamle genstande
 
-9 interpret | Hvorfor kræver skabene en tikrone, "som du får igen"?
-+ Så skabet låses, uden at det koster noget
-- Så museet kan tjene lidt på garderoben
-- Så der ikke ligger tasker i udstillingerne
-- Så man husker at tømme skabet, før man går
+9 interpret | Hvad fortæller ordene "som du får igen" om skabene?
++ At det i sidste ende er gratis at bruge et skab
+- At museet tjener lidt på garderoben
+- At store tasker ikke må komme med ind i udstillingerne
+- At man skal betale igen, hvis man åbner skabet
 @ Skabene kræver en tikrone, som du får igen.
 
 10 text | Hvem er teksten først og fremmest skrevet til?

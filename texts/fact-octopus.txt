@@ -1,6 +1,10 @@
 title: Blæksprutten – havets klogeste dyr?
 genre: fact
 level: 1
+source: https://www.scientificamerican.com/article/the-mind-of-an-octopus  (ca. 500 millioner nerveceller, de fleste i armene)
+note: tre hjerter, blåt blod, kokosnøddeblæksprutten og et liv på 1-2 år er almen zoologi, ikke slået op her
+note: 'lige så mange som en hund' gælder hundens hjernebark
+note: farveskift på under et sekund, låg, der skrues af, og vand, der sprøjtes på passere, er velkendte iagttagelser, ikke slået op her
 ---
 Blæksprutten ligner ikke noget andet dyr. Den har ingen knogler, otte arme og tre hjerter. Dens blod er blåt. Og så er den overraskende klog.
 
@@ -36,7 +40,7 @@ Det mærkelige er, at så klogt et dyr lever så kort. De fleste blæksprutter b
 
 3 combine | Hvorfor kan en arm undersøge noget, mens hjernen holder øje med noget andet?
 + Armen har nok nerveceller til at bestemme selv.
-- Blæksprutten har en lille hjerne i hver arm.
+- Hjernen kan sende ordrer til to steder ad gangen.
 - Hvert af de tre hjerter styrer sine egne arme.
 - Armene har ingen knogler og kan derfor bevæge sig frit.
 @ to tredjedele af dem sidder i armene
@@ -81,7 +85,7 @@ Det mærkelige er, at så klogt et dyr lever så kort. De fleste blæksprutter b
 + For at gøre læseren nysgerrig på en påstand
 - Fordi forskerne har vist, at blæksprutten ikke er klog
 - Fordi teksten slutter med et spørgsmål, ingen kan svare på
-- Fordi hunden er klogere end blæksprutten
+- For at vise, at forskerne har bevist, at den er klog
 
 10 find click | Klik på den sætning, der viser, hvad forskerne stadig ikke har forstået.
 @ Forskerne undrer sig stadig over

@@ -1,6 +1,7 @@
 title: Bliv frivillig lektiehjælper
 genre: info
 level: 3
+source: https://www.borger.dk/politi-retsvaesen-forsvar/politi/boerneattest  (børneattest kræves ved direkte kontakt med børn under 15 år, også for frivillige; kræver samtykke; viser domme for seksuelle overgreb mod børn)
 ---
 Lektiecaféen i Nørrebyen er drevet af frivillige og har hjulpet børn og unge med lektierne i over ti år. Hver uge kommer omkring 60 elever fra 3. til 10. klasse. Mange af dem har ikke nogen derhjemme, der kan hjælpe med dansk, matematik eller engelsk. Vi mangler flere frivillige, og måske er det dig, vi leder efter.
 
@@ -32,14 +33,14 @@ Lyder det som noget for dig? Kom til et uforpligtende informationsmøde den før
 @ Hver uge kommer omkring 60 elever
 
 2 interpret | Hvorfor er lektiecaféen vigtig for mange af eleverne?
-+ Ingen derhjemme kan hjælpe dem.
++ Deres familie kan ikke hjælpe med fagene.
 - De får for mange lektier for i skolen.
 - Der er for lidt ro til lektier derhjemme.
 - Skolen tilbyder ikke selv lektiehjælp.
 @ Mange af dem har ikke nogen derhjemme, der kan hjælpe med dansk, matematik eller engelsk.
 
-3 find | Hvad er det vigtigste for en lektiehjælper ifølge teksten?
-+ At lytte og hjælpe eleven med selv at finde vej
+3 find | Hvad skal en lektiehjælper ifølge teksten først og fremmest gøre?
++ At lytte, spørge og lade eleven tænke selv
 - At være god til dansk, matematik og engelsk
 - At forklare stoffet, så eleven forstår det
 - At sørge for, at lektierne bliver lavet færdige
@@ -50,21 +51,23 @@ Lyder det som noget for dig? Kom til et uforpligtende informationsmøde den før
 - Alle elever fra 3. til 10. klasse
 - Elever fra 7. til 10. klasse
 - Elever fra 3. til 9. klasse
-@ Går du selv i skole, kan du hjælpe de yngste elever fra 3. til 6. klasse. Er du over 18 år, kan du også hjælpe de ældre.
+@ Går du selv i skole, kan du hjælpe de yngste elever fra 3. til 6. klasse.
+@ Er du over 18 år, kan du også hjælpe de ældre.
 
 5 word outside | Hvad er en "børneattest"?
-+ Et papir fra politiet om, man er dømt for overgreb mod børn
++ Et papir fra politiet, der viser, om man er dømt for overgreb mod børn
 - Et bevis på, at man har gået på kursus i at arbejde med børn
 - En udtalelse fra en lærer om, at man er god til børn
 - En tilladelse fra elevernes forældre til at hjælpe dem
 @ skal vi indhente en børneattest
 
 6 combine | Hvorfor skal alle frivillige have en børneattest?
-+ Det er et krav i loven, når man arbejder med børn.
++ Loven siger, at man skal have én for at være sammen med børn.
 - Lektiecaféen har haft dårlige erfaringer før.
 - Forældrene til eleverne har bedt om det.
 - Det er en betingelse for at få en udtalelse.
-@ Fordi du skal arbejde med børn, skal vi indhente en børneattest, før du starter. Det er et krav i loven
+@ Fordi du skal arbejde med børn, skal vi indhente en børneattest, før du starter.
+@ Det er et krav i loven, og vi gør det for alle.
 
 7 find | Hvor længe skal man mindst være frivillig?
 - Tre måneder
@@ -73,8 +76,8 @@ Lyder det som noget for dig? Kom til et uforpligtende informationsmøde den før
 - Et skoleår
 @ i mindst et halvt år
 
-8 interpret | Hvorfor ønsker lektiecaféen, at de frivillige kommer fast?
-+ Eleverne bliver tryggere ved de samme voksne.
+8 find | Hvorfor ønsker lektiecaféen, at de frivillige kommer fast?
++ Børnene føler sig mere sikre, når de kender de voksne.
 - Så de frivillige lærer elevernes fag at kende.
 - Så det er lettere at lægge en plan for ugen.
 - Fordi introduktionskurset tager tid at give.

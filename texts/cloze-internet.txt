@@ -1,13 +1,16 @@
 title: Et net uden centrum
 genre: cloze
 level: 3
+source: https://www.internetsociety.org/internet/history-internet/brief-history-internet/  (ARPANET 1969; ikke bygget til at overleve en atomkrig)
+source: https://www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx  (ca. 74 % af verdens befolkning online 2025)
+note: World Wide Web, Tim Berners-Lee, CERN, ca. 1990: almen viden
 ---
-Internettet er i dag så {{selvfølgeligt|nyt|dyrt}}, at det er svært at forestille sig en verden uden. Men det er kun lidt over halvtreds år siden, at de første computere blev {{forbundet|sammenlignet|byttet}} med hinanden i et netværk.
+Internettet er i dag så {{selvfølgeligt|nyt|dyrt}}, at det er svært at forestille sig en verden uden. Men det er under tres år siden, at de første computere blev {{forbundet|sammenlignet|byttet}} med hinanden i et netværk.
 
-Det skete i USA i 1969. Projektet hed ARPANET og blev betalt af det amerikanske forsvar. Tanken var at skabe et net uden et centrum, så kommunikationen kunne {{fortsætte|stoppe|vente}}, selv hvis en del af nettet blev ødelagt. Data blev derfor delt op i små pakker, som hver for sig kunne finde vej gennem nettet og blive samlet igen hos {{modtageren|afsenderen|forsvaret}}.
+Det skete i USA i 1969. Projektet hed ARPANET og blev betalt af det amerikanske forsvar. Tanken var at skabe et net uden et centrum, så kommunikationen kunne {{fortsætte|stoppe|vente}}, selv hvis en forbindelse faldt ud. Data blev derfor delt op i små pakker, som hver for sig kunne finde vej gennem nettet og blive samlet igen hos {{modtageren|afsenderen|forsvaret}}.
 
-I de første år var nettet forbeholdt forskere og militæret. Det var først i begyndelsen af 1990'erne, at almindelige mennesker for alvor fik {{adgang|besked|interesse}}. Den afgørende opfindelse var World Wide Web, som den britiske forsker Tim Berners-Lee udviklede på forskningscentret CERN i Schweiz. Med links og hjemmesider blev internettet pludselig noget, man kunne {{navigere|programmere|bygge}} i uden at være ekspert.
+I de første år var nettet forbeholdt forskere og militæret. Det var først i begyndelsen af 1990'erne, at nettet for alvor blev {{åbnet|lukket|kedeligt}} for almindelige mennesker. Den afgørende opfindelse var World Wide Web, som den britiske forsker Tim Berners-Lee udviklede på forskningscentret CERN i Schweiz. Med links og hjemmesider blev internettet pludselig noget, man kunne {{navigere|programmere|bygge}} i uden at være ekspert.
 
-Siden er udviklingen gået {{eksplosivt|langsomt|jævnt}}. I dag bruger over halvdelen af verdens befolkning internettet, og mange unge kan ikke huske en tid, hvor man ikke var online. Alligevel har store dele af verden stadig ikke en stabil forbindelse, og {{forskellen|ligheden|aftalen}} mellem dem, der har adgang, og dem, der ikke har, kaldes den digitale kløft.
+Siden er udviklingen gået {{eksplosivt|langsomt|jævnt}}. I dag bruger omkring tre fjerdedele af verdens befolkning internettet, og mange unge kan ikke huske en tid, hvor man ikke var online. Alligevel har store dele af verden stadig ikke en stabil forbindelse, og {{forskellen|ligheden|aftalen}} mellem dem, der har adgang, og dem, der ikke har, kaldes den digitale kløft.
 
-Ironisk nok er nettet, der blev bygget til at være uden centrum, i dag {{domineret|befriet|glemt}} af få meget store virksomheder. Det har fået nogle til at spørge, om den oprindelige idé om et frit og {{decentralt|lukket|styret}} net er ved at gå tabt.
+Ironisk nok er nettet, der blev bygget uden et centrum, i dag {{domineret|befriet|glemt}} af få meget store virksomheder. Det har fået nogle til at spørge, om den oprindelige idé om et frit og {{decentralt|lukket|styret}} net er ved at gå tabt.

@@ -20,9 +20,15 @@ NEEDS_EVIDENCE = ("find", "combine", "word")  # a mc question in these says wher
 WORDS_RANGE = (200, 450)  # a round should fit in about five minutes
 QUESTIONS_RANGE = (8, 12)
 
+# Header lines that document a text (where its facts come from, doubts, background) and are not part of it:
+# repeatable, left out of the bank and of the rev
+DOC_KEYS = ("source", "note")
+SOURCES = {}
+DOC_LINE = re.compile(r"(?m)^(?:%s):.*\n" % "|".join(DOC_KEYS))
+
 # Abbreviations after which a full stop does not end a sentence
 ABBR = {"fx", "f.eks", "bl.a", "ca", "dvs", "osv", "mv", "nr", "kr", "km", "mio", "mia", "dr", "hr", "pga", "mht", "jf",
-        "evt", "inkl", "ekskl", "kl", "t.o.m", "m.m", "o.l", "vha", "iflg", "ift", "max", "min", "st", "pkt", "tlf"}
+        "evt", "inkl", "ekskl", "kl", "t.o.m", "m.m", "o.l", "vha", "iflg", "ift", "max", "st", "pkt", "tlf", "pr"}
 GAP = re.compile(r"\{\{([^{}]+)\}\}")
 WORD = re.compile(r"[0-9A-Za-zÆØÅæøåÉéÜüÖöÄä]+(?:[-'.,][0-9A-Za-zÆØÅæøåÉéÜüÖöÄä]+)*")
 
@@ -52,7 +58,8 @@ def split_sentences(par):
                     k += 1
                 nxt = par[k] if k < len(par) else ""
                 word = re.search(r"([\w.]+)$", par[start:i])
-                abbr = c == "." and word and word.group(1).lower() in ABBR
+                # an abbreviation, or a name's initial ("John F. Kennedy")
+                abbr = c == "." and word and (word.group(1).lower() in ABBR or re.fullmatch(r"[A-ZÆØÅ]", word.group(1)))
                 if nxt and (nxt.isupper() or nxt.isdigit() or nxt in "\"«»“–-{") and not abbr:
                     out.append(par[start:j].strip())
                     start, i = k, k
@@ -88,6 +95,99 @@ def longest_right(q):
     return n[q["ok"]] > max(n[:q["ok"]] + n[q["ok"] + 1:])
 
 
+ARTICLES = {"en", "et"}  # a different article is the noun's gender, not a different frame
+
+
+def odd_frame(q):
+    """How the right option alone breaks the frame the wrong ones share, or None: its first word (when the wrong
+    ones all start with the same word, articles aside) or its full stop (when the wrong ones all agree on it)."""
+    if q["kind"] != "mc":
+        return None
+    right, wrong = q["opts"][q["ok"]], [o for i, o in enumerate(q["opts"]) if i != q["ok"]]
+    first = lambda o: (o.split() or [""])[0].lower().strip(",.")
+    fw = {first(o) for o in wrong}
+    if len(fw) == 1 and first(right) not in fw and not fw <= ARTICLES:
+        return f"starts with {first(right)!r}, the others with {fw.pop()!r}"
+    stops = {o.rstrip().endswith(".") for o in wrong}
+    if len(stops) == 1 and right.rstrip().endswith(".") not in stops:
+        return "the only one " + ("without" if stops.pop() else "with") + " a full stop"
+    return None
+
+
+ODD_MAX = 1  # questions a text may have where only the right option avoids the text's words
+COMBINE_MIN = 2  # combine questions a text (not cloze) has at least, as in the exam
+COPY_MAX = 1  # questions a Let or Intro text may have (Middel and Svær: none) where the right option copies the answer's words and the wrong ones don't
+
+
+def content_words(s):
+    return set(re.findall(r"[a-zæøå]{4,}", s.lower()))
+
+
+def copies_text(q):
+    """Whether the right option repeats the words of its @ far more than any wrong option does (a reader can then
+    match words instead of understanding). Short answers (a name, a number: two content words or fewer) are left
+    out: they cannot be said otherwise."""
+    if q["kind"] != "mc" or not q.get("ev"):
+        return False
+    ev = content_words(" ".join(q["ev"]))
+    share = lambda o: len(content_words(o) & ev) / max(1, len(content_words(o)))
+    right = q["opts"][q["ok"]]
+    if len(content_words(right)) <= 2:
+        return False
+    return share(right) - max(share(o) for i, o in enumerate(q["opts"]) if i != q["ok"]) >= 0.5
+
+
+# Words that carry no content of their own, and number words (a number can only be said one way)
+STOPWORDS = set("""ikke også være have bliver blev blevet skal skulle kunne kunnet ville meget mere mest andre anden
+deres dens dets hans hendes eller efter over under sådan dette disse noget nogen nogle alle alt hele selv både mens
+fordi hvis hvor hvad hvem hvorfor hvordan hvornår når som igen altid aldrig bare bliver gøre gjorde gør sige siger
+sagde dage året omkring cirka""".split())
+NUMBER_WORDS = set("""nul to tre fire fem seks syv otte ni ti elleve tolv tretten fjorten femten seksten sytten atten
+nitten tyve tredive fyrre halvtreds tres halvfjerds firs halvfems hundrede tusind million millioner milliard
+milliarder halv halvdelen kvart første andet anden tredje fjerde femte sjette syvende ottende niende tiende
+dobbelt""".split())
+
+
+def key_words(s, names=()):
+    """A sentence's content words in order: 4+ letters, no stopword, number word, digit or name."""
+    out = []
+    for w in re.findall(r"[A-Za-zÆØÅæøå0-9]+", s):
+        lw = w.lower()
+        if len(w) >= 4 and lw not in STOPWORDS and lw not in NUMBER_WORDS and not re.search(r"\d", w) and w not in names:
+            out.append(lw)
+    return out
+
+
+def pairs(words):
+    return set(zip(words, words[1:]))
+
+
+def lifts_text(q, text_pairs, names):
+    """Whether the right option lifts two content words in a row from its @ while no wrong option uses two in a row
+    from anywhere in the text: then matching words finds the answer. Word questions are left out (the word is the
+    point), and so are words the stem already gives."""
+    if q["kind"] != "mc" or not q.get("ev") or q["cat"] == "word":
+        return False
+    stem = set(re.findall(r"[a-zæøå]+", q["q"].lower()))
+    kw = lambda o: [w for w in key_words(o, names) if w not in stem]
+    ev = set().union(*(pairs(key_words(e, names)) for e in q["ev"]))
+    if not pairs(kw(q["opts"][q["ok"]])) & ev:
+        return False
+    return not any(pairs(kw(o)) & text_pairs for i, o in enumerate(q["opts"]) if i != q["ok"])
+
+
+REVERSE_MARGIN = 0.25  # how much fewer of the text's words the right option may use than the fewest of the wrong ones
+
+
+def odd_paraphrase(q, text_words):
+    """Whether the right option alone avoids the text's words (every wrong option uses clearly more of them): then
+    picking "the one said in other words" finds the answer."""
+    if q["kind"] != "mc" or q["cat"] == "word" or len(q["opts"]) < 3:
+        return False
+    share = [len(content_words(o) & text_words) / max(1, len(content_words(o))) for o in q["opts"]]
+    return share[q["ok"]] < min(s for i, s in enumerate(share) if i != q["ok"]) - REVERSE_MARGIN
+
+
 def shortest_right(q):
     """Whether the right option is shorter than every wrong one."""
     n = [len(o) for o in q["opts"]]
@@ -113,7 +213,10 @@ def parse(path):
         if not m:
             errs.append(f"header line not 'key: value': {line!r}")
             continue
-        meta[m.group(1)] = m.group(2).strip()
+        if m.group(1) in DOC_KEYS:  # documentation only: may repeat, never reaches the app
+            meta.setdefault(m.group(1), []).append(m.group(2).strip())
+        else:
+            meta[m.group(1)] = m.group(2).strip()
     for k in ("title", "genre", "level"):
         if k not in meta:
             errs.append(f"header has no {k}")
@@ -240,6 +343,36 @@ def parse(path):
         warns.append(f"{nwords} words (a round fits in about five minutes at {WORDS_RANGE[0]}-{WORDS_RANGE[1]})")
     if not QUESTIONS_RANGE[0] <= len(qs) <= QUESTIONS_RANGE[1]:
         warns.append(f"{len(qs)} questions (usually {QUESTIONS_RANGE[0]}-{QUESTIONS_RANGE[1]})")
+    # the right option must not stand out by its form: all options of a question share one frame
+    for i, q in enumerate(qs):
+        why = odd_frame(q)
+        if why:
+            warns.append(f"question {i + 1}: the right option {why} (all options share one frame)")
+    # the right option says it in other words; copying the answer's sentence lets a reader match instead of read
+    body = " ".join(sentences)
+    starts = {(re.findall(r"[A-Za-zÆØÅæøå]+", x) or [""])[0] for x in sentences}
+    names = {w for w in re.findall(r"\b[A-ZÆØÅ][a-zæøå]+", body)} - starts
+    text_pairs = set().union(*(pairs(key_words(x, names)) for x in sentences)) if sentences else set()
+    copied = [i + 1 for i, q in enumerate(qs) if copies_text(q) or lifts_text(q, text_pairs, names)]
+    copy_max = COPY_MAX if meta.get("level") in ("1", "2") else 0  # at the test's level and above, none
+    if len(copied) > copy_max:
+        warns.append(f"the right option copies its sentence's words in {len(copied)} questions "
+                     f"({', '.join(map(str, copied))}); at most {copy_max}: say it in other words, or give a wrong "
+                     "option the text's words")
+    # ... but saying only the right option in other words is a tell too
+    odd = [i + 1 for i, q in enumerate(qs) if odd_paraphrase(q, content_words(body))]
+    if len(odd) > ODD_MAX:
+        warns.append(f"the right option alone avoids the text's words in {len(odd)} questions "
+                     f"({', '.join(map(str, odd))}); at most {ODD_MAX}: say one wrong option in other words too")
+    # the exam asks some combining in every text
+    ncomb = sum(1 for q in qs if q["cat"] == "combine")
+    if meta.get("genre") != "cloze" and ncomb < COMBINE_MIN:
+        warns.append(f"{ncomb} combine question(s); at least {COMBINE_MIN} (a reworded stem with a second @ makes one)")
+    # a combine question puts two or more places together; one @ is a find
+    single = [i + 1 for i, q in enumerate(qs) if q["cat"] == "combine" and len(q.get("ev", [])) < 2]
+    if single:
+        warns.append(f"combine with a single @ in question(s) {', '.join(map(str, single))}: "
+                     "add the second place, or make it find")
     # the right option must not give itself away by its length (guessing the longest, or the shortest, should not pay)
     mc = [q for q in qs if q["kind"] == "mc"]
     for name, test in (("longest", longest_right), ("shortest", shortest_right)):
@@ -249,10 +382,14 @@ def parse(path):
                          f"({', '.join(map(str, hits))}); at most {LONGEST_MAX}")
     if errs:
         raise TextError(f"{tid}:\n  " + "\n  ".join(errs))
+    SOURCES[tid] = len(meta.get("source", []))  # for --list only; the bank never gets them
     return {
         "id": tid,
         # the outside mark changes neither the text nor its questions, so it leaves the rev alone
-        "rev": hashlib.sha1(re.sub(r"(?m)^(\d+ \w+(?: \w+)?) outside \|", r"\1 |", raw).encode("utf-8")).hexdigest()[:8],
+        # nor do the sources and notes: they document the text, the reader never sees them
+        "rev": hashlib.sha1(
+            re.sub(r"(?m)^(\d+ \w+(?: \w+)?) outside \|", r"\1 |", DOC_LINE.sub("", raw)).encode("utf-8")
+        ).hexdigest()[:8],
         "title": meta["title"],
         "genre": meta["genre"],
         "level": int(meta["level"]),
@@ -299,6 +436,7 @@ def main():
                 cats[q["cat"]] = cats.get(q["cat"], 0) + 1
             print(f"{t['id']:<28} {t['genre']:<7} {t['level']}  {t['words']:>4} words  LIX {t['lix']:>2}  "
                   + " ".join(f"{c}:{cats.get(c, 0)}" for c in CATS)
+                  + f"  sources:{SOURCES.get(t['id'], 0)}"
                   + (f"  outside:{sum(1 for q in t['qs'] if q.get('outside'))}" if any(q.get("outside") for q in t["qs"]) else ""))
     if "--list" in sys.argv:
         mc = [q for t in texts for q in t["qs"] if q["kind"] == "mc"]

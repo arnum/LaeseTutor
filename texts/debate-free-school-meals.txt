@@ -1,6 +1,7 @@
 title: Et måltid er ikke en gave, men en investering
 genre: debate
-level: 4
+level: 3
+note: gratis skolemad i mange lande (fx Sverige og Finland) og stigma ved ordninger kun for de fattigste (britisk forskning): almen viden, ikke slået op
 ---
 Af Karen Lund, skoleleder
 
@@ -16,7 +17,7 @@ Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og
 ---
 1 find | Hvilke to sætninger bruges ifølge skribenten ofte imod gratis skolemad?
 - Det er usundt, og eleverne kan ikke lide maden.
-+ Det er for dyrt, og det er forældrenes ansvar.
++ Det koster for meget, og maden er familiens opgave.
 - Det tager tid fra undervisningen, og køkkenerne er for små.
 - Det fungerer kun i udlandet, og danske børn foretrækker madpakker.
 @ Det er for dyrt, og det er forældrenes ansvar.
@@ -25,7 +26,7 @@ Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og
 - For at vise, at hun selv er i tvivl om sin holdning
 + For at gøre det klart, at hun ikke afviser modstandernes argumenter helt
 - For at gøre grin med dem, der er imod skolemad
-- For at undskylde, at indlægget er så langt og indviklet
+- For at vise, at hun synes, emnet er for svært at diskutere
 @ eller i hvert fald for enkle
 
 3 combine | Hvad mener skribenten om forældrenes ansvar?
@@ -44,8 +45,8 @@ Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og
 @ manglende overskud sætter grænser
 
 5 find | Hvad sker der ifølge skribenten med sultne børn?
-- De bliver syge oftere og bliver hjemme fra skole.
-+ De lærer mindre og bliver hurtigere urolige.
+- De bliver oftere syge og må blive hjemme fra skole i flere dage.
++ De får mindre ud af timerne og sidder dårligt stille.
 - De spiser for meget, når de kommer hjem.
 - De bliver bedre til at klare sig selv.
 @ Sultne børn lærer mindre, de bliver hurtigere urolige
@@ -58,7 +59,7 @@ Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og
 @ Men vi betaler allerede, blot et andet sted.
 
 7 word | Hvad betyder "stigmatiserende"?
-- Sundt og nærende for børn, der vokser og skal kunne koncentrere sig
+- En ordning, der kun gælder for de fattigste børn i klassen
 - Dyrt at drive og svært at styre
 + Noget, der giver et mærke af at være anderledes
 - Noget, der kun virker i de fattigste lande
@@ -72,7 +73,7 @@ Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og
 @ nogle vælger at gå sultne hellere end at blive udstillet
 @ Når alle spiser det samme, forsvinder den skam.
 
-9 text click | Klik på den sætning, hvor skribenten giver modstanderne delvis ret.
+9 text click | Klik på den sætning, hvor skribenten svarer på kritikernes forslag om at målrette pengene.
 @ Det lyder fornuftigt
 
 10 text | Hvordan er indlægget bygget op?

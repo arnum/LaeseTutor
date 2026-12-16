@@ -43,9 +43,9 @@ Send en kort ansøgning på jordbaerlandet.dk senest den 15. maj. Skriv, hvor ga
 - 15 år
 @ Du skal være fyldt 13 år
 
-3 combine | Hvor længe arbejder en på 14 år om dagen, før pausen er trukket fra?
-- 5 timer
-+ 4 timer
+3 combine | Hvor længe arbejder en på 15 år om dagen, før pausen er trukket fra?
+- 4 timer
++ 5 timer
 - 3½ time
 - 4½ time
 @ Du arbejder fra klokken 6.30 til 11.30
@@ -58,14 +58,16 @@ Send en kort ansøgning på jordbaerlandet.dk senest den 15. maj. Skriv, hvor ga
 - De unge skal have fri om eftermiddagen.
 @ mens bærrene er kølige
 
-5 find | Hvor mange dage om ugen skal man mindst arbejde?
-- To
-- Fire
-+ Tre
-- Fem
+5 combine | Hvor mange timer arbejder en 14-årig mindst om ugen, før pausen er trukket fra?
+- 8 timer
+- 16 timer
++ 12 timer
+- 15 timer
+@ Du arbejder fra klokken 6.30 til 11.30
+@ Er du under 15 år, slutter din dag dog klokken 10.30.
 @ det skal være mindst tre
 
-6 combine | Hvor meget tjener man, hvis man plukker 30 kilo på en dag?
+6 find | Hvor meget tjener man, hvis man plukker 30 kilo på en dag?
 - 180 kroner
 + 200 kroner
 - 240 kroner

@@ -43,24 +43,26 @@ Er du over 16 år og glad for at skrue på cykler? Så kan du blive frivillig hj
 - Ja, hvis du har meldt dig til
 + Nej, der er lukket i sommerferien
 - Nej, det er kun om torsdagen
+@ Vi har åbent tirsdag og torsdag fra kl. 15 til 18 i skoleårets uger.
 @ I sommerferien holder vi lukket.
 
 4 find | Hvad skal du gøre for at komme på værkstedet?
 - Melde dig til hos Mette
 - Skrive dig på en liste ved indgangen
-+ Bare møde op med din cykel
++ Komme forbi, når der er åbent
 - Bestille tid på MobilePay
 @ Du møder bare op med din cykel.
 
-5 combine | Hvem af disse må bruge værkstedet?
-+ En 14-årig med en punkteret cykel
-- En 19-årig, der skal have nye bremser
-- En 11-årig, hvis kæde er hoppet af
-- En 17-årig, der vil låne værktøj med hjem
+5 combine | Hvem af disse kan få hjælp på værkstedet en uge i november?
++ En 14-årig, der kommer en tirsdag kl. 16
+- En 19-årig, der kommer en torsdag kl. 16
+- En 11-årig, der kommer en tirsdag kl. 17
+- En 15-årig, der kommer en fredag kl. 16
 @ Værkstedet er for unge mellem 12 og 18 år.
+@ Vi har åbent tirsdag og torsdag fra kl. 15 til 18 i skoleårets uger.
 
 6 find | Hvorfor skal du selv skrue på din cykel?
-+ Så du lærer det og kan klare det selv næste gang.
++ Så du kan reparere den uden hjælp en anden gang.
 - Mekanikerne er frivillige og må ikke reparere cykler.
 - Der er kun to mekanikere til mange cykler.
 - Så værkstedet kan holde det gratis.
@@ -81,7 +83,7 @@ Er du over 16 år og glad for at skrue på cykler? Så kan du blive frivillig hj
 @ eller har du punkteret
 
 9 interpret | Hvorfor begynder teksten med tre spørgsmål?
-+ For at læseren kan genkende sine egne cykelproblemer
++ For at læseren kan se, om værkstedet kan hjælpe med netop hans cykel
 - For at vise, hvilke reparationer værkstedet ikke kan klare
 - For at teste, om læseren ved noget om cykler
 - For at vise, hvad de frivillige skal kunne

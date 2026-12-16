@@ -37,14 +37,14 @@ Da den vibrerede, gik der nogle sekunder, før hun turde vende den.
 
 3 find | Hvad skulle Mathilde?
 - Til optagelsesprøve på teaterlinjen
-+ Til casting til en reklamefilm
++ Til audition til en reklame
 - Til casting til en teaterforestilling
 - Til optagelse af en reklamefilm
 @ hun skulle til casting til en reklamefilm
 
 4 interpret | Hvordan blev Astas "joke" opfattet?
-+ Som ond, så ingen grinede.
-- Som en joke, der var lidt for skarp.
++ Som en hån mod Mathilde.
+- Som en joke, kun Mathilde tog ilde op.
 - Som sjov.
 - Som misundelse, som alle lagde mærke til.
 @ Ingen grinede. Mathilde rejste sig og gik.

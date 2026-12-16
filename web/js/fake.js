@@ -2,7 +2,7 @@
 // makes rounds and search drills as raw records, the way REC and the search drill write them, with a reader who gets
 // a little better each week. It replaces the rounds and drills on this device (localhost has its own storage, apart
 // from the published app's). Each record has fake: true, so it can never be taken for a real one.
-const FAKE_ON = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+const FAKE_ON = LOCAL_DEV;
 let FAKE = { weeks: 10, days: 4, wpm: 160, gain: 2 };
 
 const FAKE_SLIDERS = {

@@ -1,6 +1,8 @@
 title: Sådan sorterer du dit affald
 genre: info
 level: 2
+source: https://www.bolius.dk/alle-skal-sortere-10-slags-affald-92594  (de ti fælles affaldstyper)
+note: spandene, tømningen og 50 kr. er opfundne; servietter og køkkenrulle i restaffald gælder ikke i alle kommuner
 ---
 Fra i år skal alle husstande i kommunen sortere deres affald i ti forskellige typer. Det lyder af meget, men det bliver hurtigt en vane. Når affaldet er sorteret rigtigt, kan meget af det genanvendes, så det bliver til nye ting i stedet for at blive brændt.
 
@@ -18,13 +20,13 @@ Plast og mad- og drikkekartoner afleveres i fælles containere ved indkøbscentr
 
 Pizzabakker med madrester må ikke komme i papspanden, fordi fedtet ødelægger papfibrene. De skal i restaffald. Det samme gælder brugte servietter og køkkenrulle.
 
-Madaffald skal pakkes i de grønne poser, som kommunen deler ud. Almindelige plastikposer kan ikke komme med i anlægget, der laver madaffaldet om til biogas og gødning.
+Madaffald skal pakkes i de grønne poser, som vi deler ud. Almindelige plastikposer kan ikke komme med i anlægget, der laver madaffaldet om til biogas og gødning.
 
-Glas og metal skal være tomt, men det behøver ikke at være skyllet. Et hurtigt skrab med en ske er nok. Låg af metal fra syltetøjsglas skal skrues af og lægges i samme rum.
+Glas og metal skal være tomt, men det behøver ikke at være skyllet. Et hurtigt skrab med en ske er nok. Låg af metal fra syltetøjsglas skal skrues af og lægges i rummet til metal.
 
 ## Hvornår bliver der tømt?
 
-Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. Er en spand fyldt før tid, kan du bestille en ekstra tømning for 50 kr. på kommunens hjemmeside.
+Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. Er en spand fyldt før tid, kan du bestille en ekstra tømning for 50 kr. på vores hjemmeside.
 ---
 1 find | Hvor mange typer affald skal husstandene sortere i?
 - Seks
@@ -36,7 +38,7 @@ Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. 
 2 find | Hvor skal plast afleveres?
 - I spand 3 sammen med metal
 - På genbrugspladsen
-+ I containere ved indkøbscentret
++ Ved indkøbscentret
 - I spand 2 sammen med pap
 @ Plast og mad- og drikkekartoner afleveres i fælles containere ved indkøbscentret.
 
@@ -52,9 +54,9 @@ Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. 
 - Glasset i spand 3 og låget i spand 1
 + Både glas og låg i spand 3
 - Glasset i spand 3, låget på genbrugspladsen
-- Begge dele i spand 3, efter de er skyllet
+- Begge dele i spand 3, men med låget skruet på
 @ Spand 3: glas og metal
-@ Låg af metal fra syltetøjsglas skal skrues af og lægges i samme rum.
+@ Låg af metal fra syltetøjsglas skal skrues af og lægges i rummet til metal.
 
 5 find | Hvad bliver madaffaldet lavet om til?
 - Kompost og jord
@@ -71,7 +73,7 @@ Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. 
 @ kan meget af det genanvendes, så det bliver til nye ting
 
 7 interpret | Hvorfor forklarer teksten, hvorfor pizzabakker ikke må komme i papspanden?
-+ En regel er lettere at huske, når man kender grunden.
++ For at man lettere husker reglen, når man kender grunden
 - For at vise, at de fleste sorterer forkert
 - For at få folk til at skrabe madresterne af
 - Fordi pizzabakker er den hyppigste fejl i kommunen
@@ -94,5 +96,5 @@ Spand 1 bliver tømt hver anden uge. Spand 2 og 3 bliver tømt hver fjerde uge. 
 10 text | Hvem har sandsynligvis skrevet teksten?
 + Kommunen
 - Genbrugspladsen
-- Et affaldsselskab
+- En lokalavis
 - En miljøforening

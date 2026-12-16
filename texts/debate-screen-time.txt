@@ -1,6 +1,6 @@
 title: Lad os selv styre skærmtiden
 genre: debate
-level: 3
+level: 2
 ---
 Af Malik, 8.c
 
@@ -16,15 +16,15 @@ Mit forslag er, at familier laver aftaler i stedet for regler. Man kan fx aftale
 ---
 1 find | Hvad er forældrenes grund til at lave regler ifølge Malik?
 - At telefoner er dyre
-+ At de er bekymrede for søvn og lektier
++ At de er bange for søvnen og skolearbejdet
 - At de selv bruger for meget tid på skærme
 - At skolen har bedt dem om at holde øje med lektierne
 @ De er bekymrede for søvn, lektier og koncentration.
 
 2 find | Hvad mener Malik om faste grænser?
 - At de er for slappe
-- At de kun bør gælde på hverdage og aldrig i weekenderne
-+ At de virker dårligere end at lære at styre det selv
+- At de er nødvendige, indtil man flytter hjemmefra og selv bestemmer
++ At det er bedre at øve sig i selv at sætte grænser
 - At de skal laves af skolen
 @ Men jeg mener, at faste grænser virker dårligere end at lære os at styre det selv.
 
@@ -54,20 +54,21 @@ Mit forslag er, at familier laver aftaler i stedet for regler. Man kan fx aftale
 - At internettet bliver bedre på gymnasiet
 + At ingen voksne vil styre ens skærmtid længere
 - At man skal betale sit eget internet
-- At routeren er for svær at slukke for dem, der ikke bor hjemme
+- At det bliver lettere at styre sig selv, når man er flyttet hjemmefra
 @ så er der ingen, der slukker routeren
 
 7 combine | Hvilket modargument giver Malik delvist ret?
-+ At telefonerne er lavet til at holde på brugerne
-- At teenagere slet ikke kan styre sig selv uden hjælp
++ At telefonerne er bygget til at fastholde os
+- At unge ikke er i stand til at sætte deres egne grænser
 - At skærmtid ødelægger søvnen
 - At aftaler er sværere at holde end regler
-@ telefonerne er lavet til at holde på os. Det sidste er rigtigt.
+@ telefonerne er lavet til at holde på os.
+@ Det sidste er rigtigt.
 
 8 find | Hvad er Maliks forslag?
 - At skærmtid skal tælles i minutter
-- At telefonerne skal afleveres kl. 21
-+ At familier laver aftaler i stedet for regler
+- At telefonen skal ud af værelset om aftenen
++ At man aftaler tingene sammen i familien
 - At teenagere selv bestemmer alt
 @ Mit forslag er, at familier laver aftaler i stedet for regler.
 
@@ -78,5 +79,5 @@ Mit forslag er, at familier laver aftaler i stedet for regler. Man kan fx aftale
 - Så skal skolen hjælpe.
 @ Hvis aftalerne ikke holder, kan man stramme op.
 
-10 text click | Klik på den sætning, hvor Malik viser, at han forstår forældrene.
+10 text click | Klik på den sætning i første afsnit, hvor Malik siger, at han kan sætte sig ind i forældrenes valg.
 @ Jeg forstår godt, hvorfor forældre laver de regler.

@@ -1,6 +1,8 @@
 title: Kunstig intelligens i skolen – snyd eller hjælp?
 genre: debate
 level: 3
+source: https://www.jstor.org/stable/749255  (Hembree & Dessart 1986: lommeregnere skadede ikke elevernes regnefærdighed)
+note: lommeregnere i skolen i 1970'erne: almen viden, ikke slået op
 ---
 Kronik af Helle Vang, dansklærer og censor
 
@@ -33,7 +35,8 @@ Lommeregneren gjorde ikke eleverne dårligere til matematik, fordi skolen lærte
 - Eleverne vil bare bruge programmerne i skolen alligevel.
 - Programmerne bliver hele tiden bedre til at skjule sig.
 - Lærerne kan ikke se forskel på elevens og maskinens tekst.
-@ Programmerne findes på enhver telefon, og det er umuligt at kontrollere, hvad eleverne laver derhjemme. Et forbud vil kun ramme de ærlige.
+@ Programmerne findes på enhver telefon, og det er umuligt at kontrollere, hvad eleverne laver derhjemme.
+@ Et forbud vil kun ramme de ærlige.
 
 4 interpret | Hvad mener forfatteren med, at skrivning "er en måde at tænke på"?
 + Man tænker tanken til ende, når man selv formulerer den.
@@ -49,11 +52,11 @@ Lommeregneren gjorde ikke eleverne dårligere til matematik, fordi skolen lærte
 - I lektiecaféen
 @ Den vigtigste skrivning skal foregå i skolen
 
-6 combine | Hvilke måder at bruge programmerne på foreslår forfatteren?
+6 find | Hvilke måder at bruge programmerne på foreslår forfatteren?
 + At forklare begreber, give modspil og finde fejl
-- At opsummere romaner og forklare begreber
-- At give modspil og skrive første udkast
-- At finde fejl og løse fysikopgaver
+- At opsummere romaner, forklare begreber og give modspil
+- At give modspil, skrive første udkast og finde fejl
+- At finde fejl, løse fysikopgaver og forklare begreber
 @ til at få forklaret et begreb, til at få modspil på deres argumenter eller til at finde fejl i en tekst, de selv har skrevet
 
 7 word | Hvad betyder "modspil" i teksten?
@@ -63,11 +66,12 @@ Lommeregneren gjorde ikke eleverne dårligere til matematik, fordi skolen lærte
 - Rettelser af stavefejl i teksten
 @ til at få modspil på deres argumenter
 
-8 interpret | Hvorfor sammenligner forfatteren med lommeregneren?
-+ Skolen har før lært eleverne at bruge et nyt værktøj.
+8 combine | Hvorfor sammenligner forfatteren med lommeregneren?
++ For at vise, at skolen før har lært eleverne at bruge et nyt værktøj
 - For at vise, at lærerne også dengang tog fejl af et forbud
 - For at vise, at eleverne til sidst glemte at regne selv
 - For at vise, at nye værktøjer altid bliver forbudt først
+@ Da lommeregneren kom ind i skolerne i 1970'erne, var mange lærere bekymrede.
 @ Lommeregneren gjorde ikke eleverne dårligere til matematik
 
 9 word | Hvad betyder "dømmekraft"?

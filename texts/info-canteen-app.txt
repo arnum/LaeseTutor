@@ -1,6 +1,6 @@
 title: Ny bestillingsordning i kantinen
 genre: info
-level: 3
+level: 2
 ---
 Fra mandag den 6. januar skal al mad i kantinen bestilles i skolens app. Den nye ordning skal give kortere kø og mindre madspild. Her kan du læse, hvordan den virker.
 
@@ -30,7 +30,7 @@ Har du spørgsmål til ordningen, kan du skrive til kantinen via appen.
 ---
 1 find | Hvorfor indfører skolen den nye ordning?
 - For at gøre maden billigere for alle
-+ For at få kortere kø og mindre madspild
++ For at eleverne venter mindre, og mindre mad bliver smidt ud
 - For at få flere elever til at spise i kantinen
 - For at forældrene kan se, hvad deres børn spiser
 @ Den nye ordning skal give kortere kø og mindre madspild.
@@ -42,11 +42,12 @@ Har du spørgsmål til ordningen, kan du skrive til kantinen via appen.
 - En hel måned
 @ bestille op til fem dage frem
 
-3 combine | Malte bestiller kl. 9.30. Hvad kan han få?
+3 combine | Malte bestiller sin frokost til samme dag kl. 9.30. Hvad kan han få?
 - Han kan få alle retter fra ugens menu.
-+ Han kan kun få sandwich eller salat, hvis der er flere.
++ Han må tage til takke med sandwich eller salat.
 - Han kan ikke få noget mad den dag.
 - Han kan få dagens varme ret, hvis han betaler ekstra.
+@ Bestillingen skal være afgivet senest kl. 9.00 samme dag.
 @ Bestiller du efter kl. 9.00, kan du kun vælge mellem dagens sandwich og salat, så længe lager haves.
 
 4 word | Hvad betyder "så længe lager haves"?
@@ -80,7 +81,7 @@ Har du spørgsmål til ordningen, kan du skrive til kantinen via appen.
 
 8 interpret | Hvorfor skal en forælder skrive allergien i appen?
 - Fordi eleverne ikke må bruge appen selv
-+ Så retter, der ikke passer, bliver markeret
++ Så man kan se, hvilke retter man skal undgå
 - Så kantinen kan lave en særlig menu til hver elev
 - Så maden bliver billigere for elever med allergi
 @ Retter, der ikke passer til dig, vil så være markeret med et rødt symbol.

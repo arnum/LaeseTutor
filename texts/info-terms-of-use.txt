@@ -1,6 +1,7 @@
 title: Vilkår for brug af Klippr
 genre: info
 level: 3
+note: Klippr er opfundet; 13 år svarer til den danske aldersgrænse for samtykke til sociale medier (databeskyttelsesloven § 6, stk. 2), ikke slået op
 ---
 Klippr er en app, hvor du kan dele korte videoer med dine venner og følgere. Når du opretter en profil, accepterer du disse vilkår. Læs dem derfor grundigt. Her er et kort overblik over de vigtigste punkter.
 
@@ -31,12 +32,13 @@ Vi kan ændre vilkårene. Ved større ændringer giver vi dig besked i appen min
 - 16 år
 @ Du skal være mindst 13 år for at oprette en profil.
 
-2 combine | Hvem kan sende beskeder til en bruger på 14 år?
-+ Kun personer, brugeren har godkendt
-- Kun brugere, der også er under 16 år
-- Alle, der følger brugeren
-- Kun brugerens forældre
+2 combine | Mads er 15 år og vil gerne have beskeder fra alle. Hvem kan sende ham beskeder?
++ Kun dem, han har sagt ja til
+- Alle, hvis han selv ændrer det
+- Alle, der kender hans brugernavn
+- Kun hans forældre
 @ kun personer, du har godkendt, kan sende dig beskeder
+@ Du kan ikke selv ændre det, før du fylder 16.
 
 3 word | Hvad betyder det, at du "accepterer" vilkårene?
 + At du siger ja til dem
@@ -45,22 +47,23 @@ Vi kan ændre vilkårene. Ved større ændringer giver vi dig besked i appen min
 - At du har fået dem forklaret
 @ accepterer du disse vilkår
 
-4 combine | Hvad må Klippr gøre med dine offentlige videoer, hvis du ikke ændrer noget i indstillingerne?
-+ Bruge dem i reklamer for Klippr
-- Dele dem med virksomheder, der driver appen
-- Beholde dem, efter du har slettet dem
-- Sælge dem videre til andre apps
+4 combine | Sara har en offentlig video og har ikke ændret sine indstillinger. Hvad må Klippr gøre med den?
++ Vise den i appens egne annoncer
+- Dele den med virksomheder, der driver appen
+- Beholde den et år, efter hun har slettet den
+- Sælge den videre til andre apps
 @ Vi må også bruge offentlige videoer i reklamer for Klippr, medmindre du har slået det fra i indstillingerne.
+@ Sletter du en video, fjerner vi den inden for 30 dage.
 
-5 interpret | Hvorfor kan en slettet video stadig findes på nettet?
-+ Andre kan have gemt eller delt den.
+5 interpret | Hvorfor kan en slettet video stadig findes, også når der er gået mere end 30 dage?
++ Andre brugere kan have taget en kopi.
 - Klippr gemmer en kopi af den i 30 dage.
 - Klippr har stadig ret til at vise den.
 - Videoer i reklamer kan ikke slettes.
 @ Kopier, som andre brugere har gemt eller delt, kan vi dog ikke fjerne.
 
 6 find | Hvad bruger Klippr oplysningerne om, hvad du ser, til?
-+ At vælge, hvad du får vist
++ At styre, hvad der dukker op på din skærm
 - At sælge dem til reklamefirmaer
 - At finde ud af, om du overholder reglerne
 - At lave statistik over, hvad unge kan lide

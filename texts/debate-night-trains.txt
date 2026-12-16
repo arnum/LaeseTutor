@@ -1,0 +1,87 @@
+title: Nattoget er ikke nostalgi, men nødvendighed
+genre: debate
+level: 4
+source: https://www.eea.europa.eu/publications/transport-and-environment-report-2020  (fly udleder mange gange mere CO2 pr. passager end tog)
+source: https://taxation-customs.ec.europa.eu/taxation/excise-taxes/excise-duties-energy_en  (flybrændstof til international luftfart er fritaget for energiafgift)
+note: offentlig støtte til lufthavne (EU's statsstøtteregler for regionale lufthavne): almen viden, ikke slået op
+---
+Af Johanne Krogh, formand for en grøn ungdomsorganisation
+
+Når jeg fortæller, at jeg tog nattoget til Wien i sommerferien, møder jeg ofte et overbærende smil, som om jeg havde fortalt, at jeg skriver breve med fyldepen. Nattoget opfattes som et charmerende levn fra fortiden. Jeg vil hævde det modsatte: Det er en forudsætning for, at vi overhovedet kan blive ved med at rejse i Europa uden at ødelægge klimaet.
+
+Regnestykket er velkendt. En flyrejse til en europæisk storby udleder mange gange mere CO2 pr. passager end den samme rejse med tog. Alligevel vælger de fleste flyet, og det er ikke svært at forstå hvorfor. Flyet er hurtigere, ofte billigere og kan bookes med få klik. Det er ikke de rejsendes moral, der svigter. Det er alternativet, der er for dårligt.
+
+Netop derfor er nattoget interessant. På mellemlange strækninger forvandler det rejsetiden fra et tab til en gevinst. Man stiger på om aftenen, sover og vågner i en anden by. Sammenlignet med flyet, hvor man skal transporteres til lufthavnen, igennem sikkerhedskontrollen og ind til centrum igen, er tidsforskellen pludselig til at overse.
+
+Kritikerne indvender, at nattog er dyre at drive og sjældent løber rundt økonomisk. Det er korrekt, men det er en halv sandhed. Flytrafikken betaler ikke afgift på brændstof, og lufthavne har i årtier fået offentlig støtte. Konkurrencen er altså skæv fra begyndelsen. Hvis toget skal kunne konkurrere, må det enten have samme vilkår som flyet, eller også må flyet betale for den skade, det forvolder.
+
+Jeg foreslår ikke, at vi forbyder flyrejser. Jeg foreslår, at staten forpligter sig til et net af nattog til de største byer i Europa, med billetter, der kan købes lige så let som en flybillet. Først når alternativet er reelt, kan vi med rimelighed forvente, at folk vælger det.
+---
+1 interpret | Hvor sikker er skribenten på klimaregnestykket i afsnit 2?
+- Hun kalder det usikkert og vil have det undersøgt
++ Hun regner det for kendt og ikke til diskussion
+- Hun bygger det på sin egen tur til Wien
+- Hun siger, at forskerne er uenige om det
+@ Regnestykket er velkendt.
+
+2 interpret | Hvorfor sammenligner skribenten med "breve med fyldepen"?
+- For at vise, at hun selv kan lide gammeldags ting
++ For at vise, at folk ser nattoget som noget forældet
+- For at vise, at tog og breve begge er langsomme
+- For at vise, at hun skrev mange breve hjem under rejsen
+@ som om jeg havde fortalt, at jeg skriver breve med fyldepen
+
+3 text | Hvad gør afsnit 3 i skribentens argumentation?
+- Det giver kritikerne ret i, at toget er for langsomt
++ Det viser, at nattoget kan tage flyets fordel fra det
+- Det fortæller, hvordan hendes egen rejse til Wien gik
+- Det forklarer, hvorfor nattog er dyre at drive
+@ Netop derfor er nattoget interessant.
+
+4 word | Hvad betyder "til at overse" i teksten?
+- Svær at regne ud
++ Så lille, at den ikke betyder meget
+- Så stor, at man ikke kan komme uden om den
+- Let at få øje på
+@ er tidsforskellen pludselig til at overse
+
+5 interpret | Hvad mener skribenten med, at nattoget gør rejsetiden "fra et tab til en gevinst"?
+- At billetten bliver billigere, jo længere man rejser med toget
++ At man sover, mens man rejser, i stedet for at spilde tiden
+- At man når frem hurtigere end med fly
+- At man kan arbejde i toget og tjene penge imens
+@ forvandler det rejsetiden fra et tab til en gevinst
+
+6 combine | Hvilken del af kritikken giver skribenten ret i?
+- At nattog er farligere end fly
++ At nattog koster mere at drive, end de tjener
+- At flyet er hurtigst, også med turen til lufthavnen
+- At toget udleder mere CO2, end man tror
+@ Kritikerne indvender, at nattog er dyre at drive og sjældent løber rundt økonomisk.
+@ Det er korrekt, men det er en halv sandhed.
+
+7 combine | Hvorfor kalder skribenten modargumentet "en halv sandhed"?
+- Fordi togene i virkeligheden giver overskud
+- Fordi flyene også er dyre at drive
++ Fordi flyet får fordele, så konkurrencen er skæv
+- Fordi kritikerne ikke selv har prøvet at tage nattoget
+@ Flytrafikken betaler ikke afgift på brændstof, og lufthavne har i årtier fået offentlig støtte.
+@ Konkurrencen er altså skæv fra begyndelsen.
+
+8 word | Hvad betyder "forvolder" i teksten?
+- Opdager
++ Er skyld i
+- Betaler for
+- Forhindrer
+@ den skade, det forvolder
+
+9 combine | Hvorfor foreslår skribenten ikke et forbud mod flyrejser?
+- Fordi flybilletterne allerede er blevet dyrere
+- Fordi hun selv flyver en gang imellem
++ Fordi toget først skal være et reelt alternativ
+- Fordi et forbud vil skade lufthavnenes økonomi
+@ Jeg foreslår ikke, at vi forbyder flyrejser.
+@ Først når alternativet er reelt, kan vi med rimelighed forvente, at folk vælger det.
+
+10 text click | Klik på den sætning, der siger, hvad der i virkeligheden er galt, når de fleste vælger flyet.
+@ Det er alternativet, der er for dårligt.

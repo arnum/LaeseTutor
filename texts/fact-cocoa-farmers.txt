@@ -1,37 +1,41 @@
 title: Hvem tjener på chokoladen?
 genre: fact
-level: 3
+level: 2
+source: https://www.oxfamnovib.nl/Redactie/Downloads/Rapporten/Cocoa_Barometer_2015.pdf  (bonden får ca. 6,6 % af prisen på en chokoladebar)
+source: https://www.aljazeera.com/features/2024/5/23/ivorian-cocoa-farmers-barely-survive-while-chocolate-company-profits-soar  (fast statspris i Elfenbenskysten; bønderne fik lidt af prisstigningen i 2024)
+note: 'omkring 70 procent fra Vestafrika' er et afrundet ICCO-tal; 'seks-syv procent' varierer efter kilde (3-8 %)
 ---
 En plade chokolade koster måske 20 kroner i et dansk supermarked. Men kun en meget lille del af de penge ender hos de bønder, der har dyrket kakaoen. Ifølge flere organisationer får bonden ofte kun seks-syv procent af prisen. Resten går til fabrikker, transport, reklamer og butikker.
 
 Omkring 70 procent af verdens kakao kommer fra Vestafrika, især fra Elfenbenskysten og Ghana. Her dyrkes den på små familiebrug, ofte på kun et par hektar. Kakaotræet er krævende. Det skal have skygge, varme og regn, og bønnerne skal høstes med hånden, gæres og tørres, før de kan sælges. Det er hårdt arbejde, og mange familier tjener så lidt, at børnene må hjælpe til i stedet for at gå i skole.
 
-Prisen på kakao bestemmes ikke af bonden selv. Den fastsættes på verdensmarkedet, hvor den kan svinge meget fra år til år. Et dårligt år med tørke eller sygdom i træerne kan betyde, at en familie mister det meste af sin indtægt. Når prisen til gengæld stiger, er det tit opkøberne og ikke bønderne, der får gevinsten.
+Prisen på kakao bestemmes ikke af bonden selv. Den fastsættes på verdensmarkedet, hvor den kan svinge meget fra år til år, og i de største kakaolande sætter staten desuden en fast pris for hver sæson. Et dårligt år med tørke eller sygdom i træerne kan betyde, at en familie mister det meste af sin indtægt. Når verdensmarkedsprisen til gengæld stiger, er det tit opkøberne, firmaerne og staten og ikke bønderne, der får gevinsten.
 
 Der findes forsøg på at ændre det. Mærkningsordninger lover bonden en mindstepris og et ekstra beløb, som landsbyen kan bruge til fx skoler eller brønde. Kritikere peger dog på, at mærkerne kun dækker en mindre del af markedet, og at kontrollen ikke altid er god nok.
 
 Nogle chokoladefirmaer er begyndt at købe kakaoen direkte hos bønderne. Så kender de vejen fra træ til plade og kan betale mere. Men den slags chokolade koster også mere i butikken, og spørgsmålet er, hvor mange forbrugere der vil betale prisen.
 ---
 1 find | Hvor stor en del af chokoladens pris får bonden ofte?
-- Omkring en femtedel
+- Omkring en tredjedel
 - Omkring halvdelen
-+ Seks-syv procent
++ Omkring seks procent
 - Omkring 70 procent
 @ får bonden ofte kun seks-syv procent af prisen
 
-2 find | Hvor kommer det meste af verdens kakao fra?
-- Fra Sydamerika
-+ Fra Vestafrika
-- Fra Sydøstasien
-- Fra Østafrika
-@ Omkring 70 procent af verdens kakao kommer fra Vestafrika
+2 find | Hvad er typisk for de steder, hvor kakaoen dyrkes?
+- Store plantager ejet af chokoladefirmaer
++ Små familiebrug på et par hektar
+- Andelsbrug, hvor bønderne deler maskinerne
+- Statsejede farme, hvor bønderne får fast løn
+@ Her dyrkes den på små familiebrug, ofte på kun et par hektar.
 
-3 combine | Hvorfor kan børn i kakaofamilier have svært ved at gå i skole?
-- Fordi skolerne ligger langt fra familiebrugene
-+ Fordi familierne tjener for lidt til at undvære deres hjælp
-- Fordi høsten falder samtidig med skoleåret
+3 combine | Hvorfor kan et dårligt år gå ud over børnenes skolegang?
+- Fordi skolerne lukker i de dårlige år
++ Fordi familien mister indtægt og har mere brug for børnenes hjælp
+- Fordi høsten så varer længere end skoleåret
 - Fordi mærkningsordningerne kræver, at hele familien arbejder
 @ mange familier tjener så lidt, at børnene må hjælpe til i stedet for at gå i skole
+@ Et dårligt år med tørke eller sygdom i træerne kan betyde, at en familie mister det meste af sin indtægt.
 
 4 word | Hvad betyder "krævende" om kakaotræet?
 - At det giver mange bønner
@@ -45,15 +49,16 @@ Nogle chokoladefirmaer er begyndt at købe kakaoen direkte hos bønderne. Så ke
 = gæres
 = tørres
 
-6 combine | Hvad sker der ofte, når kakaoprisen stiger?
-- Bønderne planter flere træer.
-- Chokoladen bliver billigere i butikken.
-+ Opkøberne får gevinsten frem for bønderne.
-- Mærkningsordningerne sænker mindsteprisen.
-@ Når prisen til gengæld stiger, er det tit opkøberne og ikke bønderne, der får gevinsten.
+6 combine | Hvorfor tjener bønderne i de største kakaolande ikke mere, når prisen på verdensmarkedet stiger?
+- Fordi bonden får verdensmarkedsprisen, men gevinsten går til andre
+- Fordi chokoladen så bliver billigere i butikken
++ Fordi bondens pris er låst for sæsonen, og gevinsten går til andre
+- Fordi mærkningsordningerne så sænker mindsteprisen
+@ i de største kakaolande sætter staten desuden en fast pris for hver sæson
+@ er det tit opkøberne, firmaerne og staten og ikke bønderne, der får gevinsten
 
 7 find | Hvad lover mærkningsordningerne bonden?
-+ En mindstepris og et ekstra beløb til landsbyen
++ En fast bundpris og penge til landsbyen
 - En fast pris, der aldrig ændrer sig
 - Hjælp til at købe flere hektar jord
 - Gratis skolegang til alle børn i familien
@@ -70,7 +75,7 @@ Nogle chokoladefirmaer er begyndt at købe kakaoen direkte hos bønderne. Så ke
 - At den falder hvert år
 - At den bliver bestemt af bonden
 + At den går op og ned
-- At den er hemmelig
+- At den er fastsat for flere år ad gangen
 @ hvor den kan svinge meget fra år til år
 
 10 text | Hvad er tekstens hovedsag?

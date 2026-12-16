@@ -24,10 +24,10 @@ Om aftenen, da jeg var kommet hjem, summede min telefon. Det var en besked fra m
 
 Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået hele ugen.
 ---
-1 find | Hvorfor havde mormor fået en ny telefon?
+1 find | Hvordan havde mormor fået en ny telefon?
 + Hun havde fået den i fødselsdagsgave.
 - Hendes gamle telefon var gået i stykker.
-- Fortælleren havde givet hende den.
+- Hun havde selv købt den i en butik.
 - Hun havde fået den i julegave.
 @ Mormor havde fået en ny telefon i fødselsdagsgave.
 
@@ -41,19 +41,19 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 3 find | Hvad kunne mormor godt lide ved sin gamle telefon?
 + At den havde knapper
 - At den havde stor skrift
-- At den var lille
+- At den kunne sende billeder
 - At den var let
 @ Den havde knapper.
 
 4 find | Hvad tog mormor ved et uheld et billede af?
 - Sin kat
-+ Sin egen næse
++ Sin næse
 - Sin egen hånd
 - Fortællerens ansigt
 @ kom hun til at tage et billede af sin egen næse
 
 5 combine | Hvorfor var det ikke helt sandt, at det havde taget fortælleren lang tid?
-+ Det tog kun en eftermiddag.
++ Fortælleren kunne det efter få timer.
 - Fortælleren havde lært det af mormor.
 - Fortælleren kunne det stadig ikke helt.
 - Fortælleren havde lært det i skolen.
@@ -66,6 +66,7 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 - Fra mormor, da hun lærte fortælleren at bage
 - Fra en lærer, da fortælleren lærte at læse
 @ Hun havde bare sagt: "Igen."
+@ Så nu sagde jeg det samme.
 
 7 word | Hvad betyder "utålmodig"?
 + Hurtigt irriteret over at vente
@@ -82,7 +83,7 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 @ tak for idag min skat. igen i morgen?
 
 9 interpret | Hvorfor er beskeden det fineste, fortælleren har fået hele ugen?
-+ Mormor har lært det og vil ses igen.
++ Fordi mormor har lært det og gerne vil ses igen
 - Fordi billedet af katten er sjovt
 - Fordi mormor skriver "min skat" til fortælleren
 - Fordi det er første gang, mormor har sendt en besked

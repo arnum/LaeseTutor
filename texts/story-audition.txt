@@ -37,12 +37,13 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 - Hver weekend i tre uger
 @ hver aften i tre uger
 
-2 interpret | Hvad ligger der i "Det vil sige, det kunne jeg i går"?
+2 combine | Hvad ligger der i "Det vil sige, det kunne jeg i går", når man tænker på fingrene i første afsnit?
 + At nervøsiteten gør fortælleren usikker nu
 - At fortælleren holdt op med at øve sig dagen før
 - At fortælleren spillede sangen forkert i går
 - At fortælleren er bange for at have øvet for lidt
 @ Det vil sige, det kunne jeg i går.
+@ prøvede at få fingrene til at holde op med at ryste
 
 3 find | Hvem spillede før fortælleren?
 + Oscar fra 9. klasse
@@ -58,7 +59,7 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 - Nervøs og anstrengt
 @ ikke på en overlegen måde
 
-5 combine | Hvorfor overvejede fortælleren at gå hjem?
+5 find | Hvorfor overvejede fortælleren at gå hjem?
 + Oscar var så god, at modet forsvandt.
 - Fortælleren kunne ikke få fingrene til at holde op med at ryste.
 - Fortælleren havde glemt omkvædet til sangen.
@@ -72,19 +73,20 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 - At fortælleren holdt op med at lytte
 @ min hjerne blev hvid
 
-7 interpret | Hvad er vendepunktet i fortællingen?
+7 interpret | Hvornår begynder det at vende til det bedre for fortælleren?
 + Da fortælleren beder om at starte forfra
 - Da Oscar siger, at bandet er søde
 - Da fortælleren spiller forkert i omkvædet
 - Da Laila siger, at fortælleren bare kan starte
 @ Må jeg starte forfra?
 
-8 combine | Hvad hjælper fortælleren til at spille sangen helt igennem?
+8 combine | Hvad er det især, der får fortælleren forbi omkvædet anden gang?
 + At tænke på aftenerne på værelset
-- At Laila siger, at det er i orden at starte forfra
-- At huske, hvad Oscar sagde i gangen
-- At lukke øjnene, så bandet ikke kan ses
+- At Laila giver lov til at begynde igen
+- At huske Oscars ord i gangen
+- At have spillet de første akkorder fint
 @ Jeg tænkte på mit værelse og alle de aftener, hvor sangen bare havde været min.
+@ De første akkorder gik fint. Så kom omkvædet, og min hjerne blev hvid.
 
 9 interpret | Hvad mener Laila med, at fortælleren spillede, "som om du mente det"?
 + Med følelse, ikke bare rigtigt
@@ -93,5 +95,5 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 - Som om sangen var skrevet til en
 @ Du er den første, der har spillet den, som om du mente det.
 
-10 text click | Klik på den sætning, der viser, at Oscar ikke ser fortælleren som en konkurrent, han skal slå.
+10 text click | Klik på den sætning, hvor Oscar siger noget om bandet.
 @ De er søde, sagde han.

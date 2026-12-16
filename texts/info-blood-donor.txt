@@ -1,0 +1,106 @@
+title: Bliv bloddonor: hvem kan, og hvordan foregår det?
+genre: info
+level: 4
+source: https://bloddonor.dk/wp-content/uploads/2024/04/TMS-5.5-final.pdf  (17-årige skal have forældres skriftlige tilladelse; nye donorer under 65; 50 kg; mindst 3 måneder mellem fuldblodstapninger, længere interval tilstræbes for kvinder i den fertile alder pga. jern; 450 ml; pause 4 måneder efter tatovering og piercing)
+source: https://bloddonor.dk/for-donorer/tappepause/  (tatovering og piercing 4 måneder; rejsepauser varierer fra 4 uger til 6 måneder)
+source: https://www.borger.dk/sundhed-og-sygdom/donor/bloddonor  (op til 4 gange om året; 50 kg; 450 ml)
+note: omkring 250.000 portioner om året er et skøn: 222.000-279.000 tapninger i 2016-18 (https://www.ft.dk/samling/20182/almdel/SUU/bilag/35/2066921/index.htm); intet nyere tal fundet
+source: https://bloddonor.dk/for-donorer/saadan-foregaar-en-tapning/  (udvidet spørgeskema første gang; blodprøver til blodtype og smittetest; tapning ved samme besøg; selve tapningen højst omkring 10 minutter)
+source: https://bloddonor.dk/faq/  (17-årige med forældres samtykke; højst 4 gange om året; mindst 3 måneder mellem donationer)
+note: en time for hele besøget er almindelig praksis, ikke fundet i en officiel kilde; borger.dk siger 5-10 minutter for selve tapningen
+note: medicin afhænger af præparat og grund: forenklet efter bloddonor.dk's generelle råd om at spørge personalet
+---
+Hvert år bliver der brugt omkring 250.000 portioner blod på de danske sygehuse, blandt andet ved operationer, fødsler og behandling af kræft. Blodet kommer udelukkende fra frivillige, ulønnede donorer. Her kan du læse, hvem der kan blive donor, og hvad der sker, når du melder dig.
+
+## Hvem kan blive donor?
+
+For at blive ny donor skal du være mellem 17 og 65 år, veje mindst 50 kg og være rask. Er du 17 år, skal du have en forælders samtykke. Har du fået en tatovering eller en piercing, skal du vente fire måneder, fra den blev lavet, før du kan give blod. Har du været på rejse i visse lande uden for Europa, kan du også skulle vente, før du må give blod, fordi nogle sygdomme kan ligge skjult i blodet i en periode.
+
+Tager du medicin, betyder det ikke nødvendigvis, at du ikke kan være donor. Det afhænger af, hvilken medicin det er, og hvorfor du tager den. Spørg personalet, hvis du er i tvivl.
+
+## Første besøg
+
+Første gang du kommer, udfylder du et udvidet spørgeskema om dit helbred og har en kort samtale med personalet. Der bliver også taget blodprøver, så din blodtype kan bestemmes, og blodet kan testes for smitsomme sygdomme. Er alt i orden, kan du give blod samme dag.
+
+## Tapningen
+
+Selve tapningen tager omkring ti minutter, og der bliver taget knap en halv liter blod. Hele besøget varer cirka en time, fordi du også skal besvare et spørgeskema og hvile bagefter. Spis et ordentligt måltid og drik rigeligt inden besøget, så risikoen for at blive svimmel bliver mindre.
+
+## Hvor ofte?
+
+Du kan give blod op til fire gange om året. Der skal gå mindst tre måneder mellem to tapninger, uanset køn. Hos kvinder, der kan få børn, prøver blodbanken dog som regel at lægge længere tid imellem, fordi de i gennemsnit har mindre jern i blodet.
+---
+1 find | Hvor kommer blodet på de danske sygehuse fra?
+- Fra donorer, der får en lille betaling
++ Fra mennesker, der giver det uden at få løn
+- Fra blodbanker i andre lande
+- Fra patienter, der har givet blod før en operation
+@ Blodet kommer udelukkende fra frivillige, ulønnede donorer.
+
+2 combine | Freja er 17 år, vejer 55 kg og er rask. Hvad mangler hun for at kunne blive donor?
+- En lægeerklæring
++ En forælders ja
+- En vægt på mindst 60 kg
+- En alder på mindst 18 år
+@ For at blive ny donor skal du være mellem 17 og 65 år, veje mindst 50 kg og være rask.
+@ Er du 17 år, skal du have en forælders samtykke.
+
+3 combine | Mathias er 20 år og fast donor. Han gav blod for to måneder siden og fik en tatovering for en måned siden. Hvornår kan han tidligst give blod igen?
+- Om en måned
++ Om tre måneder
+- Om fire måneder
+- Om to måneder
+@ Der skal gå mindst tre måneder mellem to tapninger, uanset køn.
+@ Har du fået en tatovering eller en piercing, skal du vente fire måneder, fra den blev lavet
+
+4 interpret | Jonas tager medicin hver dag. Hvad kan han ifølge teksten regne med?
+- At han ikke kan blive donor, så længe han tager medicinen
++ At det først kan afgøres, når personalet kender medicinen og grunden til den
+- At han skal vente fire måneder efter den sidste dosis
+- At han kan give blod, når bare han vejer over 50 kg
+@ Tager du medicin, betyder det ikke nødvendigvis, at du ikke kan være donor.
+@ Det afhænger af, hvilken medicin det er, og hvorfor du tager den.
+
+5 word | Hvad betyder "tapning" i teksten?
+- En test af blodtypen
++ Det at få taget blod
+- En samtale med personalet
+- En indsprøjtning med jern
+@ Selve tapningen tager omkring ti minutter
+
+6 combine | Hvad er anderledes, første gang man giver blod?
+- Første gang giver man kun en lille prøve og ikke en halv liter blod.
++ Første gang er spørgeskemaet mere grundigt, og man taler med personalet.
+- Første gang får man at vide, hvor tit man må give blod resten af livet.
+- Første gang hviler man en time i stedet for ti minutter.
+@ udfylder du et udvidet spørgeskema om dit helbred og har en kort samtale med personalet
+@ Er alt i orden, kan du give blod samme dag.
+
+7 find | Hvorfor varer et besøg en time, når tapningen kun tager ti minutter?
+- Fordi man skal vente på, at blodet bliver testet
++ Fordi man udfylder et skema og slapper af efter tapningen
+- Fordi man først skal spise et måltid på stedet
+- Fordi der altid er kø ved tapningen om eftermiddagen
+@ Hele besøget varer cirka en time, fordi du også skal besvare et spørgeskema og hvile bagefter.
+
+8 interpret | Hvorfor står der, at man skal spise og drikke inden besøget?
++ For at man ikke så let bliver svimmel
+- For at blodet får mere jern
+- For at blodprøven bliver mere præcis
+- For at man kan give mere end en halv liter
+@ så risikoen for at blive svimmel bliver mindre
+
+9 combine | Sara er kvinde og gav blod 1. februar. Hvad er det tidligste, hun må give blod igen?
+- 1. marts
++ 1. maj
+- 1. august
+- Først næste år
+@ Der skal gå mindst tre måneder mellem to tapninger, uanset køn.
+@ prøver blodbanken dog som regel at lægge længere tid imellem
+
+10 find | Hvorfor lægger blodbanken ofte længere tid mellem tapningerne hos kvinder, der kan få børn?
+- Fordi de har mindre blod i kroppen
++ Fordi deres blod oftere har for lidt jern
+- Fordi de oftere bliver svimle
+- Fordi de oftere har en tatovering eller piercing
+@ fordi de i gennemsnit har mindre jern i blodet

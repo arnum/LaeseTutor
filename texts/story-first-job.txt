@@ -47,9 +47,10 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 - Elleve minutter
 - Femten minutter
 - Ti minutter
-@ Klokken 6.30 skulle alle aviser være leveret. Klokken 6.25 havde jeg stadig elleve tilbage.
+@ Klokken 6.30 skulle alle aviser være leveret.
+@ Klokken 6.25 havde jeg stadig elleve tilbage.
 
-5 interpret | Hvad forventede fortælleren, da den gamle mand kiggede på sit ur?
+5 find | Hvad forventede fortælleren, da den gamle mand kiggede på sit ur?
 + At han ville skælde ud
 - At han ville klage til avisen
 - At han ville spørge efter den gamle avisbud
@@ -64,10 +65,10 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 @ stod en gammel mand ude i sin indkørsel i morgenkåbe
 
 7 interpret | Hvorfor betyder avisbuddet så meget for den gamle mand?
-+ Han er nok ensom.
++ Han er ensom og ser frem til det.
 - Han vil have avisen, før han går på arbejde.
 - Han er bange for, at avisen bliver stjålet.
-- Han er nysgerrig.
+- Han er vred over, at avisen altid kommer sent.
 @ Det er det første, jeg taler med nogen om hele dagen.
 
 8 find | Hvor meget tjente fortælleren den første dag?
@@ -77,12 +78,13 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 - 95 kroner
 @ Jeg havde tjent 85 kroner
 
-9 combine | Hvad har fortælleren besluttet sig for til sidst?
-+ At være der kvart over seks
-- At stå tidligere op, så alle aviser når frem til 6.30
-- At tage en ny rute, der starter hos den gamle mand
-- At finde et job, der er mindre hårdt
-@ og på at jeg næste gang skulle være der kvart over seks
+9 combine | Hvorfor vil fortælleren være der kvart over seks næste gang?
++ For at manden ikke skal stå og vente
+- For at nå alle 63 adresser før 6.30
+- For at tage en ny rute, der starter hos manden
+- For at undgå at blive skældt ud
+@ Den forrige kom altid kvart over seks
+@ Jeg står her hver morgen og venter.
 
 10 text | Hvad handler fortællingen især om?
 + At et lille job kan betyde meget for en anden

@@ -36,6 +36,7 @@ Jeg foreslår, at bestyrelsen spørger eleverne, før de bestemmer noget. Vi er 
 - Eleverne vil mobbe dem, der ikke har uniform på.
 - Uniformerne er for dyre til, at alle kan få dem.
 @ Den, der vil mobbe, finder bare noget andet at mobbe med
+@ Problemet forsvinder ikke, fordi vi får samme trøje på.
 
 4 word | Hvad er "tilhængerne"?
 + Dem, der er for forslaget
@@ -44,15 +45,15 @@ Jeg foreslår, at bestyrelsen spørger eleverne, før de bestemmer noget. Vi er 
 - Dem, der endnu ikke har bestemt sig
 @ Tilhængerne siger
 
-5 combine | Hvad giver ifølge Jonas sammenhold?
-+ Det, man laver sammen
+5 find | Hvad giver ifølge Jonas sammenhold?
++ At man laver noget sammen
 - At man går på samme skole i mange år
 - At man respekterer hinandens tøj
 - At man er enige
 @ sammenhold kommer af det, vi laver sammen, ikke af det, vi har på
 
 6 interpret | Hvordan bruger Jonas skolens egne ord imod uniformerne?
-+ Skolen vil have dem til at være sig selv.
++ Skolen siger, at eleverne skal være sig selv.
 - Skolen siger, at mobning ikke handler om tøj.
 - Skolen siger, at sammenhold kommer af lejrskoler.
 - Skolen siger, at eleverne skal spørges først.
@@ -70,14 +71,15 @@ Jeg foreslår, at bestyrelsen spørger eleverne, før de bestemmer noget. Vi er 
 + 700 kroner
 - 1.050 kroner
 - 1.400 kroner
-@ En trøje koster 350 kroner, og man skal have mindst to.
+@ En trøje koster 350 kroner
+@ og man skal have mindst to
 
 9 word | Hvad betyder "oveni" i "mange penge oveni alt det andet tøj"?
 + Ud over
 - I stedet for
 - Sammenlignet med
-- Pga.
+- Bortset fra
 @ oveni alt det andet tøj
 
-10 text click | Klik på den sætning, hvor Jonas kommer med et forslag.
+10 text click | Klik på den sætning, hvor Jonas kommer med sit forslag til bestyrelsen.
 @ Jeg foreslår, at bestyrelsen spørger eleverne

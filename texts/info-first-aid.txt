@@ -1,6 +1,8 @@
 title: Når nogen falder om
 genre: info
 level: 2
+source: https://www.sundhed.dk/borger/patienthaandbogen/akutte-sygdomme/foerstehjaelp/hjertelungeredning/hjertelungeredning-voksen/  (30 tryk og 2 indblæsninger; ring 112)
+source: https://www.cprguidelines.eu/assets/guidelines-translations/2021_RESUSDK_04_BLS_DK.pdf  (tjek bevidsthed og vejrtrækning i op til 10 sekunder; 100-120 tryk i minuttet; aflåst sideleje; hjertestarter)
 ---
 De fleste kommer en dag ud for at se et menneske falde om. Det kan være en kammerat til fodbold, en fremmed på gaden eller en bedsteforælder. Det vigtigste er, at du gør noget. Du kan ikke gøre det forkert – kun at gøre ingenting er forkert.
 
@@ -18,7 +20,7 @@ Trækker personen vejret normalt, skal du lægge vedkommende i aflåst sideleje.
 
 ## Hvis personen ikke trækker vejret
 
-Ring straks 112, og sæt telefonen på højttaler. Start hjertemassage: Placer dine hænder midt på brystet, og tryk hårdt og hurtigt, cirka to gange i sekundet. Efter 30 tryk giver du to indblæsninger. Fortsæt sådan, indtil hjælpen kommer.
+Ring straks 112, og sæt telefonen på højttaler, så du kan følge rådene fra 112 og samtidig bruge begge hænder. Start hjertemassage: Placer dine hænder midt på brystet, og tryk hårdt og hurtigt, cirka to gange i sekundet. Efter 30 tryk giver du to indblæsninger. Fortsæt sådan, indtil hjælpen kommer.
 
 Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en væg med et grønt skilt. Hjertestarteren fortæller selv med en stemme, hvad du skal gøre.
 ---
@@ -44,12 +46,12 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 @ Det betyder, at personen ligger på siden med den øverste arm og det øverste ben bøjet, så kroppen ikke kan rulle.
 
 4 combine | Hvad er forskellen på, hvad du gør, når personen trækker vejret, og når den ikke gør?
-+ Trækker den vejret: sideleje; ellers 112 og hjertemassage.
++ Trækker personen vejret, lægger du den i sideleje; ellers giver du hjertemassage.
 - Trækker personen vejret, giver du hjertemassage; ellers sideleje.
-- Trækker personen vejret, ringer du 112; ellers henter du en hjertestarter.
+- Trækker personen vejret, giver du indblæsninger; ellers henter du en hjertestarter.
 - Der er ingen forskel: du ringer 112 og venter.
 @ Trækker personen vejret normalt, skal du lægge vedkommende i aflåst sideleje.
-@ Ring straks 112, og sæt telefonen på højttaler. Start hjertemassage
+@ Ring straks 112, og sæt telefonen på højttaler
 
 5 find | Hvor mange tryk giver man, før man giver to indblæsninger?
 - 15
@@ -59,11 +61,11 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 @ Efter 30 tryk giver du to indblæsninger.
 
 6 combine | Hvorfor er det smart at sætte telefonen på højttaler?
-+ Så du har hænderne fri og kan tale med 112.
++ Så du kan få hjælp fra 112, mens du giver hjertemassage.
 - Så den, der henter hjertestarteren, kan høre, hvad der sker.
 - Så personen kan høre en rolig stemme.
 - Så du kan høre hjertestarterens stemme samtidig.
-@ Ring straks 112, og sæt telefonen på højttaler.
+@ så du kan følge rådene fra 112 og samtidig bruge begge hænder
 @ Placer dine hænder midt på brystet
 
 7 find | Hvordan kan man finde en hjertestarter?
@@ -88,7 +90,7 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 @ Du kan ikke gøre det forkert – kun at gøre ingenting er forkert.
 
 10 text | Hvorfor er teksten delt op med overskrifter?
-+ Så man hurtigt kan finde det næste skridt
++ For at man hurtigt kan finde det næste skridt
 - For at vise, hvad der er vigtigst, og hvad der er mindre vigtigt
 - For at skille det, man skal vide, fra det, man skal gøre
 - For at vise, at der er flere måder at hjælpe på

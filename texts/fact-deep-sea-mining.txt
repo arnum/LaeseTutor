@@ -1,0 +1,94 @@
+title: Skatten på havets bund
+genre: fact
+level: 4
+source: https://www.pew.org/en/research-and-analysis/fact-sheets/2025/06/why-deep-seabed-mining-needs-a-moratorium  (manganknolde i Clarion-Clipperton-zonen; ISA; krav om pause)
+source: https://en.wikipedia.org/wiki/International_Seabed_Authority  (ISA er et selvstændigt organ under FN's havretskonvention)
+note: 'FN-organisation' er en forenkling; ISA hører under FN's havretskonvention
+note: USA åbnede i 2025 for at give tilladelser efter egen lov uden om ISA; teksten beskriver den internationale ret
+---
+På bunden af Stillehavet, fire til seks kilometer under overfladen, ligger milliarder af mørke klumper på størrelse med kartofler. De kaldes manganknolde og er dannet over millioner af år, idet metaller fra havvandet langsomt har sat sig i lag omkring et lille gruskorn eller et stykke skal. Knoldene indeholder blandt andet nikkel, kobolt og mangan, som er eftertragtede, fordi de bruges i batterier til elbiler og til lagring af strøm fra vind og sol.
+
+Det har fået flere lande og virksomheder til at undersøge, om knoldene kan hentes op. Tilhængerne fremhæver, at minedrift på land ofte har alvorlige konsekvenser: Regnskov fældes, floder forurenes, og i nogle miner arbejder mennesker under kummerlige forhold. På havbunden bor der ingen mennesker, og knoldene ligger løst på overfladen, så de i princippet kan suges op uden sprængninger.
+
+Kritikerne peger på, at vi ved forbløffende lidt om livet på havbunden. Ved forskningsekspeditioner til området finder biologerne jævnligt arter, ingen har set før, og mange af dem lever netop på knoldene. Fjernes knoldene, forsvinder levestedet, og da de er dannet over millioner af år, kommer de ikke igen inden for nogen tidshorisont, der giver mening for mennesker. Desuden frygter forskere, at de skyer af slam, som maskinerne hvirvler op, kan brede sig over store områder og kvæle dyr langt fra selve minen.
+
+Spørgsmålet afgøres ikke af de enkelte lande alene. Havbunden på det åbne hav tilhører ifølge international ret ingen og dermed alle, og det er en FN-organisation, der skal udarbejde reglerne for, om og hvordan der må udvindes. Arbejdet har stået på i årevis, og en række lande har krævet en pause, indtil man ved mere.
+
+Debatten rummer dermed et dilemma, der går igen i mange klimaspørgsmål: Kan man beskytte naturen ét sted ved at ofre den et andet?
+---
+1 interpret | Hvad viser ordene "i princippet" om tilhængernes argument?
+- At det er bevist af forskerne
++ At det burde virke, men ikke er afprøvet i praksis
+- At tilhængerne af princip er imod sprængninger
+- At kritikerne har givet tilhængerne ret
+@ Det har fået flere lande og virksomheder til at undersøge, om knoldene kan hentes op.
+@ så de i princippet kan suges op uden sprængninger
+
+2 find | Hvorfor er knoldene blevet interessante?
+- Fordi de er lette at finde tæt på kysten
++ Fordi metallerne indgår i batterier til biler og grøn strøm
+- Fordi de kan brændes af og bruges som brændsel i stedet for olie
+- Fordi de indeholder guld og sølv, som er eftertragtede
+@ Knoldene indeholder blandt andet nikkel, kobolt og mangan
+@ som er eftertragtede, fordi de bruges i batterier til elbiler og til lagring af strøm fra vind og sol
+
+3 word | Hvad betyder "eftertragtede"?
+- Farlige
++ Ønsket af mange
+- Gemt langt væk
+- Billige at fremstille
+@ som er eftertragtede
+
+4 combine | Hvilke argumenter har tilhængerne?
+- At havbunden er helt tom for liv, og at metallerne er meget billige
++ At den skader mindre end miner på land, og at intet skal sprænges
+- At FN allerede har givet lov, og at der er mange knolde
+- At skyerne af slam er ufarlige, og at dyrene flytter
+@ minedrift på land ofte har alvorlige konsekvenser
+@ knoldene ligger løst på overfladen, så de i princippet kan suges op uden sprængninger
+
+5 word | Hvad betyder "kummerlige forhold"?
+- Ulovlige forhold
++ Meget dårlige forhold
+- Forhold under jorden
+- Forhold, man ikke kender
+@ arbejder mennesker under kummerlige forhold
+
+6 interpret | Hvad bruger forfatteren biologernes fund af nye arter til at vise?
+- At minedriften allerede har skadet havbunden
++ At vi kender havbundens liv for dårligt til at kende skaden
+- At der lever flere arter på havbunden end på land
+- At knoldene er dannet af dyr gennem millioner af år
+@ vi ved forbløffende lidt om livet på havbunden
+@ finder biologerne jævnligt arter, ingen har set før
+
+7 interpret | Hvorfor er knoldenes lange dannelsestid et argument for kritikerne?
+- Fordi knoldene hurtigt vokser ud igen
++ Fordi dyrene, der lever på dem, ikke får et nyt levested
+- Fordi mennesker ikke kan leve på havbunden
+- Fordi forskerne så ikke kan nå at finde og beskrive de nye arter
+@ mange af dem lever netop på knoldene
+@ Fjernes knoldene, forsvinder levestedet, og da de er dannet over millioner af år, kommer de ikke igen
+
+8 interpret | Hvor afklaret er spørgsmålet om udvinding ifølge teksten?
+- Det er afgjort af de lande, der ligger tættest på
+- Det er afgjort af virksomhederne, der har fundet knoldene
++ Det er uafklaret, fordi reglerne stadig er under udarbejdelse
+- Det er afgjort af forskerne, der har undersøgt havbunden
+@ det er en FN-organisation, der skal udarbejde reglerne
+@ Arbejdet har stået på i årevis
+
+9 combine | Hvad er det dilemma, forfatteren nævner til sidst?
+- Om metallerne skal bruges i elbiler eller i vindmøller
++ Om man må skade havbunden for at skåne naturen på land
+- Om FN eller de enkelte lande skal bestemme over havet
+- Om forskerne skal have lov til at lede efter nye arter på havbunden
+@ minedrift på land ofte har alvorlige konsekvenser
+@ Fjernes knoldene, forsvinder levestedet
+@ Kan man beskytte naturen ét sted ved at ofre den et andet?
+
+10 text | Hvordan forholder teksten sig til spørgsmålet om minedrift på havbunden?
+- Den anbefaler at gå i gang med udvindingen så hurtigt som muligt.
++ Den fremlægger begge sider uden selv at give et svar.
+- Den fremlægger begge sider, men hælder mest til tilhængerne.
+- Den beskriver kun, hvordan maskinerne virker.

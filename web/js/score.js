@@ -153,9 +153,9 @@ const SCORE = {
   // The speed of Tempo and Overblik when they follow your own reading: your normal læsetempo (first readings; a cloze
   // text has none) times a percentage set in Indstillinger (the defaults here: the pacer a little faster than you
   // read, the overview twice as fast; TUNING.md)
-  PACE_PCT: { pacer: 110, skim: 200 },
+  PACE_PCT: { pacer: 120, skim: 200 },
   autoPace(variant, pct = this.PACE_PCT[variant]) {
-    const nm = this.normal(this.firsts().map((x) => x.wpmRead));
+    const nm = this.normal(this.firsts().filter((x) => this.ownPace(x)).map((x) => x.wpmRead));
     if (!nm) return null;
     const step = variant === "pacer" ? 10 : 25;
     const wpm = Math.round((nm.med * pct) / 100 / step) * step;
@@ -211,13 +211,22 @@ const SCORE = {
   // down on purpose), and only rounds at the level you are at. After ABILITY.n of them: the median understanding at
   // or above ABILITY.up moves you a level up, at or below ABILITY.down a level down (never below LEVEL_MIN).
   ABILITY: { n: 3, up: 0.8, down: 0.5 },
+  // A round read at your own pace: Normal or Spørgsmål først (Tempo and Overblik set the pace and press the
+  // understanding down on purpose)
+  ownPace(s) {
+    return s.variant === "normal" || s.variant === "qfirst";
+  },
   ability() {
+    // computed once per change of the rounds: the screens ask for it many times while they render
+    const rs = store.get("rounds", []),
+      key = rs.length + ":" + (rs.length ? rs[rs.length - 1].end : "");
+    if (this._ab && this._ab.key === key) return this._ab.v;
     const A = this.ABILITY,
       top = Math.max(...Object.keys(LEVELS).map(Number));
     let level = LEVEL_TEST,
       win = [];
     for (const s of this.firsts()) {
-      if (s.text.level !== level || (s.variant !== "normal" && s.variant !== "qfirst")) continue;
+      if (s.text.level !== level || !this.ownPace(s)) continue;
       win.push(Math.max(0, s.comp));
       if (win.length < A.n) continue;
       const med = this.quantile(win.slice(-A.n), 0.5);
@@ -225,7 +234,9 @@ const SCORE = {
       else if (med <= A.down && level > LEVEL_MIN) (level--, (win = []));
     }
     const last = win.slice(-A.n);
-    return { level, n: last.length, med: last.length ? this.quantile(last, 0.5) : null };
+    const v = { level, n: last.length, med: last.length ? this.quantile(last, 0.5) : null };
+    this._ab = { key, v };
+    return v;
   },
   // Your normal: the median of the last n values and their middle half ("typically lo to hi")
   normal(vals, n = this.NORMAL_N) {

@@ -169,7 +169,10 @@ def app_run(b, url, name, size):
     pg.on("console", lambda m: m.type == "error" and errs.append(m.text))
     pg.on("dialog", lambda d: d.accept())
     pg.goto(url)
-    pg.wait_for_selector("#new")
+    try:
+        pg.wait_for_selector("#new", timeout=10000)
+    except Exception:
+        raise SystemExit(f"FAIL [{name}] the home screen did not appear; page errors:\n  " + "\n  ".join(errs or ["(none)"]))
     tag = f"[{name}] "
     n_texts = pg.evaluate("TX.unread(settings().filter).length")
     report(pg.evaluate("settings().filter.level") == "auto" and pg.evaluate("SCORE.ability().level") == pg.evaluate("LEVEL_TEST")
@@ -187,12 +190,15 @@ def app_run(b, url, name, size):
            and pg.inner_text(".startbar .sub").startswith(
                "%d ulæste" % pg.evaluate("TX.unread({level: '3', genre: 'debate'}).length")),
            tag + "the technique, level and kind are chosen on the new round's screen")
-    pg.click(".choice[data-g='level'][data-v='auto']")
+    report(pg.locator("#pacesl").count() == 1, tag + "Tempo's speed slider is on the new round's screen")
+    pg.click(".seg [data-v='auto']")
     report(pg.evaluate("settings().filter.level") == "auto"
-           and pg.evaluate("TX.unread({level: 'auto', genre: 'debate'}).every((t) => t.level === SCORE.ability().level)"),
-           tag + "Efter evne picks texts at the level SCORE.ability() finds")
+           and pg.evaluate("TX.unread({level: 'auto', genre: 'debate'}).every((t) => t.level === TX.auto('debate').level)")
+           and pg.evaluate("TX.auto('debate').want === SCORE.ability().level"),
+           tag + "Efter evne picks texts at the level SCORE.ability() finds, or the nearest one with unread texts")
     pg.click(".choice[data-g='variant'][data-v='normal']")
-    pg.click(".seg [data-v='']")
+    report(pg.locator("#pacesl").count() == 0, tag + "Normal has no speed slider")
+    pg.click(".levelx [data-v='']")
     pg.click(".choice[data-g='genre'][data-v='']")
     pg.click(".top .back")
     pg.wait_for_selector("#new")
@@ -320,9 +326,34 @@ def app_run(b, url, name, size):
            tag + "the model page shows your normal with and without Intro")
     fake = pg.evaluate("""(() => { const h = fakeHistory({ weeks: 4, days: 4, wpm: 160, gain: 2 });
         const ss = h.rounds.map((r) => SCORE.round(r));
-        return [FAKE_ON, h.rounds.length, ss.every((x) => x && x.eff > 0 && x.n > 0), h.drills.every((d) => SCORE.drill(d).n > 0)]; })()""")
+        // a round can be all wrong (understanding 0, so effective speed 0), but never unscored
+        const bad = ss.map((x, i) => (x && Number.isFinite(x.eff) && x.eff >= 0 && x.n > 0 ? "" : h.rounds[i].text + ":" + JSON.stringify(x && { eff: x.eff, n: x.n }))).filter(Boolean);
+        return [FAKE_ON, h.rounds.length, !bad.length, h.drills.every((d) => SCORE.drill(d).n > 0), bad.slice(0, 3).join(" ")]; })()""")
     report(fake[1] > 0 and fake[2] and fake[3], tag + "an artificial history (localhost only) scores like real rounds",
-           f"on localhost {fake[0]}, {fake[1]} rounds, all scored {fake[2]}, drills {fake[3]}")
+           f"on localhost {fake[0]}, {fake[1]} rounds, all scored {fake[2]}, drills {fake[3]} {fake[4]}")
+    # an artificial round has the same fields and event codes as a real one (fake.js copies REC's format)
+    same = pg.evaluate("""(() => { const real = store.get('rounds', []).find((r) => !r.fake);
+        const f = fakeHistory({ weeks: 2, days: 7, wpm: 160, gain: 0 }).rounds[0];
+        const keys = (o) => Object.keys(o).filter((k) => k !== 'fake').sort().join(',');
+        const codes = ['qlist','read','qs','q','a','n','ov','txt','sc','p','r','hid','lost','pace','skimEnd','lay','end'];
+        const missing = Object.keys(real).filter((k) => !(k in f));
+        return [missing, f.ev.every((e) => codes.includes(e[1]))]; })()""")
+    report(not same[0] and same[1], tag + "an artificial round has a real round's fields and event codes", str(same))
+    # Efter evne's staircase: three rounds at Middel all right move it up, three at Svær all wrong move it down again
+    stair = pg.evaluate("""(() => { const keep = store.get('rounds', []);
+        const o = (right) => ({ wpm: 180, right, testOnly: false, pick: (a) => a[0], rnd: () => 0.5 });
+        const at = (lv) => TEXTBANK.filter((t) => t.level === lv && t.genre !== 'cloze');
+        let t = Date.now() - 864e5, k = 0;
+        const rs = [];
+        at(3).slice(0, 3).forEach((x) => rs.push(fakeRound(x, 'normal', (t += 6e5), true, k++, o(1))));
+        store.set('rounds', rs.slice());
+        const up = SCORE.ability().level;
+        at(4).slice(0, 3).forEach((x) => rs.push(fakeRound(x, 'normal', (t += 6e5), true, k++, o(0))));
+        store.set('rounds', rs.slice());
+        const down = SCORE.ability().level;
+        store.set('rounds', keep);
+        return [up, down]; })()""")
+    report(stair == [4, 3], tag + "Efter evne moves up after three good rounds and down after three poor ones", str(stair))
     pg.evaluate("go('#stats')")
     pg.wait_for_selector("#chart svg")
     pg.click(".top .back")

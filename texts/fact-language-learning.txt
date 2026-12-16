@@ -1,6 +1,10 @@
 title: Hvordan lærer et barn at tale?
 genre: fact
-level: 3
+level: 2
+source: https://pubmed.ncbi.nlm.nih.gov/12861072/  (Kuhl, Tsao & Liu 2003: 9 måneder gamle amerikanske babyer lærte kinesiske lyde af levende voksne, ikke af video eller lyd)
+note: at fostre hører moderens stemme og at evnen til fremmede sproglyde falder omkring 1 år er almen viden, ikke slået op her
+note: 'over tusind ord' som treårig er et almindeligt skøn over ordforrådet, ikke slået op her
+note: tosprogedes fordel ved at skifte opmærksomhed er omdiskuteret; teksten skriver 'nogle undersøgelser tyder på'
 ---
 Intet barn går til sprogundervisning, før det lærer at tale. Alligevel kan de fleste børn som treårige sige hele sætninger og forstå over tusind ord. Hvordan kan det lade sig gøre? Det har forskere undret sig over i mere end hundrede år.
 
@@ -25,7 +29,7 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 - Over fem tusind
 @ forstå over tusind ord
 
-2 combine | Hvad sker der med babyers evne til at høre sproglyde omkring ét års alderen?
+2 find | Hvad sker der med babyers evne til at høre sproglyde omkring ét års alderen?
 + De bliver bedre til eget sprog og dårligere til andre.
 - De begynder at kunne høre lyde fra alle verdens sprog.
 - De bliver lige gode til lydene i alle de sprog, de hører.
@@ -41,16 +45,17 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 
 4 find | Hvad skete der, når babyerne så den kinesiske voksne på en skærm?
 - De lærte lige så meget som med en levende voksen.
-+ De lærte næsten ingenting.
++ De lærte næsten ikke at høre forskel på lydene.
 - De lærte lydene, men langsommere.
 - De mistede interessen efter få minutter.
 @ Når babyerne så den samme voksne på en skærm, lærte de næsten ingenting.
 
 5 combine | Hvad konkluderer forskerne ud fra forsøget?
-+ At levende kontakt, hvor den voksne reagerer, er afgørende
++ At babyer lærer af nogen, der svarer igen, ikke af en optagelse
 - At babyer lærer bedst, når de hører mange sprog på én gang
 - At kinesiske lyde er de sværeste for amerikanske babyer
-- At babyer skal lære sprog, før de er et år
+- At sprog skal læres i barnets første leveår
+@ Når babyerne så den samme voksne på en skærm, lærte de næsten ingenting.
 @ Den levende kontakt, hvor den voksne reagerer på barnet, ser ud til at være afgørende.
 
 6 word | Hvad betyder det, at et barn "pludrer"?
@@ -74,11 +79,13 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 - At høre forskel på lyde
 @ de bliver bedre til at skifte opmærksomhed
 
-9 interpret | Hvilket råd til forældre kan man udlede af hele teksten?
+9 combine | Hvilket råd til forældre kan man udlede af hele teksten?
 + Tal med barnet, og svar det, frem for at bruge en skærm.
 - Vent med det andet sprog, til barnet kan det første.
 - Lad barnet høre sange og film på mange sprog.
 - Ret barnet, når det blander sprogene sammen.
+@ Den levende kontakt, hvor den voksne reagerer på barnet, ser ud til at være afgørende.
+@ Til gengæld kræver det, at barnet hører begge sprog tit og i virkelige samtaler.
 
 10 text | Hvordan begynder teksten?
 + Med en iagttagelse og et spørgsmål

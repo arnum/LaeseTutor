@@ -9,6 +9,7 @@ const topBar = (title) =>
 // The home screen's tiles' icons: drawn in the accent colour, one stroke width
 const ICONS = {
   choose: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h10M17 7h4M3 17h4M11 17h10"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>`,
+  next: `<svg class="inl" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>`,
   back: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>`,
   search: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>`,
   stats: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 20v-6M11 20V6M16 20v-9M21 20V9"/></svg>`,
@@ -86,8 +87,8 @@ function homeOpen() {
     <div class="actions left"><button class="btn primary" id="cont">Fortsæt</button><button class="btn" id="drop">Afbryd</button></div></section>` : ""}
   ${warn ? `<section class="card warn"><p>${warn}</p></section>` : ""}
   <section class="card">
-    <div class="nrhead"><div><h2>Ny runde</h2><p class="sub">${esc(choice)} · ${unread} ulæste${S.filter.level || S.filter.genre ? ` af ${unreadAll}` : ""}</p></div>
-      <button class="btn ic" data-go="#setup" aria-label="Vælg teknik, niveau og teksttype" title="Vælg teknik, niveau og teksttype">${ICONS.choose}</button></div>
+    <button class="nrhead" data-go="#setup" aria-label="Ny runde: ${esc(choice)}. Vælg teknik, niveau og teksttype"><span class="nrtext"><span class="nrtitle">Ny runde</span><span class="sub">${esc(choice)} · ${unread} ulæste${S.filter.level || S.filter.genre ? ` af ${unreadAll}` : ""}</span></span>
+      <span class="nric" aria-hidden="true">${ICONS.choose}</span></button>
     <button class="btn ${busy ? "" : "primary "}big" id="new">Start</button>
   </section>
   <nav class="tiles">
@@ -108,7 +109,7 @@ function homeOpen() {
 
 // The level's name for the home screen: "Efter evne (Middel)" when it follows your understanding
 function levelName(lv) {
-  if (lv === "auto") return `${LEVEL_AUTO} (${LEVELS[SCORE.ability().level]})`;
+  if (lv === "auto") return `${LEVEL_AUTO} (${LEVELS[TX.auto().level]})`;
   return lv ? LEVELS[lv] : "";
 }
 
@@ -118,25 +119,38 @@ function levelName(lv) {
 function setupOpen() {
   const S = settings(),
     f = S.filter,
-    ab = SCORE.ability();
+    au = TX.auto(f.genre),
+    A = SCORE.ABILITY;
   const n = (level, genre) => TX.unread({ level, genre }).length;
   const on = (a, b) => String(a) === String(b);
   const row = (g, v, label, sub, count, cur) =>
     `<button class="choice${on(v, cur) ? " on" : ""}" role="radio" aria-checked="${on(v, cur)}" data-g="${g}" data-v="${v}"><span class="cl"><b>${esc(label)}</b>${sub ? `<span>${esc(sub)}</span>` : ""}</span>${count == null ? "" : `<span class="cn">${count} ulæste</span>`}</button>`;
-  const seg = (v, label) =>
-    `<button class="${on(v, f.level) ? "on" : ""}" role="radio" aria-checked="${on(v, f.level)}" data-g="level" data-v="${v}"><b>${esc(label)}</b><span>${n(v, f.genre)} ulæste</span></button>`;
+  const seg = (v, label, sub) =>
+    `<button class="${on(v, f.level) ? "on" : ""}" role="radio" aria-checked="${on(v, f.level)}" data-g="level" data-v="${v}" title="${n(v, f.genre)} ulæste"><b>${esc(label)}</b><span>${esc(sub)}</span></button>`;
+  const chip = (v, label, about) =>
+    `<button class="chip${on(v, f.level) ? " on" : ""}" role="radio" aria-checked="${on(v, f.level)}" data-g="level" data-v="${v}" title="${esc(about)}">${esc(label)} <span>${n(v, f.genre)}</span></button>`;
+  const pct = (x) => Math.round(x * 100) + " %";
+  const autoNow = `Nu: ${LEVELS[au.level]}`;
   main.innerHTML = `${topBar("Ny runde")}
   <section class="card">
     <h2>Teknik</h2>
     <div class="choices" role="radiogroup" aria-label="Teknik">${Object.entries(VARIANTS)
       .map(([k, v]) => row("variant", k, v.name, v.about, null, S.variant))
       .join("")}</div>
+    ${S.variant === "pacer" || S.variant === "skim" ? paceSlider(S.variant, S) : ""}
   </section>
   <section class="card">
     <h2>Niveau</h2>
-    <div class="choices" role="radiogroup" aria-label="Efter evne">${row("level", "auto", LEVEL_AUTO, `Nu: ${LEVELS[ab.level]}. Går op eller ned efter, hvor meget du forstår.`, n("auto", f.genre), f.level)}</div>
-    <div class="seg" role="radiogroup" aria-label="Niveau">${seg("", "Alle")}${Object.keys(LEVELS).map((l) => seg(l, LEVELS[l])).join("")}</div>
-    <p class="sub">${esc(LEVELS[LEVEL_TEST])} svarer til prøven, ${esc(LEVELS[LEVEL_TEST + 1])} er over. Alle: ${esc(LEVELS[LEVEL_MIN])} og op.</p>
+    <div role="radiogroup" aria-label="Niveau">
+      <div class="seg">${seg("auto", LEVEL_AUTO, autoNow)}${Object.keys(LEVELS)
+        .filter((l) => +l >= LEVEL_MIN)
+        .map((l) => seg(l, LEVELS[l], +l === LEVEL_TEST ? "som prøven" : `${n(l, f.genre)} ulæste`))
+        .join("")}</div>
+      <div class="chips small levelx">${chip("1", LEVELS[1], "Lettere end prøven")}${chip("", "Alle", `${LEVELS[LEVEL_MIN]} og op`)}</div>
+    </div>
+    <p class="sub">${esc(LEVEL_AUTO)} vælger sværere tekster, når du forstår ${pct(A.up)} eller mere i ${A.n} runder, og lettere ved ${pct(A.down)} eller mindre. Tempo og Overblik tæller ikke med.${
+      au.readAll ? ` ${esc(LEVELS[au.want])} er læst, så du får ${esc(LEVELS[au.level])}.` : ""
+    }</p>
   </section>
   <section class="card">
     <h2>Teksttype</h2>
@@ -171,6 +185,7 @@ function setupOpen() {
         window.scrollTo(0, y);
       })
   );
+  if (S.variant === "pacer" || S.variant === "skim") bindPaceSlider(S.variant, S);
   $("#start").onclick = newRound;
 }
 

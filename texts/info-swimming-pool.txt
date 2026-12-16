@@ -32,7 +32,7 @@ Mad og drikke skal nydes i cafeen. Glas er ikke tilladt i hallen.
 
 ## Gode råd
 
-Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på 20 kr. Glemte ting bliver gemt i en måned. Spørg i billetsalget, hvis du har mistet noget.
+Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på 20 kr., som du får igen, når du afleverer låsen. Glemte ting bliver gemt i en måned. Spørg i billetsalget, hvis du har mistet noget.
 ---
 1 find | Hvornår åbner Søbadet om lørdagen?
 - Kl. 6.30
@@ -73,7 +73,7 @@ Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på
 @ Vandrutsjebanen er kun åben lørdag og søndag fra kl. 11.
 
 6 find | Hvorfor skal man vaske sig, før man går i vandet?
-+ Så vandet holdes rent med mindre klor
++ Så der skal mindre kemi i bassinet
 - Så man ikke tager sæbe med i bassinet
 - Så huden ikke bliver tør af kloren
 - Så livredderen kan se, at man er klar
@@ -85,19 +85,20 @@ Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på
 - Han skal sidde på kanten og se på hende.
 - Hun må kun bade i varmtvandsbassinet.
 @ Børn under 10 år skal have en voksen med, som er i vandet sammen med dem.
+@ Børn under 7 år skal have en voksen med, der kan nå dem med en arm.
 
 8 word | Hvad er et "depositum"?
 - Et gebyr for at leje noget
-+ Et beløb, man får tilbage igen
++ Et beløb, man betaler nu og får retur senere
 - En betaling for at gemme glemte ting
 - Prisen for en ny hængelås
 @ mod et depositum på 20 kr.
 
 9 interpret | Hvorfor er glas sandsynligvis forbudt i hallen?
-+ Skår er farlige for bare fødder.
++ Skår fra glas er farlige for bare fødder.
 - Glas kan revne af varmen i hallen.
 - Cafeen må kun sælge drikke i plast.
-- Glas er svært at se i vandet.
+- Cafeen vil sælge flere drikkevarer.
 @ Glas er ikke tilladt i hallen.
 
 10 text | Hvem er teksten skrevet til?

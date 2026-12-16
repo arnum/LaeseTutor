@@ -44,14 +44,15 @@ Line og Kasper
 - På Feriecentret Grenen
 @ Vi skal bo på Vandrerhjemmet Grenen
 
-2 find | Hvornår kører bussen?
-- Klokken 7.30
-+ Klokken 7.45
-- Klokken 8.00
-- Klokken 7.15
+2 combine | Hvor mange minutter har eleverne fra mødetid, til bussen kører?
+- 30 minutter
++ 15 minutter
+- 45 minutter
+- 10 minutter
+@ Vi mødes ved skolens hovedindgang mandag klokken 7.30.
 @ Bussen kører præcis klokken 7.45
 
-3 combine | Hvor mange nætter skal klassen sove på lejrskole?
+3 find | Hvor mange nætter skal klassen sove på lejrskole?
 - Tre
 + Fire
 - Fem
@@ -72,7 +73,7 @@ Line og Kasper
 - 250 kroner
 @ Du må højst have 150 kroner med.
 
-6 combine | Hvornår har eleverne ikke deres mobiltelefon?
+6 find | Hvornår har eleverne ikke deres mobiltelefon?
 + Fra 21.30 til efter morgenmaden
 - Når de er på tur om dagen
 - Fra 21.30 til klokken 7 næste morgen
@@ -80,18 +81,19 @@ Line og Kasper
 @ de bliver samlet ind om aftenen klokken 21.30 og delt ud igen efter morgenmaden
 
 7 interpret | Hvorfor skal slik og sodavand blive hjemme?
-+ Skolen sørger selv for mad og frugt.
++ Skolen giver dem det, de skal spise.
 - Der kan være elever med allergi i klassen.
 - Eleverne kan købe det for lommepengene.
 - Vandrerhjemmet tillader det ikke.
 @ Vi sørger for mad og frugt.
 
-8 find | Hvornår skal forældrene senest skrive om medicin og allergi?
-- Den 15. september
-+ Den 1. september
-- Ved afgang mandag morgen
-- Den 10. september
-@ senest den 1. september
+8 combine | Emil skal have astmamedicin med. Hvad skal hans forældre gøre?
+- Skrive til lærerne den 15. september
++ Skrive senest 1. september og give en lærer medicinen ved afgang
+- Give medicinen til vandrerhjemmet ved ankomsten
+- Pakke medicinen i hans lille taske til ture
+@ skriv til os senest den 1. september
+@ Medicin afleveres til en lærer ved afgang i en pose med navn på.
 
 9 word | Hvad er en "souvenir"?
 + En ting, man køber for at huske en tur

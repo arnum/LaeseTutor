@@ -1,6 +1,7 @@
 title: Sådan kører du med bus i Vejbæk
 genre: info
 level: 1
+note: Vejbæk Trafik er opfundet; kontrolafgiften 750/375 kr. og aldersgrænsen under 16 år svarer til DSB's (https://www.dsb.dk/hjaelp-og-kontakt/klag-over-kontrolafgift/)
 ---
 Med Vejbæk Trafik kan du komme rundt i hele kommunen. Her kan du læse, hvordan du køber billet, og hvad det koster.
 
@@ -24,7 +25,7 @@ Går du i skole og kører tit, kan et ungdomskort betale sig. Det koster 395 kro
 
 ## Hvis du glemmer billetten
 
-Der er kontrol i busserne. Hvis du ikke har en gyldig billet, skal du betale en kontrolafgift på 750 kroner. Er du under 15 år, er afgiften 375 kroner.
+Der er kontrol i busserne. Hvis du ikke har en gyldig billet, skal du betale en kontrolafgift på 750 kroner. Er du under 16 år, er afgiften 375 kroner.
 
 ## Cykler og hunde
 
@@ -38,7 +39,7 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 @ Den nemmeste måde er appen VejbækRejs.
 
 2 find | Hvornår skal billetten være købt?
-+ Før bussen kører
++ Inden bussen sætter i gang
 - Før man står af
 - Senest ved næste stoppested
 - Inden for 30 minutter
@@ -61,7 +62,7 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 
 5 find | Hvor længe gælder en billet?
 - 1 time
-+ 1 time og 30 minutter
++ Halvanden time
 - Hele dagen
 - 30 minutter
 @ En billet gælder i 1 time og 30 minutter
@@ -78,7 +79,8 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 - 375 kroner
 - 395 kroner
 - 36 kroner
-@ skal du betale en kontrolafgift på 750 kroner. Er du under 15 år, er afgiften 375 kroner.
+@ skal du betale en kontrolafgift på 750 kroner.
+@ Er du under 16 år, er afgiften 375 kroner.
 
 8 word | Hvad betyder "gyldig" billet?
 + En billet, der gælder lige nu
@@ -94,5 +96,5 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 - Når det regner
 @ men ikke mellem klokken 7 og 9 på hverdage
 
-10 text click | Klik på den sætning, der fortæller, hvad teksten handler om.
+10 text click | Klik på den sætning, der fortæller, hvad læseren kan finde i teksten.
 @ Her kan du læse, hvordan du køber billet, og hvad det koster.

@@ -1,6 +1,7 @@
 title: Lad børnene cykle selv
 genre: debate
-level: 3
+level: 2
+source: https://www.sst.dk/da/viden/fysisk-aktivitet/anbefalinger-om-fysisk-aktivitet  (børn og unge mindst 60 min fysisk aktivitet om dagen)
 ---
 Læserbrev af Thomas Bech, far til to
 
@@ -16,13 +17,13 @@ Jeg foreslår, at vi på vores skole prøver en bilfri uge til foråret. Så kan
 ---
 1 find | Hvad ser skribenten hver morgen foran skolen?
 - En gruppe børn, der leger på vejen
-+ En lang række biler, der sætter børn af
++ En kø af biler, hvor forældre sætter børn af
 - En skolepatrulje, der hjælper børnene over vejen
 - Mange cykler, der er låst forkert
 @ Hver morgen holder der en lang række biler foran vores skole.
 
 2 word | Hvad betyder "paradoks" i teksten?
-- En regel, som alle i trafikken skal følge, også børnene
+- En situation, hvor forældre og børn er uenige om noget
 + Noget, der ser ud til at modsige sig selv
 - En farlig situation i trafikken
 - En løsning, som ingen har tænkt på
@@ -30,34 +31,35 @@ Jeg foreslår, at vi på vores skole prøver en bilfri uge til foråret. Så kan
 
 3 combine | Hvorfor er det ifølge skribenten et paradoks, at forældre kører deres børn?
 - Fordi bilerne er dyrere end cykler
-+ Fordi bilerne selv er det, der gør trafikken farlig
++ Fordi det er bilerne selv, der skaber faren
 - Fordi børnene alligevel kommer for sent
 - Fordi forældrene ikke selv kan lide at køre bil
 @ Mange forældre kører deres børn i skole, fordi de synes, trafikken er farlig
 @ det er netop bilerne, der gør den farlig
 
 4 interpret | Hvad mener skribenten med, at et barn, der bliver kørt, "lærer at sidde på bagsædet"?
-- At barnet lærer at køre bil tidligt
+- At barnet lærer at være tålmodigt i trafikken
 + At barnet ikke lærer at klare sig selv
 - At barnet lærer at være høfligt i bilen
-- At barnet bliver bedre til at sove i bilen
+- At barnet lærer, at trafikken er farlig
 @ Et barn, der altid bliver kørt, lærer at sidde på bagsædet.
 
-5 find | Hvor meget bør børn bevæge sig ifølge Sundhedsstyrelsen?
-- En halv time om dagen
-+ Mindst en time om dagen
-- To timer om ugen
-- Så meget de selv har lyst til
-@ børn bevæger sig mindst en time om dagen
+5 combine | Hvorfor passer cykelturen ifølge skribenten godt til Sundhedsstyrelsens anbefaling?
+- Fordi anbefalingen siger, at alle børn skal cykle i skole hver dag
++ Fordi mange rører sig for lidt, og turen koster ingen ekstra tid
+- Fordi lærerne har bedt forældrene om at lade børnene cykle selv
+- Fordi turen kan erstatte idrætstimerne i skolen om morgenen
+@ Sundhedsstyrelsen anbefaler, at børn bevæger sig mindst en time om dagen, og mange når det ikke.
+@ uden at det kræver ekstra tid i en travl hverdag
 
 6 find | Hvad fortæller lærerne om børn, der har cyklet?
 - At de oftere kommer for sent
-+ At de er mere vågne i den første time
-- At de er mere trætte om eftermiddagen
++ At de er mere friske, når skoledagen begynder
+- At de er mere trætte og ukoncentrerede om eftermiddagen
 - At de har sværere ved at sidde stille
 @ børn, der har cyklet, er mere vågne i den første time
 
-7 combine | Hvad foreslår skribenten til de forældre, der synes, vejen er for farlig?
+7 find | Hvad foreslår skribenten til de forældre, der synes, vejen er for farlig?
 - At de skal flytte tættere på skolen
 + At de cykler med barnet og lader det køre det sidste stykke alene
 - At de skal klage til kommunen over vejen og kræve en ny cykelsti
@@ -68,14 +70,14 @@ Jeg foreslår, at vi på vores skole prøver en bilfri uge til foråret. Så kan
 + Områder, hvor der ikke må køre biler
 - Parkeringspladser kun for forældre
 - Veje med lavere fart for biler
-- Steder ved skolen, hvor man kan leje cykler for en dag
+- Veje, hvor cykler og biler deler pladsen om morgenen
 @ bilfri zoner om morgenen
 
 9 interpret | Hvordan er skribentens tone over for de forældre, der kører deres børn?
 - Vred og hånende
 + Forstående, men uenig
-- Ligeglad
-- Begejstret
+- Forstående og enig
+- Opgivende og træt
 @ Jeg forstår godt ønsket om at passe på sine børn.
 
 10 text | Hvad vil skribenten opnå med læserbrevet?

@@ -4,7 +4,7 @@ level: 3
 ---
 Afstanden fra straffesparkspletten til målet er elleve meter. Det har jeg vidst, siden jeg var seks. Men jeg har aldrig før tænkt på, hvor langt elleve meter er, når hele tribunen holder vejret.
 
-Stillingen er 2-2. Det er semifinalen i ungdomsrækken, og der er straffesparkskonkurrence. Fire har sparket for os. Tre har scoret. Nu er det min tur, og hvis jeg brænder, er vi ude.
+Kampen endte 2-2. Det er semifinalen i ungdomsrækken, og der er straffesparkskonkurrence. Fire har sparket for os. Tre har scoret. Nu er det min tur, og hvis jeg brænder, er vi ude.
 
 Jeg lægger bolden. Jeg retter på den, selv om den ligger fint. Det giver mig tre sekunder mere. Målmanden hopper fra side til side på stregen og laver sig stor. Han er et hoved højere end mig.
 
@@ -24,14 +24,14 @@ Larmen fra tribunen er som en bølge. Holdkammeraterne kaster sig over mig. Men 
 
 Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at han også ved det, og at det er lige meget for ham.
 ---
-1 find | Hvad er stillingen, da fortælleren skal sparke?
+1 find | Hvordan endte selve kampen, før straffesparkene?
 + 2-2
 - 1-1
 - 3-3
 - 2-1
-@ Stillingen er 2-2.
+@ Kampen endte 2-2.
 
-2 combine | Hvad sker der, hvis fortælleren brænder?
+2 find | Hvad sker der, hvis fortælleren brænder?
 + Holdet er ude.
 - Det andet hold skal også sparke en gang mere.
 - Holdet får ét forsøg mere med en anden spiller.
@@ -46,14 +46,14 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 @ Det giver mig tre sekunder mere.
 
 4 find | Hvad havde træneren sagt i pausen?
-+ At man skal bestemme sig og ikke skifte
++ At man skal holde fast i sin plan
 - At man skal vente på, at målmanden flytter sig
-- At man skal sparke lavt i venstre hjørne
+- At man skal se målmanden i øjnene
 - At man skal tage fire skridt tilbage
 @ Træneren sagde i pausen, at man skal bestemme sig og ikke skifte.
 
 5 combine | Hvad får fortælleren til at tvivle i sidste øjeblik?
-+ Synet af far og det, han har ofret
++ At fortælleren mærker presset fra alt det, far har gjort
 - At målmanden hopper fra side til side
 - At dommeren fløjter, før fortælleren er klar
 - At holdet allerede har brændt et spark
@@ -83,11 +83,11 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 @ foden drejer en anelse
 
 9 interpret | Hvad betyder det, at det er "lige meget" for faren, om målet var held?
-+ For ham betyder det mest, at fortælleren turde.
++ Han er mest glad for sit barn, ikke for resultatet.
 - Han ved ikke, at fortælleren havde planlagt et andet hjørne.
 - Han er mest glad for, at holdet gik videre.
 - Han synes, held hører med til fodbold.
 @ og at det er lige meget for ham
 
-10 text click | Klik på den sætning, der viser, hvor lang tid der føles at gå, mens bolden rammer stolpen.
+10 text click | Klik på den sætning, der viser, at tiden føles anderledes for fortælleren end for uret.
 @ et sekund, der varer en evighed

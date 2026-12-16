@@ -50,6 +50,7 @@ Hun så på ham længe. Så smilede hun.
 - Han havde ikke sine ting med til at sove.
 - Hans mor havde ringet efter ham.
 @ Han havde lovet sin mor at tage den. Han havde lovet det to gange.
+@ hun ville også sige det der med tillid
 
 4 word | "bageren, der for længst var lukket". Hvad betyder "for længst"?
 + For lang tid siden
@@ -88,8 +89,8 @@ Hun så på ham længe. Så smilede hun.
 @ Det var pedellen, Erik
 
 9 interpret | Hvorfor smiler moren til sidst?
-+ Han siger sandheden, selv om han kunne lyve.
-- Hun er lettet over, at han kom sikkert hjem.
++ Hun hører, at han ikke lyver.
+- Hun er glad for, at han har været hos Jonas.
 - Hun kan se, at hunden har slikket ham.
 - Hun synes, det er sjovt, at han missede den.
 @ Nej, sagde han. Jeg missede den.

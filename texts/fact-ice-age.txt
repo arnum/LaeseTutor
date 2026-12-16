@@ -1,6 +1,8 @@
 title: Landskabet, isen lavede
 genre: fact
 level: 3
+source: https://lex.dk/Hovedstilstandslinjen  (hovedopholdslinjen: Bovbjerg-Viborg-grænsen, også kaldet Ussings israndslinje)
+note: istykkelse over en kilometer og 'mere end 15.000 år siden' er almen geologi, ikke slået op her; bakkeøerne vest for linjen er udeladt
 ---
 Står man på en bakke i Østjylland og kigger ud over landskabet, ser man spor af noget, der skete for mere end 15.000 år siden. Dengang var store dele af Danmark dækket af is, der mange steder var over en kilometer tyk. Næsten alt, hvad vi i dag kalder dansk natur, er formet af den is.
 
@@ -36,24 +38,24 @@ Isens efterladenskaber har haft betydning langt ud over landskabets udseende. Sm
 - Morænelinjen
 + Hovedopholdslinjen
 - Smeltevandsgrænsen
-- Israndslinjen
+- Hedelinjen
 @ som geologerne kalder hovedopholdslinjen
 
 4 combine | Hvorfor er Vestjylland fladt?
-+ Smeltevandet lagde sand og grus ud i sletter.
++ Vand fra den smeltende is lagde flade lag af sand.
 - Isen var tykkest i vest og pressede landet fladt under sig.
 - Havet dækkede området, længe efter at isen var smeltet.
 - Vinden har gennem tusinder af år blæst bakkerne væk.
 @ Isen nåede imidlertid aldrig ud over hele landet.
 @ Her løb smeltevandet ud fra isen i brede floder og aflejrede sand og grus i store, flade sletter.
 
-5 combine | Hvorfor var det vestjyske land længe svært at dyrke?
-- Jorden var fuld af sten, som isen havde slæbt med.
-+ Jorden var næringsfattigt sand.
-- Leret var så tungt, at det ikke kunne pløjes.
-- Smeltevandet stod længe i store søer.
-@ aflejrede sand og grus i store, flade sletter
+5 combine | Hvad er forskellen på jorden i Vestjylland og i den østlige del af landet?
+- Isen efterlod flere sten i vest end i øst.
++ Vest fik magert sand, øst frugtbart ler.
+- Smeltevandet gravede flere søer i vest.
+- Isen nåede aldrig ud til øst.
 @ Sandet er næringsfattigt
+@ leret i den østdanske moræne er frugtbart
 
 6 word | Hvad betyder "aflejrede" i teksten?
 - Gravede ud
@@ -79,7 +81,7 @@ Isens efterladenskaber har haft betydning langt ud over landskabets udseende. Sm
 + At jorden fra istiden har påvirket, hvor folk har bosat sig
 - At byerne ligger der, hvor isen smeltede først
 - At smeltevandets dale har gjort Vestjylland frugtbart
-- At de største landbrug altid har ligget ved søer og åer
+- At de store gårde altid er bygget tæt ved vand
 @ hvilket er en del af forklaringen på, at de største landbrug og byer historisk opstod i den østlige del af landet
 
 10 text | Hvad er tekstens emne?

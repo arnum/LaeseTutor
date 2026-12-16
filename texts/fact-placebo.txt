@@ -1,0 +1,88 @@
+title: Når forventningen virker
+genre: fact
+level: 4
+source: https://pubmed.ncbi.nlm.nih.gov/80579/  (Levine, Gordon & Fields 1978: placebo får hjernen til at frigive endorfiner; naloxon ophæver det)
+source: https://today.duke.edu/2008/03/placeboprice.html  (Waber m.fl. 2008: dyr placebo virker bedre end billig)
+source: https://link.springer.com/doi/10.1007/s004150050560  (de Craen m.fl. 2000: placebo som indsprøjtning virker bedre end som tablet, ved migræne)
+source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3008733  (Kaptchuk m.fl. 2010: åben placebo ved irritabel tyktarm)
+---
+En placebo er en behandling uden aktivt indhold, fx en sukkerpille, som patienten tror er medicin. Alligevel rapporterer mange, at de får det bedre. Fænomenet kaldes placeboeffekten, og det har i årtier været både en udfordring og en gåde for lægevidenskaben.
+
+Udfordringen er praktisk. Når en ny medicin skal afprøves, er det ikke nok at vise, at patienterne får det bedre. Man skal vise, at de får det bedre end patienter, der har fået en placebo. Derfor deles deltagerne i forsøg tilfældigt i to grupper, og hverken patienterne eller lægerne ved, hvem der får hvad. Først når forsøget er slut, bliver koden brudt. Hvis lægerne vidste det, kunne deres forventninger smitte af på patienterne, og så ville sammenligningen ikke længere være retfærdig.
+
+Gåden er, hvordan en pille uden indhold kan påvirke kroppen. En del af forklaringen er, at mange sygdomme svinger af sig selv. Den, der går til lægen på en dårlig dag, vil ofte have det bedre en uge senere, uanset hvad lægen gør. Men forskningen viser også, at forventninger kan have målbare virkninger. Hos patienter med smerter kan en placebo få hjernen til at frigive stoffer, der ligner kroppens egne smertestillende midler.
+
+Effekten afhænger desuden af omstændighederne. Dyre piller virker i nogle forsøg bedre end billige, og indsprøjtninger bedre end tabletter, selv når der intet aktivt stof er i nogen af dem. Det tyder på, at det ikke er pillen, der virker, men den betydning, patienten tillægger den.
+
+Det rejser et etisk dilemma. Må en læge give en patient noget, der virker, hvis det kræver, at patienten bliver ført bag lyset? Nogle forskere har undersøgt såkaldte åbne placebo, hvor patienterne får at vide, at pillerne er uden indhold. Overraskende nok oplevede en del af dem alligevel en bedring. Resultaterne er endnu usikre, men de antyder, at selve ritualet omkring behandlingen kan have betydning.
+---
+1 find | Hvad er en placebo ifølge teksten?
+- En medicin, der kun virker på smerter
++ En behandling, der intet virksomt stof indeholder
+- En pille, som lægen ved virker
+- En billig udgave af en dyr medicin
+@ En placebo er en behandling uden aktivt indhold
+
+2 find | Hvorfor ved hverken patienter eller læger, hvem der får placebo i et forsøg?
+- Fordi patienterne ellers ville nægte at deltage i forsøget
++ Fordi lægernes forventninger ellers kunne påvirke resultatet
+- Fordi det er for dyrt at give alle deltagere rigtig medicin
+- Fordi lægerne ikke må vide, hvilken medicin der er dyrest
+@ Hvis lægerne vidste det, kunne deres forventninger smitte af på patienterne
+
+3 word | Hvad betyder det, at "koden bliver brudt"?
+- At nogen snyder i forsøget
++ At man finder ud af, hvem der fik hvad
+- At forsøget bliver stoppet før tid
+- At pillerne bliver taget ud af forsøget
+@ Først når forsøget er slut, bliver koden brudt.
+
+4 combine | Hvorfor er det ikke nok at vise, at patienterne får det bedre af en ny medicin? Brug også forklaringen på gåden.
+- Fordi placebo altid virker bedre end ny medicin
+- Fordi lægerne ikke kan stille en sikker diagnose
++ Fordi noget af bedringen ville være kommet alligevel
+- Fordi patienterne ellers ville gætte, hvem der får hvad
+@ Man skal vise, at de får det bedre end patienter, der har fået en placebo.
+@ Den, der går til lægen på en dårlig dag, vil ofte have det bedre en uge senere, uanset hvad lægen gør.
+
+5 find | Hvad kan en placebo få hjernen til hos patienter med smerter?
+- At glemme smerten i nogle timer
++ At lindre smerten med kroppens egen kemi
+- At frigive det aktive stof, der var i pillen
+- At danne nye forventninger til behandlingen
+@ kan en placebo få hjernen til at frigive stoffer, der ligner kroppens egne smertestillende midler
+
+6 combine | Hvad har dyre piller, indsprøjtninger og åbne placebo til fælles ifølge teksten?
+- I alle tre er der et aktivt stof
++ I alle tre spiller rammen om behandlingen en rolle
+- I alle tre virker behandlingen kun på smerter
+- I alle tre bliver patienten narret
+@ det ikke er pillen, der virker, men den betydning, patienten tillægger den
+@ selve ritualet omkring behandlingen kan have betydning
+
+7 word | Hvad betyder "ført bag lyset"?
++ Narret
+- Behandlet i mørke
+- Undersøgt grundigt
+- Sendt videre til en anden læge
+@ hvis det kræver, at patienten bliver ført bag lyset
+
+8 find | Hvad er en åben placebo?
+- En placebo, som lægen ikke kender indholdet af
+- En placebo, der gives uden for et forsøg
++ En placebo, patienten ved er uden indhold
+- En placebo, der kun gives til patienter med smerter, der ikke går over
+@ hvor patienterne får at vide, at pillerne er uden indhold
+
+9 interpret | Hvad er forfatterens holdning til resultaterne om åbne placebo?
+- Forfatteren mener, de beviser, at placebo er bedre end medicin.
++ Forfatteren finder dem interessante, men endnu ikke sikre.
+- Forfatteren finder dem lovende og mener, at de allerede er sikre.
+- Forfatteren mener, de løser det etiske dilemma helt.
+@ Resultaterne er endnu usikre, men de antyder
+
+10 text | Hvordan er teksten bygget op?
+- Den fortæller én patients historie fra start til slut.
++ Den viser placebo som udfordring, gåde og dilemma.
+- Den sammenligner tre slags medicin og anbefaler den bedste af dem.
+- Den gengiver en debat mellem to læger, der er uenige.

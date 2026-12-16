@@ -1,6 +1,10 @@
 title: Vikingernes skibe
 genre: fact
-level: 2
+level: 3
+source: https://www.vikingeskibsmuseet.dk/en/visit-the-museum/exhibitions/the-five-viking-ships  (Skuldelevskibene sænket ca. 1060-70 for at spærre sejlrenden)
+source: https://lex.dk/Skuldelevskibene  (udgravet i 1962)
+source: https://www.vikingeskibsmuseet.dk/en/professions/the-boat-collection/sea-stallion-from-glendalough  (Havhingsten sejlede fra Roskilde til Dublin i 2007)
+note: 'år 800 til 1050' er den gængse danske afgrænsning af vikingetiden
 ---
 Vikingetiden varede fra omkring år 800 til 1050. I de år sejlede skandinaviske vikinger til England, Irland, Frankrig og helt til Middelhavet. Nogle nåede endda over Atlanterhavet til Nordamerika. Det kunne de kun, fordi de byggede nogle af tidens bedste skibe.
 
@@ -28,7 +32,7 @@ Kopierne bliver sejlet på rigtige togter. I 2007 sejlede en kopi af et stort la
 @ Vikingetiden varede fra omkring år 800 til 1050.
 
 2 word | Hvad betyder det, at skibene var "klinkbyggede"?
-+ Plankerne lå lidt over hinanden og var naglet sammen.
++ Plankerne overlappede hinanden og var holdt sammen af søm.
 - Plankerne lå kant mod kant og var tætnet med tjære.
 - Skroget var lavet af ét langt, udhulet træ.
 - Plankerne var bundet sammen med reb i stedet for søm.
@@ -45,7 +49,7 @@ Kopierne bliver sejlet på rigtige togter. I 2007 sejlede en kopi af et stort la
 4 find | Hvorfor blev de fem skibe i Roskilde Fjord sænket?
 - De var blevet for gamle til at sejle.
 - De blev sænket under et angreb på byen.
-+ De skulle spærre sejlrenden.
++ De skulle lukke vejen ind til byen.
 - De skulle gemmes til senere.
 @ var de blevet sænket med vilje for at spærre sejlrenden ind til Roskilde
 
@@ -59,7 +63,7 @@ Kopierne bliver sejlet på rigtige togter. I 2007 sejlede en kopi af et stort la
 6 combine | Omtrent hvor længe lå skibene i fjorden, før de blev gravet ud?
 - Omkring 700 år
 - Omkring 1.000 år
-+ Næsten 900 år
++ Omkring 900 år
 - Omkring 1.150 år
 @ Omkring år 1070 var de blevet sænket med vilje
 @ I 1962 blev de gravet ud.
@@ -71,16 +75,18 @@ Kopierne bliver sejlet på rigtige togter. I 2007 sejlede en kopi af et stort la
 - Opvisninger for publikum
 @ Kopierne bliver sejlet på rigtige togter.
 
-8 interpret | Hvorfor bygger museet kopier efter de gamle metoder?
-- For at vise publikum, hvordan skibene så ud som nye
-+ For at finde ud af, hvordan skibene virkede i virkeligheden
-- Fordi de fundne skibe er for skrøbelige til at udstille
-- For at bevare håndværket, så det ikke bliver glemt
+8 find | Hvad bruger man ifølge det sidste afsnit kopierne til?
+- At vise publikum, hvordan skibene så ud som nye
++ At finde ud af, hvordan skibene klarede sig til søs
+- At træne nye håndværkere i de gamle metoder
+- At erstatte de fundne skibe i udstillingen
+@ Kopierne bliver sejlet på rigtige togter.
+@ Turen viste, at skibet var hurtigt
 
 9 interpret | Hvad kan man slutte om en knarr ud fra teksten?
 - Den var hurtigere end et langskib, fordi den var tungere.
-+ Der var mere plads til last end til mennesker.
-- Den blev mest brugt på floderne inde i landet.
++ Den havde mere plads til last end til mennesker.
+- Den sejlede mest ad åer langt fra kysten.
 - Den kunne både sejles og ros af mange mand.
 @ De blev brugt til at fragte varer som tømmer, pelse og salt, og de havde kun få mands besætning.
 

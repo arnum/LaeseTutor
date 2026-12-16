@@ -1,6 +1,6 @@
 title: Sådan lejer du en bybike
 genre: info
-level: 3
+level: 2
 ---
 Byens delecykler står klar på over 100 stationer i centrum og de nærmeste bydele. Du kan låne en cykel døgnet rundt og aflevere den på en hvilken som helst station. Her kan du læse, hvordan det foregår, og hvad det koster.
 
@@ -20,7 +20,7 @@ Cyklen skal sættes i en ledig stander på en station, og låsen skal klikke. Tj
 
 ## Ansvar
 
-Du har ansvaret for cyklen, fra du låser den op, til turen er afsluttet. Bliver cyklen stjålet, fordi den ikke var låst, betaler du en afgift på 2.500 kr. Efterlader du cyklen uden for en station, opkræver vi 300 kr. for at hente den.
+Du har ansvaret for cyklen, fra du låser den op, til turen er afsluttet. Bliver cyklen stjålet, fordi den ikke var låst, betaler du 2.500 kr. i afgift. Efterlader du cyklen uden for en station, opkræver vi 300 kr. for at hente den.
 
 ## Fejl og skader
 
@@ -38,16 +38,18 @@ Opdager du en fejl, før du kører, kan du melde den i appen og vælge en anden 
 + En profil i appen, som en forælder har godkendt
 - Et studiebevis og en profil i appen, som skolen har oprettet
 - Et månedskort, som en forælder har betalt
+@ skal du være fyldt 15 år og have en profil i appen
 @ Er du under 18, skal en forælder godkende din profil, før du kan låne.
 
-3 find | Hvad koster en enkelttur på 20 minutter?
-+ 10 kr.
+3 combine | Hvad koster en tur på 20 minutter for en, der har månedskort?
++ 0 kr.
 - 2 kr.
 - 30 kr.
-- Ingenting
+- 10 kr.
 @ Enkelttur: 10 kr. for de første 30 minutter
+@ Månedskort: 99 kr. Alle ture under 30 minutter er gratis.
 
-4 combine | Hvad koster en enkelttur på 35 minutter?
+4 find | Hvad koster en enkelttur på 35 minutter?
 - 10 kr.
 - 12 kr.
 + 20 kr.
@@ -57,7 +59,7 @@ Opdager du en fejl, før du kører, kan du melde den i appen og vælge en anden 
 5 find | Hvad kræver studiekortet?
 - At man er under 18 år
 - At man har et månedskort i forvejen
-+ Et gyldigt studiebevis
++ At man kan bevise, at man er under uddannelse
 - At man bor i centrum
 @ Kræver gyldigt studiebevis.
 
@@ -70,18 +72,18 @@ Opdager du en fejl, før du kører, kan du melde den i appen og vælge en anden 
 
 7 interpret | Hvorfor skal man tjekke appen efter afleveringen?
 - For at se, hvor den næste ledige cykel står
-+ Fordi man har ansvaret, til turen er afsluttet
++ Fordi cyklen er ens eget ansvar, indtil appen har lukket turen
 - For at bedømme cyklen
 - Fordi låsen ofte ikke klikker, selv om cyklen står rigtigt
 @ Tjek altid i appen, at turen er afsluttet.
 @ Du har ansvaret for cyklen, fra du låser den op, til turen er afsluttet.
 
-8 combine | Hvornår skal man betale 2.500 kr.?
+8 find | Hvornår skal man betale 2.500 kr.?
 - Når cyklen bliver skadet under turen
 - Når man efterlader cyklen uden for en station
-+ Når cyklen bliver stjålet, fordi den ikke var låst
++ Når en ulåst cykel forsvinder
 - Når man mister sit studiebevis
-@ Bliver cyklen stjålet, fordi den ikke var låst, betaler du en afgift på 2.500 kr.
+@ Bliver cyklen stjålet, fordi den ikke var låst, betaler du 2.500 kr. i afgift.
 
 9 word | Hvad betyder "opkræver" i teksten?
 - Tilbyder
@@ -92,7 +94,7 @@ Opdager du en fejl, før du kører, kan du melde den i appen og vælge en anden 
 
 10 find | Hvad skal man gøre, hvis man opdager en fejl, før man kører?
 - Køre forsigtigt til nærmeste station
-+ Melde den i appen og tage en anden cykel
++ Give besked via appen og skifte cykel
 - Afslutte turen og betale for den
 - Melde den, når turen er slut
 @ Opdager du en fejl, før du kører, kan du melde den i appen og vælge en anden cykel uden at betale.

@@ -1,6 +1,10 @@
 title: Hvorfor er teenagere trætte om morgenen?
 genre: fact
 level: 2
+source: https://psychiatryonline.org/doi/10.1176/appi.pn.2014.10a27  (Carskadon: i puberteten kommer melatoninen senere)
+source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9832518  (anbefaling til unge: 8-10 timers søvn)
+note: 'en til to timer senere' er et rundt tal; forskydningen er veldokumenteret, men størrelsen varierer
+note: forsøgene med senere skolestart (fx Seattle 2016) er ikke slået op her
 ---
 Mange forældre kender billedet: Klokken er halv syv, vækkeuret ringer, og teenageren i huset ligner en, der ikke har sovet i en uge. Det er let at tro, at det handler om dovenskab eller for meget skærm. Men forskere peger på en anden forklaring, som ligger i kroppen selv.
 
@@ -34,7 +38,7 @@ Unge har brug for otte til ti timers søvn. Nogle skoler i udlandet har forsøgt
 
 3 word | Hvad betyder "social jetlag" i teksten?
 - At man er træt, fordi man er oppe for sent med vennerne
-- At man sover længe i weekenden og kort på hverdage
+- At man er træt efter en lang flyrejse til et andet land
 + At kroppens døgnrytme ikke passer til hverdagens tider
 - At man er træt, fordi man bruger skærm sent om aftenen
 @ fordi kroppen hele tiden lever i en anden tidszone end kalenderen
@@ -54,11 +58,12 @@ Unge har brug for otte til ti timers søvn. Nogle skoler i udlandet har forsøgt
 - Seks til otte timer
 @ Unge har brug for otte til ti timers søvn.
 
-6 combine | Hvilken rolle spiller skærme ifølge teksten?
-- De er hovedårsagen til, at unge er trætte om morgenen.
-+ De gør et problem, der findes i forvejen, større.
-- De forsinker kun søvnen, hvis man ser noget spændende.
-- De betyder mindre, end mange forældre tror.
+6 combine | Hvad mener teksten med, at skærme ikke er årsagen, men forstærker problemet?
+- At skærme kun er et problem, hvis man ser noget spændende
++ At trætheden kommer af det indre ur, og skærmen gør den værre
+- At skærme er en lige så vigtig årsag som melatoninen
+- At skærme ikke påvirker søvnen, men kun humøret
+@ i puberteten rykker den sig
 @ Skærme er ikke årsagen, men de forstærker problemet.
 
 7 interpret | Hvorfor begynder teksten med billedet af vækkeuret klokken halv syv?
@@ -68,7 +73,7 @@ Unge har brug for otte til ti timers søvn. Nogle skoler i udlandet har forsøgt
 - For at forklare, hvad social jetlag er
 @ Mange forældre kender billedet
 
-8 text click | Klik på den sætning, der viser, at teksten vil gøre op med en udbredt opfattelse.
+8 text click | Klik på den sætning, der først fortæller, at forklaringen ligger et andet sted, end mange tror.
 @ Men forskere peger på en anden forklaring
 
 9 word | "Den, der scroller i sengen, skubber altså et ur, der i forvejen går for sent." Hvad betyder "i forvejen" her?

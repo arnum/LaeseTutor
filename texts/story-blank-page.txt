@@ -19,10 +19,10 @@ På vej ud spurgte Laura, hvordan det var gået.
 – Det gik, sagde han. Det gik faktisk.
 ---
 1 find | Hvordan havde Ahmed forberedt sig?
-+ Årstal udenad og flashcards.
++ Han havde terpet de vigtigste år og ord.
 - Han havde læst gamle prøver og lavet noter.
 - Han havde øvet sig sammen med Laura.
-- Han havde læst om industrialiseringen.
+- Han havde læst hele ugen op til prøven.
 @ Han kunne de ti vigtigste årstal udenad og havde lavet flashcards med alle begreberne.
 
 2 combine | Hvilket fag er prøven sandsynligvis i?
@@ -48,14 +48,14 @@ På vej ud spurgte Laura, hvordan det var gået.
 @ Uret over tavlen sagde, at der var gået fem minutter.
 
 5 interpret | Hvorfor nævner fortællingen, at Lauras blyant knasede?
-+ Hun skriver løs, mens han sidder fast.
++ Det viser, at hun skriver løs, mens han sidder fast.
 - Det viser, at Laura har forberedt sig bedre end Ahmed.
 - Det forstyrrer Ahmed, så han ikke kan høre sine tanker.
 - Det viser, at Laura er nervøs og trykker hårdt.
 @ Ved bordet ved siden af skrev Laura, så blyanten knasede.
 
 6 find | Hvilket råd hjælper Ahmed?
-+ At springe over, når man sidder fast
++ At gå videre og vende tilbage senere
 - At tage en dyb indånding, når man er nervøs
 - At læse spørgsmålet igen langsomt
 - At skrive det, man kan huske, først
@@ -64,7 +64,7 @@ På vej ud spurgte Laura, hvordan det var gået.
 7 combine | Hvorfor kan Ahmed pludselig svare på det første spørgsmål til sidst?
 + Hjernen arbejdede videre i baggrunden.
 - Spørgsmål fire mindede ham om svaret.
-- Han var ikke længere bange for at dumpe.
+- Han havde læst spørgsmålet igen og igen.
 - Han havde fået mere tid, end han troede.
 @ Hjernen arbejder videre i baggrunden.
 @ Da han kom tilbage til det første spørgsmål, var døren ikke længere låst.
@@ -83,5 +83,5 @@ På vej ud spurgte Laura, hvordan det var gået.
 - Træt, men glad for at have fået hjælp
 @ Han var bare træt, på den gode måde.
 
-10 text click | Klik på den sætning, hvor vendepunktet i fortællingen begynder.
+10 text click | Klik på den sætning, hvor Ahmed første gang gør det, rådet siger.
 @ Han tog en dyb indånding og vendte siden.

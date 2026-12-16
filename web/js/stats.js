@@ -77,16 +77,18 @@ function statsOpen() {
 
   const chip = (v, label) => `<button class="chip${lv === String(v) ? " on" : ""}" data-v="${v}">${esc(label)}</button>`;
   const cal = SCORE.calendar();
+  const fake = dataFake();
   main.innerHTML = `${topBar("Statistik")}
+  ${fake ? `<section class="card warn"><p>${fake} runder og søg-øvelser her er kunstige (lavet under Indstillinger).</p><div class="actions left"><button class="btn" id="dropfake">Fjern kunstig historik</button></div></section>` : ""}
   <section class="card">
     <h2>Træning</h2>
     <p class="sub">Runder og søg-øvelser pr. dag. Trænet ${cal.days28} af de sidste 28 dage.</p>
     <div class="chart" id="cal">${calHeat(cal.weeks)}</div><div class="tip" id="caltip" hidden></div>
+    <p class="sub">${rounds.length} runder · ${read} af ${TEXTBANK.length} tekster læst · ${drills.length} søg-øvelser · ${Math.round(activeAll / 60000)} min. i alt</p>
   </section>
   <section class="card">
-    <p class="sub">${rounds.length} runder · ${read} af ${TEXTBANK.length} tekster læst · ${drills.length} søg-øvelser · ${Math.round(activeAll / 60000)} min. i alt</p>
     <h2>Effektivt tempo</h2>
-    <p class="sub">Ord pr. minut for hele runden, ganget med hvor meget du forstod. Kun nye tekster tæller.</p>
+    <p class="sub">Ord pr. minut for hele runden, læsning og svar, ganget med hvor meget du forstod. Kun første gang, du læser en tekst, tæller.</p>
     <div class="chips small" id="lv">${chip("", "Alle niveauer")}${Object.keys(LEVELS).map((l) => chip(l, LEVELS[l])).join("")}</div>
     ${
       firsts.length
@@ -136,9 +138,9 @@ function statsOpen() {
     <table class="tbl"><thead><tr><th>Slags</th><th>Spørgsmål</th><th>Sek.</th><th>Før → nu</th></tr></thead><tbody>${catSpeed}</tbody></table></section>`
       : ""
   }
-  ${varRows ? `<section class="card"><h2>Teknikkerne</h2><p class="sub">Midterværdier. Læsetempo: kun mens du læste.</p>
+  ${varRows ? `<section class="card"><h2>Teknikkerne</h2><p class="sub">Midterværdien for hver teknik. Læsetempo er kun den tid, du læste teksten.</p>
     <table class="tbl"><thead><tr><th>Teknik</th><th>Runder</th><th>Effektivt tempo</th><th>Rigtige</th><th>Læsetempo</th></tr></thead><tbody>${varRows}</tbody></table></section>` : ""}
-  ${all.length >= 6 ? `<div class="actions"><button class="btn" data-go="#debug">Model (forsøg): renset for tekstblandingen ›</button></div>` : ""}
+  ${all.length >= 6 ? `<div class="actions"><button class="btn" data-go="#debug">Model (forsøg): renset for tekstblandingen ${ICONS.next}</button></div>` : ""}
   ${list ? `<section class="card"><h2>Runderne</h2><table class="tbl click"><thead><tr><th>Dato</th><th>Tekst</th><th>Rigtige</th><th>Eff. tempo</th></tr></thead><tbody>${list}</tbody></table></section>` : ""}`;
 
   $("#lv").onclick = (e) => {
@@ -168,6 +170,11 @@ function statsOpen() {
     },
     (i) => go("#review/" + firsts[i].id)
   );
+  if ($("#dropfake"))
+    $("#dropfake").onclick = () => {
+      dataDropFake();
+      statsOpen();
+    };
   const calDays = cal.weeks.flat();
   chartHover($("#cal"), $("#caltip"), (i) => {
     const d = calDays[i],

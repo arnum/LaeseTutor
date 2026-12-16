@@ -24,12 +24,13 @@ Hver måned kan du højst låne 15 bøger i alt. Grænsen er sat, fordi bibliote
 
 Kan du ikke logge ind, så tjek først, at du har valgt det rigtige bibliotek. Hjælper det ikke, kan du skrive til dit bibliotek via kontaktformularen i appen. Biblioteket svarer inden for to hverdage.
 ---
-1 find | Hvad koster det at låne bøger i Bogkassen?
-+ Ingenting
-- 15 kr. om måneden
-- 5 kr. pr. lydbog
+1 combine | Hvad sker der, hvis man ikke når at læse en e-bog færdig på 30 dage?
++ Den forsvinder, og man skal ikke betale noget
+- Man får en bøde på 15 kr.
+- Man betaler 5 kr. for hver dag over tiden
 - Det afhænger af forlaget
-@ gratis fra dit bibliotek
+@ Et lån varer 30 dage.
+@ Når tiden er gået, forsvinder bogen automatisk fra appen, så du kan aldrig få en bøde for at aflevere for sent.
 
 2 find order | Sæt trinnene i den rigtige rækkefølge.
 = Hent appen.
@@ -52,8 +53,9 @@ Kan du ikke logge ind, så tjek først, at du har valgt det rigtige bibliotek. H
 - 15
 - 20
 @ Du kan have op til fem e-bøger og fem lydbøger lånt på samme tid.
+@ Hver måned kan du højst låne 15 bøger i alt.
 
-5 combine | Du får besked om en reserveret bog mandag kl. 10. Hvornår skal du senest låne den?
+5 find | Du får besked om en reserveret bog mandag kl. 10. Hvornår skal du senest låne den?
 - Mandag kl. 22
 - Tirsdag kl. 10
 + Onsdag kl. 10
@@ -63,7 +65,7 @@ Kan du ikke logge ind, så tjek først, at du har valgt det rigtige bibliotek. H
 6 word | Hvad betyder det at "reservere" en bog?
 + At stille sig i kø til den
 - At låne den i længere tid
-- At gemme den til senere
+- At gemme den på sin enhed til senere
 - At få den hentet ned på sin enhed
 @ Så kan du reservere dem.
 

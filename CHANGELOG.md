@@ -3,6 +3,97 @@
 Newest first. Each heading is the build: the date of the release and a letter per release that day. The settings show
 the build you have.
 
+## Next build
+
+### Added
+- **Eight new Svær texts** (112 in all): placebo, deep-sea mining, night trains, surveillance cameras, blood
+  donation, dying languages and two stories. Svær had only 10 texts, too few for "Efter evne" to stay there.
+- **A test that moves Efter evne's staircase** (three good rounds up, three poor ones down), and one that checks an
+  artificial round has a real round's fields and event codes.
+
+### Changed
+- **Efter evne falls back to a neighbour when its level is read:** the level below first, then above. The setup says
+  so ("Svær er læst, så du får Middel") instead of showing no texts.
+- **Level is one choice:** Efter evne, Let, Middel (marked "som prøven") and Svær side by side, with Intro and Alle
+  as small chips in the same group. The rule (up at 80 % in 3 rounds, down at 50 %; Tempo and Overblik don't count)
+  is stated under it. Settings saved with the old default "Alle" move to Efter evne once.
+- **The speed of Tempo and Overblik is set by the technique on the new round's screen,** not in the settings. Before
+  you have a læsetempo it is in words a minute ("indtil du har læst 3 tekster"); after that in % of your læsetempo, and
+  Overblik as a share of your normal reading time. The choice between fixed and following is gone: the app follows as
+  soon as it can. Tempo's default is 120 % (110 % was too slow), and changing it during a round keeps the slider's range.
+- **Your læsetempo for Tempo and Overblik comes from own-pace rounds only**, so paced rounds don't feed their own speed.
+- **The whole "Ny runde" header is a button** to the setup, the sliders icon at its edge.
+- **Terms are explained once.** Statistik defines effective speed; the review's tiles carry their meaning in the label.
+  The volume line (rounds, texts, minutes) sits in the Træning card. The settings' data card is called "Dine data".
+- **Texts checked for facts and fit:** wild bees "hver tredje" (was "hver femte"; 56 of 244 species threatened, 19
+  gone), cloze-canteen-waste moved to Middel, ambiguous gaps and options fixed in 17 texts, giveaway wrong options
+  replaced with near misses, and some questions recategorised as Find.
+
+### Changed (texts, after a review of all 112)
+- **Factual errors fixed:** the Greenland shark swims just over 1 km/h, not under; movable type existed in China and
+  Korea before Gutenberg (new in Europe); ARPANET was built to share computers, not to survive a war; there are petrol
+  stations at Disney World (the story now says "inde i parken"); a child's fare fine applies under 16, not 15; a hive
+  holds up to 60,000 bees; blood donation's travel wait varies and the 4/3 split by sex is gone (not in any official
+  source); the social-media leader is dated spring 2025, before the Danish age-limit agreement; Welsh has grown
+  among the young since the 1980s (not lately); and smaller precisions in cocoa prices, tardigrades, the energy label,
+  the climate (1.3 °C) and acid on teeth.
+- **The right option no longer stands out by its form.** About 60 questions had three wrong options in one frame
+  ("For at vise, at …") and the right one in another, or the only hedge; they now share one frame.
+- **Combine means two places.** About 45 combine questions answered by one sentence either got their second place
+  (an @) and a reworded stem, or became Find. Silly distractors were replaced by near misses, cloze gaps with synonym
+  pairs or two right words were fixed, and stems that gave the answer away were reworded.
+- **Answers no longer copy the text.** The right option says the answer in other words, or a wrong option borrows
+  the text's words too, so matching words no longer finds it: no Middel or Svær text has a right option that copies
+  its sentence (there were about 130 such questions in all), Let and Intro at most one each.
+- **Every text has at least two combine questions** (43 had fewer): find questions became questions that put two
+  places together, with a second @.
+- **Cloze gaps are decided by meaning, not grammar.** Every gap was read with each of its words; about 25 that a
+  preposition, particle or article decided, or that had a second right word, were rewritten around the gap.
+- **Levels follow what the questions ask, not the words.** The Svær texts got questions across paragraphs, on stance
+  and on what is assumed (some questions now ask something else, which the old rounds of those texts are scored
+  against). Texts whose questions asked less than their label moved down (14 to Let, 3 to Middel), viking-ships and
+  photograph moved up.
+- **A second review, and a blind solve, after the rewrite.** The rewrite had brought in new faults, so all 112 texts
+  were reviewed again and then answered by readers who saw neither the key nor the files (options shuffled). They
+  matched the key in 1117 of 1118; the one miss and about 40 questions where a second option could be defended were
+  fixed and solved blind again. Fixed in this round:
+  - facts: the four-day week lowers results against five days (it did not make them fall), mostly for pupils from poor
+    families; a meat tax leaves low-income families better off only on average and only with an equal cheque per
+    person; a first blood donation now follows bloddonor.dk (blood is given on the first visit); about three quarters
+    of the world is online (ITU 2025); the climate text cites WMO; tardigrades: most survived space, few survived
+    the full sunlight; a Greenland shark can grow over five metres; the boy in "Fotografiet" is twelve.
+  - wrong options that were also right, about 30, now ruled out by a sentence in the text; click questions name
+    what only one sentence does; questions whose answer was not in the text got it in the text or a new stem.
+  - tells the first rewrite made: the right option alone said in other words, alone about feelings, alone with a
+    colon; now at least one wrong option shares its form.
+  - combine questions that one place answered (about 25) put two places together or became Find; Svær texts got
+    questions on how sure the text is.
+  - levels: 7 texts moved down (kennel, the-letter, cycling-city 4→3; printing-press, language-learning, bike-share,
+    four-day-week 3→2). Now 22 Intro, 45 Let, 31 Middel, 14 Svær.
+- **Click targets stay put.** A click answer is stored as a sentence's number, so two fixes that had moved a target
+  (printing-press, audition) were set back, and the moon-landing text keeps its sentence count after the splitter fix.
+
+### Added (texts)
+- **Sources in the text files:** `source:` and `note:` header lines say where each fact comes from, or why it is
+  doubtful. They never reach the app and don't change a text's rev.
+- **Four new checks in tools/texts.py:** the right option alone breaking the frame of a question, a combine
+  question with a single @, fewer than two combine questions in a text, and right options that copy their sentence's
+  words (none at Middel and Svær, one in a Let or Intro text). texts/README.md has the writing rules the review settled.
+- **Two more checks:** a right option that lifts two content words in a row from its sentence when no wrong option
+  uses the text's words, and the reverse, the right option alone avoiding the text's words (at most one per text).
+  README adds: judge the options of a question together; cover each @ to test a combine; check a wrong option against
+  every rule in the text.
+- **tools/blind.py** writes texts with shuffled options and no key for a blind solve, and checks the answers against
+  the key. README: every new or changed question is solved blind before it is published.
+
+### Fixed
+- **An import can no longer bring artificial history** into the real app: records marked fake come in only on a
+  local server. Statistik offers "Fjern kunstig historik" when any are present.
+- The stats' Model button has a drawn chevron instead of a typed "›".
+- **The browser check says why the app did not start** (the page's errors) instead of timing out on the home screen.
+- **Sentences split right after a name's initial and "pr."** ("John F. Kennedy", "pr. 100 vask" no longer break a
+  sentence in two in click questions), and "min." after a word is no longer taken for "minutter".
+
 ## 2026-12-10b
 
 ### Changed

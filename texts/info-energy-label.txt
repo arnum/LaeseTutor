@@ -1,6 +1,8 @@
 title: Sådan læser du energimærket
 genre: info
 level: 3
+source: https://commission.europa.eu/news/focus-improved-eu-energy-label-paving-way-more-innovative-and-energy-efficient-products-2021-02-16_en  (ny skala A-G fra 2021 uden A+++; øverste klasser holdt tomme; kWh pr. år, pr. 1000 timer eller pr. 100 vask; QR-kode til EU's database)
+source: https://commission.europa.eu/system/files/2021-04/rescaled_eu_energy_labels_and_transition_period.pdf  (køleskabe, vaskemaskiner og fjernsyn fik ny skala 1. marts 2021)
 ---
 Når du køber et køleskab, en vaskemaskine eller et fjernsyn, sidder der et farvet mærke på apparatet. Det er energimærket, som viser, hvor meget strøm apparatet bruger. Mærket er ens i hele EU, så du kan sammenligne apparater, uanset hvor de er lavet.
 
@@ -12,7 +14,7 @@ Tidligere gik skalaen op til A+++. Men efterhånden var næsten alle apparater i
 
 ## Tallet er det vigtigste
 
-Under skalaen står, hvor mange kilowatttimer apparatet bruger på et år, eller for en vaskemaskine pr. 100 vask. Det tal er det bedste at sammenligne med. Et stort køleskab i klasse B kan nemlig godt bruge mere strøm end et lille i klasse D. Bogstavet fortæller, hvor effektivt apparatet er i forhold til sin størrelse, mens tallet fortæller, hvad det faktisk bruger.
+Under skalaen står apparatets forbrug i kilowatttimer, for et køleskab pr. år og for en vaskemaskine pr. 100 vask. Det tal er det bedste at sammenligne med. Et stort køleskab i klasse B kan nemlig godt bruge mere strøm end et lille i klasse D. Bogstavet fortæller, hvor effektivt apparatet er i forhold til sin størrelse, mens tallet fortæller, hvad det faktisk bruger.
 
 ## Andre oplysninger
 
@@ -23,7 +25,7 @@ Nederst på mærket står andre oplysninger, der afhænger af apparatet. For en 
 Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige forbrug med strømprisen, og gang med det antal år, du regner med at have apparatet. Så kan du se, hvad det virkelig koster.
 ---
 1 find | Hvad viser energimærket?
-+ Hvor meget strøm apparatet bruger
++ Hvor meget el apparatet forbruger
 - Hvor meget apparatet koster i drift om året
 - Hvor længe apparatet kan holde
 - Hvor meget CO2 der er brugt på at lave apparatet
@@ -36,8 +38,8 @@ Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige 
 - Gul
 @ G er rød
 
-3 combine | Hvorfor blev skalaen lavet om i 2021?
-+ Næsten alle apparater var i de øverste klasser.
+3 find | Hvorfor blev skalaen lavet om i 2021?
++ De fleste apparater havde fået de bedste mærker.
 - EU ville gøre det lettere at se forskel på farverne.
 - Apparaterne var begyndt at bruge mere strøm end før.
 - Plusserne gjorde mærket for svært at læse for kunderne.
@@ -61,20 +63,21 @@ Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige 
 6 interpret | Kan et køleskab i klasse B bruge mere strøm end et i klasse D?
 + Ja, hvis det er meget større.
 - Nej, et køleskab i klasse B bruger altid mindre strøm.
-- Ja, hvis det er købt før skalaen blev lavet om i 2021.
+- Ja, hvis det er lavet i et andet EU-land.
 - Nej, ikke hvis de er lige gamle.
 @ Et stort køleskab i klasse B kan nemlig godt bruge mere strøm end et lille i klasse D.
 
-7 find | Hvordan måles støjen fra en vaskemaskine?
-+ I decibel
-- I kilowatt
-- I watt
-- I hertz
-@ målt i decibel
+7 combine | Du vil have en stille vaskemaskine. Hvor på mærket skal du kigge?
++ Nederst, ved oplysningerne om støj
+- Øverst, ved skalaen fra A til G
+- Under skalaen, ved tallet i kilowatttimer
+- I hjørnet, ved QR-koden
+@ Nederst på mærket står andre oplysninger, der afhænger af apparatet.
+@ For en vaskemaskine kan det være vandforbruget og støjen, målt i decibel.
 
 8 find | Hvad kan man bruge QR-koden til?
 - At se, hvad apparatet koster i andre butikker
-+ At finde flere oplysninger om modellen
++ At læse mere om netop den model
 - At regne strømprisen ud for apparatet
 - At registrere garantien på apparatet
 @ kan du finde flere oplysninger om modellen i en fælles database

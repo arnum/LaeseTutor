@@ -26,15 +26,16 @@ Svindlere sender beskeder, der ligner noget fra en ven eller en kendt virksomhed
 
 Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til en voksen, du stoler på.
 ---
-1 find | Hvad er det vigtigste ved en stærk adgangskode ifølge teksten?
-+ At den er lang
-- At den har både tal og tegn
-- At den bliver skiftet tit
-- At den er svær at huske
-@ En stærk adgangskode er lang.
+1 combine | Hvilken adgangskode passer bedst til tekstens råd?
++ "Min hund Bobby elsker blå sokker", kun brugt ét sted
+- "K9#x!", kun brugt ét sted
+- "Fodbold2010", kun brugt ét sted
+- "Min hund Bobby elsker blå sokker", brugt til alle profiler
+@ Det er bedre at bruge en hel sætning, som du kan huske, end et kort ord med tal og tegn.
+@ Brug aldrig den samme adgangskode til flere tjenester.
 
-2 combine | Hvorfor skal man ikke bruge samme adgangskode flere steder?
-+ Bliver én tjeneste hacket, kan de andre også blive det.
+2 find | Hvorfor skal man ikke bruge samme adgangskode flere steder?
++ En hacker kan så komme ind alle de andre steder med samme kode.
 - Så er den lettere for andre at gætte.
 - Tjenesterne kan se hinandens adgangskoder.
 - Så virker totrinsbekræftelsen ikke.
@@ -52,6 +53,7 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 - Adgangskoden bliver skiftet, når nogen prøver.
 - Man får besked, så man kan slette profilen.
 - De kan kun logge ind på ens egen telefon.
+@ en kode, du får på din telefon
 @ Selv hvis nogen kender din adgangskode, kan de så ikke komme ind.
 
 5 find | Hvad skal man tjekke, når man lægger billeder op?
@@ -76,7 +78,7 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 @ Er en besked mærkelig eller presserende
 
 8 find | Hvad vil svindlerne have dig til?
-+ At klikke på et link og skrive din adgangskode
++ At give dem din kode via et link
 - At sende dem billeder af dig selv
 - At slå totrinsbekræftelse fra
 - At dele deres opslag med dine venner
