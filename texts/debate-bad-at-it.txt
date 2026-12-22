@@ -1,0 +1,95 @@
+title: Må jeg være dårlig til det?
+genre: debate
+level: 4
+note: skribenten og hendes kor er opfundet
+---
+Af Nanna Skov, 2.g
+
+Jeg har spillet klaver i syv år, og jeg er ikke god. Det siger jeg ikke, for at nogen skal protestere. Jeg har hørt mig selv.
+
+I sidste måned spurgte en voksen til en fødselsdag, hvad jeg ville bruge det til. Musikskolen? Konservatoriet? Jeg sagde, at jeg brugte det til at spille klaver. Så smilede hun, som man smiler til en, der ikke har forstået spørgsmålet.
+
+Vi er mange, der er vokset op med, at en interesse er begyndelsen på noget. Den, der løber, skal løbe et maraton. Den, der bager, skal have en profil, hvor man kan følge med i det. Vil du ikke stille op til noget, har du da i det mindste lært disciplin, og det kan du skrive i en ansøgning. Selv hvilen er blevet til noget, man gør for at yde mere om mandagen.
+
+Jeg ved godt, hvad man kan indvende. Det er kun ved at blive presset, at man finder ud af, hvad man kan. Min lillebror svømmer på eliteplan, og han er aldrig gladere end klokken seks om morgenen i koldt vand. Ham skal ingen redde. Og jeg vil gerne have, at min tandlæge har haft ambitioner.
+
+Men der er forskel på at ville være god til noget og på at skulle forsvare det, man ikke er god til. Jeg kender tre, der er holdt op med at tegne. Ingen af dem holdt op, fordi de var trætte af at tegne. De holdt op, da de så, hvor gode de andre var.
+
+Det er en mærkelig grund. Vi holder jo ikke op med at tale med vores venner, fordi andre er sjovere.
+
+På torsdag spiller jeg en vals af Chopin, som jeg har øvet på siden påske. Der er et sted i midten, hvor det går galt hver gang, og jeg er begyndt at glæde mig til det. Min hund går ud. Ingen optager det.
+
+Hvad jeg skal bruge det til? Til torsdag.
+---
+1 interpret | Hvorfor skriver Nanna: "Jeg har hørt mig selv"?
+- For at vise, at hun plejer at optage sig selv, når hun øver
+- For at vise, at hun gerne vil have ros af læserne
++ For at vise, at hun mener det og ikke er falsk beskeden
+- For at vise, at hun er ked af, at hun ikke er bedre
+@ Jeg har hørt mig selv.
+
+2 combine | Hvorfor smiler den voksne på den måde til fødselsdagen?
+- Hun synes, at svaret er morsomt, og vil gerne høre mere.
++ Hun går ud fra, at det skal føre til noget mere.
+- Hun har selv spillet klaver uden at blive god.
+- Hun tror ikke på, at Nanna kan spille klaver.
+@ hvad jeg ville bruge det til. Musikskolen? Konservatoriet?
+@ som man smiler til en, der ikke har forstået spørgsmålet
+
+3 interpret | Hvad er kritikken i sætningen om hvilen?
+- At unge sover for lidt i weekenden
+- At mange unge er for dovne til at arbejde om mandagen
+- At det er blevet for dyrt at holde fri
++ At det at slappe af også skal have et formål
+@ Selv hvilen er blevet til noget, man gør for at yde mere om mandagen.
+
+4 combine | Hvad viser hendes lillebror og hendes tandlæge?
++ At hun godt kan se værdien af at stræbe efter noget
+- At hun er omgivet af folk, der er bedre end hende
+- At hun fortryder, at hun ikke selv dyrker sport
+- At hun mener, at elitesport er skadeligt for børn
+@ Ham skal ingen redde.
+@ jeg vil gerne have, at min tandlæge har haft ambitioner
+
+5 interpret | Hvad er det egentlige problem ifølge Nanna?
+- At nogle mennesker vil være de bedste til noget
+- At for få unge har en fast interesse, de går til i fritiden
++ At man skal undskylde for det, man ikke udmærker sig i
+- At man lærer for lidt om disciplin i skolen
+@ at skulle forsvare det, man ikke er god til
+
+6 find | Hvorfor lagde de tre blyanten fra sig?
+- De var blevet trætte af det.
+- De fik dårlig kritik af deres venner.
+- De skulle bruge tiden på lektier.
++ De målte sig med andre.
+@ De holdt op, da de så, hvor gode de andre var.
+
+7 combine | Hvad skal sammenligningen med vennerne få læseren til at se?
+- At man bør vælge venner, der er lige så sjove som en selv
++ At det ikke giver mening at droppe noget, fordi andre er bedre
+- At man skal tegne sammen med sine venner for at blive ved
+- At det er sværere at holde på venner end på en interesse
+@ De holdt op, da de så, hvor gode de andre var.
+@ Vi holder jo ikke op med at tale med vores venner, fordi andre er sjovere.
+
+8 word | Hvad betyder "indvende" her?
++ Sige imod
+- Vende om
+- Finde på
+- Spørge om
+@ Jeg ved godt, hvad man kan indvende.
+
+9 interpret | Hvad viser det, at hun er "begyndt at glæde sig til" det svære sted?
+- At hun endelig har lært at spille det sted helt rigtigt
+- At hun tror, det går bedre, når ingen hører på
++ At fejlen ikke længere er et nederlag for hende
+- At hun snart er færdig med at spille klaver
+@ Der er et sted i midten, hvor det går galt hver gang
+
+10 text | Hvilken rolle spiller den korte slutning, "Til torsdag"?
+- Den viser, at Nanna har skiftet mening undervejs.
++ Den svarer den voksne, uden at give efter for spørgsmålet.
+- Den afslører, at Nanna alligevel skal optræde for andre på torsdag.
+- Den gentager, at Nanna ikke er god til at spille.
+@ Hvad jeg skal bruge det til? Til torsdag.

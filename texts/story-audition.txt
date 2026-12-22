@@ -16,7 +16,7 @@ Inde i salen sad tre fra bandet bag et bord. Sangeren, Laila, nikkede til mig.
 
 – Bare start, når du er klar.
 
-Jeg satte fingrene på strengene. De første akkorder gik fint. Så kom omkvædet, og min hjerne blev hvid. Jeg spillede forkert. Jeg stoppede.
+Jeg satte fingrene på strengene. De første akkorder gik fint. Så kom omkvædet, og min hjerne blev helt blank. Jeg spillede forkert. Jeg stoppede.
 
 Der var helt stille. Jeg mærkede, hvordan det brændte i kinderne. Jeg kunne gå nu. Det ville være let.
 
@@ -66,12 +66,12 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 - Bandet så ud til allerede at have valgt Oscar.
 @ Han var så god, at jeg overvejede at rejse mig og gå hjem.
 
-6 word | Hvad betyder det, at "hjernen blev hvid"?
+6 word | Hvad betyder det, at "hjernen blev helt blank"?
 + At alt pludselig var glemt
 - At fortælleren blev svimmel og bleg
 - At alt blev stille
 - At fortælleren holdt op med at lytte
-@ min hjerne blev hvid
+@ min hjerne blev helt blank
 
 7 interpret | Hvornår begynder det at vende til det bedre for fortælleren?
 + Da fortælleren beder om at starte forfra
@@ -86,7 +86,7 @@ Da jeg var færdig, sagde ingen noget i et øjeblik. Så sagde Laila:
 - At huske Oscars ord i gangen
 - At have spillet de første akkorder fint
 @ Jeg tænkte på mit værelse og alle de aftener, hvor sangen bare havde været min.
-@ De første akkorder gik fint. Så kom omkvædet, og min hjerne blev hvid.
+@ De første akkorder gik fint. Så kom omkvædet, og min hjerne blev helt blank.
 
 9 interpret | Hvad mener Laila med, at fortælleren spillede, "som om du mente det"?
 + Med følelse, ikke bare rigtigt

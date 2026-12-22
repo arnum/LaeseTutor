@@ -68,7 +68,7 @@ Du kan selv hjælpe. Lad et hjørne af haven gro vildt, eller så blomster, som 
 
 7 combine | Hvad bruger bierne nektaren til?
 + De drikker den og laver honning af den.
-- De fodrer dronningen og larverne med den.
+- De lokker andre insekter til med den.
 - De bygger tavlerne i boet af den.
 - De samler den og giver den til blomsterne igen.
 @ for at drikke nektar
@@ -88,5 +88,5 @@ Du kan selv hjælpe. Lad et hjørne af haven gro vildt, eller så blomster, som 
 - Græs med ukrudt imellem
 @ Og haver med kortklippet græs giver ingen mad.
 
-10 text click | Klik på den sætning, hvor teksten begynder at give læseren gode råd.
+10 text click | Klik på den korte sætning, hvor teksten vender sig fra bierne til læseren.
 @ Du kan selv hjælpe.

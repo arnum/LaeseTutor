@@ -7,7 +7,7 @@ source: https://www.fao.org/3/ad220e/AD220E06.htm  (gæring i bunker under banan
 note: 'omkring 40 bønner' er et rundt tal inden for kildens 20-50
 note: Vestafrika (Elfenbenskysten og Ghana) som største producent: se fact-cocoa-farmers
 ---
-Chokolade kommer fra kakaotræet. Det vokser kun i varme og fugtige lande tæt på ækvator. I dag dyrkes det meste kakao i Vestafrika, især i Elfenbenskysten og Ghana.
+Chokolade kommer fra kakaotræet. Det vokser kun i varme og fugtige lande tæt på ækvator. I dag dyrkes det meste af kakaoen i Vestafrika, især i Elfenbenskysten og Ghana.
 
 ## Frugten og bønnerne
 
@@ -23,12 +23,12 @@ På fabrikken bliver bønnerne ristet, ligesom kaffebønner. Bagefter bliver de 
 
 Selv om chokolade er en sød ting, har den en mørk side. Mange kakaobønder tjener meget lidt. Nogle steder arbejder børn på kakaomarkerne i stedet for at gå i skole. Derfor findes der mærker på chokoladen, som skal vise, at bønderne har fået en fair betaling. Det kan være en god idé at kigge efter dem, når man køber chokolade.
 ---
-1 find | Hvor dyrkes det meste kakao i dag?
+1 find | Hvor dyrkes det meste af kakaoen i dag?
 - I Sydamerika
 + I Vestafrika
 - I Sydøstasien
 - I Mellemamerika
-@ I dag dyrkes det meste kakao i Vestafrika
+@ I dag dyrkes det meste af kakaoen i Vestafrika
 
 2 find | Hvor mange bønner er der ifølge teksten i en kakaofrugt?
 - Omkring 10

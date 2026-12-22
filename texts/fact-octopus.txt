@@ -10,7 +10,7 @@ Blæksprutten ligner ikke noget andet dyr. Den har ingen knogler, otte arme og t
 
 ## En hjerne i armene
 
-En almindelig blæksprutte har omkring 500 millioner nerveceller. Det er lige så mange som en hund. Men det særlige er, at to tredjedele af dem sidder i armene. Hver arm kan derfor føle, smage og tage beslutninger selv. Armen kan for eksempel undersøge en sprække i en sten, mens hjernen holder øje med noget helt andet.
+En almindelig blæksprutte har omkring 500 millioner nerveceller. Det er omtrent lige så mange, som en hund har i hjernebarken. Men det særlige er, at to tredjedele af dem sidder i armene. Hver arm kan derfor føle, smage og tage beslutninger selv. Armen kan for eksempel undersøge en sprække i en sten, mens hjernen holder øje med noget helt andet.
 
 ## Snedig og nysgerrig
 
@@ -84,7 +84,7 @@ Det mærkelige er, at så klogt et dyr lever så kort. De fleste blæksprutter b
 9 interpret | Hvorfor står der et spørgsmålstegn i titlen?
 + For at gøre læseren nysgerrig på en påstand
 - Fordi forskerne har vist, at blæksprutten ikke er klog
-- Fordi teksten slutter med et spørgsmål, ingen kan svare på
+- Fordi forskerne er uenige om, hvor mange nerveceller den har
 - For at vise, at forskerne har bevist, at den er klog
 
 10 find click | Klik på den sætning, der viser, hvad forskerne stadig ikke har forstået.

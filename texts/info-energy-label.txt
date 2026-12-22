@@ -10,7 +10,7 @@ Når du køber et køleskab, en vaskemaskine eller et fjernsyn, sidder der et fa
 
 Øverst på mærket står en skala med bogstaver fra A til G. A er grøn og betyder, at apparatet bruger meget lidt strøm i forhold til andre af samme slags. G er rød og betyder, at det bruger meget. Pilen ud for skalaen viser apparatets klasse.
 
-Tidligere gik skalaen op til A+++. Men efterhånden var næsten alle apparater i de øverste klasser, og så kunne man ikke se forskel. Derfor blev skalaen lavet om i 2021. I dag er det svært at komme i klasse A, og et apparat i klasse C kan sagtens være et godt valg. Klassen A er bevidst holdt næsten tom, så der er plads til fremtidens apparater.
+Tidligere gik skalaen op til A+++. Men efterhånden var næsten alle apparater i de øverste klasser, og så kunne man ikke se forskel. Derfor blev skalaen lavet om i 2021. I dag er det svært at komme i klasse A, og et apparat i klasse C kan sagtens være et godt valg. Klasse A er bevidst holdt næsten tom, så der er plads til fremtidens apparater.
 
 ## Tallet er det vigtigste
 
@@ -22,7 +22,7 @@ Nederst på mærket står andre oplysninger, der afhænger af apparatet. For en 
 
 ## Regn efter
 
-Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige forbrug med strømprisen, og gang med det antal år, du regner med at have apparatet. Så kan du se, hvad det virkelig koster.
+Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige forbrug med strømprisen, og gang med det antal år, du regner med at have apparatet. Læg prisen i butikken til, så kan du se, hvad det virkelig koster.
 ---
 1 find | Hvad viser energimærket?
 + Hvor meget el apparatet forbruger
@@ -50,7 +50,7 @@ Et apparat, der er dyrt i butikken, kan være billigt i drift. Gang det årlige 
 - Næsten ingen fabrikker har ønsket at få klasse A.
 - Klasse A er kun for apparater, der ikke bruger strøm.
 - Apparater i klasse A er blevet fjernet fra butikkerne.
-@ Klassen A er bevidst holdt næsten tom
+@ Klasse A er bevidst holdt næsten tom
 
 5 combine | Hvorfor er tallet for kilowatttimer bedre at sammenligne med end bogstavet?
 + Tallet viser forbruget; bogstavet tager hensyn til størrelsen.

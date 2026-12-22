@@ -1,6 +1,6 @@
 title: Bliv bloddonor: hvem kan, og hvordan foregår det?
 genre: info
-level: 4
+level: 3
 source: https://bloddonor.dk/wp-content/uploads/2024/04/TMS-5.5-final.pdf  (17-årige skal have forældres skriftlige tilladelse; nye donorer under 65; 50 kg; mindst 3 måneder mellem fuldblodstapninger, længere interval tilstræbes for kvinder i den fertile alder pga. jern; 450 ml; pause 4 måneder efter tatovering og piercing)
 source: https://bloddonor.dk/for-donorer/tappepause/  (tatovering og piercing 4 måneder; rejsepauser varierer fra 4 uger til 6 måneder)
 source: https://www.borger.dk/sundhed-og-sygdom/donor/bloddonor  (op til 4 gange om året; 50 kg; 450 ml)

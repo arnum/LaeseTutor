@@ -12,8 +12,8 @@ Static:
   - the build: APP_BUILD is a date and a letter (2026-12-09a)
 Headless (Playwright for Python, and Chrome or Edge; on Windows: pip install playwright): in a wide and a narrow window, a round with each technique and a cloze
 text is read and answered to the end, a round is paused and continued after a reload, the review and the statistics
-open, a search drill is played, and export -> reset -> import -> export gives the same data. No one's own data is
-needed: the run makes its own.
+open, a search drill is played, and export -> reset -> import -> export gives the same data. Then the cases that must
+not lose a round (trouble_run). No one's own data is needed: the run makes its own.
 Exit code 1 if anything fails.
 """
 import json, os, re, shutil, socket, subprocess, sys, time
@@ -135,6 +135,7 @@ def headless():
             b = launch(p)
             for name, size in (("wide", {"width": 1280, "height": 800}), ("narrow", {"width": 390, "height": 664})):
                 app_run(b, url, name, size)
+            trouble_run(b, url)
             b.close()
     finally:
         srv.terminate()
@@ -382,6 +383,166 @@ def app_run(b, url, name, size):
     pg.wait_for_selector("#exp")
     report(not errs, tag + "no errors on the page", "; ".join(errs[:5]))
     ctx.close()
+
+
+# What must not lose a round or its data: each case in a page of its own data. A case that throws fails alone, and the others run
+def trouble_run(b, url):
+    for case in (resume_overview, skim_cloze, storage_full, two_tabs, cancel_new,
+                 same_question, import_bad, stored_bad):
+        ctx = b.new_context(viewport={"width": 1280, "height": 800}, service_workers="block")
+        ctx.set_default_timeout(5000)
+        pg = ctx.new_page()
+        errs = []
+        pg.on("pageerror", lambda e: errs.append(str(e)))
+        pg.goto(url)
+        pg.wait_for_selector("#new")
+        what = "[trouble] " + case.__doc__
+        try:
+            ok, detail = case(ctx, pg, url)
+        except Exception as e:
+            ok, detail = False, str(e).split("\n")[0]
+        report(ok and not errs, what, "; ".join([str(detail)] + errs[:2]))
+        ctx.close()
+
+
+TEXT_ID = "TEXTBANK.find((t) => t.genre %s 'cloze' && t.level === LEVEL_TEST).id"
+
+
+def resume_overview(ctx, pg, url):
+    """a round left at the overview, after the last question, goes on at the overview"""
+    pg.evaluate(f"roundNew('normal', {TEXT_ID % '!=='})")
+    pg.click("#act")  # to the questions
+    pg.click(".qn:not(.all) >> nth=-1")
+    pg.click("#act")  # Oversigt
+    pg.wait_for_selector(".qlist")
+    pg.reload()
+    pg.click("#resume")
+    return pg.locator(".qlist").count() == 1 and pg.inner_text("#act") == "Aflever", pg.inner_text("#rfoot")
+
+
+def skim_cloze(ctx, pg, url):
+    """a cloze text chosen with Overblik has no time limit: its gaps can be filled, and it counts as Normal"""
+    pg.on("dialog", lambda d: d.accept())
+    pg.evaluate(f"roundNew('skim', {TEXT_ID % '==='})")
+    pg.wait_for_selector("#round")
+    pg.evaluate("REC.cur.start -= 600000")  # ten minutes pass
+    pg.wait_for_timeout(600)  # the clock has ticked
+    pg.click("#text .gap >> nth=0")
+    pg.click(".gapmenu button >> nth=0")
+    filled = pg.locator("#text .gap.filled").count()
+    end = pg.evaluate(PLAY)
+    r = pg.evaluate("(({ variant, done }) => [variant, done])(store.get('rounds', []).slice(-1)[0])")
+    return filled == 1 and end.startswith("#review/") and r == ["normal", True], [filled, end, r]
+
+
+def storage_full(ctx, pg, url):
+    """a finished round there is no room for is said so, kept, and saved as finished once there is room"""
+    said = []
+    pg.on("dialog", lambda d: (said.append(d.type), d.accept()))
+    pg.evaluate("""() => { const set = Storage.prototype.setItem;
+        Storage.prototype.setItem = function (k, v) { if (k === "laes.rounds") throw new Error("full"); set.call(this, k, v); }; }""")
+    pg.evaluate(f"roundNew('normal', {TEXT_ID % '!=='})")
+    pg.wait_for_selector("#round")
+    id = pg.evaluate("REC.cur.id")
+    end = pg.evaluate(PLAY)
+    told = "alert" in said
+    pg.goto(url)  # there is room again
+    pg.reload()
+    pg.click("#new")
+    pg.wait_for_selector("#round")
+    kept = pg.evaluate("store.get('rounds', []).map((r) => [r.id, r.done])")
+    return told and end.startswith("#review/") and kept == [[id, True]], [said, end, kept]
+
+
+def two_tabs(ctx, pg, url):
+    """rounds finished in two tabs are all kept"""
+    fin = "(() => { REC.start(TEXTBANK[0], 'normal', true); return REC.close(true).id; })()"
+    ids = [pg.evaluate(fin)]
+    other = ctx.new_page()
+    other.goto(url)
+    other.wait_for_selector("#new")  # it has read the rounds
+    for p in (pg, other, pg):
+        p.wait_for_timeout(5)  # an id is its time
+        ids.append(p.evaluate(fin))
+    kept = [p.evaluate("store.get('rounds', []).map((r) => r.id)") for p in (pg, other)]
+    return kept == [ids, ids], f"{[len(k) for k in kept]} of {len(ids)}"
+
+
+def cancel_new(ctx, pg, url):
+    """no to reading a text again keeps the round in progress"""
+    pg.evaluate("""() => { const S = settings(); S.filter = { level: "4", genre: "cloze" }; saveSettings(S);
+        const o = { wpm: 180, right: 1, testOnly: false, pick: (a) => a[0], rnd: () => 0.5 };
+        store.set("rounds", TEXTBANK.filter((t) => t.level === 4 && t.genre === "cloze").map((t, k) => fakeRound(t, "normal", Date.now() - 1e9 + k * 1e6, true, k, o))); }""")
+    pg.evaluate(f"roundNew('normal', {TEXT_ID % '!=='})")
+    pg.wait_for_selector("#round")
+    id = pg.evaluate("REC.cur.id")
+    pg.click("#rpause")
+    pg.click("#later")
+    pg.wait_for_selector("#cont")
+    said = []
+    pg.on("dialog", lambda d: (said.append(d.message), d.dismiss() if "igen" in d.message else d.accept()))
+    pg.click("#new")
+    cur = pg.evaluate("(store.get('current') || {}).id")
+    return any("igen" in m for m in said) and cur == id, [len(said), cur]
+
+
+def same_question(ctx, pg, url):
+    """a question returned to from the overview has its time counted, also after a reload"""
+    pg.evaluate(f"roundNew('normal', {TEXT_ID % '!=='})")
+    pg.click("#act")  # to the questions
+    pg.click(".qn.all")
+    pg.click(".qrow >> nth=0")  # the question it came from
+    pg.wait_for_selector(".stem")
+    pg.evaluate("REC.cur.start -= 20000")  # twenty seconds on it
+    pg.click(".qn >> nth=1")
+    sec = pg.evaluate("SCORE.qTimes(REC.cur)[askedQs(RS.t)[0]] / 1000")
+    pg.click(".qn.all")
+    pg.click(".qrow >> nth=1")
+    pg.wait_for_selector(".stem")
+    pg.reload()
+    pg.click("#resume")
+    num = pg.inner_text(".qnum")
+    return 20 <= sec < 25 and num.startswith("Spørgsmål 2 af"), [sec, num]
+
+
+def import_bad(ctx, pg, url):
+    """an import takes the good records of a file, leaves the broken ones out and says how many"""
+    pg.evaluate("go('#settings')")
+    pg.wait_for_selector("#exp")
+    file = pg.evaluate("""() => { const h = fakeHistory({ weeks: 3, days: 7, wpm: 160, gain: 0 }), [a, b] = h.rounds, d = h.drills[0] || fakeDrill(TX.get(a.text), 1, 1, 1, Math.random);
+        const less = (r, k, id) => { const c = { ...r, id }; delete c[k]; return c; };
+        const bad = [null, { id: "x1" }, less(a, "ev", "x2"), less(a, "start", "x3"), less(a, "ans", "x4"), { ...a, id: "x5", variant: "nope" },
+            { ...a, id: "x6", ev: [5] }, { ...a, id: '"><b>x7' }, { ...a, id: "x8", skip: 3 }];
+        return { n: bad.length + 1, good: [a.id, b.id], d: d.id, text: JSON.stringify({ app: "LaeseTutor", dataV: DATA_V, rounds: [a, ...bad, b, b], drills: [d, less(d, "targets", "x9")] }) }; }""")
+    def load(text):
+        pg.set_input_files("#imp", {"name": "a.json", "mimeType": "application/json", "buffer": text.encode()})
+        pg.wait_for_timeout(200)
+        return pg.inner_text("#msg")
+    said = load(file["text"])
+    junk = [load("{ not json"), load("null")]
+    kept = pg.evaluate("[store.get('rounds', []).map((r) => r.id), store.get('drills', []).map((r) => r.id)]")
+    pg.evaluate("go('#stats')")
+    pg.wait_for_selector("#chart svg")
+    pg.evaluate("go('#home')")
+    pg.wait_for_selector("#new")
+    return (kept == [file["good"], [file["d"]]] and f"2 nye runder, 1 nye" in said and f"{file['n']} ødelagte" in said
+            and all(j.startswith("Filen er ikke en eksport") for j in junk)), [kept, said, junk]
+
+
+def stored_bad(ctx, pg, url):
+    """stored rounds that cannot be read are said so, set aside and exported, and new rounds are kept"""
+    said = []
+    pg.on("dialog", lambda d: (said.append(d.type), d.accept()))
+    pg.evaluate("localStorage.setItem('laes.rounds', '[{\"id\":\"a\"},{\"id')")
+    pg.goto(url)
+    pg.reload()
+    pg.wait_for_selector("#new")
+    pg.evaluate("(() => { REC.start(TEXTBANK[0], 'normal', true); REC.close(true); })()")
+    pg.reload()
+    pg.wait_for_selector("#new")
+    n = pg.evaluate("store.get('rounds', []).length")
+    aside = pg.evaluate("(dataExport().broken || []).map((x) => [x.key, x.raw])")
+    return said == ["alert"] and n == 1 and aside == [["rounds", '[{"id":"a"},{"id']], [said, n, aside]
 
 
 if __name__ == "__main__":

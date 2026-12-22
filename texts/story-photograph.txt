@@ -1,6 +1,6 @@
 title: Fotografiet
 genre: story
-level: 4
+level: 3
 ---
 Billedet hænger stadig på køleskabet hos min mor, holdt fast af en magnet formet som en citron. Det er taget den sommer, jeg fyldte tolv, på stranden ved Løkken. Vi står alle fire på række: min mor, min far, min storesøster Ditte og mig. Vi smiler. Det er det, alle lægger mærke til, når de ser det. Sikke en glad familie.
 
@@ -8,7 +8,7 @@ Det, ingen lægger mærke til, er afstanden. Der er en hånds bredde mellem min 
 
 Jeg husker ikke selve dagen. Jeg husker kun billedet, og efterhånden har billedet erstattet dagen. Når jeg prøver at kalde den frem, ser jeg ikke stranden, men det blanke papir og citronen.
 
-Min far flyttede ud otte måneder senere. Ingen råbte. Der var ingen dramatiske scener som i film. En dag stod hans sko der bare ikke længere i entréen, og min mor sagde, at nu skulle vi være gode ved hinanden. Det var vi. Det er vi stadig.
+Min far flyttede ud otte måneder senere. Ingen råbte. Der var ingen dramatiske scener som i film. En dag stod hans sko bare ikke længere i entréen, og min mor sagde, at nu skulle vi være gode ved hinanden. Det var vi. Det er vi stadig.
 
 Sidste jul spurgte jeg min mor, hvorfor hun aldrig har taget billedet ned. Hun stod med ryggen til og rørte i sovsen.
 
@@ -38,7 +38,7 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 @ Der er en hånds bredde mellem min mor og min far.
 @ jeg kigger ikke ind i kameraet, men op på min far, som om jeg vil sikre mig, at han stadig er der
 
-4 interpret | Hvad betyder det, at "billedet har erstattet dagen"?
+4 interpret | Hvad betyder det, at billedet har "erstattet" dagen?
 + Fortælleren har kun papirbilledet tilbage, ikke selve oplevelsen.
 - Fortælleren vil hellere huske billedet end dagen.
 - Billedet viser dagen bedre, end den var.
@@ -57,8 +57,8 @@ Jeg tror, hun mente noget andet. Måske at det var sandt, selv om det ikke var h
 + At bruddet skete stille
 - At faren flyttede, mens fortælleren var i skole
 - At moren havde ryddet op efter ham
-- At ingen havde fortalt fortælleren noget
-@ En dag stod hans sko der bare ikke længere i entréen
+- At skilsmissen begyndte med et stort skænderi
+@ En dag stod hans sko bare ikke længere i entréen
 
 7 word | Hvad betyder "dramatiske scener"?
 + Voldsomme optrin

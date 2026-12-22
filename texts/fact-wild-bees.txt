@@ -65,7 +65,7 @@ Den bedste hjælp er derfor ofte at lade naturen være lidt mere rodet. Et stykk
 @ Pæne græsplæner, sprøjtede marker og ryddede grøftekanter giver hverken det ene eller det andet.
 
 8 find | Hvorfor er flere bistader ikke nødvendigvis en hjælp?
-- Fordi honningbier spreder sygdomme til de vilde bier
+- Fordi honningbier kun besøger én bestemt slags blomst
 + Fordi honningbierne kan tage føden fra de vilde arter
 - Fordi bistader tager pladsen fra blomsterne
 - Fordi biavlerne sprøjter markerne

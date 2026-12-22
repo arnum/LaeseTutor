@@ -1,6 +1,6 @@
 title: Huset ved fjorden
 genre: story
-level: 4
+level: 3
 ---
 Det var Kasper, der foreslog, at de skulle sælge. Han sagde det allerede i bilen på vej fra begravelsen, mens regnen trommede på taget, og ingen af dem havde sagt noget i tyve kilometer. "Ingen af os bor her jo," sagde han. "Og huset forfalder, hvis ingen passer det."
 
@@ -48,7 +48,7 @@ Ida satte sig ved siden af ham. Fjorden var begyndt at blive blå, nu hvor skyer
 - En fortællers, der kender begges tanker
 @ Hun så ud på fjorden, der lå grå og flad bag de nøgne træer, og tænkte på
 
-5 combine | Hvad har kruset, kop uden hank og søkortene til fælles?
+5 combine | Hvad har kruset, koppen uden hank og søkortene til fælles?
 - De er alle noget, Kasper vil beholde.
 + De er ikke meget værd, men minder om farfar.
 - De skal alle sælges sammen med huset.

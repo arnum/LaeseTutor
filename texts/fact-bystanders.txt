@@ -1,0 +1,91 @@
+title: Hvem griber ind?
+genre: fact
+level: 4
+source: https://www.mcgill.ca/oss/article/critical-thinking-history/bystander-effect-started-lie  (the murder, the newspaper story, the 38 witnesses, what later studies found)
+source: https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese  (28 years old, March 1964, the neighbour who held her)
+source: https://www.simplypsychology.org/darley-latane-study.html  (the intercom experiment: 85 % alone, 31 % with four others)
+source: https://eprints.lancs.ac.uk/id/eprint/134891  (219 conflicts on CCTV in three cities, help in nine of ten, more bystanders more help)
+note: whether and when a neighbour rang the police is disputed; the text says "efter alt at dømme"
+---
+En nat i marts 1964 blev den 28-årige Kitty Genovese overfaldet og dræbt tæt på sit hjem i New York. To uger senere skrev en stor avis, at 38 af hendes naboer havde set på fra vinduerne uden at gøre noget. Historien gik verden rundt. Den blev et billede på storbyen, hvor ingen kerer sig om hinanden.
+
+To psykologer, John Darley og Bibb Latané, fik en anden tanke. Måske var naboerne ikke ligeglade. Måske var de bare for mange. I et forsøg lod de studerende tale sammen over et samtaleanlæg, hver fra sit rum. Pludselig lød det, som om en af dem fik et anfald. Troede forsøgspersonen, at de kun var to i samtalen, gik langt de fleste straks ud efter hjælp. Troede de, at fire andre også lyttede, gjorde under en tredjedel det. Når ansvaret er alles, tager ingen det på sig, lød forklaringen, og den kom i stort set alle lærebøger.
+
+Men et samtaleanlæg er ikke en gade. Et halvt århundrede senere gennemgik en gruppe forskere, blandt andre danske Marie Rosenkrantz Lindegaard, optagelser fra overvågningskameraer i tre byer i England, Holland og Sydafrika. De så på 219 skænderier og slagsmål mellem rigtige mennesker. I ni ud af ti tilfælde greb mindst én fremmed ind, og jo flere der var til stede, desto større var chancen for, at nogen gjorde det.
+
+De to resultater modsiger ikke nødvendigvis hinanden. Den enkelte kan godt være mere tøvende i en flok, samtidig med at flokken som helhed har flere, der kan træde til. For den, der har brug for hjælp, er det sidste det vigtigste.
+
+Og de 38 naboer? Senere undersøgelser har vist, at langt færre så overfaldet, og at de fleste kun havde hørt noget, de ikke kunne tyde. Mindst én ringede efter alt at dømme til politiet. En nabo løb ned og holdt om Kitty Genovese, til ambulancen kom. Det stod der ikke noget om i avisen.
+---
+1 find | Hvad kom historien om Kitty Genovese til at stå for?
+- At politiet i storbyer er for langsomt
++ At folk i storbyer ikke tager sig af andre
+- At aviser i storbyer overdriver
+- At det er farligt at gå alene hjem om natten
+@ Den blev et billede på storbyen, hvor ingen kerer sig om hinanden.
+
+2 combine | Hvordan adskiller psykologernes forklaring sig fra avisens?
++ De mener, at det skyldes situationen og ikke ligegyldighed.
+- De mener, at naboerne var bange for selv at blive overfaldet.
+- De mener, at naboerne slet ikke havde set noget fra vinduerne.
+- De mener, at det kun sker, når folk ikke kender hinanden.
+@ Den blev et billede på storbyen, hvor ingen kerer sig om hinanden.
+@ Måske var de bare for mange.
+
+3 find | Hvad ændrede psykologerne på i deres forsøg?
+- Hvor alvorligt anfaldet lød for deltageren
+- Hvor godt deltagerne kendte hinanden
+- Hvor langt der var hen til hjælpen
++ Hvor mange deltageren troede, der hørte med
+@ Troede de, at fire andre også lyttede
+
+4 interpret | Hvilken indvending ligger der i sætningen "Men et samtaleanlæg er ikke en gade"?
+- At lyden i forsøget var for dårlig til at bruge
++ At folk måske handler anderledes i virkeligheden
+- At forsøget burde være lavet uden for New York
+- At deltagerne havde gennemskuet, at det var et forsøg
+@ Men et samtaleanlæg er ikke en gade.
+
+5 combine | Hvordan passer optagelserne med det billede af storbyen, som avisens historie skabte?
+- Godt, for de fleste fremmede bliver bare stående og ser på.
+- Godt, for der er flest slagsmål dér, hvor der er flest mennesker.
++ Dårligt, for der er næsten altid en fremmed, der træder til.
+- Dårligt, for folk i de tre byer kender hinanden bedre.
+@ Den blev et billede på storbyen, hvor ingen kerer sig om hinanden.
+@ I ni ud af ti tilfælde greb mindst én fremmed ind
+
+6 find | Hvordan kan både psykologernes forsøg og optagelserne være rigtige?
+- Folk var langt mindre hjælpsomme dengang, end de er i dag.
+- Folk hjælper hellere ved slagsmål end ved sygdom.
++ Det ene handler om hver enkelt, det andet om hele gruppen.
+- Det ene handler om venner, det andet om fremmede.
+@ Den enkelte kan godt være mere tøvende i en flok
+
+7 word | Hvad betyder "tyde" i "noget, de ikke kunne tyde"?
+- Lide at høre på
+- Gøre noget ved
+- Huske bagefter
++ Finde meningen med
+@ de fleste kun havde hørt noget, de ikke kunne tyde
+
+8 interpret | Hvor sikkert er det ifølge teksten, at en nabo ringede til politiet?
++ Det er sandsynligt, men ikke helt slået fast.
+- Det er bevist, men først mange år senere.
+- Det er noget, forfatteren selv har fundet ud af.
+- Det er afvist af de senere undersøgelser.
+@ Mindst én ringede efter alt at dømme til politiet.
+
+9 combine | Hvorfor slutter teksten med naboen, der løb ned?
+- For at vise, at én person kan stoppe et overfald
+- For at vise, at naboerne burde have været hurtigere
++ For at vise, hvad den berømte historie udelod
+- For at vise, at Kitty Genovese kendte sine naboer godt
+@ havde set på fra vinduerne uden at gøre noget
+@ Det stod der ikke noget om i avisen.
+
+10 text | Hvad er afsnittet, der begynder med "De to resultater", til for?
+- Det indrømmer, at det gamle forsøg var forkert udført.
++ Det forener to fund, der ser ud til at strides.
+- Det giver råd til den, der bliver overfaldet.
+- Det indfører en tredje undersøgelse.
+@ De to resultater modsiger ikke nødvendigvis hinanden.

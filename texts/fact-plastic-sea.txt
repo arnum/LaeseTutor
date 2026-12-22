@@ -9,7 +9,7 @@ Hvert år havner flere millioner tons plastik i verdens have. Noget af det kan m
 
 ## Ikke en ø, men en suppe
 
-En del af plastikken samler sig i store områder midt i oceanerne, hvor havstrømmene løber i ring. Det mest kendte område ligger i Stillehavet mellem Californien og Hawaii. Det bliver ofte kaldt en ø af affald, men det er misvisende. Man kan ikke gå på den. Det meste er små stykker, der flyder spredt i vandet som en slags suppe.
+En del af plastikken samler sig i store områder midt i oceanerne, hvor havstrømmene løber i ring. Det mest kendte område ligger i Stillehavet mellem Californien og Hawaii. Det bliver ofte kaldt en ø af affald, men det er misvisende. Man kan ikke gå på den. De fleste stykker er små og flyder spredt i vandet som en slags suppe.
 
 Alligevel kan forskerne kun finde en lille del af den plastik, som de regner med er havnet i havet. Resten må være et andet sted.
 
@@ -36,7 +36,7 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 - Det meste af affaldet ligger på havbunden.
 - Affaldet flytter sig hele tiden rundt med havstrømmene.
 @ Man kan ikke gå på den.
-@ Det meste er små stykker, der flyder spredt i vandet som en slags suppe.
+@ De fleste stykker er små og flyder spredt i vandet som en slags suppe.
 
 3 find | Hvad får ifølge teksten plastik til at smuldre?
 - Bakterier, kulde og salt
@@ -61,7 +61,7 @@ Den bedste løsning er, at plastikken slet ikke når havet. Det kræver bedre af
 
 6 combine | Hvordan kan plastik, man ikke kan se, ende i mennesker?
 - Gennem havluften, når man går ved stranden
-+ Gennem dyr fra havet, der har spist dem
++ Gennem dyr fra havet, der har spist den
 - Gennem huden, når man bader i havet
 - Gennem engangsplastik, man drikker af
 @ så små, at man ikke kan se dem med det blotte øje

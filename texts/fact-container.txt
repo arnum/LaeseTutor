@@ -1,0 +1,93 @@
+title: Kassen, der gjorde verden mindre
+genre: fact
+level: 3
+source: https://portfolio.panynj.gov/2016/04/27/port-newarkmalcom-mcleans-box-changes-the-world/  (April 1956, Newark, 58 containers)
+source: https://www.nybooks.com/articles/2006/08/10/shipping-news/  (review of Levinson, "The Box": hand loading, theft)
+source: https://en.wikipedia.org/wiki/Containerization  (earlier containers, different sizes, the standard of the 1960s, dockworkers displaced)
+note: the price of loose loading is given as 5.83 or 5.86 dollars a ton; the text says "næsten seks dollar"
+---
+Dine sko er måske syet i Vietnam, og din telefon er samlet i Kina. Alligevel koster det næsten ingenting at få dem hertil. Det kan du takke en metalkasse for.
+
+## Sæk for sæk
+
+Indtil midten af 1900-tallet blev et skib læsset med håndkraft. Havnearbejdere bar sække, tønder og kasser om bord én efter én og stuvede dem sammen som i et puslespil. Det kunne tage over en uge at tømme og fylde et stort skib. Mange varer gik i stykker undervejs, og en del forsvandt i arbejdernes lommer. Ofte lå et skib lige så længe i havn, som det sejlede.
+
+## En utålmodig vognmand
+
+Amerikaneren Malcom McLean ejede et stort firma med lastbiler. Han undrede sig over, at varerne skulle pakkes ud af bilen og ind i skibet, når de alligevel skulle pakkes ud af skibet og ind i en ny bil. Hvorfor ikke bare flytte hele kassen? I april 1956 sejlede hans første skib af sted fra havnen i Newark med 58 kasser på dækket. At læsse et ton varer på den gamle måde kostede næsten seks dollar. Med kasserne kostede det 16 cent.
+
+## Samme mål overalt
+
+Idéen med kasser var ikke ny. Det nye var, at alt passede sammen: kassen, kranen, skibet og lastbilen. Men de første rederier brugte hver deres størrelse, og så var man lige vidt, når en kasse skulle videre med et andet rederi. Først da landene i 1960'erne blev enige om fælles mål, tog udviklingen for alvor fart.
+
+## Vindere og tabere
+
+I dag bliver de fleste færdige varer, der sendes over havet, fragtet i containere, og et skib kan være tømt på et døgn eller to. Prisen blev betalt af andre. Tusindvis af havnearbejdere mistede deres job, og gamle havne midt i byerne blev for små og lukkede. Hvor der før lå pakhuse, ligger der nu ofte dyre lejligheder med udsigt til vand, hvor der sjældent kommer et skib.
+---
+1 find | Hvorfor lå skibene så længe i havn før i tiden?
+- De ventede på, at vejret blev godt nok til at sejle.
++ Hver enkelt ting skulle bæres og stables for sig.
+- De skulle repareres, fordi lasten tit slog hul i dem.
+- Der var for få havne til det store antal skibe.
+@ Havnearbejdere bar sække, tønder og kasser om bord én efter én
+
+2 word | Hvad betyder "stuvede" her?
+- Talte
+- Smed
++ Pakkede
+- Bandt
+@ stuvede dem sammen som i et puslespil
+
+3 interpret | Hvad var det, der irriterede McLean?
++ At det samme arbejde blev gjort flere gange
+- At havnearbejderne fik for høj løn
+- At hans lastbiler var for små til varerne
+- At skibene sejlede for langsomt
+@ når de alligevel skulle pakkes ud af skibet og ind i en ny bil
+
+4 combine | Hvorfor hjalp det ikke ret meget, at flere rederier begyndte at bruge kasser?
+- Kasserne var for dyre til, at rederierne kunne tjene på dem.
+- Kasserne var for tunge til de kraner, der stod på havnene dengang.
+- Arbejderne på havnene nægtede at røre ved kasserne.
++ Kasserne passede ikke hos andre end rederiet selv.
+@ Det nye var, at alt passede sammen
+@ de første rederier brugte hver deres størrelse
+
+5 word | Hvad betyder det at være "lige vidt"?
+- At være meget tæt på målet
++ At være uden fremskridt
+- At være enige om noget
+- At være for langt væk
+@ så var man lige vidt
+
+6 combine | Hvordan påvirkede containeren arbejdet for mange havnearbejdere?
+- Arbejdet blev hårdere, fordi kasserne vejede mere end sække.
+- Arbejdet blev bedre betalt, fordi skibene tjente mere.
++ Arbejdet forsvandt, fordi kraner løftede det hele på én gang.
+- Arbejdet flyttede fra dækket og ind i pakhusene.
+@ Det nye var, at alt passede sammen: kassen, kranen, skibet og lastbilen.
+@ Tusindvis af havnearbejdere mistede deres job
+
+7 find | Hvad skete der i 1960'erne?
+- Det første skib med kasser sejlede fra Newark.
++ Man aftalte, hvor store kasserne skulle være.
+- Man byggede lejligheder på de gamle havne.
+- Prisen på at læsse et ton varer steg.
+@ Først da landene i 1960'erne blev enige om fælles mål
+
+8 interpret | Hvad betyder det, at "prisen blev betalt af andre"?
+- Fragten blev dyrere for dem, der købte varerne.
+- Rederierne lod staten betale for de nye havne.
+- McLean fik andre til at betale for sine skibe.
++ Fordelene for nogle blev til et tab for andre.
+@ Prisen blev betalt af andre.
+
+9 interpret | Hvilken stemning efterlader den sidste sætning?
++ Noget levende er væk, selv om det nye er flot.
+- Noget farligt er endelig blevet fjernet fra byen.
+- Noget nyt og spændende er ved at begynde.
+- Noget er gået galt, og det kan stadig rettes.
+@ Hvor der før lå pakhuse, ligger der nu ofte dyre lejligheder
+
+10 text click | Klik på den sætning, der siger, at McLean ikke var den første, der tænkte på at bruge kasser.
+@ Idéen med kasser var ikke ny.

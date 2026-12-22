@@ -1,0 +1,15 @@
+title: Manden i maskinen
+genre: cloze
+level: 4
+source: https://en.wikipedia.org/wiki/Mechanical_Turk  (1770 at Schönbrunn, the doors, the magnets, the candle and its smoke, Kempelen's "trifle", Poe, the fire of 1854, the secret published in 1857)
+source: https://spectrum.ieee.org/tech-talk/tech-history/dawn-of-electronics/untold-history-of-ai-charles-babbage-and-the-turk  (the hidden player)
+---
+I 1770 blev der ved hoffet i Wien vist en maskine, der kunne spille skak. Bag et stort skab sad en dukke i naturlig størrelse, klædt som en tyrker. Før hvert parti åbnede opfinderen, Wolfgang von Kempelen, skabets låger, så alle kunne se tandhjulene og overbevise sig om, at der {{ikke var nogen derinde|var brug for olie|manglede et tandhjul}}. Så lukkede han dem igen, trak værket op og lod dukken flytte den første brik. Den vandt de fleste partier.
+
+Det, publikum så, var i virkeligheden {{et veludført trick|et ærligt forsøg|en ægte skakmaskine}}. En dygtig skakspiller sad gemt på et sæde, der kunne glide frem og tilbage. Lågerne blev nemlig åbnet {{en ad gangen|alle på samme tid|efter partiet}}, og han nåede hver gang at flytte sig. Under hver brik sad en magnet, og på den måde kunne han følge partiet, selv om brættet var {{over hans hoved|lige foran ham|helt tomt}}. Det eneste lys, han havde, var et stearinlys. Derfor stillede man også tændte lys omkring spillet: Så undrede ingen sig over {{røgen|musikken|mørket}}.
+
+Mange gættede på snyd. En kendt amerikansk forfatter skrev et langt bevis, og han havde {{ret i det vigtigste|misforstået det hele|ingen mistanke}}: Der var et menneske i maskinen. Men han troede, at manden krøb op i selve dukken for at spille. Den rigtige forklaring kom først ordentligt frem i 1857, og da var det for sent at {{kigge efter i skabet|opfinde maskinen|læse om den}}. Tre år tidligere var maskinen brændt på et museum i Philadelphia.
+
+Kempelen selv var ikke {{stolt af den|ligeglad med den|træt af den}}. Han kaldte den en bagatel og ville hellere arbejde på en anden maskine, der kunne efterligne menneskets stemme. Den brugte ingen {{skjult hjælper|teknik|lyd}}. Alligevel er det {{skakmaskinen|talemaskinen|opfinderens stemme}}, folk bliver ved med at fortælle om.
+
+Måske siger det noget om os. Når en maskine virker klog, beundrer vi tandhjulene. Vi glemmer at spørge, {{hvem der gør arbejdet|hvad den har kostet|hvor gammel den er}}.

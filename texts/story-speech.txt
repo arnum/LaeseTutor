@@ -1,0 +1,96 @@
+title: Talen
+genre: story
+level: 4
+---
+Der var dækket til halvtreds, og min bror havde lagt sin tale ved siden af tallerkenen. Den var foldet to gange. Jeg kunne se på papiret, at den var kort.
+
+Far fyldte tres. Han sad for bordenden i den blå skjorte, som mor havde strøget, og lo ad noget, onkel Bent sagde. Han lo med hele ansigtet, når der var gæster.
+
+"Du siger noget pænt," havde mor sagt til Mikkel i køkkenet. Det var ikke et spørgsmål. Hun arrangerede radiser på et fad, så de alle vendte samme vej. "Han har glædet sig."
+
+Mikkel er syv år ældre end mig. Da jeg var lille, sov jeg nogle gange på en madras på hans gulv. Vi havde et spil, hvor vi skulle ligge helt stille og gætte på trinnene på trappen: hvor mange, hvor hurtige. Jeg syntes, det var et sjovt spil. Jeg var fjorten, før jeg forstod, hvad det var, han havde lyttet efter.
+
+Han slog på glasset. Der blev stille.
+
+"Far," sagde han og foldede papiret ud. Han så på det. Så foldede han det sammen igen.
+
+"Du lærte mig at cykle," sagde han. "Du løb ved siden af hele vejen ned ad Skolebakken, og du slap, uden at jeg opdagede det." Folk smilede. Far nikkede op og ned. "Du lærte mig at kende forskel på folks fodtrin. Det har jeg også haft brug for."
+
+Onkel Bent lo, for det lød som en vittighed. Far lo ikke. Han havde sat glasset fra sig, og hans hånd lå om foden af det, som om det kunne vælte.
+
+"Tillykke," sagde Mikkel. "Jeg håber, du får det år, du har fortjent."
+
+Så skålede vi. Stolene skrabede, og nogen begyndte på en sang. Mor sang med og så ned i dugen.
+
+Senere fandt jeg ham ude ved bilen. Han rakte mig papiret uden at sige noget. Jeg foldede det ud under gadelygten. Der stod ingenting på det.
+
+"Jeg ville se, hvad jeg sagde," sagde han.
+---
+1 combine | Hvad ligger der i, at far "lo med hele ansigtet, når der var gæster"?
+- At han holder meget af store fester
+- At han har svært ved at skjule, hvad han føler
++ At han er en anden, når familien er alene
+- At han griner, fordi han er nervøs for talen
+@ Han lo med hele ansigtet, når der var gæster.
+@ gætte på trinnene på trappen: hvor mange, hvor hurtige
+
+2 combine | Hvad handlede "spillet" på Mikkels værelse i virkeligheden om?
+- At få fortælleren til at falde i søvn
++ At finde ud af, om far var farlig den aften
+- At holde øje med, hvornår mor kom hjem om aftenen
+- At lære fortælleren at tælle
+@ gætte på trinnene på trappen: hvor mange, hvor hurtige
+@ før jeg forstod, hvad det var, han havde lyttet efter
+
+3 interpret | Hvad viser det, at mors ord "ikke var et spørgsmål"?
++ At hun giver en ordre, fordi hun frygter sandheden
+- At hun ikke har tid til at tale med ham lige nu
+- At hun allerede ved, hvad der står på papiret
+- At hun synes, at Mikkel er dårlig til at holde taler
+@ Det var ikke et spørgsmål.
+
+4 combine | Hvorfor ler onkel Bent, mens far ikke gør?
+- Onkel Bent har hørt talen før, og det har far ikke.
+- Onkel Bent er fuld, og far er flov over ham.
+- Onkel Bent kan ikke lide far og nyder øjeblikket.
++ Onkel Bent hører en spøg, og far hører en anklage.
+@ Onkel Bent lo, for det lød som en vittighed.
+@ hans hånd lå om foden af det, som om det kunne vælte
+
+5 interpret | Hvorfor er Mikkels ønske for det næste år tvetydigt?
+- Det lyder, som om far snart skal rejse.
+- Det lyder, som om Mikkel har glemt gaven.
++ Det kan være både en lykønskning og en dom.
+- Det kan være både til far og til onkel Bent.
+@ "Jeg håber, du får det år, du har fortjent."
+
+6 interpret | Hvad fortæller historien om cykelturen om Mikkels forhold til far?
+- At Mikkel har tilgivet far det hele
++ At Mikkel også har gode minder om ham
+- At Mikkel aldrig har holdt af ham
+- At Mikkel er vred over, at far slap cyklen
+@ Du løb ved siden af hele vejen ned ad Skolebakken
+
+7 interpret | Hvordan reagerer mor efter talen?
+- Hun bliver vred på Mikkel og går sin vej.
+- Hun er lettet, fordi han sagde noget pænt.
+- Hun har ikke lagt mærke til, hvad han sagde.
++ Hun lader, som om intet er sket, men er berørt.
+@ Mor sang med og så ned i dugen.
+
+8 interpret | Hvad betyder det tomme papir?
++ Mikkel vidste ikke på forhånd, hvor langt han ville gå.
+- Mikkel havde glemt den rigtige tale derhjemme.
+- Mikkel havde lovet mor ikke at skrive noget ned.
+- Mikkel ville drille fortælleren med det.
+@ "Jeg ville se, hvad jeg sagde," sagde han.
+
+9 word | Hvad er "foden" på et glas?
+- Den øverste kant, man drikker af
+- Den plads på bordet, hvor det står
++ Den nederste del, det står på
+- Den stribe, der viser, hvor fuldt det er
+@ hans hånd lå om foden af det
+
+10 text click | Klik på den sætning, der viser, hvordan fortælleren som barn selv oplevede det, der foregik på Mikkels værelse.
+@ Jeg syntes, det var et sjovt spil.

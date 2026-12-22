@@ -6,7 +6,7 @@ Klokken 23.14 skrev Asta beskeden. Den var kort: "Undskyld for i dag. Jeg mente 
 
 Det var startet med noget småt. Mathilde havde fortalt i kantinen, at hun skulle til casting til en reklamefilm, og alle havde været begejstrede. Alle undtagen Asta, som uden at tænke sig om sagde, at de sikkert bare skulle bruge nogen, der kunne stå stille i baggrunden. Hun havde ment det som en joke. Ingen grinede. Mathilde rejste sig og gik.
 
-Asta vidste godt, hvorfor hun havde sagt det. Hun havde selv søgt ind på teaterlinjen sidste år og var ikke blevet optaget. Hun havde ikke fortalt nogen om det, heller ikke Mathilde. Når hun tænkte på det, mærkede hun en snært af noget, hun ikke kunne lide at kalde misundelse.
+Asta vidste godt, hvorfor hun havde sagt det. Hun havde selv søgt ind på teaterlinjen sidste år og var ikke blevet optaget. Hun havde ikke fortalt nogen om det, heller ikke Mathilde. Når hun tænkte på det, mærkede hun en snert af noget, hun ikke kunne lide at kalde misundelse.
 
 Hun skrev beskeden igen. "Undskyld. Det var ondt sagt, og det handlede om mig, ikke om dig." Det var sandt. Det var næsten for sandt. Hendes tommelfinger svævede over send-knappen.
 
@@ -49,20 +49,20 @@ Da den vibrerede, gik der nogle sekunder, før hun turde vende den.
 - Som misundelse, som alle lagde mærke til.
 @ Ingen grinede. Mathilde rejste sig og gik.
 
-5 combine | Hvorfor sagde Asta det, hun sagde?
+5 combine | Hvad er den egentlige grund til, at Asta sagde det, hun sagde?
 + Hun var misundelig efter selv at være afvist.
 - Hun troede ikke på, at Mathilde ville blive valgt.
 - Hun ville selv gerne til castingen.
 - Hun ville have de andre til at grine.
 @ Hun havde selv søgt ind på teaterlinjen sidste år og var ikke blevet optaget.
-@ mærkede hun en snært af noget, hun ikke kunne lide at kalde misundelse
+@ mærkede hun en snert af noget, hun ikke kunne lide at kalde misundelse
 
-6 word | Hvad er "en snært" af noget?
-+ En lille, skarp følelse
+6 word | Hvad er "en snert" af noget?
++ En lille smule
 - En pludselig tanke
 - Et svagt minde
 - En dårlig vane
-@ en snært af noget
+@ en snert af noget
 
 7 interpret | Hvad betyder det, at beskeden var "næsten for sandt"?
 + At den afslørede mere, end hun ville

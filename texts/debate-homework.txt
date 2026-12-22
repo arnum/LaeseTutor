@@ -49,7 +49,7 @@ Så lad os flytte lektierne tilbage, hvor de hører hjemme: i skolen.
 
 5 combine | Hvordan svarer forfatteren på argumentet om, at eleverne skal lære at arbejde selvstændigt?
 + Han er enig, men det kan læres lige så godt i skolen.
-- Han er uenig: børn lærer ikke selvstændighed af lektier.
+- Han er uenig: Børn lærer ikke selvstændighed af lektier.
 - Han er enig og vil derfor beholde nogle lektier.
 - Han mener, at selvstændighed læres bedst i fritiden.
 @ Det er jeg enig i.

@@ -10,7 +10,7 @@ Ved bordet ved siden af skrev Laura, så blyanten knasede. Hun var allerede på 
 
 Så kom han i tanke om noget, hans dansklærer havde sagt før sommerferien: Når du sidder fast, så spring over. Hjernen arbejder videre i baggrunden.
 
-Han tog en dyb indånding og vendte siden. Spørgsmål fire handlede om Grundloven i 1849. Det vidste han. Han skrev tre linjer, så fem, så en hel side. Da han kom tilbage til det første spørgsmål, var døren ikke længere låst. Damplokomotiver, fabrikker, folk der flyttede fra landet til byerne – det hele væltede ud.
+Han tog en dyb indånding og vendte siden. Spørgsmål fire handlede om Grundloven i 1849. Det vidste han. Han skrev tre linjer, så fem, så en hel side. Da han kom tilbage til det første spørgsmål, var døren ikke længere låst. Damplokomotiver, fabrikker, folk, der flyttede fra landet til byerne – det hele væltede ud.
 
 Han nåede ikke at svare på det sidste spørgsmål. Men da han afleverede, var han ikke bange længere. Han var bare træt, på den gode måde.
 
@@ -58,7 +58,7 @@ På vej ud spurgte Laura, hvordan det var gået.
 + At gå videre og vende tilbage senere
 - At tage en dyb indånding, når man er nervøs
 - At læse spørgsmålet igen langsomt
-- At skrive det, man kan huske, først
+- At skrive løs, selv om man er i tvivl
 @ Når du sidder fast, så spring over.
 
 7 combine | Hvorfor kan Ahmed pludselig svare på det første spørgsmål til sidst?
@@ -78,7 +78,7 @@ På vej ud spurgte Laura, hvordan det var gået.
 
 9 word | Hvad betyder "træt, på den gode måde"?
 + Træt efter at have gjort sit bedste
-- Lettet over, at prøven var slut
+- Så træt, at han faldt i søvn
 - Så træt, at han var ligeglad
 - Træt, men glad for at have fået hjælp
 @ Han var bare træt, på den gode måde.

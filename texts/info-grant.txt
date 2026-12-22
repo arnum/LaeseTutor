@@ -1,0 +1,100 @@
+title: Søg Ungepuljen
+genre: info
+level: 4
+note: Ungepuljen, Lindborg Kommune og alle regler og beløb er opfundet
+---
+Har du en idé, der kan gøre Lindborg til et bedre sted at være ung? Ungepuljen giver støtte til projekter, som unge selv finder på og selv gennemfører. I år er der 200.000 kr. at dele ud af.
+
+## Hvem kan søge?
+
+I skal være mindst tre, og alle skal være mellem 13 og 19 år. Mindst halvdelen skal bo i Lindborg Kommune. Er ingen i gruppen fyldt 18, skal en voksen skrive under på ansøgningen. Den voksne hæfter for pengene, men må ikke være med til at bestemme over projektet.
+
+## Hvad støtter vi?
+
+Projektet skal være åbent for andre end jer selv, og det skal være gratis eller næsten gratis at deltage. Vi støtter fx koncerter, værksteder, turneringer og kampagner. Vi støtter ikke rejser, løn til jer selv eller noget, der allerede er gennemført.
+
+## Hvor meget kan I få?
+
+Søger I op til 5.000 kr., får I svar inden for to uger, og I kan søge hele året. Søger I mere, bliver ansøgningen behandlet af Ungerådet, som mødes den første tirsdag i marts, juni, september og december. Ansøgningen skal være fremme senest tre uger før mødet. Kommer den senere, må den vente til næste møde. I kan højst få 30.000 kr., og et projekt kan kun få støtte én gang. Større projekter er velkomne, men så skal resten af pengene komme fra andre.
+
+## Hvad lægger Ungerådet vægt på?
+
+Rådet består af ni unge. De ser først på, hvor mange der får glæde af projektet, og dernæst på, om det er noget, byen ikke har i forvejen. En flot ansøgning tæller ikke i sig selv, og det gør et stort budget heller ikke. Er I i tvivl om noget, så ring, før I søger. Omkring halvdelen af dem, der får nej, har misforstået en regel. Det kunne en samtale på fem minutter have reddet.
+
+## Bagefter
+
+Senest to måneder efter projektet sender I et regnskab og en kort fortælling om, hvordan det gik. Penge, I ikke har brugt, skal betales tilbage. Gik projektet anderledes end planlagt, er det i orden. Vi vil hellere læse om en ærlig fiasko end om en pyntet succes.
+---
+1 combine | Fire venner på 16 og 17 år vil søge. To bor i Lindborg, og to bor i nabokommunen. Hvad skal de sørge for?
+- At finde en ven mere, som bor i Lindborg
+- At få en på 20 år med i gruppen
++ At få en underskrift fra en over 18
+- At få nabokommunen til at betale halvdelen
+@ Mindst halvdelen skal bo i Lindborg Kommune.
+@ Er ingen i gruppen fyldt 18, skal en voksen skrive under på ansøgningen.
+
+2 word | Hvad betyder det, at den voksne "hæfter for pengene"?
+- Den voksne betaler en del af projektet.
++ Den voksne har ansvaret, hvis noget går galt med dem.
+- Den voksne har dem stående på sin egen konto.
+- Den voksne bestemmer, hvad de går til.
+@ Den voksne hæfter for pengene
+
+3 combine | Hvilket projekt kan få støtte?
++ En gratis skaterturnering for alle byens unge
+- En koncert, som gruppen holdt i sidste måned
+- En studietur til Berlin for gruppens medlemmer
+- Et madlavningskursus, hvor hver deltager betaler 600 kr.
+@ det skal være gratis eller næsten gratis at deltage
+@ Vi støtter ikke rejser, løn til jer selv eller noget, der allerede er gennemført.
+
+4 combine | En gruppe vil søge 12.000 kr. og sender ansøgningen en uge før mødet i juni. Hvornår bliver den behandlet?
+- På mødet i juni
+- Inden for to uger
+- Den bliver afvist med det samme
++ På mødet i september
+@ som mødes den første tirsdag i marts, juni, september og december
+@ Kommer den senere, må den vente til næste møde.
+
+5 combine | En gruppe skal bruge 45.000 kr. til en festival. Hvad kan den gøre?
+- Søge hele beløbet hos Ungerådet
++ Søge 30.000 kr. og finde 15.000 kr. et andet sted
+- Søge ni gange 5.000 kr. i løbet af året
+- Lade deltagerne betale det, der mangler, gennem dyre billetter
+@ I kan højst få 30.000 kr., og et projekt kan kun få støtte én gang.
+@ så skal resten af pengene komme fra andre
+
+6 interpret | En gruppe har en idé, som mange får glæde af, men byen har noget lignende i forvejen. Hvad kan man sige om gruppens chance?
+- Den er nul, for idéen er ikke ny.
+- Den er sikker, for mange vil have glæde af projektet.
++ Den er der stadig, for det nye vejer ikke tungest.
+- Den er kun til stede, hvis gruppen søger et lille beløb.
+@ De ser først på, hvor mange der får glæde af projektet
+
+7 interpret | Hvorfor fortæller puljen, at mange afslag skyldes misforståelser?
+- For at undskylde, at reglerne er skrevet for indviklet
+- For at vise, at rådet er strengt over for sjusk
+- For at få færre grupper til at søge
++ For at få grupperne til at kontakte den i god tid
+@ Er I i tvivl om noget, så ring, før I søger.
+
+8 interpret | Hvad kan man sige om en gruppe, der ringer, før den søger?
+- Den er sikker på et ja, når den har fået vejledning.
++ Den kan stadig få nej, selv om den har forstået reglerne.
+- Den kommer foran i køen, fordi den er i god tid.
+- Den kan nøjes med samtalen og behøver ikke søge skriftligt.
+@ Omkring halvdelen af dem, der får nej, har misforstået en regel
+
+9 word | Hvad menes der med "en pyntet succes"?
++ En fortælling, hvor problemerne er skjult
+- Et arrangement med flotte dekorationer
+- Et projekt, der gik bedre end ventet
+- Et regnskab, hvor der er penge til overs
+@ Vi vil hellere læse om en ærlig fiasko end om en pyntet succes.
+
+10 text | Hvad skal afsnittet "Bagefter" have grupperne til, ud over at sende et regnskab?
+- At vise, at projektet gik helt efter planen
+- At skrive, så andre unge får lyst til at søge
+- At bruge alle pengene, før fristen udløber
++ At være ærlige om det, der ikke lykkedes
+@ Vi vil hellere læse om en ærlig fiasko end om en pyntet succes.

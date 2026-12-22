@@ -1,0 +1,98 @@
+title: To breve om en bænk
+genre: debate
+level: 4
+note: the town, the bench and both writers are invented
+---
+Kommunen bør fjerne bænken på Stationspladsen.
+
+Jeg har haft butik på pladsen i elleve år, og den står lige over for min dør. Sidste sommer fejede jeg glasskår op næsten hver morgen, og jeg så kunder gå over på det andet fortov for at slippe forbi. Jeg har intet imod unge. Jeg har selv været ung, og jeg har også siddet på en bænk. Men en bænk er en invitation, og en invitation kan trækkes tilbage.
+
+Jeg har prøvet at tale med dem. I foråret gav jeg dem en rulle affaldsposer. De ryddede op i to dage. Så var det forbi.
+
+Jeg kan ikke love, at det hjælper at tage bænken væk. Men det tager to mand en formiddag at finde ud af.
+
+Preben Holst, Stationspladsen 4
+
+## Svar til Preben Holst
+
+Du har ret i det med glasset. Jeg har selv skåret mig på det.
+
+Du har også ret i, at vi ryddede op i to dage. Der var otte poser i rullen. På tredjedagen var der ikke flere, og den nærmeste skraldespand står nede ved perronen.
+
+Men hvorfor er det bænken, der skal væk? Før den kom, sad vi på trappen op til din butik. Det kan du nok huske, for dengang skrev du også et brev. Hvis kommunen fjerner bænken, bliver vi ikke færre. Vi bliver bare flyttet hen foran den næste, der har en butik og en kuglepen.
+
+Om formiddagen er det i øvrigt ikke os, der sidder der. Så er det min farmor. Hun kan gå fra Brugsen til stationen, hvis hun kan hvile sig på midten.
+
+Stil en skraldespand ved siden af bænken. Det kan én mand gøre på en time.
+
+Sofia Lund, 16 år
+---
+1 combine | Hvad er de to enige om?
+- At bænken ikke skulle have været sat op
+- At de unge skal væk fra pladsen med det samme
++ At glasskårene er et rigtigt problem
+- At bænken kun bliver brugt af de unge
+@ Sidste sommer fejede jeg glasskår op næsten hver morgen
+@ Du har ret i det med glasset.
+
+2 combine | Hvad føjer Sofia til Prebens historie om oprydningen?
+- At det slet ikke var de unge, der ryddede op
++ At der var en grund til, at de unge holdt op
+- At Preben havde lovet dem betaling for det
+- At de unge blev ved i længere tid, end han siger
+@ De ryddede op i to dage.
+@ På tredjedagen var der ikke flere
+
+3 interpret | Hvorfor fortæller Preben, at han selv har siddet på en bænk?
++ For ikke at virke som en, der er sur på de unge
+- For at vise, at han var bedre til at rydde op dengang
+- For at vise, at bænken har stået der i mange år
+- For at få de unge til at invitere ham med
+@ Jeg har intet imod unge.
+
+4 interpret | Hvad indrømmer Preben, som gør hans eget forslag svagere?
+- At han selv har siddet på en bænk
+- At det går ud over hans forretning
+- At han selv gav de unge en rulle poser
++ At han selv er i tvivl om sit forslag
+@ Jeg kan ikke love, at det hjælper
+
+5 combine | Hvad vil Sofia vise ved at nævne trappen?
+- At trappen er et bedre sted at sidde end bænken
+- At de unge stadig sidder på trappen om aftenen
++ At de unge vil være der, også uden en bænk
+- At de unge altid har haft et godt forhold til Preben
+@ Før den kom, sad vi på trappen op til din butik.
+@ Hvis kommunen fjerner bænken, bliver vi ikke færre.
+
+6 combine | Hvad gør Sofias sidste sætning ved Prebens brev?
+- Den giver ham ret i, at bænken skal væk.
++ Den vender hans eget argument imod ham.
+- Den viser, at hans forslag er umuligt at prøve.
+- Den minder ham om, at han gav dem poser.
+@ Men det tager to mand en formiddag
+@ Det kan én mand gøre på en time.
+
+7 interpret | Hvad er det nye ved det, Sofia skriver om sin farmor?
++ At andre end de unge har brug for bænken
+- At også de ældre er generet af glasskårene
+- At farmor handler i Prebens butik hver dag
+- At der mangler en bænk nede ved Brugsen
+@ Hun kan gå fra Brugsen til stationen, hvis hun kan hvile sig på midten.
+
+8 text | Hvordan er Sofias brev bygget op?
+- Det begynder med en klage og ender med en undskyldning.
+- Det gennemgår først farmors dag og så de unges.
+- Det afviser alt, hvad Preben skriver, fra første linje.
++ Det giver først Preben ret og går så imod hans løsning.
+@ Men hvorfor er det bænken, der skal væk?
+
+9 interpret | Hvad siger Sofia indirekte om Preben, når hun nævner hans gamle brev?
+- At han har glemt, hvad han selv skrev
+- At han var gladere for de unge dengang
++ At han klager, uanset hvor de unge sidder
+- At han burde have skrevet til de unge i stedet
+@ dengang skrev du også et brev
+
+10 text click | Klik på den sætning, hvor Sofia kommer med sit eget forslag.
+@ Stil en skraldespand ved siden af bænken.

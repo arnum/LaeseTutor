@@ -1,0 +1,110 @@
+title: Vigtig besked til dig, der bruger LektieLet
+genre: info
+level: 4
+note: LektieLet and the leak are invented; the letter is meant to play the matter down, and the questions ask about that
+---
+28. marts
+
+Kære bruger
+
+Din tryghed betyder alt for os. Derfor vil vi gerne fortælle dig om en hændelse, som kan have berørt din konto.
+
+## Hvad er der sket?
+
+Den 3. marts opdagede vi, at uvedkommende i en periode havde haft adgang til en del af vores system. Adgangen blev lukket samme dag. Vi har ingen grund til at tro, at oplysningerne er blevet misbrugt.
+
+## Hvilke oplysninger drejer det sig om?
+
+Navn, skole, klasse og mailadresse. Har du brugt appens beskeder, kan de også være blevet læst. Adgangskoder ligger altid krypteret hos os, så de ikke kan læses direkte. For konti oprettet før 2021 er det dog sket med en ældre metode, som ikke længere regnes for sikker.
+
+## Hvad gør vi?
+
+Vi har fået et firma udefra til at gennemgå sikkerheden, og vi har givet myndighederne besked. Appens beskeder er lukket, til firmaet er færdigt.
+
+## Hvad skal du gøre?
+
+Du behøver ikke at gøre noget. Det er dog altid en god idé at skifte sin adgangskode en gang imellem. Bruger du den samme kode andre steder, vil vi anbefale, at du også skifter den dér.
+
+## Hvorfor hører jeg først om det nu?
+
+Vi ville være helt sikre på, hvad der var sket, før vi gjorde nogen unødigt bekymrede.
+
+Vi beklager den ulejlighed, sagen måtte have givet.
+
+Venlig hilsen
+LektieLet
+
+PS: Som tak for din tålmodighed får du en måneds gratis LektieLet Plus. Du skal bare lægge et betalingskort ind i appen.
+---
+1 combine | Hvem har mest grund til at skifte sin kode med det samme?
+- En, der fik appen i 2023 og aldrig har skrevet beskeder
+- En, der fik appen i 2022 og har skrevet mange beskeder
++ En, der fik appen i 2019 og bruger samme kode på sin mail
+- En, der fik appen efter den 3. marts og har en helt ny kode
+@ For konti oprettet før 2021 er det dog sket med en ældre metode
+@ Bruger du den samme kode andre steder
+
+2 combine | Hvor længe vidste firmaet besked, før brugerne fik det at vide?
+- Et par dage
+- Omkring en uge
++ Godt tre uger
+- Over to måneder
+@ 28. marts
+@ Den 3. marts opdagede vi
+
+3 interpret | Hvilket spørgsmål svarer brevet ikke på?
++ Hvor længe de fremmede kunne komme ind
+- Hvilke oplysninger de fremmede kunne se
+- Om de fremmede stadig kan komme ind
+- Om andre end brugerne har fået besked
+@ i en periode havde haft adgang til en del af vores system
+
+4 interpret | Hvad siger firmaet egentlig med ordene "Vi har ingen grund til at tro"?
+- At oplysningerne ikke er blevet brugt
+- At oplysningerne er blevet slettet igen
++ Kun at de ikke selv har set tegn på misbrug
+- Kun at adgangskoderne ikke er blevet læst
+@ Vi har ingen grund til at tro, at oplysningerne er blevet misbrugt.
+
+5 combine | Hvad er der galt med sætningen "Du behøver ikke at gøre noget"?
+- Den gælder kun dem, der har slettet appen.
++ Den bliver fulgt af gode råd om det modsatte.
+- Den siger det modsatte af, hvad myndighederne siger.
+- Den er skrevet, før adgangen til systemet blev lukket.
+@ Du behøver ikke at gøre noget.
+@ som ikke længere regnes for sikker
+
+6 interpret | Hvordan forklarer firmaet, at brevet kommer så sent?
+- Som en fejl, det undskylder for
+- Som et krav fra myndighederne
+- Som noget, firmaet udefra bestemte
++ Som et hensyn til brugerne
+@ før vi gjorde nogen unødigt bekymrede
+
+7 interpret | Hvad kan firmaet selv få ud af gaven i PS'et?
+- At brugerne skifter deres gamle adgangskode
+- At myndighederne lukker sagen hurtigere
++ At flere har et kort klar til at betale med
+- At brugerne selv betaler for den måned, de får
+@ Du skal bare lægge et betalingskort ind i appen.
+
+8 interpret | Hvad fortæller brevet ligeud, selv om det stiller firmaet dårligt?
+- At oplysningerne allerede er blevet misbrugt
++ At nogle af koderne var for dårligt beskyttet
+- At firmaet burde have skrevet noget før
+- At gaven mest er til firmaets egen fordel
+@ som ikke længere regnes for sikker
+
+9 text | Hvad gør ord som "en hændelse" og "den ulejlighed" ved brevet?
++ De får sagen til at lyde mindre alvorlig.
+- De får brugerne til at føle sig som skyldige.
+- De får firmaet til at lyde vredt på de fremmede.
+- De får brevet til at lyde som en reklame.
+@ Vi beklager den ulejlighed, sagen måtte have givet.
+
+10 find | Mille har aldrig skrevet en besked i appen. Hvad kan fremmede have set om hende?
+- Ingenting
+- Kun hendes kode
++ Blandt andet hvor hun går i skole
+- Blandt andet hvad hun skriver til sine venner
+@ Navn, skole, klasse og mailadresse.

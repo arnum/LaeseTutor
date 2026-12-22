@@ -18,7 +18,7 @@ Læg personen på ryggen. Løft hagen, og bøj hovedet forsigtigt bagover, så l
 
 Trækker personen vejret normalt, skal du lægge vedkommende i aflåst sideleje. Det betyder, at personen ligger på siden med den øverste arm og det øverste ben bøjet, så kroppen ikke kan rulle. Så kan opkast og spyt løbe ud af munden i stedet for ned i luftvejen. Ring derefter 112.
 
-## Hvis personen ikke trækker vejret
+## Hvis personen ikke trækker vejret normalt
 
 Ring straks 112, og sæt telefonen på højttaler, så du kan følge rådene fra 112 og samtidig bruge begge hænder. Start hjertemassage: Placer dine hænder midt på brystet, og tryk hårdt og hurtigt, cirka to gange i sekundet. Efter 30 tryk giver du to indblæsninger. Fortsæt sådan, indtil hjælpen kommer.
 
@@ -49,7 +49,7 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 + Trækker personen vejret, lægger du den i sideleje; ellers giver du hjertemassage.
 - Trækker personen vejret, giver du hjertemassage; ellers sideleje.
 - Trækker personen vejret, giver du indblæsninger; ellers henter du en hjertestarter.
-- Der er ingen forskel: du ringer 112 og venter.
+- Der er ingen forskel: Du ringer 112 og venter.
 @ Trækker personen vejret normalt, skal du lægge vedkommende i aflåst sideleje.
 @ Ring straks 112, og sæt telefonen på højttaler
 
@@ -85,7 +85,7 @@ Bed en anden om at hente en hjertestarter. Mange steder hænger der en på en v�
 9 interpret | Hvorfor skriver forfatteren "Du kan ikke gøre det forkert – kun at gøre ingenting er forkert"?
 + For at få læseren til at turde hjælpe
 - For at sige, at førstehjælp er så let, at alle kan det uden at øve sig
-- For at sige, at man ikke kan skade personen med hjertemassage
+- For at sige, at man kan nøjes med at hjælpe selv og ikke ringe 112
 - For at sige, at 112 altid fortæller en, hvad man skal gøre
 @ Du kan ikke gøre det forkert – kun at gøre ingenting er forkert.
 

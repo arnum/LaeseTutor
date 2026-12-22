@@ -104,7 +104,16 @@ Every checkable fact in a fact, debate or info text should have a source; a clai
   for some combining and interpreting with near-miss options. Svær asks more of the reader, not of their vocabulary:
   at least three questions that need two paragraphs or an unstated premise, questions on the writer's stance and on
   how sure the text is ("tyder på" or "viser"), on what a paragraph does, and wrong options that are true in the text
-  but answer another question. Text pairs on one topic at two levels must not share questions.
+  but answer another question. Write down, for each question, which paragraphs its answer needs: a second place that
+  only repeats the stem does not count, nor does a hard word. A cloze text: at Middel a gap may be closed in its own
+  sentence, but one wrong word is a near miss there and no gap can be filled in unread; at Svær more than half of the
+  gaps are ruled out only by another sentence. Text pairs on one topic at two levels must not share questions.
+- **The level is read blind.** A reader who has not seen the header gives the text with its questions a level (the
+  `blind.py make` batch shows none). If it differs, the questions change, or the level does.
+- **No answer a pupil can learn.** "How sure is the text?" must not always have the careful answer as its key: ask
+  now and then which claim the text is surest of, and let another option say "men" too (the tool warns). Not every
+  debate writer grants the other side a point, not every sender is frank and kind, not every story ends in quiet
+  reconciliation, and the kindest option is not always the right one.
 - **Facts are checked and sourced.** Every number, date, study and real rule is checked against a reliable source
   (official bodies, research, lex.dk) and named in a `source:` line; a doubt or a rounding goes in a `note:`. Invented
   details belong to invented senders (a made-up school, company or club), never to a real institution.

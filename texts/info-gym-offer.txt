@@ -1,0 +1,104 @@
+title: Træn gratis i januar!
+genre: info
+level: 4
+note: PulsHuset, its prices and rules are invented; real consumer law on binding periods was not looked up
+---
+Nyt år, ny dig! I PulsHuset kan du træne gratis i hele januar. Ja, du læste rigtigt: 0 kr. Alt, hvad du skal gøre, er at melde dig ind i appen senest den 15. januar.
+
+## Det får du
+
+Fri adgang til 60 maskiner, 25 hold om ugen og en træner, der lægger dit første program. Vores medlemmer elsker det: Ni ud af ti, der har trænet hos os i mere end et år, siger, at de er glade for det.
+
+## Det praktiske
+
+Gratismåneden er den første måned af dit medlemskab. Fra den 1. februar koster det 279 kr. om måneden. Du er bundet i de første seks måneder, du betaler for. Vil du stoppe lige derefter, skal du sige op allerede i den femte af dem, for der er en måneds varsel.
+
+Når du melder dig ind, betaler du et gebyr på 199 kr. Dem får du tilbage, hvis du stadig er medlem efter et år.
+
+## Hvis du bliver skadet
+
+Så sætter vi dit medlemskab på pause i op til to måneder. Send en lægeerklæring i appen. Du betaler ikke i pausen, og pausen bliver lagt til den tid, du er bundet.
+
+## For dig under 18
+
+Du kan blive medlem, fra du er 14, hvis en forælder skriver under. Er du under 16, må du kun træne uden en voksen på hverdage før klokken 17. Hold med vægte er for medlemmer fra 16 år.
+
+## Kan jeg ombestemme mig?
+
+Selvfølgelig! Du har 14 dages fortrydelsesret, fra du melder dig ind. Derefter gælder aftalen som beskrevet ovenfor.
+
+Hvad venter du på? Det koster ikke noget at prøve.
+---
+1 combine | Selma melder sig ind den 10. januar og fortryder først i februar. Hvor mange måneder kommer hun mindst til at betale for?
+- Ingen
+- En
+- To
++ Seks
+@ Du er bundet i de første seks måneder, du betaler for.
+@ Du har 14 dages fortrydelsesret, fra du melder dig ind.
+
+2 combine | Hvad kommer det i alt til at koste Selma, hvis hun stopper så tidligt som muligt?
+- 199 kr.
+- 279 kr.
+- 1.674 kr.
++ 1.873 kr.
+@ Fra den 1. februar koster det 279 kr. om måneden.
+@ Dem får du tilbage, hvis du stadig er medlem efter et år.
+
+3 interpret | Hvorfor siger "ni ud af ti" mindre, end det lyder til?
+- Der er kun ti medlemmer, som er blevet spurgt.
++ Dem, der er holdt op inden for et år, er ikke talt med.
+- De fleste medlemmer har kun trænet gratis.
+- Kun dem, der lige er begyndt, er blevet spurgt.
+@ Ni ud af ti, der har trænet hos os i mere end et år
+
+4 combine | Omar er medlem fra januar og holder pause i marts og april på grund af en skade. Hvad sker der med hans binding?
+- Den stopper, når pausen begynder.
+- Den slutter på samme tid som før.
++ Den varer to måneder længere.
+- Den begynder forfra den 1. maj.
+@ pausen bliver lagt til den tid, du er bundet
+@ Du er bundet i de første seks måneder, du betaler for.
+
+5 combine | Ida er 15 år og vil træne alene. Hvornår må hun det?
++ Tirsdag klokken 15
+- Tirsdag klokken 18
+- Lørdag klokken 10
+- På et hold med vægte
+@ må du kun træne uden en voksen på hverdage før klokken 17
+@ Du kan blive medlem, fra du er 14
+
+6 interpret | Hvorfor skal man vente et år på at få de 199 kr. tilbage?
+- For at centeret kan nå at behandle ansøgningen
++ For at medlemmerne skal have en grund til at blive
+- For at de unge skal have tid til at spørge en forælder
+- For at januar skal kunne være gratis for alle
+@ Dem får du tilbage, hvis du stadig er medlem efter et år.
+
+7 text | Hvordan fortæller teksten om bindingen?
+- Den står allerførst, så ingen bliver overrasket.
+- Den står slet ikke i teksten, kun i appen.
+- Den bliver fremhævet som en fordel for medlemmet.
++ Den står som en praktisk oplysning længere nede.
+@ Du er bundet i de første seks måneder, du betaler for.
+
+8 interpret | Passer den sidste sætning, "Det koster ikke noget at prøve"?
+- Ja, for gebyret bliver altid betalt tilbage.
+- Ja, for man kan altid sige op i løbet af februar.
++ Nej, for man siger ja til mere end den gratis måned.
+- Nej, for januar koster det samme som februar.
+@ Gratismåneden er den første måned af dit medlemskab.
+
+9 word | Hvad er et "varsel"?
++ En besked i forvejen
+- Et gebyr for at stoppe
+- En pause i betalingen
+- En skriftlig klage
+@ for der er en måneds varsel
+
+10 find | Hvad skal Omar gøre for at få sit medlemskab sat på pause?
+- Skrive under sammen med en forælder
+- Betale gebyret på 199 kr. en gang til
++ Sende et papir fra lægen gennem appen
+- Møde op og vise sin skade til en træner
+@ Send en lægeerklæring i appen.

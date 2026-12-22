@@ -1,0 +1,86 @@
+title: Hendes død er ikke dit selskab
+genre: debate
+level: 4
+note: skribenten, sagen og lytteren er opfundet
+---
+Af Ida Munk, radiovært
+
+I seks år lavede jeg en af de podcasts, du måske hører, mens du laver mad. En stemme fortæller om et mord, der er en pause, og så kommer der reklame for en madkasse. Programmet blev hørt af 90.000 mennesker om ugen. Jeg var god til pauserne.
+
+Forrige efterår skrev en kvinde til mig. Hun havde siddet i en bus og hørt to fremmede diskutere, om hendes søster selv havde været ude om det. De havde det fra mit program. Jeg havde ikke sagt noget usandt. Jeg havde stillet spørgsmålet, for det holdt folk hængende hen over reklamen, og så havde jeg svaret nej.
+
+Man vil sige, at genren også gør godt. Det passer. Gamle sager er blevet genåbnet, fordi lyttere ringede ind, og kvinder har skrevet til mig, at de forlod en mand, fordi de genkendte ham i et afsnit. De breve har jeg gemt. I flere år brugte jeg dem til ikke at læse de andre.
+
+For hvem har givet lov? En avis skriver om et drab, fordi det er sket, og fordi vi skal vide det. Jeg skrev om det tyve år efter, fordi det var tirsdag. De døde kan ikke sige nej, og de efterladte bliver sjældent spurgt. Jeg spurgte dem aldrig. Jeg fortalte mig selv, at det var af hensyn til dem.
+
+Jeg mener ikke, at det skal forbydes. Jeg ved ikke engang, hvordan sådan en lov skulle se ud, og jeg ville være bange for den, hvis nogen skrev den. Men der findes noget mellem at forbyde og at lade stå til. Man kan ringe til familien, før man trykker på optag. Man kan lade offeret være et menneske i mere end de sidste ti minutter af sit liv. Og man kan lade være med at sælge madkasser midt i det.
+
+Så ville der blive færre afsnit, og de ville være dårligere til opvasken. Det er vist det bedste, jeg kan sige om dem.
+---
+1 interpret | Hvordan skal man forstå sætningen "Jeg var god til pauserne"?
+- Som pral, fordi hun stadig er stolt af sit håndværk
+- Som en undskyldning for, at programmet var langsomt
++ Som bitter selvkritik af det, hun kunne
+- Som en forklaring på, hvorfor hun holdt op
+@ Jeg var god til pauserne.
+
+2 combine | Hvad bebrejder skribenten sig selv i historien om bussen?
+- At hun havde fået et vigtigt faktum galt i halsen
++ At hun havde rejst en tvivl for at holde på lytterne
+- At hun havde lovet søsteren ikke at nævne sagen
+- At hun havde svaret forkert på et spørgsmål fra en lytter
+@ diskutere, om hendes søster selv havde været ude om det
+@ Jeg havde stillet spørgsmålet, for det holdt folk hængende hen over reklamen
+
+3 interpret | Hvad betyder det, at hun brugte brevene "til ikke at læse de andre"?
++ De gode breve hjalp hende med at overhøre kritikken.
+- De gode breve tog al den tid, hun havde til at læse.
+- De gode breve var skrevet af folk, hun kendte.
+- De gode breve gjorde hende i stand til at svare på de andre.
+@ I flere år brugte jeg dem til ikke at læse de andre.
+
+4 interpret | Hvad vil hun sige med "fordi det var tirsdag"?
+- At hun altid valgte sager, der var sket på en tirsdag
+- At nyheder bedst bliver fortalt midt på ugen
+- At sagen havde ligget i glemmebogen i tyve år
++ At programmet skulle ud, uanset om der var en grund
+@ Jeg skrev om det tyve år efter, fordi det var tirsdag.
+
+5 combine | Hvilken forskel ser hun på avisens arbejde og sit eget?
+- Avisen må ikke nævne navne, og det måtte hun.
+- Avisen spørger de efterladte om lov, før den skriver.
++ Avisen oplyser om noget nyt, og hun underholdt med noget gammelt.
+- Avisen når ud til færre mennesker, end hendes program gjorde.
+@ fordi det er sket, og fordi vi skal vide det
+@ Jeg skrev om det tyve år efter
+
+6 word | Hvad betyder det at "lade stå til"?
+- At vente på det rette øjeblik
++ At lade være med at gribe ind
+- At stå fast på sin mening
+- At overlade det til familien
+@ noget mellem at forbyde og at lade stå til
+
+7 interpret | Hvad er hendes holdning til et forbud?
+- Hun ønsker det, men tror ikke på, at det bliver til noget.
+- Hun er for det, hvis familierne selv beder om det.
+- Hun har ikke taget stilling og overlader det til andre.
++ Hun er imod det og ville selv være utryg ved det.
+@ jeg ville være bange for den, hvis nogen skrev den
+
+8 interpret | Hvorfor er det ifølge skribenten godt, at afsnittene ville blive "dårligere til opvasken"?
++ Så ville man ikke kunne høre dem uden at tænke over dem.
+- Så ville folk få gjort noget mere nyttigt i stedet.
+- Så ville hun selv få færre lyttere og mindre arbejde.
+- Så ville reklamerne også blive kortere.
+@ Så ville der blive færre afsnit, og de ville være dårligere til opvasken.
+
+9 text | Hvad gør afsnittet, der begynder med "Man vil sige"?
+- Det fremlægger det forslag, som resten bygger på.
+- Det viser, at skribenten har fortrudt sin kritik.
++ Det anerkender et modargument, før kritikken fortsætter.
+- Det afviser, at programmerne har hjulpet nogen.
+@ Man vil sige, at genren også gør godt.
+
+10 text click | Klik på den sætning, hvor skribenten afslører, at hun havde bildt sig selv noget ind om de efterladte.
+@ Jeg fortalte mig selv, at det var af hensyn til dem.

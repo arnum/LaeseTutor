@@ -1,0 +1,100 @@
+title: Et skoleår i udlandet
+genre: info
+level: 3
+note: foreningen Ud i Verden og alle dens regler og priser er opfundet
+---
+Drømmer du om at gå i skole i et andet land? Foreningen Ud i Verden sender hvert år 60 unge af sted i fem eller ti måneder. Du bor hos en værtsfamilie og går i den lokale skole.
+
+## Hvem kan komme med?
+
+Du skal være fyldt 15 år ved afrejsen og må ikke være fyldt 18. Du behøver ikke have topkarakterer. Vi lægger mere vægt på, om du er nysgerrig, og om du kan klare, at noget er anderledes, end du havde regnet med.
+
+## Sådan foregår det
+
+- Send ansøgningen senest den 1. oktober, året før du vil rejse.
+- I november inviterer vi dig til en samtale. Dine forældre deltager i den sidste halve time.
+- I december får du svar. Siger vi ja, har du 14 dage til at bestemme dig.
+- I foråret finder vi din værtsfamilie. Du kan ønske land, men ikke by eller familie.
+- I juni mødes alle til en weekend, hvor I forbereder jer. Den er obligatorisk.
+
+## Hvad koster det?
+
+Fem måneder koster 58.000 kr., og ti måneder koster 74.000 kr. Prisen dækker rejsen, forsikring og en kontaktperson i landet. Lommepenge og skoleudflugter betaler du selv. Værtsfamilierne får ingen penge for at have unge boende. De gør det, fordi de har lyst.
+
+Vi uddeler hvert år fire legater på 30.000 kr. til unge, hvis familier ellers ikke havde råd. Søg legatet sammen med ansøgningen. Det har ingen betydning for, om du bliver optaget.
+
+## Når det er svært
+
+Næsten alle får hjemve, som regel efter tre til seks uger. Vi anbefaler, at du kun ringer hjem en gang om ugen i begyndelsen. Det lyder hårdt, men de fleste fortæller bagefter, at det hjalp dem med at falde til. Går det slet ikke med familien, så tal med din kontaktperson. Hvert år flytter omkring hver tiende til en ny familie, og det er ikke et nederlag.
+---
+1 combine | Liv fylder 15 år i juli 2028 og vil gerne rejse i august samme år. Hvad gælder for hende?
+- Hun er for ung og må vente et år.
+- Hun kan komme med, hvis hun søger i november 2027.
++ Hun kan komme med, hvis hun søger i september 2027.
+- Hun kan komme med, hvis hun søger, når hun er fyldt 15.
+@ Du skal være fyldt 15 år ved afrejsen
+@ Send ansøgningen senest den 1. oktober, året før du vil rejse.
+
+2 find | Hvad ser foreningen mest på, når den vælger de unge?
++ Om de kan tilpasse sig det uventede
+- Om de har gode karakterer i skolen
+- Om de har prøvet at rejse alene før
+- Om deres forældre bakker op om rejsen
+@ om du kan klare, at noget er anderledes, end du havde regnet med
+
+3 find | Hvad kan man selv have indflydelse på?
+- Hvilken by man skal bo i
+- Hvilken familie man kommer hos
+- Hvem der bliver ens kontaktperson
++ Hvilket land man kommer til
+@ Du kan ønske land, men ikke by eller familie.
+
+4 combine | Maja får et legat og rejser i fem måneder. Hvad skal hendes familie betale foreningen?
+- 30.000 kr.
++ 28.000 kr.
+- 44.000 kr.
+- 58.000 kr.
+@ Fem måneder koster 58.000 kr.
+@ fire legater på 30.000 kr.
+
+5 word | Hvad betyder "obligatorisk"?
+- Den er gratis for alle.
+- Den varer hele dagen.
++ Alle skal være med.
+- Man skal tilmelde sig.
+@ Den er obligatorisk.
+
+6 interpret | Hvorfor skriver foreningen, at værtsfamilien ikke får penge?
++ For at vise, at familien selv har ønsket at få en ung boende
+- For at forklare, hvorfor opholdet er så dyrt for de unge
+- For at få de unge til at betale familien lidt ekstra
+- For at advare om, at familien måske ikke har råd til udflugter
+@ De gør det, fordi de har lyst.
+
+7 interpret | Hvorfor anbefaler foreningen, at man ikke ringer hjem så tit i begyndelsen?
+- Det er dyrt at ringe til Danmark fra udlandet.
+- Forældrene bliver urolige, hvis de hører om hjemveen.
+- Værtsfamilien kan føle sig holdt udenfor.
++ Det bliver nemmere at finde sig til rette det nye sted.
+@ de fleste fortæller bagefter, at det hjalp dem med at falde til
+
+8 word | Hvad betyder det, at noget "ikke er et nederlag"?
+- At det ikke sker særlig tit
++ At man ikke har fejlet
+- At man ikke kan gøre det om
+- At det ikke koster ekstra
+@ det er ikke et nederlag
+
+9 find | Hvad kan man slutte om en ung, der søger om legat?
+- Den unge skal have bedre karakterer end de andre.
+- Den unge bliver optaget før dem, der betaler selv.
++ Den unge bliver vurderet på lige fod med de andre.
+- Den unge skal vente til december med at søge om det.
+@ Det har ingen betydning for, om du bliver optaget.
+
+10 find order | Sæt trinnene i den rækkefølge, de sker.
+= Forældrene er med til en del af samtalen.
+= Den unge beslutter, om han eller hun vil sige ja tak.
+= Foreningen finder et sted, hvor den unge kan bo.
+= De unge samles for at gøre sig klar til rejsen.
+@ I november inviterer vi dig til en samtale.

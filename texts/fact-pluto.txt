@@ -1,0 +1,88 @@
+title: Den, der blev stemt ud
+genre: fact
+level: 4
+source: https://en.wikipedia.org/wiki/IAU_definition_of_planet  (august 2006, tre krav, ca. 400 af ca. 9.000 stemte på mødets sidste dag, kritikken)
+source: https://en.wikipedia.org/wiki/Pluto  (Tombaugh 1930, Eris 2005, New Horizons 2015, slette uden kratere)
+source: https://www.nasa.gov/news-release/nasas-new-horizons-discovers-frozen-plains-in-the-heart-of-plutos-heart  (sletten uden kratere, bjergene)
+note: Eris is slightly smaller than Pluto but heavier; in 2005 it was thought to be larger
+---
+I mere end 75 år lærte skolebørn, at der er ni planeter. Så blev der otte, uden at noget på himlen havde flyttet sig. Det skete ved en afstemning blandt astronomer i Prag i august 2006.
+
+Pluto blev opdaget i 1930. Problemet kom først i 2005, da man fandt en anden klode længere ude, Eris, som var omtrent lige så stor. Var Pluto en planet, måtte Eris også være det, og der kunne være mange flere på vej. Nogen måtte altså sige, hvad en planet er. Det havde ingen for alvor gjort før.
+
+Astronomerne blev enige om tre krav. En planet skal kredse om Solen. Den skal være tung nok til at være blevet rund. Og den skal have ryddet sin bane for andre kloder. De to første krav opfylder Pluto. Men den deler sin bane med en sværm af islegemer, og derfor hedder den nu en dværgplanet.
+
+Ikke alle klappede. Kun omkring 400 af astronomforbundets cirka 9.000 medlemmer var med, da der blev stemt på mødets sidste dag. Kritikerne siger desuden, at det tredje krav er uklart, for der findes også asteroider i Jordens bane. De vil hellere spørge, hvad en klode er, end hvor den er. Da en sonde fløj forbi Pluto i 2015, så man bjerge og en stor slette helt uden kratere. En overflade uden ar er en ung overflade. Der sker noget derude.
+
+Forsvarerne svarer, at Jorden vejer langt mere end alt det andet i sin bane tilsammen. Det gør Pluto ikke. Så grænsen er ikke vilkårlig, mener de. Og uden den, siger de, kunne listen over planeter ende med at blive længere, end noget skolebarn kan huske.
+
+Det mærkelige er, at de to sider er enige om det meste: hvor stor Pluto er, hvor kold og hvor langt væk. De er uenige om, hvad ordet planet skal bruges til. Den strid kan et bedre teleskop ikke afgøre.
+---
+1 combine | Hvorfor blev det pludselig nødvendigt at bestemme, hvad en planet er?
+- En sonde havde vist, at Pluto så anderledes ud end ventet.
++ En nyopdaget klode havde lige så meget ret til navnet som Pluto.
+- Astronomerne kunne ikke længere finde Pluto i dens bane.
+- Skolerne havde bedt om en kortere liste at lære udenad.
+@ da man fandt en anden klode længere ude, Eris, som var omtrent lige så stor
+@ Nogen måtte altså sige, hvad en planet er.
+
+2 find | Hvorfor er Pluto ikke længere en planet?
+- Den er for let til at være blevet rund.
+- Den kredser om en anden klode end Solen.
++ Den er ikke alene i sin bane.
+- Den er mindre end alle andre dværgplaneter.
+@ Men den deler sin bane med en sværm af islegemer
+
+3 interpret | Hvad vil teksten sige med, at "noget på himlen" ikke havde flyttet sig?
++ At det var ordet, der blev ændret, og ikke verden
+- At ingen mere vidste, hvor på himlen Pluto var
+- At astronomerne havde set forkert i mange år
+- At ingen lagde mærke til afstemningen dengang
+@ Så blev der otte, uden at noget på himlen havde flyttet sig.
+
+4 interpret | Hvorfor er det vigtigt for kritikerne, hvor mange der stemte?
+- Det viser, at de fleste medlemmer var imod.
+- Det viser, at Eris burde have været med.
+- Det viser, at mødet blev holdt for tidligt.
++ Det viser, at få bestemte på manges vegne.
+@ Kun omkring 400 af astronomforbundets cirka 9.000 medlemmer var med
+
+5 combine | Hvordan svarer forsvarerne på, at Jorden heller ikke er alene i sin bane?
+- De siger, at det tredje krav er for uklart.
++ De siger, at Jorden fylder næsten det hele dér.
+- De siger, at Jorden er rund og kredser om Solen.
+- De siger, at Jorden har været planet i længst tid.
+@ for der findes også asteroider i Jordens bane
+@ at Jorden vejer langt mere end alt det andet i sin bane tilsammen
+
+6 combine | Hvad bruger kritikerne billederne fra 2015 til?
+- At vise, at Pluto er større, end man troede i 2006
+- At vise, at Pluto er rund og derfor opfylder alle krav
++ At vise, at Pluto er mere end en død klump is
+- At vise, at Pluto har ryddet sin bane for islegemer
+@ De vil hellere spørge, hvad en klode er, end hvor den er.
+@ Der sker noget derude.
+
+7 word | Hvad betyder "vilkårlig"?
+- Streng
+- Gammeldags
++ Tilfældig
+- Usynlig
+@ Så grænsen er ikke vilkårlig
+
+8 text | Hvilken rolle spiller forfatteren i striden?
+- Forfatteren forsvarer afstemningen mod kritikerne.
+- Forfatteren vil have Pluto tilbage på listen.
+- Forfatteren mener, at begge sider har regnet forkert.
++ Forfatteren forklarer, hvad uenigheden drejer sig om.
+@ De er uenige om, hvad ordet planet skal bruges til.
+
+9 interpret | Hvorfor kan et bedre teleskop ikke afgøre striden?
++ Man er ikke i tvivl om, hvordan Pluto er.
+- Pluto er for langt væk til at blive set tydeligt.
+- Sonden har allerede taget de billeder, man mangler.
+- Teleskoper kan ikke se, om en klode er rund.
+@ at de to sider er enige om det meste
+
+10 text click | Klik på den sætning, hvor forsvarerne peger på, hvad der ville ske, hvis man ikke satte en grænse.
+@ kunne listen over planeter ende med at blive længere

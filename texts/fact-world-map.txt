@@ -1,0 +1,93 @@
+title: Kortet, der snyder dig
+genre: fact
+level: 3
+source: https://en.wikipedia.org/wiki/Mercator_projection  (1569, straight line = constant compass course, stretching away from the equator, Greenland and Africa, the criticism)
+note: that no flat map keeps both size and shape is a mathematical fact; "landene midt på kortet" means those near the equator
+---
+Kig på et almindeligt verdenskort. Øverst mod nord ligger Grønland, og det ser ud til at være på størrelse med Afrika. I virkeligheden kan Grønland være i Afrika omkring fjorten gange. Det skyldes ikke, at tegneren var dårlig til at regne. Kortet er tegnet til et andet formål end det, vi bruger det til.
+
+## Jorden kan ikke foldes ud
+
+Jorden er rund, og et stykke papir er fladt. Prøver man at trykke en appelsinskal helt flad, revner den, eller også må man strække den. Sådan er det også med kort: Enhver tegner må vælge, hvad der skal være rigtigt, og hvad der må blive forkert. Man kan bevare landenes størrelse eller deres form, men ikke begge dele på én gang.
+
+## Et kort for søfolk
+
+I 1569 tegnede Gerhard Mercator et kort til folk, der skulle krydse havene. Hans idé var, at en lige streg på kortet svarede til en fast kurs på kompasset. En styrmand kunne altså lægge linealen på kortet, aflæse retningen og holde den hele vejen. For at få det til at gå op måtte Mercator strække landene mere og mere, jo længere de lå fra ækvator. Derfor blev Grønland enormt, mens landene midt på kortet beholdt omtrent deres rette størrelse.
+
+## Fra skib til skolevæg
+
+Siden kom kortet til at hænge i klasseværelser over hele verden, hvor ingen skulle sejle efter det. Kritikere mener, at det har givet generationer af børn et skævt billede, hvor Europa virker større og vigtigere end landene ved ækvator. Andre svarer, at et kort ikke bestemmer, hvad folk tænker om verden, og at man bare skal lære at læse det.
+
+Der findes i dag mange kort, som viser landenes størrelse korrekt. På dem ser formerne til gengæld mærkelige ud for den, der er vokset op med Mercators. Det siger måske mere om vanen end om kortet.
+---
+1 interpret | Hvorfor begynder teksten med Grønland og Afrika?
+- For at vise, at Grønland er mindre kendt end Afrika
++ For at vise, at kortet giver et forkert indtryk
+- For at forklare, hvorfor Mercator rejste til Grønland
+- For at vise, at gamle korttegnere manglede viden
+@ det ser ud til at være på størrelse med Afrika
+
+2 find | Hvad skal eksemplet med appelsinskallen vise?
+- At Jorden ikke er helt rund
+- At et kort bør tegnes på noget, der kan bøjes og strækkes
+- At gamle kort let gik i stykker
++ At noget altid bliver forkert på et fladt kort
+@ Prøver man at trykke en appelsinskal helt flad, revner den, eller også må man strække den.
+
+3 find | Hvad kunne en styrmand bruge Mercators kort til?
+- At måle, hvor stort et land var
+- At se, hvor havet var dybest
++ At finde den retning, skibet skulle sejle
+- At regne ud, hvor mange dage turen ville tage
+@ aflæse retningen og holde den hele vejen
+
+4 combine | Hvorfor ser netop Grønland så stort ud på Mercators kort?
++ Det ligger langt mod nord, hvor kortet er strakt mest.
+- Det ligger tæt på Europa, som Mercator kendte bedst.
+- Det har en form, der er særlig svær at tegne på et stykke papir.
+- Det var et vigtigt mål for datidens søfolk.
+@ Øverst mod nord ligger Grønland
+@ strække landene mere og mere, jo længere de lå fra ækvator
+
+5 word | Hvad betyder "et skævt billede" her?
+- Et kort, der hænger forkert på væggen
+- En tegning med for få detaljer
++ En forestilling, der ikke passer
+- Et ønske om at rejse ud i verden
+@ har givet generationer af børn et skævt billede
+
+6 combine | Hvorfor passede kortet dårligt til et klasseværelse?
+- Eleverne kunne ikke se de små lande ved ækvator.
+- Eleverne havde ikke lært at bruge et kompas.
+- Eleverne skulle lære om havene og ikke om landene.
++ Eleverne skulle sammenligne lande og ikke styre et skib.
+@ Hans idé var, at en lige streg på kortet svarede til en fast kurs på kompasset.
+@ klasseværelser over hele verden, hvor ingen skulle sejle efter det
+
+7 find | Hvad svarer de, der ikke er enige med kritikerne?
+- At kortet viser landenes størrelse rigtigt nok
++ At kortet ikke styrer, hvordan man ser på andre lande
+- At skolerne for længst er holdt op med at bruge kortet
+- At det er umuligt at tegne et bedre kort end Mercators
+@ et kort ikke bestemmer, hvad folk tænker om verden
+
+8 word | Hvad betyder "til gengæld" her?
+- Som en gave
+- Af samme grund
++ Derimod
+- Lige så ofte
+@ På dem ser formerne til gengæld mærkelige ud
+
+9 interpret | Hvad mener forfatteren med den sidste sætning?
++ Man synes, at det kort, man kender, er det rigtige.
+- Man bør holde fast i de kort, man er vokset op med.
+- Man lærer hurtigt at læse et kort, hvis man øver sig.
+- Man laver de fleste fejl, når man tegner nye kort.
+@ Det siger måske mere om vanen end om kortet.
+
+10 text | Hvordan stiller teksten sig til Mercator?
+- Den bebrejder ham, at Europa ser for stort ud.
+- Den roser ham for at have lavet det bedste kort.
++ Den viser, at hans kort var godt til sit formål.
+- Den mener, at han burde have brugt en globus.
+@ Kortet er tegnet til et andet formål end det, vi bruger det til.

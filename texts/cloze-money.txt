@@ -1,0 +1,16 @@
+title: Hvad er en hundredkroneseddel værd?
+genre: cloze
+level: 4
+source: https://www.lbma.org.uk/wonders-of-gold/items/lydian-electrum-coin  (the first coins)
+source: https://www.worldhistory.org/article/3002/paper-money-in-song-china/  (deposit receipts in China)
+note: whether the Lydian coins were the very first is debated; the text says "de første, vi kender"
+---
+Kig på en hundredkroneseddel. Papiret og farven har kun kostet ganske lidt at fremstille. Man kan hverken spise den eller varme sig ved den. Alligevel kan du gå ind i en butik og få en pose mad for den. Sedlens værdi ligger altså ikke i {{selve papiret|butikken|maden}}.
+
+Sådan har det ikke altid været. De første mønter, vi kender, er omkring 2.600 år gamle og blev lavet af en blanding af guld og sølv. Smeltede man en af dem om, havde man stadig noget, som andre gerne ville have. Mønten var {{i sig selv|kun på papiret|næsten aldrig}} noget værd.
+
+Men metal er tungt at bære rundt på. For omkring tusind år siden begyndte købmænd i Kina derfor at lade deres mønter blive hos en, de stolede på, og fik et stykke papir som bevis. Snart opdagede de, at det var nemmere at give {{papiret|mønterne|varerne}} videre end at hente det tunge metal. Sedlen var et løfte, og så længe alle regnede med, at løftet blev {{holdt|brudt|glemt}}, behøvede næsten ingen at prøve det af.
+
+I lang tid kunne man også i Europa gå i banken og bytte sine sedler til guld. Det kan man ikke mere. I dag er der {{hverken guld eller sølv|både guld og sølv|en købmand}} bag sedlen. Den er først og fremmest noget værd, fordi vi har tillid til, at andre vil tage imod den i morgen. Det lyder skrøbeligt, og det er det også. I Tyskland mistede folk i 1923 {{troen på|lysten til|ansvaret for}} pengene, og priserne steg så hurtigt, at en løn, der blev udbetalt om morgenen, kunne være {{næsten intet|dobbelt så meget|det samme}} værd om aftenen. Folk skyndte sig at {{bruge|gemme|tælle}} pengene, og netop det fik priserne til at stige endnu mere.
+
+Når det alligevel går godt det meste af tiden, er det, fordi tillid smitter lige så let som {{mistillid|rigdom|arbejde}}. Du tager imod sedlen, fordi du ved, at bageren gør det. Bageren gør det, fordi hun ved, at {{andre|ingen|du ikke}} gør. Penge er på den måde en af de største aftaler, mennesker har lavet, og de færreste husker, at de har {{sagt ja til|tjent på|betalt for}} den.

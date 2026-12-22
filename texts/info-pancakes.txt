@@ -2,7 +2,7 @@ title: Tynde pandekager
 genre: info
 level: 1
 ---
-Pandekager er nemme at lave, og de fleste har allerede det, der skal bruges, i køleskabet. Denne opskrift giver omkring 12 tynde pandekager.
+Pandekager er nemme at lave, og de fleste har allerede det, der skal bruges, i køkkenet. Denne opskrift giver omkring 12 tynde pandekager.
 
 ## Du skal bruge
 
@@ -19,7 +19,7 @@ Pisk æg, sukker og salt sammen i en skål. Kom melet i, og pisk det sammen med 
 
 Lad dejen hvile i 30 minutter. Så bliver pandekagerne mere smidige og går ikke så let i stykker.
 
-Varm en pande op ved middel varme, og smelt en lille klat smør på den. Hæld cirka en halv dl dej på panden, og vip panden, så dejen fordeler sig i et tyndt lag. Bag pandekagen, til kanten bliver lysebrun og løsner sig, cirka et minut. Vend den med en paletkniv, og bag den anden side i et halvt minut.
+Varm en pande op ved middel varme, og smelt en lille klat smør på den. Hæld cirka trekvart dl dej på panden, og vip panden, så dejen fordeler sig i et tyndt lag. Bag pandekagen, til kanten bliver lysebrun og løsner sig, cirka et minut. Vend den med en paletkniv, og bag den anden side i et halvt minut.
 
 Læg de færdige pandekager på en tallerken under et rent viskestykke, så de holder sig varme.
 
@@ -53,7 +53,7 @@ Servér pandekagerne med sukker, syltetøj eller frisk frugt. Vil du have dem so
 
 4 find | Hvorfor skal dejen hvile?
 + Så pandekagerne bliver smidige og ikke går i stykker
-- Så melet kan nå at suge mælken til sig og dejen blive tykkere
+- Så de færdige pandekager kan holde sig varme på tallerkenen
 - Så klumperne i dejen kan nå at forsvinde af sig selv
 - Så panden kan nå at blive varm nok i mellemtiden
 @ Så bliver pandekagerne mere smidige og går ikke så let i stykker.

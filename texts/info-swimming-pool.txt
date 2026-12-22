@@ -1,8 +1,8 @@
 title: Velkommen i Søbadet
 genre: info
-level: 1
+level: 2
 ---
-Søbadet er byens svømmehal med et 25-meter-bassin, et varmtvandsbassin og en vandrutsjebane. Her er en oversigt over åbningstider, priser og regler.
+Søbadet er byens svømmehal med et 25-meter-bassin, et springbassin, et varmtvandsbassin og en vandrutsjebane. Her er en oversigt over åbningstider, priser og regler.
 
 ## Åbningstider
 
@@ -24,9 +24,9 @@ Billetsalget lukker en halv time før svømmehallen.
 
 Alle skal gå i bad uden badetøj og vaske sig med sæbe, før de går i vandet. Det holder vandet rent, så vi kan bruge mindre klor.
 
-Børn under 10 år skal have en voksen med, som er i vandet sammen med dem. Børn under 7 år skal have en voksen med, der kan nå dem med en arm.
+Børn under 10 år skal have en voksen med, som er i vandet sammen med dem. Børn under 7 år skal have en voksen inden for en arms længde.
 
-Det er ikke tilladt at løbe på kanten eller at hoppe i fra siden af det dybe bassin. Spring fra vippen må kun ske, når livredderen har åbnet springbassinet.
+Det er ikke tilladt at løbe på kanten eller at hoppe i fra siden af 25-meter-bassinet. Spring fra vippen må kun ske, når livredderen har åbnet springbassinet.
 
 Mad og drikke skal nydes i cafeen. Glas er ikke tilladt i hallen.
 
@@ -69,7 +69,7 @@ Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på
 + Lørdag og søndag fra kl. 11
 - Hver dag fra kl. 11
 - Lørdag og søndag fra kl. 9
-- Søndag fra kl. 11
+- Kun søndag fra kl. 11
 @ Vandrutsjebanen er kun åben lørdag og søndag fra kl. 11.
 
 6 find | Hvorfor skal man vaske sig, før man går i vandet?
@@ -81,11 +81,11 @@ Husk en hængelås til skabet, eller lån en i billetsalget mod et depositum på
 
 7 combine | En far kommer med sin datter på 8 år. Hvad siger reglerne?
 + Han skal være i vandet sammen med hende.
-- Han skal hele tiden kunne nå hende med en arm.
+- Han skal hele tiden være inden for en arms længde af hende.
 - Han skal sidde på kanten og se på hende.
 - Hun må kun bade i varmtvandsbassinet.
 @ Børn under 10 år skal have en voksen med, som er i vandet sammen med dem.
-@ Børn under 7 år skal have en voksen med, der kan nå dem med en arm.
+@ Børn under 7 år skal have en voksen inden for en arms længde.
 
 8 word | Hvad er et "depositum"?
 - Et gebyr for at leje noget

@@ -10,7 +10,7 @@ Det var bare en sætning. Han havde ikke planlagt den. Men alle kiggede på ham,
 
 Om aftenen googlede han Florida. Han lærte, at der var alligatorer i sumpene, og at det regnede næsten hver eftermiddag om sommeren. Han lærte navnene på forlystelserne. Næste dag kunne han fortælle om dem, som om han havde siddet i dem.
 
-Det mærkelige var, at det blev lettere. Hver gang nogen spurgte, havde han flere detaljer. Han fortalte om en alligator, der havde ligget lige ved siden af en parkeringsplads. Om en tordenbyge så voldsom, at de måtte søge ly i en tankstation inde i forlystelsesparken. Folk lyttede. Det havde de ikke gjort før.
+Det mærkelige var, at det blev lettere. Hver gang nogen spurgte, havde han flere detaljer. Han fortalte om en alligator, der havde ligget lige ved siden af en parkeringsplads. Om en tordenbyge så voldsom, at de måtte søge ly på en tankstation inde i forlystelsesparken. Folk lyttede. Det havde de ikke gjort før.
 
 Men det blev også tungere. Han kunne ikke invitere nogen hjem, for så ville de se, at der ikke var nogen souvenirs. Han blev nervøs, hver gang hans mor talte med andre forældre.
 
@@ -64,19 +64,19 @@ De stod lidt. Så begyndte de begge at grine.
 - At lede efter hjælp
 - At vente på, at det går over
 - At tanke bilen op
-@ at de måtte søge ly i en tankstation
+@ at de måtte søge ly på en tankstation
 
 6 interpret | Hvad viser det, at Viktor blev nervøs, når hans mor talte med andre forældre?
 + Han var bange for at blive opdaget.
 - Han var flov over, at hun talte så meget.
 - Han skammede sig over, at de ikke havde råd til at rejse.
-- Han vidste ikke, hvad hun havde fortalt dem.
+- Han troede, at de andre forældre også løj.
 @ Han blev nervøs, hver gang hans mor talte med andre forældre.
 
 7 word | "Men det blev også tungere." Hvad betyder "tungere" her?
 + Mere svært at bære på
 - Mere kedeligt
-- Mere besværligt
+- Mere svært at huske
 - Mere pinligt
 @ Men det blev også tungere.
 
@@ -85,7 +85,7 @@ De stod lidt. Så begyndte de begge at grine.
 - Han har set billeder fra Viktors moster i Vejle.
 - Hans fætter siger, at der ikke er alligatorer i Orlando.
 - Han har selv været i Florida i efterårsferien.
-@ en tordenbyge så voldsom, at de måtte søge ly i en tankstation inde i forlystelsesparken
+@ en tordenbyge så voldsom, at de måtte søge ly på en tankstation inde i forlystelsesparken
 @ Han siger, at der ikke er nogen tankstation inde i den park, du snakkede om.
 
 9 interpret | Hvorfor fortæller Frederik, at han heller aldrig har været i New York?

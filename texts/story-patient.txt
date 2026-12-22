@@ -1,0 +1,97 @@
+title: Jeg er tålmodig
+genre: story
+level: 4
+note: unreliable narrator: what happens is told by someone who misreads it
+---
+Alle siger, at jeg er tålmodig, og det passer. Ellers var jeg ikke stadig ven med Alfred.
+
+Tag nu i lørdags. Vi skulle i biografen, og jeg havde bestemt, at vi skulle se den med bilerne. Alfred havde sagt, at han hellere ville se en anden, men han siger altid den slags så lavt, at man ikke kan vide, om han mener det. Jeg spurgte ikke igen. Man skal ikke presse folk.
+
+Han betalte for popcornene, for jeg havde ikke lige penge på mig. Det har jeg ikke så tit, når vi er sammen, men det går lige op, for det er mig, der finder på tingene. Jeg holdt bægeret. Han spilder.
+
+På vej hjem fortalte jeg ham, hvad han skulle gøre ved sit hår. Jeg sagde det pænt. Jeg sagde, at det kun var, fordi jeg var hans ven, at jeg sagde det. Han blev helt stille, sådan som man gør, når man får et godt råd.
+
+Om mandagen sad han sammen med Yusuf fra parallelklassen. De grinede. Alfred griner ellers aldrig så højt. Jeg gik hen og stillede mig ved siden af, og så holdt de op, hvad der jo var høfligt.
+
+"Skal vi noget på lørdag?" spurgte jeg.
+
+"Jeg kan ikke," sagde Alfred. Han sagde det ikke lavt.
+
+"Hvad skal du da?"
+
+"I biografen," sagde han og så på Yusuf.
+
+Jeg sagde, at det var helt fint, for jeg havde alligevel tænkt mig at sige, at jeg havde travlt. Så mindede jeg ham om, at han stadig skyldte mig for popcornene. Det var for sjov. Ingen af dem lo, men Alfred har aldrig rigtig forstået humor.
+
+Jeg giver ham et par uger. Så kommer han nok og savner en, der siger tingene, som de er.
+---
+1 interpret | Hvilket indtryk får læseren af fortælleren?
+- At fortælleren er bedre til at lytte end de fleste
++ At fortælleren ikke kan se, hvordan han virker på andre
+- At fortælleren med vilje prøver at skræmme Alfred
+- At fortælleren har opgivet at være ven med Alfred
+@ Alle siger, at jeg er tålmodig, og det passer.
+
+2 combine | Hvad er der galt med fortællerens joke om popcornene?
++ Det var Alfred, der købte dem.
+- Det var Yusuf, der spiste dem.
+- De var blevet betalt tilbage.
+- De blev spildt i biografen.
+@ Han betalte for popcornene
+@ at han stadig skyldte mig for popcornene
+
+3 combine | Hvad har ændret sig, når Alfred siger "Jeg kan ikke"?
+- Han er begyndt at lyve for fortælleren.
+- Han er blevet ligeglad med film.
+- Han er bange for, at Yusuf bliver sur.
++ Han siger nu tydeligt, hvad han vil.
+@ men han siger altid den slags så lavt
+@ Han sagde det ikke lavt.
+
+4 combine | Hvad kan læseren være sikker på om Alfred?
+- At han var glad for rådet om sit hår
+- At han griner lige så højt med alle andre
++ At han hellere ville have set en anden film
+- At han kommer til at savne fortælleren
+@ Alfred havde sagt, at han hellere ville se en anden
+@ Så kommer han nok og savner en
+
+5 combine | Alfred bliver stille på vej hjem, og grinet holder op om mandagen. Hvad har de to steder til fælles?
++ Fortælleren udlægger dem til sin egen fordel.
+- Fortælleren fortryder bagefter det, han gjorde.
+- Alfred gør det for at drille fortælleren.
+- Alfred er flov over noget, Yusuf har sagt.
+@ når man får et godt råd
+@ hvad der jo var høfligt
+
+6 combine | Hvordan er venskabet i virkeligheden delt mellem de to?
+- Alfred bestemmer, og fortælleren betaler.
+- Alfred betaler, og de bestemmer på skift.
++ Fortælleren bestemmer, og Alfred betaler.
+- Fortælleren betaler, og ingen af dem bestemmer.
+@ jeg havde bestemt, at vi skulle se den med bilerne
+@ Det har jeg ikke så tit, når vi er sammen
+
+7 interpret | Hvorfor siger fortælleren, at han alligevel ville have haft travlt?
+- Han har glemt, at han lige selv har spurgt.
+- Han skal noget andet sammen med sin familie.
+- Han vil gerne give Alfred og Yusuf mere tid.
++ Han vil ikke vise, at det gør ondt at få nej.
+@ for jeg havde alligevel tænkt mig at sige, at jeg havde travlt
+
+8 word | Hvad betyder "det går lige op" i historien?
+- Det bliver snart bedre.
++ Det er retfærdigt for begge.
+- Det koster ikke ret meget.
+- Det er næsten umuligt at få til at passe.
+@ men det går lige op
+
+9 text | Hvem har i virkeligheden været tålmodig?
+- Fortælleren, for han venter gerne et par uger
++ Alfred, for han har fundet sig i meget
+- Yusuf, for han lader fortælleren stå hos dem
+- Ingen, for de er alle tre blevet uvenner
+@ Alle siger, at jeg er tålmodig, og det passer.
+
+10 text click | Klik på den sætning, hvor fortælleren giver Alfreds måde at tale på skylden.
+@ at man ikke kan vide, om han mener det

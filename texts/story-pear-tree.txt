@@ -1,0 +1,106 @@
+title: Pæretræet
+genre: story
+level: 4
+---
+Pæretræet stod på Holgers side af hækken, men halvdelen af det hang ind over vores. I femogtyve år havde det været en slags aftale. Pærerne på vores side var vores. Grenene var hans.
+
+Da far døde, holdt Holger op med at komme. Han havde plejet at stå ved hækken om aftenen, og de havde talt om ingenting i en time ad gangen. Efter begravelsen så jeg ham kun, når han hentede post. Han løftede hånden, og jeg løftede min.
+
+I august kom der et brev. Det var skrevet på maskine og begyndte med "Til ejeren af nummer 14". Han meddelte, at træet ville blive fældet den 3. september, da det kastede skygge på vores grund og tabte frugt i vores have. Han beklagede de gener, det havde medført.
+
+"Hvilke gener?" sagde mor. Hun læste det to gange og lagde det under frugtskålen.
+
+Jeg gik over til ham samme aften. Han stod i carporten og sleb en sav, der allerede var skarp.
+
+"Vi har aldrig klaget over træet," sagde jeg.
+
+"Nej," sagde Holger.
+
+"Vi kan godt lide det."
+
+"Det var din far, der ville have det," sagde han. Han kørte tommelfingeren hen over savens tænder. "Jeg ville fælde det det år, vi flyttede ind. Så stod han der med en pære og sagde, at det var synd." Han hængte saven på krogen og tog den ned igen. "Man kan se det fra køkkenet. Fra bordet, hvor jeg sidder."
+
+Jeg vidste ikke, hvad jeg skulle sige til det. Vi stod lidt.
+
+Den 3. september hørte jeg ham starte bilen og køre. Han kom først hjem, da det var mørkt. Dagen efter stod træet der stadig.
+
+Jeg fandt fars gamle kurv i skuret. Pærerne var ikke helt modne. Jeg stillede mig ved hækken klokken syv, der, hvor man kan se ind i Holgers køkken, og begyndte at plukke dem alligevel. Der gik ikke ret længe.
+
+"De skal have en uge mere," sagde han.
+
+"Far plukkede dem altid nu," sagde jeg.
+
+"Det var ham, der tog fejl," sagde Holger og rakte ud efter en.
+---
+1 interpret | Hvad viser formuleringen "Til ejeren af nummer 14"?
+- At Holger ikke ved, hvem der bor i huset nu
+- At Holger vil sælge sit hus til naboen
++ At Holger skjuler sig bag en fremmed tone
+- At Holger har fået en anden til at skrive
+@ Det var skrevet på maskine og begyndte med "Til ejeren af nummer 14".
+
+2 combine | Hvorfor er brevets begrundelse mærkelig?
++ Den nævner ulemper, som familien aldrig har klaget over.
+- Den nævner en dato, der allerede er forbi.
+- Den nævner en skygge, som træet umuligt kan kaste på grunden.
+- Den nævner en aftale, som far havde brudt.
+@ da det kastede skygge på vores grund og tabte frugt i vores have
+@ "Vi har aldrig klaget over træet," sagde jeg.
+
+3 combine | Hvad er Holgers egentlige grund til at ville fælde træet?
+- Han har altid syntes, at det var grimt.
+- Han er vred på far, som bestemte over det.
+- Han er bange for, at det vælter ned over huset.
++ Han bliver mindet om sin ven, hver gang han ser det.
+@ "Det var din far, der ville have det," sagde han.
+@ "Man kan se det fra køkkenet. Fra bordet, hvor jeg sidder."
+
+4 interpret | Hvad fortæller saven, "der allerede var skarp"?
+- At Holger er dygtig til at passe på sit værktøj
++ At Holger er urolig og holder sig i gang
+- At Holger har tænkt sig at fælde træet samme aften
+- At Holger vil skræmme fortælleren væk
+@ sleb en sav, der allerede var skarp
+
+5 interpret | Hvad sker der den 3. september?
+- Holger fælder træet, mens ingen er hjemme.
+- Holger glemmer, hvilken dag det er.
++ Holger kan ikke få sig selv til at gøre det.
+- Holger henter en ny sav, men kommer for sent hjem.
+@ Den 3. september hørte jeg ham starte bilen og køre.
+
+6 interpret | Hvorfor stiller fortælleren sig netop dér ved hækken?
+- Dér hænger de pærer, der er mest modne.
+- Dér stod far, når han talte med mor.
+- Dér kan man nå træet uden en stige.
++ Dér kan Holger se det og få lyst til at komme ud.
+@ der, hvor man kan se ind i Holgers køkken
+
+7 word | Hvad er "gener" her?
++ Ulemper
+- Udgifter
+- Forsinkelser
+- Minder
+@ Han beklagede de gener, det havde medført.
+
+8 combine | Hvad betyder den sidste replik for forholdet mellem de to?
+- Holger er stadig sur på far og vil have ret.
++ Samtalen ved hækken er begyndt igen.
+- Holger vil have pærerne på sin egen side for sig selv.
+- Fortælleren har lært, hvornår pærer er modne.
+@ Han havde plejet at stå ved hækken om aftenen, og de havde talt om ingenting
+@ "Det var ham, der tog fejl," sagde Holger og rakte ud efter en.
+
+9 find | Hvem har sørget for, at træet ikke blev fældet for mange år siden?
+- Mor, der gerne ville have pærerne
+- Holger, der godt kunne lide det
++ Far, der fik Holger fra det
+- Fortælleren, der legede i det
+@ Så stod han der med en pære og sagde, at det var synd.
+
+10 text | Hvad er hækkens rolle i historien?
+- Den er årsagen til, at naboerne bliver uvenner.
+- Den viser, hvor meget haven er groet til.
++ Den både skiller naboerne og samler dem.
+- Den skjuler træet, så ingen lægger mærke til det.
+@ I femogtyve år havde det været en slags aftale.

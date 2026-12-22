@@ -1,6 +1,6 @@
 title: Den sidste bus
 genre: story
-level: 1
+level: 2
 ---
 Mikkel kiggede på telefonen. 22.47. Den sidste bus hjem gik 22.50, og stoppestedet lå på den anden side af byen. Han havde lovet sin mor at tage den. Han havde lovet det to gange.
 
@@ -60,7 +60,7 @@ Hun så på ham længe. Så smilede hun.
 @ der for længst var lukket
 
 5 interpret | Hvad fortæller det, at Mikkel "frøs alligevel", selv om det ikke var koldt?
-+ At han havde det dårligt
++ At han var nervøs og ked af det
 - At han var våd af regnen
 - At han var træt efter løbeturen
 - At han havde glemt sin jakke
@@ -82,8 +82,8 @@ Hun så på ham længe. Så smilede hun.
 
 8 combine | Hvorfor kender pedellen sikkert Mikkel?
 + Han arbejder på Mikkels skole.
-- Han bor også ude ved Engvej.
-- Han kender Mikkels mor.
+- Han kører den sidste bus.
+- Han har lige talt med Mikkels mor.
 - Han så Mikkel løbe forbi.
 @ forbi skolen, hvor der kun var lys i pedellens vindue
 @ Det var pedellen, Erik
@@ -97,6 +97,6 @@ Hun så på ham længe. Så smilede hun.
 
 10 text | Hvad handler fortællingen især om?
 + Ærlighed og tillid mellem søn og mor
-- At holde det, man har lovet
+- At passe bedre på sine ting
 - Venlighed fra en fremmed
 - At komme for sent

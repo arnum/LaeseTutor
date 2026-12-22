@@ -1,0 +1,97 @@
+title: Det, der mangler på bordet
+genre: story
+level: 3
+---
+Morfars værksted lå bag huset, og alt derinde havde en plads. Over bordet hang en plade, hvor han havde tegnet omridset af hvert eneste stykke værktøj med sort tusch, så man kunne se, hvad der manglede. Der manglede aldrig noget.
+
+Ellen og han var i gang med knallerten. Den havde været hendes onkels og havde stået under en presenning i tyve år. De havde aftalt lørdage, og de havde aftalt, at hun gjorde arbejdet, og at han sad på taburetten.
+
+"Den der," sagde morfar og pegede.
+
+"Den hvad?"
+
+Han pegede stadig. Hans mund bevægede sig lidt. "Den, man drejer med."
+
+Hun rakte ham skruenøglen, og han nikkede, som om det var det, han havde sagt.
+
+Det var ikke første gang. For en måned siden havde han kaldt hunden ved den gamle hunds navn. Mor sagde, at det gjorde alle gamle mennesker. Hun sagde det hurtigt og begyndte at tømme opvaskemaskinen.
+
+Ellen skilte motoren ad og lagde delene på en avis i den rækkefølge, de kom af, sådan som han havde lært hende. Morfar tog en af dem op og vendte den længe i lyset. Så lagde han den tilbage, et andet sted.
+
+Hun flyttede den ikke, før han så væk.
+
+Klokken fire gik han ind for at sætte kaffe over. Ellen blev stående foran pladen med de sorte omrids. Fra hylden tog hun tuschen. Hun tænkte lidt over, hvor stort det skulle være. Så tog hun værktøjet ned, stykke for stykke, og skrev inde i hver tegning med små, pæne bogstaver: skruenøgle, rørtang, fil. Da hun kom til den sidste, hørte hun døren.
+
+Morfar stod med to kopper. Han så på pladen. Han så på den i lang tid, og hun mærkede, hvor varm hun blev i ansigtet.
+
+"Din håndskrift er blevet bedre," sagde han.
+
+Så satte han kopperne fra sig, gik hen til pladen og læste højt, langsomt, det ene ord efter det andet. Da han var færdig, tog han tuschen ud af hendes hånd. Nederst på pladen, hvor der ikke hang noget, skrev han: Ellen.
+---
+1 find | Hvad er tegningerne på pladen til fra begyndelsen?
+- At vise Ellen, hvad tingene bruges til
+- At minde morfar om, hvad tingene hedder
++ At afsløre, hvis noget ikke er hængt tilbage
+- At pynte på væggen over bordet
+@ så man kunne se, hvad der manglede
+
+2 combine | Hvad viser morfars ord "Den, man drejer med"?
+- At han synes, at Ellen burde vide det selv
++ At han ikke kan komme i tanke om et ord
+- At han vil lære Ellen at gætte sig frem
+- At han ikke kan se, hvad hun holder i hånden
+@ Hans mund bevægede sig lidt.
+@ som om det var det, han havde sagt
+
+3 interpret | Hvorfor begynder mor at tømme opvaskemaskinen, da de taler om morfar?
++ Hun vil slippe for at tale mere om det.
+- Hun synes, at Ellen burde hjælpe til.
+- Hun er vred på morfar over det med hunden.
+- Hun har travlt, fordi der kommer gæster.
+@ Hun sagde det hurtigt og begyndte at tømme opvaskemaskinen.
+
+4 interpret | Hvorfor venter Ellen med at flytte delen, til han ser væk?
+- Hun venter på, at han giver hende lov.
+- Hun er i tvivl om, hvor den skal ligge.
+- Hun vil overraske ham, når de er færdige.
++ Hun vil ikke gøre ham flov over fejlen.
+@ Hun flyttede den ikke, før han så væk.
+
+5 word | Hvad er et "omrids"?
+- En gammel kradser i noget
++ Stregen rundt om en form
+- Et navn, der er skrevet med tusch
+- En skygge på en væg
+@ havde tegnet omridset af hvert eneste stykke værktøj
+
+6 interpret | Hvorfor bliver Ellen varm i ansigtet?
+- Hun er stolt af det, hun har skrevet.
+- Hun har arbejdet hårdt med motoren.
++ Hun er bange for at have såret ham.
+- Hun er blevet taget i at lave ingenting.
+@ hun mærkede, hvor varm hun blev i ansigtet
+
+7 combine | Hvordan tager morfar imod det, Ellen har gjort?
++ Han lader, som om det er hendes skrift, det handler om, men bruger ordene.
+- Han bliver ked af det og beder hende om at viske ordene ud igen.
+- Han forstår ikke, hvorfor hun har skrevet på hans plade.
+- Han griner ad det og siger, at han godt kan huske alle ordene.
+@ "Din håndskrift er blevet bedre," sagde han.
+@ læste højt, langsomt, det ene ord efter det andet
+
+8 interpret | Hvad er den mest sandsynlige grund til, at morfar skriver "Ellen" på pladen, når man tænker på resten af historien?
+- Han vil vise, at hans egen skrift er pænere end hendes.
+- Han synes, at hun har glemt at hænge noget på plads.
+- Han vil huske hende på, at hun skal rydde op.
++ Han vil sikre sig, at han ikke glemmer hende.
+@ Nederst på pladen, hvor der ikke hang noget, skrev han
+
+9 word | Hvad er en "presenning"?
+- Et lille skur
+- En bunke brædder
+- En stak aviser
++ Et stort dække
+@ havde stået under en presenning i tyve år
+
+10 text click | Klik på den sætning, der giver et konkret eksempel på, at morfar havde taget fejl før denne lørdag.
+@ For en måned siden havde han kaldt hunden ved den gamle hunds navn.

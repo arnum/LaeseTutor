@@ -1,0 +1,104 @@
+title: Remis
+genre: story
+level: 4
+---
+De spillede hver onsdag på plejehjemmet, ved bordet under uret. Farfar havde de hvide, for det havde han altid haft.
+
+Da Malte var otte, tabte han hver gang. "Du får ingen gaver af mig," sagde farfar og væltede hans konge med en finger. Det havde Malte hadet, og det havde han lært af. Da han var tretten, havde han vundet for første gang, og farfar havde rakt ham hånden over brættet, som om han var en voksen mand.
+
+Nu var Malte seksten. Han så det efter tyve minutter. Farfars tårn stod helt frit. Det var ikke en fælde. For et år siden ville det have været en fælde.
+
+Farfar sad og gned sig på hagen. "Hvis tur er det?"
+
+"Din," sagde Malte. Det var tredje gang, han spurgte.
+
+Farfar flyttede en bonde. Tårnet stod der stadig.
+
+Malte så på det. Så rykkede han sin løber et sted hen, hvor den ikke gjorde nogen skade.
+
+De spillede videre. Uret tikkede. En dame i den anden ende af stuen spurgte en, der ikke var der, om kaffen var klar. Malte flyttede uden om det ene hul efter det andet, og det krævede mere af ham, end nogen sejr havde gjort. Det måtte ikke kunne ses.
+
+Til sidst var der næsten ingen brikker tilbage. "Remis," foreslog Malte og rakte hånden frem.
+
+Farfar tog den ikke. Han så ned på brættet, længe, og hans blik blev skarpt på en måde, det ikke havde været hele dagen. Han lagde en finger på det felt, hvor tårnet havde stået.
+
+"Du får ingen gaver af mig," sagde han langsomt.
+
+Malte kunne ikke finde på noget at sige.
+
+Så smilede farfar og tog hans hånd i begge sine. "Men jeg skal nok lade være med at sige det til nogen," sagde han.
+
+Næste onsdag havde Malte stillet brikkerne op, da farfar kom ind. "Hvem har de hvide?" spurgte farfar.
+
+"Det har du," sagde Malte. "Det har du altid haft."
+---
+1 interpret | Hvad mente farfar, da han sagde "Du får ingen gaver af mig" til den otteårige Malte?
+- At Malte var for gammel til at få gaver
++ At Malte selv måtte fortjene at vinde
+- At Malte ikke måtte spille med de hvide
+- At Malte ikke havde opført sig ordentligt
+@ "Du får ingen gaver af mig," sagde farfar og væltede hans konge med en finger.
+
+2 combine | Hvad fortæller det Malte, at farfars tårn står helt frit?
+- At farfar prøver at lokke ham i en fælde
+- At farfar gerne vil hjælpe ham med at vinde
+- At farfar er blevet træt af at spille skak
++ At farfar ikke længere kan det, han kunne før
+@ Farfars tårn stod helt frit.
+@ For et år siden ville det have været en fælde.
+
+3 interpret | Hvorfor rykker Malte sin løber derhen, hvor den ikke gør nogen skade?
++ Han vil ikke udnytte farfars fejl.
+- Han har ikke set, at tårnet kan slås.
+- Han vil have spillet hurtigt overstået.
+- Han er bange for selv at miste løberen.
+@ Så rykkede han sin løber et sted hen, hvor den ikke gjorde nogen skade.
+
+4 find | Hvad er svært for Malte i dette parti?
+- At huske, hvis tur det er
+- At finde ud af, hvordan han kan vinde
++ At spille dårligere uden at blive afsløret
+- At koncentrere sig på grund af larmen i stuen
+@ Det måtte ikke kunne ses.
+
+5 combine | Farfar siger to gange, at Malte ikke får gaver af ham. Hvad er anderledes anden gang?
+- Nu er det Malte, der har vundet det hele.
++ Nu er det farfar selv, der har fået en gave.
+- Nu er farfar vred over, at Malte har snydt ham.
+- Nu er det en regel, som de begge har glemt.
+@ sagde farfar og væltede hans konge med en finger
+@ sagde han langsomt
+
+6 combine | Hvad har farfar opdaget, da han lægger fingeren på feltet?
+- At Malte har flyttet en brik, mens han så væk
+- At han kunne have vundet, hvis han havde set tårnet
+- At der mangler en brik på brættet
++ At Malte med vilje har ladet tårnet stå
+@ Så rykkede han sin løber et sted hen
+@ Han lagde en finger på det felt, hvor tårnet havde stået.
+
+7 interpret | Hvordan tager farfar det, Malte har gjort?
+- Han siger nej tak og vil have et ærligt parti.
+- Han forstår ikke, hvad det var, der skete.
++ Han mærker kærligheden i det og tager imod.
+- Han lover at fortælle resten af familien om det.
+@ Så smilede farfar og tog hans hånd i begge sine.
+
+8 combine | Hvad viser farfars spørgsmål "Hvem har de hvide?" til sidst?
++ At det klare øjeblik er forbi igen
+- At han nu vil lade Malte begynde
+- At han stadig er såret over sidste parti
+- At han har husket Maltes gave hele ugen
+@ hans blik blev skarpt på en måde, det ikke havde været hele dagen
+@ "Hvem har de hvide?" spurgte farfar.
+
+9 text | Hvad er virkningen af, at historien slutter med ordene om de hvide brikker?
+- Den viser, at Malte altid har været irriteret over at have de sorte.
+- Den viser, at de to aldrig er blevet enige om reglerne.
++ Den viser, at Malte nu passer på det, farfar er ved at miste.
+- Den viser, at farfar har fået sin gode hukommelse tilbage.
+@ Farfar havde de hvide, for det havde han altid haft.
+@ "Det har du altid haft."
+
+10 text click | Klik på den sætning, der viser, at farfar engang behandlede Malte som sin ligemand.
+@ farfar havde rakt ham hånden over brættet, som om han var en voksen mand

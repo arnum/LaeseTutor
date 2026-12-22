@@ -1,6 +1,6 @@
 title: Den nye pige
 genre: story
-level: 1
+level: 2
 ---
 Den nye pige hed Nour. Hun kom en mandag i februar, midt i en matematiktime, og stod i døren med sin jakke på, som om hun ikke var sikker på, at hun ville blive.
 

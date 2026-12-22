@@ -1,0 +1,85 @@
+title: Jeg stemte for at lukke skolen
+genre: debate
+level: 4
+note: landsbyen Vestrup, kommunen og alle tal er opfundet
+---
+Af Peter Lund, tidligere medlem af byrådet
+
+For ni år siden rakte jeg hånden op og lukkede skolen i Vestrup. Der var 41 børn på seks klassetrin. Hver elev kostede næsten dobbelt så meget som i byen, og to årgange måtte dele lærer. Jeg havde tallene i en mappe, og de var rigtige. Det er de stadig.
+
+Jeg havde sagt, at børnene ville få det bedre på en større skole. Det gjorde de fleste også, så vidt jeg kan se. De fik flere venner, et fysiklokale og lærere, der kun underviste i det, de var uddannet til. Nogle af de forældre, der råbte højest dengang, har siden sagt til mig, at det gik godt. Det vil jeg gerne have med, for resten af det, jeg skriver, kan let blive brugt af folk, der mener, at intet nogensinde må lukke.
+
+Det, der ikke stod i min mappe, var alt det andet, skolen var. Gymnastiksalen var også byens forsamlingshus. Lærerne handlede hos købmanden. Forældre, der ventede ved lågen klokken to, fandt ud af, hvem der kunne låne en trailer, og hvem der var blevet alene. Købmanden lukkede to år efter. Fodboldholdet holdt året ud. Jeg påstår ikke, at det ene skyldes det andet. Landsbyer uden skolelukninger mister også deres købmand. Men jeg havde ikke spurgt, hvad der ellers kunne forsvinde, og det kunne jeg have gjort.
+
+Nu skal byrådet stemme om skolen i Nørre Bæk. Jeg er blevet ringet op af begge sider, som begge regnede med, at jeg var på deres. Til dem, der vil lukke: I regner rigtigt, men I regner ikke det hele med. Til dem, der vil bevare: En skole er til for børnene, ikke for at landsbyen kan have et sted at mødes.
+
+Hvis jeg sad der endnu, ville jeg nok stemme for igen. Men jeg ville ikke rejse mig, før vi havde besluttet, hvad der skulle ske med gymnastiksalen, og hvem der havde nøglen.
+---
+1 interpret | Hvorfor skriver han, at tallene stadig er rigtige?
+- For at vise, at intet har ændret sig på ni år
+- For at vise, at han kun stolede på sin egen regning
++ For at vise, at fejlen ikke lå i det, han havde regnet på
+- For at vise, at skolen aldrig burde have været åbnet
+@ Jeg havde tallene i en mappe, og de var rigtige. Det er de stadig.
+
+2 find | Hvordan gik det børnene efter lukningen?
++ For det meste godt, efter hans opfattelse
+- Dårligere, end forældrene havde frygtet
+- Godt, men kun for dem, der boede tæt på byen
+- Det ved han ikke, for han har ikke spurgt
+@ Det gjorde de fleste også, så vidt jeg kan se.
+
+3 interpret | Hvorfor vil han "gerne have med", at det gik børnene godt?
+- Han vil have en undskyldning fra de forældre, der råbte.
+- Han vil overbevise byrådet om at lukke alle små skoler.
+- Han er flov over, at han ikke fortalte det dengang.
++ Han vil undgå, at hans kritik bliver misbrugt.
+@ kan let blive brugt af folk, der mener, at intet nogensinde må lukke
+
+4 combine | Hvad overså han, da han stemte?
+- At den nye skole ikke havde plads til alle
++ At skolen også holdt sammen på de voksne
+- At købmanden havde brug for flere varer
+- At fodboldholdet manglede en træner
+@ Det, der ikke stod i min mappe
+@ Forældre, der ventede ved lågen klokken to, fandt ud af, hvem der kunne låne en trailer
+
+5 interpret | Hvor sikker er han på, at skolelukningen fik købmanden til at lukke?
+- Helt sikker, for det skete kort tid efter.
+- Ret sikker, for lærerne handlede der.
++ Usikker, for det kunne være sket alligevel.
+- Sikker på, at det ikke havde noget med det at gøre.
+@ Jeg påstår ikke, at det ene skyldes det andet.
+
+6 combine | Hvad har begge sider misforstået, da de ringer til ham?
+- De tror, at han stadig er medlem af byrådet.
+- De tror, at han har glemt, hvad han stemte.
+- De tror, at han kender skolen i Nørre Bæk.
++ De tror, at han støtter dem fuldt ud.
+@ som begge regnede med, at jeg var på deres
+@ I regner rigtigt, men I regner ikke det hele med.
+
+7 interpret | Hvad er hans budskab til dem, der vil bevare skolen?
++ De bruger det forkerte argument, når de taler om byens liv.
+- De burde selv betale for, at skolen kan blive åben.
+- De har ret i, at landsbyen har brug for et mødested i skolen.
+- De har regnet forkert på, hvad en elev koster.
+@ En skole er til for børnene, ikke for at landsbyen kan have et sted at mødes.
+
+8 combine | Hvad har han lært af lukningen i Vestrup?
+- At man aldrig bør lukke en skole i en landsby
+- At man skal lytte mest til dem, der råber højest
++ At man skal have en plan for det, der forsvinder med skolen
+- At man skal vente med at stemme, til begge sider er enige
+@ Gymnastiksalen var også byens forsamlingshus.
+@ før vi havde besluttet, hvad der skulle ske med gymnastiksalen
+
+9 word | Hvad betyder "holdt året ud"?
+- Vandt i den sæson
++ Fortsatte til og med december
+- Tog en lang pause
+- Spillede hele tiden ude
+@ Fodboldholdet holdt året ud.
+
+10 text click | Klik på den sætning, hvor han indrømmer, at han kunne have handlet anderledes, uden at sige, at udfaldet var blevet et andet.
+@ Men jeg havde ikke spurgt, hvad der ellers kunne forsvinde, og det kunne jeg have gjort.

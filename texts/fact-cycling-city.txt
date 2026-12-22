@@ -19,7 +19,7 @@ Alligevel er udviklingen ikke uden problemer. På de travleste strækninger er c
 + Den var et praktisk valg for folk uden mange penge
 - Den var et symbol på frihed og fremskridt
 - Den fik særlig plads af byplanlæggerne
-- Den var populær, fordi benzinen var for dyr til de fleste
+- Den var populær, fordi oliekrisen havde gjort benzinen dyr
 @ var cyklen arbejderens transportmiddel. Den var billig
 @ Velstanden voksede, og bilen blev et symbol på frihed og fremskridt.
 
@@ -38,7 +38,7 @@ Alligevel er udviklingen ikke uden problemer. På de travleste strækninger er c
 - Kendt af de fleste, fordi den er blevet fortalt mange gange
 @ historien er mere kringlet
 
-4 interpret | Hvorfor nævner teksten de bilfrie søndage?
+4 interpret | Hvorfor nævner teksten de bilfri søndage?
 - For at vise, at regeringen ville have alle til at cykle i stedet
 - For at vise, at bilerne blev forbudt i centrum
 + For at vise, at oliekrisen gjorde bilkørsel til et problem

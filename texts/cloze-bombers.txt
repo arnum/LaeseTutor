@@ -1,0 +1,16 @@
+title: Hullerne, der manglede
+genre: cloze
+level: 4
+source: https://en.wikipedia.org/wiki/Survivorship_bias  (Walds arbejde med skader på hjemvendte fly, tankefejlen)
+source: https://en.wikipedia.org/wiki/Abraham_Wald  (Statistical Research Group, Columbia University; "The Legend of Abraham Wald")
+note: the scene with the officers and the drawing of the aeroplane is legend; the memoranda are documented; the text says so
+---
+Under Anden Verdenskrig blev mange bombefly skudt ned, og man ville gerne beskytte dem bedre. Men panser er tungt, og et fly med panser overalt kan {{knap nok lette|ikke skydes ned|flyve hurtigere}}. Man måtte altså {{vælge|skjule|glemme}}, hvor pladerne skulle sidde.
+
+Fortællingen lyder, at man så på de fly, der kom hjem. Skudhullerne sad i vinger og krop, mens der næsten ingen var ved motorerne. Officererne ville derfor forstærke {{vinger og krop|motorerne|cockpittet}}. Det var jo dér, flyene blev ramt.
+
+Matematikeren Abraham Wald, som arbejdede for en forskergruppe på Columbia University i New York, så {{omvendt|på samme måde|kun kort}} på det. Flyene havde nemlig én ting til fælles: De var {{vendt hjem|styrtet ned|næsten nye}}. Et hul i vingen var altså et hul, et fly kunne {{klare|undgå|falde ned af}}. Der måtte også være fly, som var blevet ramt i motoren. De var bare ikke med i {{undersøgelsen|krigen|gruppen af tabte fly}}. Pladerne skulle derfor, lyder historien, sidde, hvor der var {{færrest huller|flest huller|bedst plads}}.
+
+Om det gik helt sådan til, er {{usikkert|bevist|hemmeligt}}. Wald efterlod sig en række notater fulde af formler, og dem har man. Scenen med officererne kender man kun fra {{dem, der fortæller den|hans egne notater|tegninger af flyene}}.
+
+Men tankefejlen er ægte nok. Man møder den, når en berømt sanger siger, at alle kan nå toppen, hvis de bare bliver ved. Måske var der hundrede andre, der også {{blev ved|gav op|nåede toppen}}. Dem er der bare ingen, der {{interviewer|kritiserer|overhaler}}.

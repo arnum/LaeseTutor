@@ -12,7 +12,7 @@ Et andet argument er, at uniformer giver sammenhold. Men sammenhold kommer af de
 
 For mig handler det om noget vigtigt: Tøj er en måde at vise, hvem man er. Når man er 15, er man ved at finde ud af det. Nogle går i sort, andre i farver, nogle går op i mode, andre er ligeglade. Det er helt i orden. Skolen siger altid, at vi skal være os selv og respektere hinandens forskelle. Så giver det ingen mening at gøre os ens udenpå.
 
-Endelig er der prisen. En trøje koster 350 kroner, og man skal have mindst to. For nogle familier er det mange penge oveni alt det andet tøj.
+Endelig er der prisen. En trøje koster 350 kroner, og man skal have mindst to. For nogle familier er det mange penge oven i alt det andet tøj.
 
 Jeg foreslår, at bestyrelsen spørger eleverne, før de bestemmer noget. Vi er trods alt dem, der skal gå med uniformerne.
 ---
@@ -38,9 +38,9 @@ Jeg foreslår, at bestyrelsen spørger eleverne, før de bestemmer noget. Vi er 
 @ Den, der vil mobbe, finder bare noget andet at mobbe med
 @ Problemet forsvinder ikke, fordi vi får samme trøje på.
 
-4 word | Hvad er "tilhængerne"?
+4 word | Hvem er "tilhængerne"?
 + Dem, der er for forslaget
-- Dem, der stiller det
+- Dem, der fandt på det
 - Dem, der skal stemme om forslaget
 - Dem, der endnu ikke har bestemt sig
 @ Tilhængerne siger
@@ -74,12 +74,12 @@ Jeg foreslår, at bestyrelsen spørger eleverne, før de bestemmer noget. Vi er 
 @ En trøje koster 350 kroner
 @ og man skal have mindst to
 
-9 word | Hvad betyder "oveni" i "mange penge oveni alt det andet tøj"?
+9 word | Hvad betyder "oven i" i "mange penge oven i alt det andet tøj"?
 + Ud over
 - I stedet for
 - Sammenlignet med
 - Bortset fra
-@ oveni alt det andet tøj
+@ oven i alt det andet tøj
 
 10 text click | Klik på den sætning, hvor Jonas kommer med sit forslag til bestyrelsen.
 @ Jeg foreslår, at bestyrelsen spørger eleverne

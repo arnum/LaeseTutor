@@ -7,13 +7,13 @@ Med Vejbæk Trafik kan du komme rundt i hele kommunen. Her kan du læse, hvordan
 
 ## Køb billet i appen
 
-Den nemmeste måde er appen VejbækRejs. Hent den gratis, opret en profil, og vælg, hvor du skal hen. Billetten ligger klar i appen, og du skal vise den til chaufføren, når du stiger på. Husk, at billetten skal være købt, før bussen kører. Du kan også betale med kort i automaten ved de store stoppesteder.
+Den nemmeste måde er appen VejbækRejs. Hent den gratis, opret en profil, og vælg, hvor du skal hen. Billetten ligger klar i appen, og du skal vise den til chaufføren, når du stiger på. Husk, at billetten skal være købt, før bussen kører. Du kan også betale med kort i automaterne ved de store stoppesteder.
 
 ## Priser
 
 Kommunen er delt op i zoner. Prisen afhænger af, hvor mange zoner du kører igennem.
 
-- 2 zoner: 24 kroner
+- 1 eller 2 zoner: 24 kroner
 - 3 zoner: 30 kroner
 - 4 zoner eller flere: 36 kroner
 
@@ -86,7 +86,7 @@ Du må tage en cykel med, hvis der er plads, men ikke mellem klokken 7 og 9 på 
 + En billet, der gælder lige nu
 - En billet, der er købt i appen
 - En billet, der er vist til chaufføren
-- En billet til den rigtige pris
+- En billet, der er betalt med kort
 @ Hvis du ikke har en gyldig billet
 
 9 find | Hvornår må man ikke tage cyklen med?

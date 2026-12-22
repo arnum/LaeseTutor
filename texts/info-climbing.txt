@@ -1,0 +1,102 @@
+title: Klatrehallen Toppen: Sådan kommer du i gang
+genre: info
+level: 3
+note: klatrehallen Toppen og alle dens regler og priser er opfundet
+---
+Velkommen til Toppen. Vi har to slags klatring, og reglerne er ikke de samme. Læs derfor det hele, før du tager skoene på.
+
+## Boulder: lave vægge uden reb
+
+Her er væggene højst fire meter, og der ligger tykke måtter under dem. Alle, der er fyldt 12 år, må klatre på egen hånd, når de har set vores sikkerhedsfilm på ti minutter. Børn under 12 skal have en voksen med, som holder øje, og en voksen må højst have tre børn med.
+
+## Høje vægge med reb
+
+Her klatrer man to og to. Den ene klatrer, og den anden sikrer med rebet. For at sikre skal du være fyldt 15 år og have et sikringsbevis. Det tager du på et kursus på to aftener. Har du et bevis fra en anden hal, skal du vise os, at du kan, første gang du kommer. Det tager fem minutter og er gratis. Den, der kun klatrer, behøver ikke noget bevis.
+
+## Priser
+
+- Dagsbillet til boulder: 70 kr.
+- Dagsbillet til hele hallen: 110 kr.
+- Leje af sko: 30 kr.
+- Leje af sele: 20 kr.
+- Kursus til sikringsbevis: 450 kr. Leje af udstyr er med i prisen.
+
+Hver onsdag klatrer alle under 18 til halv pris. Det gælder kun billetten, ikke leje.
+
+## Husk
+
+Tag ringe og ure af. En ring, der sætter sig fast, kan koste en finger. Lad være med at gå under andre, der klatrer, også selv om måtten ser tom ud. Og spis noget først. De fleste uheld hos os sker sidst på dagen, når folk er trætte og lige vil prøve en gang til.
+
+Er du gået i stå på en rute, så spørg de andre. Her er det helt normalt at give gode råd til fremmede. Men vent, til du bliver spurgt, før du selv gør det. Mange vil helst finde løsningen på egen hånd.
+---
+1 combine | Emil på 14 og Anna på 16 vil klatre på de høje vægge. Anna har et sikringsbevis. Hvad må de?
+- De må begge klatre og sikre hinanden på skift.
++ Emil må klatre, mens Anna passer rebet.
+- Anna må klatre, mens Emil passer rebet.
+- Ingen af dem må klatre uden en voksen.
+@ For at sikre skal du være fyldt 15 år og have et sikringsbevis.
+@ Den, der kun klatrer, behøver ikke noget bevis.
+
+2 combine | Sofie er 16 år. Hun køber en dagsbillet til boulder en onsdag og lejer sko. Hvad skal hun betale?
+- 100 kr.
+- 85 kr.
++ 65 kr.
+- 50 kr.
+@ Dagsbillet til boulder: 70 kr.
+@ Hver onsdag klatrer alle under 18 til halv pris.
+
+3 find | Hvad skal en på 13 år gøre, før han eller hun må klatre alene på de lave vægge?
++ Se en kort film
+- Tage et kursus
+- Få en voksen med
+- Vise, hvad man kan
+@ når de har set vores sikkerhedsfilm på ti minutter
+
+4 find | Du har taget dit sikringsbevis i en anden by. Hvad sker der på dit første besøg?
+- Du skal tage kurset en gang til.
+- Du skal betale for et nyt bevis.
+- Du kan gå i gang uden videre.
++ Du skal igennem en lille prøve.
+@ skal du vise os, at du kan, første gang du kommer
+
+5 word | Hvad betyder det at "sikre" i denne tekst?
+- At undersøge, om væggen er hel
++ At holde klatreren fast med rebet
+- At lægge måtter på de rigtige steder
+- At gøre sig sikker på, hvem der er med
+@ Den ene klatrer, og den anden sikrer med rebet.
+
+6 find | Hvorfor må man ikke klatre med ring på?
+- Den kan ridse grebene på væggen.
+- Den kan blive væk mellem måtterne.
++ Den kan give en alvorlig skade.
+- Den kan skære rebet over.
+@ En ring, der sætter sig fast, kan koste en finger.
+
+7 interpret | Hvad er den vigtigste pointe med oplysningen om uheld sidst på dagen?
+- Man skal komme om morgenen, når der er færre folk.
+- Man skal have en voksen med, når det er blevet sent.
+- Man skal regne med, at personalet er gået hjem.
++ Man skal stoppe i tide, når kræfterne er brugt.
+@ når folk er trætte og lige vil prøve en gang til
+
+8 find | Du ser en fremmed, der er gået i stå på en rute. Hvad er god skik?
++ At vente og hjælpe, hvis den anden beder om det
+- At råbe løsningen, så den anden ikke falder
+- At stille sig under væggen, så man er klar
+- At lade den anden være, også hvis den anden spørger
+@ Men vent, til du bliver spurgt, før du selv gør det.
+
+9 word | Hvad er en "rute" her?
+- Den vej, man kører for at komme til hallen
+- Den tid, man har købt billet til
++ Den vej, man følger op ad væggen
+- Den plan, man får på kurset
+@ Er du gået i stå på en rute
+
+10 text | Hvorfor begynder teksten med at sige, at man skal læse det hele?
+- Reglerne er blevet ændret for nylig.
++ Det, der gælder ét sted, gælder ikke et andet.
+- Der er mange, der glemmer at betale.
+- Klatring er farligere end andre slags sport.
+@ Vi har to slags klatring, og reglerne er ikke de samme.

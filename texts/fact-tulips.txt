@@ -1,0 +1,85 @@
+title: Blomsten, der ikke væltede et land
+genre: fact
+level: 4
+source: https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413  (Goldgar herself: 37 buyers, no bankrupts, no suicides, bulbs in the ground, the pamphlets)
+source: https://www.history.com/articles/tulip-mania-financial-crash-holland  (Mackay and the later story)
+note: other scholars weigh the mania as more serious than Goldgar does
+---
+I vinteren 1636-37 kunne et enkelt tulipanløg i Holland koste lige så meget som et hus. Det siger man i hvert fald. Man siger også, at alle var med, fra adelsmænd til skorstensfejere, at folk solgte alt for at købe løg, og at priserne en dag i februar faldt til næsten ingenting. Tusinder blev ruineret, nogle druknede sig i kanalerne, og landet kom i krise. Siden har "tulipanfeberen" været det, man nævner, hver gang prisen på noget stiger hurtigere, end fornuften kan følge med.
+
+Historikeren Anne Goldgar brugte år på at læse de papirer, der er bevaret fra dengang: kontrakter, breve og retssager. Hun fandt nogle af de vilde priser. Hun fandt også faldet i februar 1637. Men hun fandt ikke de ruinerede tusinder. De, der handlede med de dyre løg, var for det meste velhavende købmænd og håndværkere, og de var ikke ret mange. Hun kunne kun finde 37 personer, der havde betalt mere end 300 gylden for et løg, omkring det, en dygtig håndværker tjente på et år. Hun fandt ingen, der gik fallit alene på grund af tulipaner, og ingen selvmord.
+
+En del af forklaringen er, at løgene lå i jorden om vinteren. Det, man handlede med, var løfter om at betale til sommer. Da priserne faldt, nægtede mange købere at holde løftet. Det førte til skænderier og mistillid, men de fleste penge havde aldrig skiftet hænder.
+
+Hvor kommer resten så fra? Meget af det stammer fra små skrifter, der udkom lige efter faldet. De var skrevet for at gøre grin med de grådige og advare læserne mod at jage hurtige penge. To hundrede år senere skrev en skotsk journalist dem ind i en bog om menneskers dårskab, og så blev satiren til historie.
+
+Det betyder ikke, at intet skete. Priserne var vanvittige, og de brasede sammen. Der er også historikere, som tager feberen mere alvorligt, end Goldgar gør. Men fortællingen om et helt folk, der mistede forstanden, holder ikke. Den er for god til at tjekke.
+---
+1 interpret | Hvilken virkning har sætningen "Det siger man i hvert fald"?
+- Den viser, at forfatteren har glemt, hvor tallet kommer fra.
+- Den understreger, at alle er enige om historien.
++ Den vækker mistanke om, at historien ikke holder.
+- Den gør det klart, at forfatteren selv tror på historien.
+@ Det siger man i hvert fald.
+
+2 combine | Hvilken del af den kendte fortælling bekræfter Goldgar?
++ At priserne først var meget høje og så faldt brat
+- At folk fra alle samfundslag købte de dyre løg
+- At nogle tog deres eget liv, da pengene var tabt
+- At landet kom i krise, da løgene mistede deres værdi
+@ at priserne en dag i februar faldt til næsten ingenting
+@ Hun fandt også faldet i februar 1637.
+
+3 find | Hvad byggede Goldgar sin undersøgelse på?
+- Vittige skrifter fra tiden efter faldet
+- En skotsk bog om menneskers dumhed
+- Fortællinger, der er gået fra mund til mund
++ Dokumenter fra dem, der selv var med
+@ kontrakter, breve og retssager
+
+4 interpret | Hvorfor nævner teksten, hvad en håndværker tjente?
+- For at vise, at almindelige håndværkere ikke købte løg
++ For at vise, hvor stort et beløb 300 gylden var
+- For at vise, at lønnen faldt i 1637
+- For at vise, at løgene var billigere end troet
+@ omkring det, en dygtig håndværker tjente på et år
+
+5 combine | Hvorfor blev så få ruineret, selv om priserne styrtede?
+- Løgene kunne plantes igen og sælges året efter.
+- Staten betalte pengene tilbage til køberne.
++ Handlerne var aftaler, der endnu ikke var betalt.
+- Køberne nåede at sælge, før priserne faldt.
+@ Hun fandt ingen, der gik fallit alene på grund af tulipaner
+@ de fleste penge havde aldrig skiftet hænder
+
+6 word | Hvad er "satire"?
+- Tekster, der gengiver, hvad der er sket
+- Tekster, der sælger noget til læseren
+- Tekster, der er skrevet i hemmelighed
++ Tekster, der kritiserer ved at latterliggøre
+@ så blev satiren til historie
+
+7 combine | Hvordan blev de små skrifter til "historie"?
+- De blev fundet i kontrakter og brugt i en retssag.
++ En senere forfatter gengav dem, som om de var sande.
+- De var skrevet af folk, som selv havde mistet alt.
+- En historiker beviste, at de fleste af dem var rigtige.
+@ De var skrevet for at gøre grin med de grådige
+@ skrev en skotsk journalist dem ind i en bog om menneskers dårskab
+
+8 text | Hvad er det sidste afsnit til for?
++ Det præciserer, hvad der er forkert, og hvad der ikke er.
+- Det trækker den kritik tilbage, som teksten har rettet.
+- Det giver en ny forklaring på, at priserne faldt.
+- Det advarer læseren mod at købe noget, der stiger i pris.
+@ Det betyder ikke, at intet skete.
+
+9 interpret | Hvad menes der med, at fortællingen er "for god til at tjekke"?
+- Den er så gammel, at den ikke kan undersøges.
+- Den er så velskrevet, at den må være sand.
++ Den er så fristende, at man lader være.
+- Den er så kendt, at alle allerede har undersøgt den.
+@ Den er for god til at tjekke.
+
+10 text click | Klik på den sætning, der fortæller, hvad de små skrifter i virkeligheden skulle opnå.
+@ De var skrevet for at gøre grin med de grådige

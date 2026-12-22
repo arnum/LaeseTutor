@@ -1,0 +1,87 @@
+title: Lad købmanden stå, men lad ham ikke tie
+genre: debate
+level: 4
+note: byen Havnstrup, købmand Winther og statuen er opfundet
+---
+Af Nadja Friis, historielærer
+
+På havnen i Havnstrup står købmand Winther i bronze og ser ud over vandet. På soklen står der, at han gav byen dens første skole. Det er rigtigt. Der står ikke, at pengene kom fra sukker, som slavegjorte mennesker høstede på hans plantager. Det er også rigtigt.
+
+Nu vil en gruppe borgere have statuen fjernet. De siger, at en by ikke bør hylde en mand, der tjente på andres ufrihed, og at det gør ondt at gå forbi ham hver dag, hvis det var ens egne forfædre, han ejede. Det har jeg ikke noget godt svar på. En statue er ikke en side i en historiebog. Den er sat op på en sokkel, for at vi skal se op til den.
+
+En anden gruppe vil lade alt være, som det er. Man kan ikke dømme fortiden efter nutidens regler, siger de. Den sætning hører jeg tit, og den er kun halvt sand. Også i Winthers egen tid var der folk, som kaldte slaveriet en forbrydelse. Han kunne have lyttet til dem.
+
+Alligevel håber jeg, at han bliver stående. Ikke fordi han har fortjent det, men fordi jeg har set, hvad han kan. Hvert år tager jeg min 8. klasse med på havnen og lader dem læse teksten på soklen. Så fortæller jeg resten. Der bliver altid stille, og så kommer spørgsmålene: Hvem har skrevet det der? Vidste de det ikke? Hvorfor står der ikke noget? Den samtale får jeg ikke i gang foran en tom plads.
+
+Men de fleste, der går forbi, har ingen lærer med. Derfor skal byen selv fortælle resten, og ikke på et lille skilt i knæhøjde. Lad en kunstner skabe et værk ved siden af, lige så stort og lige så dyrt, for de mennesker, der betalte for skolen uden at blive spurgt.
+
+Siger byrådet nej til det, må jeg skifte side. Så er statuen bare en løgn i bronze, og så kan den lige så godt komme væk.
+---
+1 combine | Hvad er der galt med teksten på soklen ifølge skribenten?
+- Den påstår noget om skolen, som er opdigtet.
+- Den er skrevet, så børn ikke kan forstå den.
++ Den er sand, men fortæller kun det pæne.
+- Den er sat for lavt til, at folk kan se den.
+@ På soklen står der, at han gav byen dens første skole.
+@ Der står ikke, at pengene kom fra sukker
+
+2 interpret | Hvordan stiller skribenten sig til dem, der vil have statuen fjernet?
++ Hun anerkender deres grund, men når til noget andet.
+- Hun mener, at de overdriver det, Winther gjorde mod andre mennesker.
+- Hun er enig med dem fra begyndelsen til enden.
+- Hun mener, at de ved for lidt om byens historie.
+@ Det har jeg ikke noget godt svar på.
+
+3 interpret | Hvad vil skribenten vise ved at sammenligne statuen med en historiebog?
+- At statuen lærer eleverne mere, end en bog kan
+- At en statue holder længere end en bog
+- At historiebøgerne også fortæller for lidt
++ At en statue ærer den, den forestiller
+@ En statue er ikke en side i en historiebog.
+
+4 combine | Hvorfor kalder skribenten sætningen om fortiden "kun halvt sand"?
+- Man ved for lidt om, hvad folk mente dengang.
++ Winther kunne have vidst, at det var forkert.
+- Winther nåede selv at fortryde det, han gjorde.
+- Reglerne er de samme i dag som dengang.
+@ Man kan ikke dømme fortiden efter nutidens regler
+@ Også i Winthers egen tid var der folk, som kaldte slaveriet en forbrydelse.
+
+5 interpret | Hvad mener skribenten med, at hun har set, "hvad han kan"?
+- At Winther gjorde meget godt for byens børn
+- At statuen trækker mange turister til havnen
++ At statuen kan få unge til at tænke og spørge
+- At kunstneren bag statuen var usædvanlig dygtig
+@ Den samtale får jeg ikke i gang foran en tom plads.
+
+6 word | Hvad betyder "hylde" her?
++ Vise ære
+- Skjule for andre
+- Betale tilbage
+- Huske forkert
+@ en by ikke bør hylde en mand, der tjente på andres ufrihed
+
+7 combine | Hvorfor er skolebesøgene ikke nok efter skribentens mening?
+- Eleverne glemmer hurtigt det, de har lært.
+- Eleverne når ikke at stille alle deres spørgsmål.
+- De andre lærere vil ikke gøre det samme.
++ De fleste ser statuen uden at få det hele at vide.
+@ Så fortæller jeg resten.
+@ Men de fleste, der går forbi, har ingen lærer med.
+
+8 interpret | Hvorfor skal det nye værk være "lige så stort og lige så dyrt"?
+- Så det kan dække for udsigten til statuen
++ Så de slavegjorte bliver regnet for lige så vigtige
+- Så en kunstner fra byen kan få en god løn
+- Så byrådet bliver nødt til at sige nej til det nye værk
+@ lige så stort og lige så dyrt, for de mennesker, der betalte for skolen uden at blive spurgt
+
+9 text | Hvad gør det sidste afsnit ved skribentens holdning?
+- Det trækker den tilbage.
+- Det gentager den med andre ord.
++ Det sætter en betingelse for den.
+- Det overlader den til læseren.
+@ Siger byrådet nej til det, må jeg skifte side.
+
+10 text click | Klik på den sætning, hvor skribenten første gang siger, hvad hun selv ønsker, der skal ske med statuen.
+@ Alligevel håber jeg, at han bliver stående.

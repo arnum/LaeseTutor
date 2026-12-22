@@ -1,0 +1,91 @@
+title: Ingen skrev, at avisen lukkede
+genre: debate
+level: 4
+source: https://www.brookings.edu/articles/how-closures-of-local-newspaper-increase-local-government-borrowing-costs/  (US counties: borrowing costs rise by 0.05 to 0.11 percentage points after a paper closes; the authors' explanation is less scrutiny)
+note: skribenten, byen og avisen er opfundet; undersøgelsen er rigtig og fra USA
+---
+Af Poul Riis, tidligere klejnsmed
+
+Da Vejbæk Dagblad lukkede i oktober, var der ingen, der skrev om det. Hvem skulle det have været?
+
+Jeg var ikke nogen god abonnent. Jeg klagede over stavefejlene og over, at halvdelen handlede om håndbold. De sidste år læste jeg den gratis på biblioteket. Jeg nævner det, fordi alle nu går rundt og er kede af det, og jeg har endnu ikke mødt en, der betalte.
+
+Man siger til mig, at vi jo har Facebook. Det har vi. Der kan jeg læse, at der lugter ved renseanlægget, at det er kommunens skyld, og at det er svenskernes. Der er 214 kommentarer. Det, jeg ikke finder, er én, som får løn for at køre derud, ringe på og spørge, og som skal rette det dagen efter, hvis det var forkert.
+
+I USA har forskere set på, hvad der sker med kommuners økonomi, når den lokale avis lukker. Det blev dyrere for dem at låne penge. Forskerne mener, at det skyldes, at ingen længere holder øje, og at de, der låner penge ud, godt ved det. Om det også går sådan hos os, ved jeg ikke. Vi er ikke amerikanere. Men jeg sad til byrådsmødet i november, og jeg talte tilhørerne. Vi var to. Den anden ventede på sin kone.
+
+De havde ikke gjort noget galt, og det siger jeg, fordi det er sandt. De talte bare anderledes. Hurtigere. Et punkt til tre millioner tog fire minutter, og ingen forklarede det, for hvem skulle de forklare det til?
+
+Jeg kræver ikke, at staten skal redde alle aviser. Nogle af dem kørte vist i grøften på egen hånd. Men jeg betaler 300 kroner om måneden for at se fodbold fra en by, jeg aldrig har været i. For det halve kunne jeg have været med til at holde min egen bys avis i live.
+
+Næste møde er på tirsdag klokken 17. Der er god plads.
+---
+1 interpret | Hvad er det ironiske i, at ingen skrev om lukningen?
+- De ansatte på avisen havde lovet at holde den hemmelig.
+- Borgerne i byen havde slet ikke lagt mærke til den.
++ Den, der plejede at fortælle byens nyheder, var væk.
+- Avisen havde altid kun skrevet om håndbold.
+@ Da Vejbæk Dagblad lukkede i oktober, var der ingen, der skrev om det.
+@ Hvem skulle det have været?
+
+2 interpret | Hvorfor fortæller skribenten, at han læste avisen gratis?
++ Han vil vise, at han selv har en del af skylden.
+- Han vil vise, at biblioteket er bedre end avisen.
+- Han vil vise, at avisen ikke var pengene værd.
+- Han vil vise, at han aldrig brød sig om at læse den.
+@ jeg har endnu ikke mødt en, der betalte
+
+3 combine | Hvordan svarer skribenten dem, der siger, at byen jo har Facebook?
+- Han giver dem ret i, at det er nok til en lille by.
++ Han afviser, at det kan gøre det samme som en avis.
+- Han er enig, men synes, at der er for få kommentarer.
+- Han siger, at han ikke selv bruger det.
+@ Man siger til mig, at vi jo har Facebook.
+@ Det, jeg ikke finder, er én, som får løn for at køre derud
+
+4 combine | Hvordan bruger skribenten undersøgelsen fra USA?
+- Han bruger den som bevis på, at Vejbæk får dyrere lån.
+- Han afviser den, fordi Danmark er et helt andet land.
+- Han bruger den til at vise, at byrådet har gjort noget ulovligt.
++ Han lader den pege på en fare, men siger, at han ikke er sikker.
+@ Det blev dyrere for dem at låne penge.
+@ Om det også går sådan hos os, ved jeg ikke.
+
+5 interpret | Hvad er meningen med oplysningen om, at den anden "ventede på sin kone"?
+- At byrådsmøder er et godt sted at mødes
+- At mange kommer til møderne for at følge en i familien
++ At skribenten reelt var den eneste, der fulgte med
+- At skribenten selv kedede sig til mødet
+@ Den anden ventede på sin kone.
+
+6 interpret | Hvad bekymrer ham ved byrådsmødet?
++ At politikerne ikke længere føler, at de skal gøre rede for sig
+- At politikerne har brugt tre millioner på noget unødvendigt
+- At politikerne har aftalt det hele på forhånd i hemmelighed
+- At politikerne ikke vil lade almindelige borgere komme ind
+@ ingen forklarede det, for hvem skulle de forklare det til?
+
+7 word | Hvad betyder "på egen hånd" i teksten?
+- Uden at tjene penge
+- Skrevet i hånden
+- Uden at nogen vidste det
++ Uden hjælp fra andre
+@ Nogle af dem kørte vist i grøften på egen hånd.
+
+8 combine | Hvad vil han vise med sammenligningen med fodbold?
+- At fodbold er blevet alt for dyrt at se i fjernsynet
++ At pengene var der, men at han brugte dem på noget fjernere
+- At avisen burde have skrevet mere om fodbold end om håndbold
+- At man lærer en by at kende ved at se dens hold spille
+@ jeg betaler 300 kroner om måneden for at se fodbold fra en by, jeg aldrig har været i
+@ For det halve kunne jeg have været med til at holde min egen bys avis i live.
+
+9 interpret | Hvad vil skribenten opnå med de to sidste sætninger?
+- Han vil have mødet flyttet til et større lokale.
+- Han vil gøre grin med dem, der møder op til mødet.
++ Han vil have læserne til selv at møde op.
+- Han vil have læserne til at købe en avis igen.
+@ Der er god plads.
+
+10 text click | Klik på den sætning, hvor skribenten udtrykkeligt frikender politikerne.
+@ De havde ikke gjort noget galt

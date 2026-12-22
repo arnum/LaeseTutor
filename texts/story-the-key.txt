@@ -1,0 +1,91 @@
+title: Reservenøglen
+genre: story
+level: 3
+---
+Nøglen til fru Mørks lejlighed hang på et søm ved vores køleskab. Hun boede på tredje sal, og vi boede på anden, og aftalen var så gammel, at ingen kunne huske, hvem der havde fundet på den. "Man ved aldrig," sagde min mor.
+
+Jeg havde aldrig rørt den. Fru Mørk var en af dem, der hængte sedler op i opgangen. "Den røde cykel hører ikke til her." "Døre kan lukkes stille." Der stod aldrig navne på, men der var kun én rød cykel i opgangen, og den var min.
+
+Den torsdag var jeg alene hjemme. Klokken fire plejede der at komme musik ovenfra, klaver, altid det samme stykke. Jeg lagde først mærke til det, da den ikke kom. Ved femtiden stod avisen stadig i hendes brevsprække. Jeg gik op og ringede på. Jeg ringede på igen. Så stod jeg lidt på trappen og tænkte på alt det, hun ville skrive på en seddel, hvis jeg lukkede mig ind, og hun bare havde taget sig en lur.
+
+Jeg hentede nøglen.
+
+Hun lå på køkkengulvet med benet i en underlig vinkel. Hun var vågen. "Du tog dig god tid," sagde hun.
+
+Jeg ringede 112 og satte mig ved siden af hende, for jeg vidste ikke, hvad man ellers gør. Hun rystede, så jeg hentede tæppet fra sofaen. På klaveret stod et billede af en dreng med en cykel. Den var rød.
+
+"Min bror," sagde hun, da hun så, hvor jeg kiggede hen. "Han stillede også altid sin i vejen." Hun lukkede øjnene. "Der var brand i ejendommen. Man kunne ikke komme forbi på trappen."
+
+Jeg sagde ikke noget. Nedenunder hørte jeg redderne komme ind i opgangen og bande over noget, de stødte imod.
+
+Fem uger senere kom hun hjem med krykker. Dagen efter hang der en seddel ved postkasserne. Der stod: "Tak." Ikke andet, og ikke noget navn.
+
+Min cykel stod nede i gården.
+---
+1 find | Hvordan kan fortælleren vide, at sedlen om cyklen er rettet mod ham eller hende?
+- Fru Mørk har skrevet et navn på den.
++ Ingen andre har en cykel i den farve.
+- Fortællerens mor har sagt det.
+- Ingen andre i opgangen har en cykel.
+@ der var kun én rød cykel i opgangen, og den var min
+
+2 combine | Hvad får fortælleren til at tro, at noget er galt hos fru Mørk?
+- Hun råber om hjælp gennem gulvet.
+- Hun har ikke hængt sedler op i flere dage.
++ Hun gør ikke det, hun ellers gør hver dag.
+- Hun har spillet det samme stykke hele dagen.
+@ Klokken fire plejede der at komme musik ovenfra
+@ Ved femtiden stod avisen stadig i hendes brevsprække.
+
+3 interpret | Hvorfor tøver fortælleren på trappen?
+- Fortælleren har glemt, hvor nøglen hænger.
+- Fortælleren er bange for at se noget ubehageligt.
+- Fortælleren har lovet sin mor at blive hjemme.
++ Fortælleren er bange for skældud, hvis der intet er galt.
+@ tænkte på alt det, hun ville skrive på en seddel
+
+4 interpret | Hvordan skal man forstå fru Mørks første replik, "Du tog dig god tid"?
++ Hun lyder streng, men har ventet på hjælp.
+- Hun er vred over, at nøglen er blevet brugt.
+- Hun synes, at det er en god dag at få gæster.
+- Hun tror, at fortælleren er redderen.
+@ "Du tog dig god tid," sagde hun.
+
+5 word | Hvad betyder "en underlig vinkel" her?
+- Benet er gemt under noget.
+- Benet er strakt helt ud.
++ Benet vender forkert.
+- Benet ryster af kulde.
+@ Hun lå på køkkengulvet med benet i en underlig vinkel.
+
+6 combine | Hvad er den egentlige grund til, at fru Mørk skriver sedler om cyklen?
+- Hun kan ikke lide røde cykler.
++ Hun har oplevet, hvad det kan koste, når vejen er spærret.
+- Hun vil have, at alle i opgangen skal følge husets regler.
+- Hun falder selv over den, når hun går på trappen.
+@ "Den røde cykel hører ikke til her."
+@ Man kunne ikke komme forbi på trappen.
+
+7 interpret | Hvad er det sandsynligvis, redderne støder imod?
+- Fru Mørks avis
+- En dør, der er låst
+- Fru Mørks klaver
++ Fortællerens cykel
+@ bande over noget, de stødte imod
+
+8 word | Hvad er "en lur" her?
+- Et trick
++ En kort søvn
+- En gåtur
+- Et varmt bad
+@ hun bare havde taget sig en lur
+
+9 interpret | Hvad viser den sidste sætning i historien?
+- At fortælleren er begyndt at cykle mere
+- At fru Mørk selv har båret cyklen ned
++ At fortælleren har forstået, hvad fru Mørk mente
+- At fortælleren har fået en ny cykel i en anden farve
+@ Min cykel stod nede i gården.
+
+10 text click | Klik på den sætning, der viser, at fortælleren er holdt op med at tøve.
+@ Jeg hentede nøglen.

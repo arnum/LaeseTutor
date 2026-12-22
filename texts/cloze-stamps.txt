@@ -1,0 +1,17 @@
+title: Frimærket, der ændrede alt
+genre: cloze
+level: 3
+source: https://en.wikipedia.org/wiki/Rowland_Hill  (the receiver paid, marks on covers, most of the cost was not transport, sceptical officials)
+source: https://www.londonmuseum.org.uk/collections/london-stories/penny-post-sparked-letter-writing-revolution/  (letters more than doubled in a year)
+source: https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Denmark  (1851)
+note: the story of marks on covers may be an anecdote; the text says "man fortæller"
+---
+I begyndelsen af 1800-tallet var det dyrt at få et brev i Storbritannien. Man betalte nemlig ikke, når man sendte et brev, men når man {{fik|skrev|lukkede}} et. Prisen afhang af, hvor langt brevet havde rejst, og hvor mange ark papir der var i det. For en arbejder kunne et enkelt brev koste en stor del af en dagløn, og mange måtte derfor {{sige nej til|spørge efter|glæde sig til}} det, når postbuddet stod i døren.
+
+Folk fandt på {{snedige|dyre|kedelige}} udveje. Man fortæller, at nogle tegnede små mærker uden på brevet. Modtageren kiggede på dem, forstod, at alt var vel, og gav brevet {{tilbage|penge|et svar}} uden at have betalt noget. Postvæsenet havde haft hele arbejdet og fik {{ingenting|det dobbelte|besked}} for det.
+
+En lærer ved navn Rowland Hill regnede på sagen. Han fandt ud af, at det dyre ikke var selve {{rejsen|betalingen|prisberegningen}}, for en enkelt vogn kunne have tusindvis af breve med. Det dyre var alt besværet med at regne priser ud og kræve penge ind ved dørene. Hans forslag var enkelt: Afsenderen skulle betale på forhånd, og prisen skulle være {{den samme|højere|hemmelig}}, uanset om brevet skulle til nabobyen eller til den anden ende af landet. Som bevis skulle man klistre et lille stykke papir på brevet.
+
+Det første frimærke kom i maj 1840. Det var sort og kostede en penny. Mange embedsmænd {{tvivlede på|roste|betalte for}} idéen, for hvordan skulle man tjene penge på at sætte prisen ned? Men antallet af breve blev mere end fordoblet på et år, og efterhånden {{kopierede|glemte|forbød}} det ene land efter det andet systemet. Danmark fik sit første frimærke i 1851.
+
+Den største forandring kunne ikke ses på brevene. For første gang kunne almindelige mennesker, der boede langt fra hinanden, holde {{kontakten|vejret|takten}} ved lige.

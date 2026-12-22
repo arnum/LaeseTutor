@@ -74,9 +74,9 @@ Den aften sov Balder ikke i min seng. Han var for stor. Han sov på gulvet ved s
 @ satte mig på hug
 
 7 interpret | Hvad betyder det, at Balder slikkede hånden "som om han spurgte om lov"?
-+ At han ikke turde regne med noget
++ At han nærmede sig uden at trænge sig på
 - At han var bange for at blive slået
-- At han var vant til at få lov af sin ejer
+- At han var ivrig og svær at holde tilbage
 - At han ikke kunne lide at blive rørt ved
 @ som om han spurgte om lov
 

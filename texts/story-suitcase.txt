@@ -1,0 +1,111 @@
+title: Lejligheden på tredje
+genre: story
+level: 4
+---
+Min onkel tømmer lejligheder efter folk, der er døde uden at efterlade nogen. I vinterferien kom jeg med.
+
+"Man lærer hurtigt," sagde han på trappen. "Tre bunker. Sælges, genbrug, ud. Man åbner ikke breve, og man bruger ikke navne."
+
+Der stod Henning Bruun på døren. Onkel Per skruede skiltet af, inden vi gik ind.
+
+Lejligheden var lille og ryddelig. En kop stod med bunden i vejret på et viskestykke. Per gik i gang med køkkenet, og jeg fik soveværelset. Ved siden af sengen stod en brun kuffert.
+
+"Den er tung," råbte jeg.
+
+"Så åbn den. Det er tøj, det er altid tøj."
+
+Det var tøj. To skjorter, foldet omkring et stykke pap, så de ikke krøllede. Et par badebukser med mærket i. En portugisisk parlør med understregninger på de første tyve sider. Øverst lå en billet til Lissabon. Den var fra maj 1998.
+
+Jeg satte mig på sengen. Der var intet støv på kufferten. Der var støv på lampen og på vindueskarmen.
+
+"Nå?" sagde Per i døren.
+
+"Han tog aldrig af sted."
+
+Per kiggede på kufferten. Han kiggede længe, af en mand at være, der havde tre bunker. "Eller også kom han hjem igen," sagde han.
+
+"Med mærket i badebukserne?"
+
+Han svarede ikke. Han tog billetten, vendte den om og lagde den tilbage, præcis hvor den havde ligget. Så satte han sig også. Sengen gav sig under os.
+
+"Hvilken bunke?" spurgte jeg.
+
+Nede på gaden var der nogen, der prøvede at starte en bil. Den hostede og gik i stå, hostede og gik i stå.
+
+"Skjorterne kan sælges," sagde Per. Men han rejste sig ikke.
+
+Klokken fire bar vi det sidste ned. Kufferten stod på forsædet, og jeg sad bagi mellem to lamper. Ingen af os sagde noget om det. Ved lyskrydset lænede Per sig ind over sædet og spændte selen om den.
+
+"Henning," sagde han, som om han prøvede, hvordan det lød.
+---
+1 interpret | Hvorfor skruer Per skiltet af, inden de går ind?
+- Han vil sælge det sammen med møblerne.
+- Han er bange for, at de går ind i den forkerte lejlighed.
++ Han vil undgå at tænke på, hvem der har boet der.
+- Han har fået besked på det af familien.
+@ man bruger ikke navne
+
+2 combine | Hvad får fortælleren til at tro, at manden aldrig rejste?
+- At skjorterne var krøllede, og at kufferten var tung
++ At badebukserne ikke var brugt, og at billetten lå der endnu
+- At lejligheden var ren, og at koppen var vasket op
+- At parløren var slidt, og at lampen og vinduet var støvede
+@ Et par badebukser med mærket i.
+@ Øverst lå en billet til Lissabon.
+
+3 combine | Hvad tyder det på, at der ikke er støv på kufferten?
+- At Henning havde haft den med ude at rejse for nylig
+- At Per allerede har været der og gjort rent
+- At Henning gjorde lejligheden grundigt ren hver dag
++ At Henning blev ved med at tage sig af den
+@ Der var intet støv på kufferten.
+@ Der var støv på lampen og på vindueskarmen.
+
+4 interpret | Hvorfor siger Per: "Eller også kom han hjem igen"?
++ Han vil helst tro på en mindre trist forklaring.
+- Han ved noget om Henning, som han holder skjult.
+- Han har set på billetten, at den er blevet brugt.
+- Han vil have fortælleren til at arbejde hurtigere.
+@ "Eller også kom han hjem igen," sagde han.
+
+5 interpret | Hvad viser det, at Per lægger billetten "præcis hvor den havde ligget"?
+- At han er bange for at blive opdaget
+- At han ikke kan se, at den er noget værd
++ At den pludselig er mere end en ting, der skal væk
+- At han vil lade nogle andre tømme resten
+@ lagde den tilbage, præcis hvor den havde ligget
+
+6 interpret | Hvad har bilen på gaden til fælles med Hennings historie?
+- Den er gammel og bør smides ud.
++ Den er lige ved at komme af sted, men gør det ikke.
+- Den larmer så meget, at man ikke kan tale sammen.
+- Den tilhører en, der skal ud at rejse.
+@ Den hostede og gik i stå, hostede og gik i stå.
+
+7 word | Hvad betyder "Sengen gav sig" her?
+- Den gik i stykker.
+- Den blev givet væk.
+- Den gled hen over gulvet.
++ Den sank lidt sammen.
+@ Sengen gav sig under os.
+
+8 combine | Hvilken af sine egne regler bryder Per i den allersidste linje?
++ At man ikke skal sige, hvem de døde var
+- At man ikke skal læse de dødes breve
+- At man skal dele tingene i tre bunker
+- At man skal sælge alt det, der kan sælges
+@ man bruger ikke navne
+@ "Henning," sagde han
+
+9 interpret | Hvad viser det om Per, at han spænder selen om kufferten og derefter siger navnet?
+- At han er bange for, at den tunge kuffert vælter
++ At han nu tænker på den som et menneske
+- At han alligevel har bestemt sig for at sælge den
+- At han vil køre den hen til Hennings familie
+@ lænede Per sig ind over sædet og spændte selen om den
+
+10 text order | Sæt de fire øjeblikke i den rækkefølge, de sker.
+= Per fjerner navnet fra døren.
+= Fortælleren opdager årstallet på billetten.
+= Per sætter sig ved siden af fortælleren.
+= Per siger den dødes navn.

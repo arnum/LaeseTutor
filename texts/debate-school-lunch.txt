@@ -58,7 +58,7 @@ Jeg håber, at politikerne lytter. Giv os mad i skolen. Så skal vi nok give jer
 
 6 combine | Hvorfor er skolemad ifølge Amira mere retfærdigt for børn fra familier med lidt tid eller penge?
 + Alle får det samme, så ingen skammer sig.
-- Forældrene sparer penge til madpakker.
+- Forældrene kan selv vælge, hvad børnene skal spise.
 - Alle elever skal spise på samme tid.
 - Skolen kan selv bestemme, hvad der er sundt.
 @ Nogle familier har ikke tid eller penge til at lave en god madpakke hver dag.
@@ -83,7 +83,7 @@ Jeg håber, at politikerne lytter. Giv os mad i skolen. Så skal vi nok give jer
 + At eleverne vil lære mere
 - At eleverne vil hjælpe med at lave maden i skolen
 - At eleverne vil spise op og ikke smide mad ud
-- At eleverne vil stemme på de politikere, der lytter
+- At eleverne vil invitere politikerne til frokost
 @ Så skal vi nok give jer noget igen.
 
 10 text outside | Hvilken slags tekst er det?

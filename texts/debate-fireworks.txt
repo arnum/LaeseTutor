@@ -1,0 +1,86 @@
+title: Lad os dele raketterne
+genre: debate
+level: 3
+note: byen Østerlund og tallene for den er opfundet; meningerne er skribentens
+---
+Af Lone Frandsen, sygeplejerske
+
+Jeg elsker fyrværkeri. Det siger jeg først, fordi de fleste holder op med at læse, når en sygeplejerske skriver om nytår. Jeg har stået i haven med min far og set raketter spejle sig i sneen, og jeg får stadig en klump i halsen, når jeg hører det første brag.
+
+Men jeg har også haft vagt på skadestuen nytårsnat seksten gange. Det er ikke altid de fulde, der kommer ind. Det er pigen på ni, der stod på den anden side af vejen. Det er faren, der ville se efter, hvorfor den ikke gik af. Han havde haft briller på, men han havde taget dem af for at se bedre.
+
+Hvert år taler vi om bedre oplysning, og hvert år hænger der plakater ved kassen. Jeg har selv været med til at skrive en af dem. Jeg tror ikke længere på plakater.
+
+I stedet foreslår jeg, at vi gør, som vi gør med så meget andet i Østerlund: Vi gør det sammen. Kommunen holder ét stort fyrværkeri ved søen ved midnat, tændt af folk, der har lært det. Til gengæld holder vi op med at sælge raketter til private. Knaldperler og stjernekastere må børnene gerne beholde.
+
+"Så tager du friheden fra os," skrev en mand til mig, da jeg foreslog det sidste år. Det har han ret i. Det gør vi også, når vi forbyder folk at køre stærkt gennem byen, selv om de fleste sagtens kunne styre bilen. Spørgsmålet er ikke, om det er et indgreb, men om det er det værd.
+
+Der er noget, jeg ikke har løst. De gamle på plejehjemmet kan ikke komme ned til søen, og for nogle af dem er naboens raketter det eneste nytår, de ser. Måske kan man sætte en bus ind. Måske er det ikke godt nok. Men jeg vil hellere finde en løsning på det end sidde over for endnu en niårig og forklare, at øjet ikke kan reddes.
+---
+1 interpret | Hvorfor begynder skribenten med at sige, at hun elsker fyrværkeri?
+- For at fortælle, hvorfor hun blev sygeplejerske
+- For at få læserne til at savne deres barndom
++ For at vise, at hun ikke er imod selve festen
+- For at vise, at det var bedre at fyre af før i tiden
+@ de fleste holder op med at læse, når en sygeplejerske skriver om nytår
+
+2 find | Hvad har skribenten lært på skadestuen?
++ At også folk, der er ædru, kommer til skade
+- At næsten alle skader rammer folk, der har drukket for meget
+- At briller er nok til at undgå skader på øjnene
+- At det er værst på den anden side af byen
+@ Det er ikke altid de fulde, der kommer ind.
+
+3 combine | Hvorfor har skribenten mistet troen på plakater?
+- Hun synes, at de er for dyre at trykke.
+- Hun har aldrig set nogen læse en af dem.
+- Hun mener, at de er skrevet af de forkerte.
++ Hun ser stadig de samme skader hvert år.
+@ jeg har også haft vagt på skadestuen nytårsnat seksten gange
+@ hvert år hænger der plakater ved kassen
+
+4 combine | Hvad kan børnene ifølge forslaget gøre nytårsaften?
+- Fyre raketter af, hvis en voksen står ved siden af
++ Se raketter ved søen og selv tænde stjernekastere
+- Købe raketter, hvis de bliver fyret af ved søen
+- Se raketter ved søen, men ikke selv tænde noget
+@ Kommunen holder ét stort fyrværkeri ved søen ved midnat
+@ Knaldperler og stjernekastere må børnene gerne beholde.
+
+5 interpret | Hvordan svarer skribenten manden, der taler om frihed?
+- Hun siger, at han har misforstået forslaget.
+- Hun siger, at han kun tænker på sig selv.
++ Hun giver ham ret, men mener, at det kan være rimeligt.
+- Hun giver ham ret og laver derfor sit forslag om.
+@ Det har han ret i.
+
+6 interpret | Hvad skal sammenligningen med at køre stærkt vise?
+- At flere kommer til skade i trafikken end til nytår
+- At bilister og folk med raketter er lige uansvarlige
+- At det er sværere at styre en raket end en bil
++ At vi i forvejen accepterer regler for andres sikkerhed
+@ Det gør vi også, når vi forbyder folk at køre stærkt gennem byen
+
+7 word | Hvad er "et indgreb" her?
++ Noget, der begrænser, hvad folk må
+- Noget, en læge gør ved et øje
+- Noget, der koster kommunen penge
+- Noget, som politiet gør i en nødsituation
+@ Spørgsmålet er ikke, om det er et indgreb
+
+8 word | Hvad betyder "sætte en bus ind"?
+- Parkere en bus ved søen
+- Aflyse en bus nytårsnat
+- Betale for en ny bus
++ Lade en ekstra bus køre
+@ Måske kan man sætte en bus ind.
+
+9 interpret | Hvad viser afsnittet om de gamle på plejehjemmet?
+- At skribenten er på vej til at opgive sit forslag
++ At skribenten er ærlig om en ulempe ved sit forslag
+- At skribenten synes, at de gamle fylder for meget
+- At skribenten har talt med alle dem, der bor der
+@ Der er noget, jeg ikke har løst.
+
+10 text click | Klik på den sætning, hvor skribenten første gang siger helt konkret, hvem der skal stå for fyrværkeriet i fremtiden.
+@ Kommunen holder ét stort fyrværkeri ved søen ved midnat

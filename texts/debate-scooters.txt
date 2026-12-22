@@ -1,0 +1,85 @@
+title: Løbehjulene er ikke problemet, det er os
+genre: debate
+level: 3
+source: https://www.smithsonianmag.com/innovation/fight-scooters-common-19th-century-battle-over-bicycles-180973510/  (complaints about the first cyclists)
+note: the source on the complaints is about the USA and Britain, not Denmark
+note: byen, ulykkestallet og udlejningen er opfundet
+---
+Af Signe Bak, fysioterapeut og cyklist
+
+Så er den gal igen. "Forbyd de elektriske løbehjul!" lyder det i avisens læserbreve, hver gang nogen er snublet over ét på fortovet. Jeg forstår irritationen. I min klinik har jeg i år haft elleve patienter, der er kommet til skade på løbehjul eller på grund af dem. Jeg er altså ikke blind for, at der er noget galt.
+
+Alligevel tror jeg, at et forbud vil ramme ved siden af. Spørg de elleve, hvad der skete, og svarene peger i samme retning. To kørte sammen på ét løbehjul. En havde drukket. Tre kørte på fortovet, fordi der ikke var nogen cykelsti. Fire faldt over løbehjul, der lå og flød. Kun én af ulykkerne skyldtes, at selve løbehjulet gik i stykker.
+
+Vi har været her før. Da cyklen blev populær for omkring 130 år siden, klagede folk også over, at de nye køretøjer var farlige og i vejen. Løsningen blev ikke et forbud. Man lavede regler og med tiden cykelstier, og i dag er vi stolte af at være et land af cyklister.
+
+Derfor har jeg tre forslag. Udlejerne skal have faste pladser, hvor løbehjulene stilles, så de ikke ligger og flyder. Politiet skal give bøder efter de regler, der allerede findes, i stedet for at vi opfinder nye. Og kommunen skal bygge cykelstien på Søndergade færdig. Den har manglet de sidste 400 meter, siden min søn gik i børnehave. Han går nu i 8. klasse.
+
+Nogle vil sige, at løbehjul gør de unge dovne, og at de hellere skulle gå. Som fysioterapeut er jeg den sidste til at være imod en gåtur. Men de fleste, jeg taler med, bruger løbehjulet til at nå bussen eller toget, så familien kan nøjes med én bil eller helt undvære den. Dem skal vi ikke gøre livet sværere for.
+---
+1 find | Hvorfor nævner skribenten sine patienter?
+- For at få flere til at besøge klinikken
+- For at bevise, at løbehjul går let i stykker
++ For at vise, at hun kender til skaderne
+- For at vise, at fodgængere er de mest udsatte
+@ Jeg er altså ikke blind for, at der er noget galt.
+
+2 combine | Hvad har de fleste af ulykkerne tilfælles ifølge skribenten?
++ De skyldes måden, løbehjulene bruges på, eller vejene omkring dem.
+- De skyldes, at løbehjulene er lavet af for dårlige materialer.
+- De skyldes, at de unge, der lejer løbehjulene, er for uerfarne til at køre i trafikken.
+- De skyldes, at løbehjulene bliver efterladt på fortovet.
+@ To kørte sammen på ét løbehjul. En havde drukket.
+@ Kun én af ulykkerne skyldtes, at selve løbehjulet gik i stykker.
+
+3 word | Hvad betyder det at "ramme ved siden af"?
+- At gøre skade på andre folk
++ At gå efter det forkerte
+- At komme for sent
+- At være for strengt
+@ Alligevel tror jeg, at et forbud vil ramme ved siden af.
+
+4 interpret | Hvorfor fortæller skribenten om cyklens historie?
+- For at vise, at cykler er bedre end løbehjul
+- For at vise, at trafikken var farligere dengang
+- For at vise, at danskerne altid har taget godt imod nye ting
++ For at vise, at vi før har fundet plads til noget nyt
+@ Man lavede regler og med tiden cykelstier
+
+5 interpret | Hvad vil skribenten vise med oplysningen om, at sønnen nu går i 8. klasse?
+- At sønnen snart selv skal køre på cykelstien
+- At hun har boet i byen i mange år
++ At kommunen har været alt for længe om arbejdet
+- At børn i dag bliver hurtigt store
+@ Den har manglet de sidste 400 meter, siden min søn gik i børnehave.
+
+6 find | Hvad mener skribenten om reglerne for løbehjul?
+- De er for strenge over for de unge.
++ De er gode nok, hvis nogen blot sørger for, at de følges.
+- De skal skrives om, så de passer til i dag.
+- De bør kun gælde for udlejerne.
+@ Politiet skal give bøder efter de regler, der allerede findes
+
+7 combine | Hvilket af skribentens forslag fjerner grunden til, at tre af patienterne kørte på fortovet?
+- Faste pladser til løbehjulene
+- Flere bøder fra politiet
++ En cykelsti, der når hele vejen
+@ Tre kørte på fortovet, fordi der ikke var nogen cykelsti.
+@ kommunen skal bygge cykelstien på Søndergade færdig
+
+8 word | Hvad betyder "undvære" her?
++ Klare sig uden
+- Dele med andre
+- Få råd til
+- Køre langsomt i
+@ så familien kan nøjes med én bil eller helt undvære den
+
+9 interpret | Hvordan svarer skribenten dem, der kalder de unge dovne?
+- Hun giver dem ret og vil have flere til at gå i stedet for.
+- Hun siger, at løbehjul også er god motion.
++ Hun siger, at løbehjulet kan spare en familie for en bil.
+- Hun siger, at det ikke er deres sag.
+@ Men de fleste, jeg taler med, bruger løbehjulet til at nå bussen eller toget
+
+10 text click | Klik på den sætning, hvor skribenten første gang siger, at hun er uenig med læserbrevene.
+@ Alligevel tror jeg, at et forbud vil ramme ved siden af.

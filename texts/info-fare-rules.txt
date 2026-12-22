@@ -1,6 +1,6 @@
 title: Rejseregler: kontrol, afgift og klage
 genre: info
-level: 4
+level: 3
 source: https://www.dsb.dk/hjaelp-og-kontakt/klag-over-kontrolafgift/  (kontrolafgift 750 kr. fra 16 år, 375 kr. for børn til og med 15 år; betales inden 14 dage)
 source: https://abtm.dk/  (Ankenævnet for Bus, Tog og Metro: gebyr, som refunderes ved helt eller delvist medhold)
 note: nedsættelse til 100 kr. for glemt personligt periodekort og klagefristen på 30 dage er opfundne regionale regler (DSB har i stedet en gratis Glemt kort-ordning)
@@ -15,7 +15,7 @@ En billet er gyldig, når den dækker hele rejsen, både i tid og i antal zoner.
 
 ## Ved kontrol
 
-Kontrolløren viser altid legitimation. Du skal fremvise din billet og, hvis du rejser på rabat, dokumentation for, at du har ret til den, fx et ungdomskort. Kan du ikke fremvise gyldig billet, får du en kontrolafgift på 750 kr. Er du under 16 år, er afgiften 375 kr. Afgiften skal betales inden for 14 dage.
+Kontrolløren viser altid legitimation. Du skal fremvise din billet og, hvis du rejser med rabat, dokumentation for, at du har ret til den, fx et ungdomskort. Kan du ikke fremvise gyldig billet, får du en kontrolafgift på 750 kr. Er du under 16 år, er afgiften 375 kr. Afgiften skal betales inden for 14 dage.
 
 Har du glemt dit personlige periodekort, kan afgiften uanset din alder nedsættes til 100 kr., hvis du inden for 14 dage viser kortet i et kundecenter. Det gælder ikke for rejsekort uden personlige oplysninger.
 
@@ -44,7 +44,7 @@ Er du stadig uenig, kan du sende sagen videre til Ankenævnet for Bus, Tog og Me
 + Hun har ingen gyldig billet, fordi den skulle være aktiveret ved påstigning
 - Hun har gyldig billet, hvis købet er færdigt, før kontrolløren når hen til hende
 - Hun har gyldig billet, hvis hun kan vise, at købet er i gang
-- Hun har ingen gyldig billet, men afgiften kan nedsættes til 100 kr
+- Hun har ingen gyldig billet, men afgiften kan nedsættes til 100 kr.
 @ En mobilbillet skal være købt og aktiveret, inden du stiger på.
 @ Det er ikke nok at begynde købet, når kontrolløren nærmer sig.
 
@@ -59,7 +59,7 @@ Er du stadig uenig, kan du sende sagen videre til Ankenævnet for Bus, Tog og Me
 - 100 kr.
 + 375 kr.
 - 750 kr.
-- Den samme som for en voksen
+- Den samme som prisen for turen
 @ Har du glemt at checke ind, gælder rejsen som rejse uden billet
 @ Er du under 16 år, er afgiften 375 kr.
 
@@ -95,7 +95,7 @@ Er du stadig uenig, kan du sende sagen videre til Ankenævnet for Bus, Tog og Me
 
 10 interpret | Hvad ved man om gebyret, når man sender sagen til ankenævnet?
 - Man får det altid tilbage, når sagen er afgjort
-+ Man får det tilbage, hvis nævnet giver en ret i bare en del af sagen
++ Man får det tilbage, hvis nævnet giver klageren ret i bare en del af sagen
 - Man får det tilbage, hvis man har klaget inden for 14 dage
 - Man får det aldrig tilbage, fordi det dækker sagsbehandlingen
 @ Det koster et mindre gebyr, som du får tilbage, hvis du får helt eller delvist medhold.

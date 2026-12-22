@@ -1,0 +1,84 @@
+title: Giv dem en væg
+genre: debate
+level: 3
+note: byen Nørrevang, tallene og ordningen er opfundet
+---
+Af Karim Holst, maler og far til tre
+
+Hvert år bruger Nørrevang Kommune 900.000 kroner på at fjerne graffiti. I sidste uge så jeg to mænd med højtryksrensere gøre muren ved stationen ren. Tre dage senere var den malet til igen. Sådan har det været i de tyve år, jeg har boet her.
+
+Lad mig sige det med det samme: Det er forkert at male på andres ejendom. Jeg har selv en malerforretning, og jeg er blevet kaldt ud til en grædende butiksejer, der havde fået sin nye facade ødelagt. Hun havde ikke gjort nogen noget. Den slags skal have følger, og regningen må gerne gå til dem, der gjorde det.
+
+Men straf alene har vi prøvet, og muren ved stationen er mit bevis på, at det ikke er nok. Derfor foreslår jeg, at kommunen giver de unge en væg, hvor det er lovligt at male. Den lange mur bag den gamle svømmehal er oplagt. Den ligger centralt, ingen bor lige op ad den, og den skal alligevel rives ned om nogle år.
+
+"Så kommer der bare mere af det alle andre steder," sagde min nabo, da jeg fortalte om idéen. Det kan jeg ikke afvise. Nogle maler, netop fordi det er forbudt, og dem får vi ikke fat i med en lovlig væg. Men andre maler, fordi de gerne vil lave noget flot og have, at nogen ser det. De har i dag intet sted at gå hen. En dreng på 16 viste mig sin skitsebog forleden. Der var arbejde i den, som jeg med tredive år i faget ikke kunne gøre ham efter.
+
+Prøv det i to år. Maling og skilte koster måske 20.000 kroner. Falder regningen for rensning ikke, kan man lukke forsøget igen og sige, at min nabo havde ret. Så har vi mistet det, der svarer til godt en uges rensning.
+---
+1 find | Hvad er skribentens vigtigste forslag?
+- At kommunen skal rense murene hurtigere, end den gør i dag
+- At de unge selv skal betale for rensningen
++ At kommunen skal lade de unge male ét bestemt sted
+- At svømmehallen skal laves om til et værksted
+@ foreslår jeg, at kommunen giver de unge en væg, hvor det er lovligt at male
+
+2 interpret | Hvorfor fortæller skribenten om butiksejeren?
++ For at vise, at han tager skaden alvorligt
+- For at vise, at butikkerne burde beskytte deres facader bedre
+- For at vise, at han tjener penge på graffiti
+- For at vise, at straffene i dag er for milde
+@ Hun havde ikke gjort nogen noget.
+
+3 combine | Hvad bruger skribenten muren ved stationen til at vise?
+- At kommunens folk ikke er dygtige nok
+- At der bor for mange unge i området
+- At muren er bedre egnet til formålet end svømmehallen
++ At den nuværende indsats ikke løser problemet
+@ Tre dage senere var den malet til igen.
+@ Men straf alene har vi prøvet
+
+4 word | Hvad betyder det, at muren er "oplagt"?
+- Den er allerede malet.
++ Den passer rigtig godt.
+- Den ligger gemt væk.
+- Den er i dårlig stand.
+@ Den lange mur bag den gamle svømmehal er oplagt.
+
+5 interpret | Hvordan svarer skribenten på naboens indvending?
+- Han afviser den, fordi naboen ikke kender de unge.
+- Han lader, som om han ikke har hørt den.
++ Han medgiver, at naboen kan få ret for nogles vedkommende.
+- Han skifter mening og foreslår en anden løsning.
+@ Det kan jeg ikke afvise.
+
+6 combine | Hvem regner skribenten med, at væggen kan hjælpe?
+- Dem, der synes, at det er spændende at gøre noget ulovligt
++ Dem, der vil øve sig og vise, hvad de kan
+- Dem, der tidligere har betalt for en ødelagt facade
+- Dem, der bor tæt på den gamle svømmehal
+@ dem får vi ikke fat i med en lovlig væg
+@ Men andre maler, fordi de gerne vil lave noget flot
+
+7 interpret | Hvad vil skribenten sige med historien om skitsebogen?
+- At drengen burde arbejde i hans forretning
+- At unge i dag bruger for meget tid på at tegne
+- At drengen havde lånt idéer fra en rigtig maler
++ At der er ægte talent blandt dem, der maler
+@ Der var arbejde i den, som jeg med tredive år i faget ikke kunne gøre ham efter.
+
+8 word | Hvad betyder "forleden"?
+- For mange år siden
++ For få dage siden
+- Hver eneste dag
+- Tidligt om morgenen
+@ En dreng på 16 viste mig sin skitsebog forleden.
+
+9 find | Hvordan skal man ifølge skribenten afgøre, om forsøget er lykkedes?
++ Man skal se, om udgiften til rensning bliver mindre.
+- Man skal tælle, hvor mange unge der bruger væggen.
+- Man skal spørge naboerne, om de er tilfredse.
+- Man skal vente, til svømmehallen er revet ned.
+@ Falder regningen for rensning ikke, kan man lukke forsøget igen
+
+10 text click | Klik på den sætning, hvor skribenten sætter et beløb på sit eget forslag.
+@ Maling og skilte koster måske 20.000 kroner.

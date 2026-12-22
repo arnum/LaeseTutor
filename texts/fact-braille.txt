@@ -1,0 +1,90 @@
+title: Seks prikker under en finger
+genre: fact
+level: 3
+source: https://en.wikipedia.org/wiki/Louis_Braille  (school at ten, the raised books, the officer's code of up to 12 dots, a principal against it, adopted 1854)
+source: https://www.nationalgeographic.com/history/article/louis-braille-writing-system-creator  (the resistance to the system)
+note: that pupils used it in secret and that some feared it would isolate the blind is commonly told, but not found in a primary source; the text says "det fortælles" and "nogle mente"
+---
+Louis Braille var tre år, da han legede med et spidst stykke værktøj i sin fars værksted og ramte sit ene øje. Der gik betændelse i det, og snart var han blind på begge. Året var 1812, og familien boede i en lille by uden for Paris. De færreste ventede, at sådan en dreng nogensinde skulle lære at læse.
+
+## Bøger, der var for store
+
+Som tiårig kom han på en skole for blinde i Paris. Skolen havde faktisk bøger. Bogstaverne var de almindelige, trykt så hårdt, at de stod op fra papiret, og eleverne fulgte hvert bogstavs form med fingeren. Det gik langsomt, og bøgerne var så tunge og dyre at lave, at skolen kun havde ganske få. Skrive selv kunne eleverne slet ikke på den måde.
+
+## Et system til soldater
+
+En dag hørte eleverne om en kode af prikker, som en officer havde fundet på, for at soldater kunne læse beskeder i mørke uden at tænde lys. Louis var begejstret for idéen, men ikke for koden. Hvert tegn havde op til tolv prikker, og det var flere, end en fingerspids kan nå på én gang. Han gik i gang med at gøre den enklere, og som femtenårig havde han en løsning med højst seks prikker. Nu kunne et bogstav mærkes med en enkelt berøring, og med et lille værktøj kunne man også skrive det.
+
+## Modstand
+
+Eleverne tog straks systemet til sig. Lærerne var mere tøvende, og en senere leder af skolen ville slet ikke have, at der blev undervist i det. Nogle mente, at de blinde ville blive isoleret, hvis de brugte en skrift, som seende ikke forstod. Det fortælles, at eleverne brugte den alligevel i smug.
+
+Louis Braille døde som 43-årig i 1852. To år senere blev hans skrift officielt indført i de franske skoler for blinde, og siden har den bredt sig til hele verden. I dag kan en telefon læse højt, og nogle spørger, om prikkerne er blevet overflødige. Men den, der kun lytter, får aldrig at vide, hvordan et ord staves.
+---
+1 find | Hvad var problemet med skolens bøger, ud over at de var dyre at lave?
+- De handlede kun om ting, eleverne kendte i forvejen.
++ De var besværlige at komme igennem med fingrene.
+- De var skrevet med en kode, som kun lærerne forstod.
+- De måtte kun bruges, når en seende var til stede.
+@ Det gik langsomt
+
+2 interpret | Hvorfor var officerens kode svær at bruge for blinde elever?
+- Den var hemmelig og måtte derfor ikke bruges uden for hæren.
+- Den var lavet til at blive læst ved svagt lys.
++ Den krævede, at fingeren flyttede sig for hvert tegn.
+- Den manglede tegn for flere af alfabetets bogstaver.
+@ det var flere, end en fingerspids kan nå på én gang
+
+3 word | Hvad betyder det at gøre noget "i smug"?
+- Med stor glæde
++ Uden at nogen opdager det
+- I sin fritid
+- Hurtigt og sjusket
+@ eleverne brugte den alligevel i smug
+
+4 find | Hvorfor var nogle imod den nye skrift?
++ De frygtede, at den ville skille blinde fra andre mennesker.
+- De mente, at en elev ikke kunne finde på noget brugbart.
+- De syntes, at den var sværere at lære end de gamle bøger.
+- De var bange for, at soldaterne ville kræve den tilbage.
+@ Nogle mente, at de blinde ville blive isoleret
+
+5 combine | Hvad kunne eleverne med Brailles skrift, som de ikke kunne før?
+- Læse det samme som de seende
+- Låne bøger med hjem fra skolen
+- Tale sammen uden at blive hørt
++ Sætte deres egne tanker på papir
+@ Skrive selv kunne eleverne slet ikke på den måde.
+@ med et lille værktøj kunne man også skrive det
+
+6 combine | Hvad viser det, at skriften først blev indført officielt i 1854?
+- At den først blev god, efter at andre havde rettet den
+- At lærerne ikke kendte til den, mens Braille levede
++ At Braille aldrig nåede at se den få fuld anerkendelse
+- At de franske skoler for blinde lukkede i en periode
+@ Louis Braille døde som 43-årig i 1852.
+@ To år senere blev hans skrift officielt indført
+
+7 word | Hvad betyder "overflødige" her?
+- Alt for dyre
++ Unødvendige
+- Mere udbredte
+- Svære at finde
+@ om prikkerne er blevet overflødige
+
+8 interpret | Hvad mener forfatteren om telefoner, der læser højt?
+- De bør erstatte prikkerne, fordi de er hurtigere.
+- De er til mere skade end gavn for blinde.
+- De er endnu ikke gode nok til at udtale alle ord.
++ De kan ikke give alt det, som skriften giver.
+@ Men den, der kun lytter, får aldrig at vide, hvordan et ord staves.
+
+9 find order | Sæt begivenhederne i den rækkefølge, de skete.
+= Louis kommer på en skole for blinde.
+= Louis hører om en kode til soldater.
+= Louis finder ud af at klare sig med seks prikker.
+= En leder af skolen siger nej til skriften.
+@ Som tiårig kom han på en skole for blinde i Paris.
+
+10 text click | Klik på den sætning, der viser, hvor lidt man dengang forventede af et blindt barn.
+@ De færreste ventede, at sådan en dreng nogensinde skulle lære at læse.

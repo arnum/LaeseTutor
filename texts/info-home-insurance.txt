@@ -1,0 +1,110 @@
+title: Indboforsikring: Hvad dækker den?
+genre: info
+level: 4
+note: selskabet Fjordsikring og dets vilkår, beløb og frister er opfundet; de ligner almindelige danske vilkår, men er ikke et bestemt selskabs
+---
+Uddrag af vilkårene hos Fjordsikring
+
+## Hvem er dækket?
+
+Forsikringen dækker dig og dem, du bor sammen med, hvis de er i familie med dig. Børn, der er flyttet hjemmefra, er dækket, til de fylder 21, så længe de bor alene. En logerende er ikke dækket.
+
+## Tyveri
+
+Vi skelner mellem to slags. Ved indbrud har tyven skaffet sig adgang til en låst bolig med vold, fx ved at brække et vindue op. Her dækker vi op til 600.000 kr. Ved simpelt tyveri er der ingen tegn på indbrud, fx fordi døren ikke var låst. Her dækker vi op til 25.000 kr., men ikke penge, smykker og ure.
+
+## Uden for hjemmet
+
+Ting, du har med dig, er dækket mod tyveri, hvis du holder øje med dem, og tyveriet bliver opdaget med det samme. Har du glemt eller tabt noget, er det ikke et tyveri, og så dækker vi ikke.
+
+## Cykler
+
+En cykel er dækket med op til 5.000 kr. Det er et krav, at den var låst med en godkendt lås, og at du kan oplyse stelnummeret. Dyrere cykler kan forsikres særskilt.
+
+## Selvrisiko
+
+Af hver skade betaler du selv de første 1.000 kr. Beløbet trækker vi fra det, du ellers ville få udbetalt. Er du under 25 år, og tegner du selv forsikringen, er beløbet 2.000 kr.
+
+## Sådan gør vi skaden op
+
+Er tingen højst to år gammel, får du, hvad en tilsvarende ny koster. Er den ældre, trækker vi fra for alder. Elektronik mister 20 % af værdien for hvert år, der er gået ud over de to. Vi kan vælge at levere en ny ting i stedet for at betale.
+
+## Når skaden er sket
+
+Meld tyveri til politiet inden for 24 timer og til os hurtigst muligt. Oplyser du bevidst noget forkert, kan du miste retten til erstatning, også for den del af skaden, der er rigtig.
+---
+1 combine | Frejas søn på 20 er flyttet i lejlighed med sin kæreste. Er han dækket af Frejas forsikring?
+- Ja, for han er endnu ikke fyldt 21 år.
+- Ja, for han er i familie med Freja.
++ Nej, for han bor ikke alene.
+- Nej, for han er flyttet hjemmefra.
+@ Forsikringen dækker dig og dem, du bor sammen med
+@ er dækket, til de fylder 21, så længe de bor alene
+
+2 combine | En tyv går ind ad en ulåst dør og tager en computer til 9.000 kr. og et ur til 3.000 kr. Hvad giver selskabet erstatning for?
+- Både computeren og uret
++ Computeren, men ikke uret
+- Uret, men ikke computeren
+- Ingen af delene
+@ Ved simpelt tyveri er der ingen tegn på indbrud, fx fordi døren ikke var låst.
+@ men ikke penge, smykker og ure
+
+3 find | Hvad er afgørende for, om et tyveri er et indbrud?
+- Om tyven har taget noget, der er meget værd
+- Om der var nogen hjemme, da det skete
+- Om politiet har fundet frem til tyven
++ Om tyven har brudt sig ind i boligen
+@ har tyven skaffet sig adgang til en låst bolig med vold
+
+4 combine | Karim opdager om aftenen, at hans jakke ikke længere hænger i cafeen, hvor han lod den blive om formiddagen. Hvorfor får han ingen erstatning?
++ Han havde ikke jakken under opsyn.
+- Han havde ikke jakken låst inde.
+- Han var ikke hjemme, da det skete.
+- Han kunne ikke vise en kvittering.
+@ hvis du holder øje med dem, og tyveriet bliver opdaget med det samme
+@ Har du glemt eller tabt noget, er det ikke et tyveri
+
+5 combine | Lærke er 30 år. Hendes låste cykel til 8.000 kr. er stjålet. Den var et år gammel, og hun har stelnummeret. Hvor meget kan hun højst få udbetalt?
+- 8.000 kr.
+- 7.000 kr.
+- 5.000 kr.
++ 4.000 kr.
+@ En cykel er dækket med op til 5.000 kr.
+@ Af hver skade betaler du selv de første 1.000 kr.
+
+6 word | Hvad betyder "særskilt" her?
+- Til en lavere pris
+- Kun en gang
++ For sig selv
+- Af en ekspert
+@ Dyrere cykler kan forsikres særskilt.
+
+7 combine | En telefon, der som ny koster 5.000 kr., var tre år gammel, da den blev stjålet ved et indbrud. Ejeren er 40 år. Hvor meget kan han højst få udbetalt?
+- 5.000 kr.
+- 4.000 kr.
++ 3.000 kr.
+- 2.000 kr.
+@ Er tingen højst to år gammel, får du, hvad en tilsvarende ny koster.
+@ Elektronik mister 20 % af værdien for hvert år, der er gået ud over de to.
+@ Af hver skade betaler du selv de første 1.000 kr.
+
+8 interpret | Amir får stjålet en computer og skriver på skemaet, at der også forsvandt et kamera, som han aldrig har haft. Hvad er det værste, han risikerer?
+- At han får erstatning for computeren, men ikke for kameraet
+- At han skal betale dobbelt selvrisiko
++ At han slet ingen penge får
+- At han får en ny computer i stedet for penge
+@ kan du miste retten til erstatning, også for den del af skaden, der er rigtig
+
+9 find | Hvem betaler den højeste selvrisiko?
++ En på 22, der har sin egen forsikring
+- En på 22, der er dækket af sine forældres
+- En på 40, der har haft indbrud
+- En på 40, der har en dyr cykel
+@ Er du under 25 år, og tegner du selv forsikringen, er beløbet 2.000 kr.
+
+10 interpret | Hvad er stadig usikkert, når selskabet har godkendt en skade?
+- At tingen bliver regnet for ny, hvis den er et år gammel
+- At selvrisikoen bliver trukket fra
+- At skaden er dækket
++ At man får penge i hånden
+@ Vi kan vælge at levere en ny ting i stedet for at betale.

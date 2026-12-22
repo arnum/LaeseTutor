@@ -2,7 +2,7 @@ title: Første arbejdsdag
 genre: story
 level: 2
 ---
-Vækkeuret ringede klokken 5.15. Det var første gang i mit liv, jeg havde stået op, før det var lyst, uden at skulle med et fly. Jeg havde fået job som avisbud, og i dag var min første tur.
+Vækkeuret ringede klokken 5.15. Det var første gang i mit liv, jeg var stået op, før klokken seks, uden at skulle med et fly. Jeg havde fået job som avisbud, og i dag var min første tur.
 
 Bundtet af aviser lå på trappen, da jeg kom ud. De var tungere, end jeg havde regnet med, og der var flere af dem. På sedlen stod der 63 adresser. Jeg læssede dem i cykeltaskerne og kørte af sted ud i det grå mørke.
 
@@ -14,13 +14,13 @@ Ved det sidste hus stod en gammel mand ude i sin indkørsel i morgenkåbe. Han s
 
 – Ja. Undskyld, at den er sen.
 
-– Den forrige kom altid kvart over seks, sagde han. Jeg står her hver morgen og venter. Det er det første, jeg taler med nogen om hele dagen.
+– Den forrige kom altid kvart over seks, sagde han. Jeg står her hver morgen og venter. Du er tit den eneste, jeg taler med hele dagen.
 
 Han tog avisen og nikkede.
 
 – Vi ses i morgen, sagde han.
 
-Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og jeg var mere træt, end jeg nogensinde havde været efter en skoledag. Men hele vejen hjem tænkte jeg på manden i morgenkåben, og på at jeg næste gang skulle være der kvart over seks.
+Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og jeg var mere træt, end jeg nogensinde havde været efter en skoledag. Men hele vejen hjem tænkte jeg på manden i morgenkåben og på, at jeg næste gang skulle være der kvart over seks.
 ---
 1 find | Hvornår ringede vækkeuret?
 + Klokken 5.15
@@ -53,7 +53,7 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 5 find | Hvad forventede fortælleren, da den gamle mand kiggede på sit ur?
 + At han ville skælde ud
 - At han ville klage til avisen
-- At han ville spørge efter den gamle avisbud
+- At han ville spørge efter det gamle avisbud
 - At han ville sige, at avisen var våd
 @ jeg ventede, at han ville skælde ud
 
@@ -69,7 +69,7 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 - Han vil have avisen, før han går på arbejde.
 - Han er bange for, at avisen bliver stjålet.
 - Han er vred over, at avisen altid kommer sent.
-@ Det er det første, jeg taler med nogen om hele dagen.
+@ Du er tit den eneste, jeg taler med hele dagen.
 
 8 find | Hvor meget tjente fortælleren den første dag?
 - 63 kroner
@@ -88,6 +88,6 @@ Jeg cyklede hjem med tomme tasker og våde sko. Jeg havde tjent 85 kroner, og je
 
 10 text | Hvad handler fortællingen især om?
 + At et lille job kan betyde meget for en anden
-- At det første job er hårdere, end man regner med
+- At man skal vente med at få et job, til man er voksen
 - At man skal komme til tiden, når man har et job
 - At man lærer meget af at tjene sine egne penge

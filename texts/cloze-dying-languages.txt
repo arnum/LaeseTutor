@@ -1,13 +1,13 @@
 title: Sprog, der forsvinder
 genre: cloze
-level: 4
+level: 3
 source: https://www.ethnologue.com/insights/how-many-languages/  (ca. 7.000 sprog; få store sprog tales af over halvdelen)
 source: https://www.gov.wales/welsh-language-population-characteristics-census-2021-html  (walisisk blandt børn faldt 2011-2021, men er steget siden 1980'erne)
 note: 'op mod halvdelen kan være forsvundet i dette århundrede': UNESCO-vurdering, ikke slået op
 ---
 I dag tales der omkring 7.000 sprog i verden, men de er langt fra ligeligt fordelt. Mere end halvdelen af jordens befolkning har et af blot et par dusin store sprog som modersmål, mens tusindvis af små sprog kun tales af nogle få hundrede eller tusinde mennesker. Mange af disse små sprog er truede, og sprogforskere vurderer, at op mod halvdelen kan være {{forsvundet|opdaget|udbredt}} inden udgangen af dette århundrede.
 
-Et sprog dør sjældent pludseligt. Det sker typisk over nogle få generationer. Forældrene taler stadig det gamle sprog med hinanden, men med børnene vælger de det sprog, der giver adgang til uddannelse og arbejde. Børnene {{forstår|taler|hader}} måske det gamle sprog, men svarer på det nye, og deres egne børn lærer det slet ikke. Når den sidste ældre taler er død, er sproget {{tabt|reddet|lært}}, selv om der måske findes optagelser og ordbøger.
+Et sprog dør sjældent pludseligt. Det sker typisk over nogle få generationer. Forældrene taler stadig det gamle sprog med hinanden, men med børnene vælger de det sprog, der giver adgang til uddannelse og arbejde. Børnene {{forstår|taler|hader}} måske det gamle sprog, når de hører det, men svarer på det nye, og deres egne børn lærer det slet ikke. Når den sidste ældre taler er død, er sproget {{tabt|reddet|lært}}, selv om der måske findes optagelser og ordbøger.
 
 Det kan virke som en naturlig udvikling, men tabet er større, end det ser ud. Et sprog er ikke bare et sæt ord for de samme ting. Det rummer viden om planter, vejr og landskaber, som de, der talte det, har {{opbygget|glemt|købt}} gennem århundreder, og som ofte ikke findes nogen andre steder. Nogle sprog har fx mange ord for forskellige slags is eller sne, fordi forskellen kan være livsvigtig for den, der skal færdes på den.
 
@@ -15,6 +15,6 @@ Flere steder forsøger man at vende udviklingen. På Hawaii og i Wales er der op
 
 Det afgørende er derfor ikke, om sproget bliver optaget og gemt i et arkiv, men om {{børnene|de ældre|forskerne}} bruger det. Et sprog, der kun findes på bånd, kan studeres, men det kan ikke længere {{leve|lyde|studeres}}.
 
-Spørgsmålet er i sidste ende, hvem der bestemmer, hvilke sprog der er værd at bevare. For de små samfund er svaret ofte enkelt: Det er deres eget sprog, og med det {{forsvinder|begynder|vokser}} en del af, hvem de er.
+Spørgsmålet er i sidste ende, hvem der bestemmer, hvilke sprog der er værd at bevare. For de små samfund er svaret ofte enkelt: Det er deres eget sprog, og mister de det, {{forsvinder|begynder|vokser}} en del af, hvem de er.
 
 Det er også derfor, sprogforskere taler om, at verdens sproglige mangfoldighed er lige så {{sårbar|robust|ligegyldig}} som den biologiske.

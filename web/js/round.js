@@ -26,12 +26,13 @@ const firstQuestion = (t, r = REC.cur) => (askedQs(t, r)[0] ?? -1);
 const nextQuestion = (t, i, r = REC.cur) => (askedQs(t, r).find((j) => j > i) ?? -1);
 const gapCount = (t) => t.qs.filter((q) => q.kind === "gap").length;
 
-// A new round on the next text (or the text given)
+// A new round on the next text (or the text given). A cloze text is answered while it is read, so there is no overview
+// to get first: with Overblik it is read as Normal.
 function roundNew(variant, textId) {
   const S = settings();
   const pick = textId ? { text: TX.get(textId), fresh: !TX.seen().has(textId) } : TX.next(S.filter);
   if (!pick || !pick.text) return false;
-  REC.start(pick.text, variant, pick.fresh);
+  REC.start(pick.text, variant === "skim" && pick.text.genre === "cloze" ? "normal" : variant, pick.fresh);
   RS = null;
   go("#round");
   return true;
@@ -48,13 +49,14 @@ function roundOpen() {
   }
   // where the round is, from its events
   let phase = "read",
-    qi = firstQuestion(t);
+    qi = firstQuestion(t),
+    list = false; // the overview
   for (const [, c, i] of r.ev) {
     if (c === "qlist" || c === "read" || c === "qs") phase = c;
-    if (c === "n") qi = nextQuestion(t, i, r);
-    if (c === "q" && phase === "qs" && t.qs[i].kind !== "gap") qi = i; // the questions may be taken in any order
+    if (c === "ov") list = true;
+    if (c === "q" && phase === "qs" && t.qs[i].kind !== "gap") (qi = i), (list = false); // taken in any order
   }
-  RS = { t, phase, qi, list: false, picks: [], showText: false, lay: layoutNow(), timers: [] };
+  RS = { t, phase, qi, list, picks: [], showText: false, lay: layoutNow(), timers: [] };
   const a = r.ans[qi];
   if (Array.isArray(a)) RS.picks = a.slice();
   roundFrame();
@@ -187,14 +189,11 @@ function questionShow() {
   const list = askedQs(t, r),
     k = list.indexOf(i) + 1;
   // the order on screen is kept with the record, so it is the same after a reload
-  if (q.kind === "mc" || q.kind === "order") {
-    if (!r.ord[i]) r.ord[i] = shuffled(q.kind === "mc" ? q.opts.length : q.items.length);
-    const lastQ = r.ev.filter((e) => e[1] === "q").pop();
-    if (!lastQ || lastQ[2] !== i) REC.ev("q", i, r.ord[i]);
-  } else {
-    const lastQ = r.ev.filter((e) => e[1] === "q").pop();
-    if (!lastQ || lastQ[2] !== i) REC.ev("q", i);
-  }
+  const options = q.opts || q.items;
+  if (options && !r.ord[i]) r.ord[i] = shuffled(options.length);
+  // shown now, unless it already was (drawn again after a tap or a reload)
+  const at = r.ev.filter((e) => e[1] === "q" || e[1] === "n" || e[1] === "ov").pop();
+  if (!at || at[1] !== "q" || at[2] !== i) REC.ev("q", i, ...(options ? [r.ord[i]] : []));
   let body = "";
   if (q.kind === "mc")
     body = `<div class="opts">${r.ord[i]

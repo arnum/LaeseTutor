@@ -1,0 +1,16 @@
+title: Kunsten at kede sig
+genre: cloze
+level: 3
+source: https://www.bps.org.uk/research-digest/it-darkness-within-some-people-would-rather-shock-themselves-electricity-spend-time  (the shock study, 12 of 18 men, 6 of 24 women)
+source: https://bps.org.uk/psychologist/exciting-side-boredom  (telephone book and plastic cups)
+note: the shock study is small, and others read it differently: https://www.frontiersin.org/articles/10.3389/fpsyg.2014.01427
+---
+Hvor længe kan du sidde alene i et tomt rum uden telefon, bog eller musik? I 2014 bad en gruppe amerikanske forskere nogle studerende om at gøre det i op til et kvarter. De skulle bare {{tænke|læse|snakke}}. De fleste syntes ikke om det. I et af forsøgene var der dog én ting i rummet: en knap, som gav et lille, ubehageligt elektrisk stød. Deltagerne havde prøvet det på forhånd, og de fleste sagde, at de ville betale for at {{slippe for|få|forstå}} det igen. Alligevel trykkede to ud af tre af mændene i den gruppe og hver fjerde af kvinderne på knappen, mens de sad der. Noget ubehageligt var åbenbart {{bedre|værre|dyrere}} end ingenting.
+
+Kedsomhed har altså et dårligt ry. Men hvad er den {{til for|lavet af|bange for}}? Nogle forskere sammenligner den med sult. Sult er ikke rar, men den får os til at finde mad. På samme måde kan kedsomhed være et signal om, at det, vi er i gang med, ikke giver {{mening|støj|penge}}, og at vi bør finde på noget andet.
+
+Et andet forsøg peger i samme retning. En gruppe fik til opgave at skrive af fra en telefonbog, mens en anden gruppe slap. Bagefter skulle alle finde på så mange måder som muligt at bruge et plastikkrus på. De, der havde {{kedet sig|hvilet sig|moret sig}}, fik flest idéer. Forklaringen kan være, at tankerne begynder at vandre, når hænderne laver noget {{ensformigt|svært|nyt}}.
+
+Det betyder ikke, at al kedsomhed er sund. Mennesker, der keder sig hele tiden, har det i gennemsnit dårligere end andre. Det er heller ikke bevist, at man bliver {{kreativ|ensom|syg}} af en kedelig eftermiddag. Et enkelt forsøg med plastikkrus er ikke nok til at {{afgøre|stille|glemme}} det spørgsmål.
+
+Men måske er der grund til at tænke over, hvad der sker, når vi aldrig når at kede os. Med telefonen i lommen kan vi fjerne følelsen, få sekunder efter at den er {{opstået|forsvundet|husket}}. Det svarer til at spise en småkage, hver gang man er en lille smule sulten: Man bliver aldrig rigtig {{sulten|træt|syg}}, og man får heller aldrig lavet et ordentligt måltid.

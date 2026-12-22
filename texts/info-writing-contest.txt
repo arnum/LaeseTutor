@@ -1,0 +1,101 @@
+title: Novellekonkurrencen Natlampen
+genre: info
+level: 4
+note: konkurrencen, forlaget Kvist og alle betingelser er opfundet
+---
+Forlaget Kvist indbyder alle mellem 14 og 19 år til at skrive en novelle. De ti bedste bliver trykt i en bog, og vinderen får 10.000 kr. og en dag sammen med en forfatter.
+
+## Opgaven
+
+I år er temaet "Det, ingen sagde". Du bestemmer selv, om du tager det bogstaveligt. Novellen må højst fylde 6.000 tegn med mellemrum. Er den længere, bliver den ikke læst, uanset hvor god den er. Der er ingen nedre grænse. Sidste år vandt en tekst på under en side.
+
+## Krav
+
+- Du skal have skrevet teksten selv. Du må gerne få råd af en lærer eller en ven, men ordene skal være dine.
+- Teksten må ikke være trykt før. Har du lagt den på din egen blog, er det i orden.
+- Skriv ikke dit navn i selve teksten. Skriv det kun i formularen. Dommerne skal ikke vide, hvem du er, før de er færdige.
+- Du må sende én novelle. Sender du flere, er det kun den første, der tæller, også hvis den er for lang.
+
+Du skal sende teksten senest den 1. marts. Er du under 18, skal en forælder også godkende betingelserne.
+
+## Hvem ejer teksten?
+
+Det gør du. Bliver den trykt i bogen, har vi ret til at bruge den der og på vores hjemmeside i to år. Imens må du gerne læse den op, men ikke udgive den andre steder. Bagefter kan du gøre, hvad du vil. Kommer du ikke med i bogen, har vi ingen rettigheder til den.
+
+## Sådan dømmer vi
+
+Tre dommere læser hver for sig alle de tekster, der opfylder kravene. De leder ikke efter fejlfrit dansk. Stavefejl kan rettes på en eftermiddag, men en stemme kan ikke lånes. De bliver sjældent enige, og så taler de sammen, til de er det. Hvad de sagde, kan ikke skrives ned til hver enkelt af de omkring 800, der sender noget ind, så vi giver ingen begrundelse. At komme med blandt de ti er svært, og ikke at gøre det siger ikke ret meget om, hvor god din novelle er.
+---
+1 combine | Freja sender først en novelle på 7.200 tegn og dagen efter en på 3.000 tegn. Hvad sker der?
+- Kun den korte bliver læst.
+- Kun den lange bliver læst.
+- Begge bliver læst, og den bedste tæller.
++ Ingen af dem bliver læst.
+@ Er den længere, bliver den ikke læst, uanset hvor god den er.
+@ Sender du flere, er det kun den første, der tæller, også hvis den er for lang.
+
+2 combine | Hvilken tekst må deltage?
++ En, som man selv har vist frem på nettet
+- En, som har været trykt i en lokal avis
+- En, som to venner har skrevet sammen
+- En, som har navnet stående på side et
+@ Du skal have skrevet teksten selv.
+@ Har du lagt den på din egen blog, er det i orden.
+
+3 word | Hvad betyder det at tage temaet "bogstaveligt"?
+- At bruge det som novellens titel
++ At skrive om præcis det, ordene siger
+- At skrive det med store bogstaver øverst
+- At vende det om til det modsatte
+@ Du bestemmer selv, om du tager det bogstaveligt.
+
+4 interpret | Hvorfor må navnet ikke stå i teksten?
+- Så ingen kan stjæle den, før bogen er trykt
+- Så forældre til unge under 18 kan godkende den
++ Så teksten bliver bedømt uden fordomme
+- Så forlaget kan bruge den uden at spørge forfatteren om lov
+@ Dommerne skal ikke vide, hvem du er, før de er færdige.
+
+5 combine | Yusuf er med i bogen. Et halvt år senere vil et blad gerne trykke hans novelle. Hvad gælder?
+- Han må gerne, for han ejer selv teksten.
+- Han må gerne, hvis bladet nævner forlaget.
+- Han må ikke, for forlaget ejer nu teksten.
++ Han må ikke endnu, men han må senere.
+@ har vi ret til at bruge den der og på vores hjemmeside i to år
+@ Imens må du gerne læse den op, men ikke udgive den andre steder.
+
+6 interpret | Hvad menes der med "en stemme kan ikke lånes"?
+- At man skal læse sin egen tekst højt
++ At man selv skal have en særlig måde at skrive på
+- At man ikke må få hjælp af andre til at rette sin tekst
+- At man ikke må skrive om andre menneskers liv
+@ Stavefejl kan rettes på en eftermiddag, men en stemme kan ikke lånes.
+
+7 find | Hvorfor får deltagerne ikke at vide, hvorfor de ikke kom med?
++ Dommerne kan ikke nå at skrive en forklaring til så mange.
+- Dommerne har ikke læst alle teksterne til ende.
+- Dommerne er bange for at gøre nogen kede af det.
+- Dommernes navne skal holdes hemmelige for deltagerne.
+@ Hvad de sagde, kan ikke skrives ned til hver enkelt af de omkring 800
+
+8 combine | Hvad er forskellen på, hvordan forlaget ser på stavefejl og på for mange tegn?
+- Stavefejl er værst, for de viser, at man har sjusket.
++ Stavefejl kan man leve med, men længden er afgørende.
+- Stavefejl bliver rettet, og lange tekster bliver forkortet.
+- Stavefejl og længde betyder begge to lidt, hvis teksten er god.
+@ De leder ikke efter fejlfrit dansk.
+@ Er den længere, bliver den ikke læst, uanset hvor god den er.
+
+9 interpret | Hvad er den sidste sætning beregnet på?
+- At få dem, der er i tvivl, til at lade være med at deltage
+- At forklare, hvordan dommerne vælger
+- At få flere til at købe den færdige bog
++ At få dem, der ikke bliver valgt, til ikke at miste modet
+@ ikke at gøre det siger ikke ret meget om, hvor god din novelle er
+
+10 text | Hvad er afsnittet "Hvem ejer teksten?" til for?
+- At advare om, at forlaget overtager alle indsendte tekster
++ At fortælle, hvad begge parter må gøre med teksten
+- At vise, hvordan man beskytter sin blog
+- At forklare, hvorfor vinderen får penge
+@ Kommer du ikke med i bogen, har vi ingen rettigheder til den.

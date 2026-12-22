@@ -1,0 +1,86 @@
+title: Øen, der ikke gik under
+genre: fact
+level: 4
+source: https://www.ku.dk/news/all-news/paaskeoeens-legendariske-kollaps-skete-aldrig  (the 2024 DNA study: 15 persons, no collapse in the 1600s, growth until the 1860s, a third abducted)
+source: https://www.discoverwildlife.com/animal-facts/environment/polynesian-rat-easter-island  (rats, gnawed palm nuts, burning for fields)
+source: https://www.history.com/articles/easter-island  (1722, slave raids, smallpox, 111 people in 1877)
+note: how much the rats mattered is disputed between researchers; the text only says they may have hindered regrowth
+---
+Få steder er blevet brugt så ofte som advarsel som Påskeøen, eller Rapa Nui, som den hedder på øens eget sprog. Fortællingen lyder sådan: Et lille folk i Stillehavet fældede alle deres træer, blandt andet for at flytte enorme stenstatuer. Jorden blev dårlig, maden slap op, der udbrød krig, og befolkningen styrtdykkede, længe før de første europæere kom i 1722. Moralen er let at få øje på. Øen er Jorden, og de er os.
+
+Dele af fortællingen er rigtige. Undersøgelser af gammelt pollen viser, at øen engang var dækket af palmer, og at de forsvandt efter menneskenes ankomst. Men hvorfor de forsvandt, er mindre klart. Folk fældede og brændte skov for at kunne dyrke jorden. De havde dog også, med vilje eller ej, bragt rotter med sig, og på mange af de palmenødder, der er fundet, sidder der mærker efter rottetænder. Skoven kan altså have haft svært ved at vokse op igen, uanset hvor mange træer der blev fældet.
+
+Og selve sammenbruddet? I 2024 offentliggjorde en international gruppe forskere en undersøgelse af arvemateriale fra 15 personer, der levede på øen mellem omkring 1670 og 1950. Hvis en befolkning på et tidspunkt er skrumpet voldsomt ind, kan det ses i efterkommernes gener, fordi de ligner hinanden mere. Sådan et spor fandt forskerne ikke fra 1600-tallet. Tallene tyder på, at befolkningen var lille, men voksede støt helt frem til 1860'erne.
+
+Da kom katastrofen. Slavehandlere fra Peru bortførte omkring en tredjedel af indbyggerne, og de få, der vendte hjem, bragte sygdommen kopper med sig. I 1877 var der godt hundrede mennesker tilbage.
+
+Femten personer er ikke mange, og nye fund kan ændre billedet. Men måske er det værd at spørge, hvorfor den gamle fortælling har været så let at tro på. Den gav et folk skylden for dets egen undergang, og den gav os en god historie om os selv.
+---
+1 text | Hvad gør det første afsnit i teksten?
+- Det beskriver, hvad forskerne i dag er enige om at mene.
+- Det forklarer, hvorfor øen fik to navne.
++ Det gengiver den udlægning, som teksten vil undersøge.
+- Det opfordrer læseren til at passe bedre på naturen.
+@ Fortællingen lyder sådan
+
+2 interpret | Hvad menes der med "Øen er Jorden, og de er os"?
+- At øens folk stammer fra det samme sted som alle andre folk
++ At historien bruges til at advare om vores egen fremtid
+- At øen er lige så frugtbar som resten af Jorden
+- At vi alle bærer et ansvar for det, der skete på øen
+@ Øen er Jorden, og de er os.
+
+3 combine | Hvad fortæller mærkerne på palmenødderne om den gamle fortælling?
++ At fældning måske ikke er hele forklaringen på skovens forsvinden
+- At øen aldrig har haft en skov, sådan som man ellers har troet
+- At folket var nødt til at spise nødderne, fordi maden var ved at slippe op
+- At rotterne først kom til øen sammen med europæerne i 1722
+@ Et lille folk i Stillehavet fældede alle deres træer
+@ på mange af de palmenødder, der er fundet, sidder der mærker efter rottetænder
+
+4 find | Hvordan kan gener afsløre, at en befolkning engang er blevet meget mindre?
+- Generne viser, hvilke sygdomme folk har haft.
+- Generne viser, hvornår folk er flyttet.
+- Generne ændrer sig hurtigere hos små folk.
++ Generne varierer mindre fra person til person.
+@ fordi de ligner hinanden mere
+
+5 combine | Hvilken del af den gamle fortælling taler undersøgelsen fra 2024 imod?
+- At øen havde palmer, før der kom mennesker
++ At antallet af indbyggere faldt brat før 1722
+- At statuerne blev flyttet ved hjælp af træstammer
+- At der boede forholdsvis få mennesker på øen
+@ befolkningen styrtdykkede, længe før de første europæere kom i 1722
+@ Sådan et spor fandt forskerne ikke fra 1600-tallet.
+
+6 word | Hvad betyder "støt" her?
+- Meget hurtigt
+- Kun en smule
++ Jævnt og roligt
+- Med hjælp udefra
+@ men voksede støt helt frem til 1860'erne
+
+7 interpret | Hvilken af disse påstande er teksten mest sikker på?
+- At rotterne var skyld i, at skoven forsvandt
+- At befolkningen voksede helt frem til 1860'erne
++ At øen mistede sine palmer, efter at den blev beboet
+- At skoven forsvandt, fordi statuerne skulle flyttes
+@ Undersøgelser af gammelt pollen viser
+
+8 find | Hvad var ifølge teksten den største ulykke for øens folk?
+- At de fældede skoven og derved kom til at mangle føde
++ At fremmede slæbte folk væk, og en sygdom fulgte efter
+- At de første europæere gik i land på øen i 1722
+- At jorden blev dårlig, maden slap op, og der udbrød krig
+@ Slavehandlere fra Peru bortførte omkring en tredjedel af indbyggerne
+@ bragte sygdommen kopper med sig
+
+9 interpret | Hvorfor var den gamle fortælling ifølge forfatteren "så let at tro på"?
+- Den var skrevet af kendte forskere.
+- Den byggede på gammelt pollen og mærker efter rotter.
+- Den var den eneste, øens folk selv fortalte.
++ Den passede til noget, vi gerne ville sige.
+@ den gav os en god historie om os selv
+
+10 text click | Klik på den sætning, der viser, at teksten nu går fra skoven til befolkningen.
+@ Og selve sammenbruddet?

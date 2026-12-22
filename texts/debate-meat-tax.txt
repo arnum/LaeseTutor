@@ -1,15 +1,15 @@
 title: En afgift på kød er den ærligste pris
 genre: debate
-level: 4
+level: 3
 source: https://ourworldindata.org/food-choice-vs-eating-local  (oksekød udleder mange gange mere end kylling, kylling mere end bønner)
 source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10589082/  (Klenert m.fl. 2023: en lige stor check pr. person gør en kødafgift progressiv; momsnedsættelse på frugt og grønt opvejer den ikke helt)
-note: Danmark har afgifter på tobak og chokolade-/sukkervarer; Grøn trepart (2024) indfører en CO2-afgift på landbrugets produktion fra 2030, ikke en forbrugsafgift på kød
+note: Danmark har afgifter på tobak og alkohol; Grøn trepart (2024) indfører en CO2-afgift på landbrugets produktion fra 2030, ikke en forbrugsafgift på kød
 ---
 Af Ida Holm, gymnasieelev
 
 Når jeg køber en pakke hakket oksekød, betaler jeg for kødet, emballagen og butikkens avance. Jeg betaler ikke for den udledning af drivhusgasser, som produktionen har forårsaget, selv om den regning før eller siden skal betales af nogen. Det er i bund og grund urimeligt, og derfor bør Danmark indføre en klimaafgift på kød, der er differentieret efter, hvor meget de enkelte varer belaster klimaet.
 
-Argumentet er ikke, at kød er forkert at spise. Argumentet er, at prisen lyver. Oksekød udleder mange gange mere end kylling, og kylling mere end bønner, men det kan man ikke se på prisskiltet. Så længe skadelige varer er kunstigt billige, er det urealistisk at forvente, at forbrugerne af egen drift vælger anderledes. Vi har allerede afgifter på tobak og sukker af samme grund, og ingen kalder dem et forbud.
+Argumentet er ikke, at kød er forkert at spise. Argumentet er, at prisen lyver. Oksekød udleder mange gange mere end kylling, og kylling mere end bønner, men det kan man ikke se på prisskiltet. Så længe skadelige varer er kunstigt billige, er det urealistisk at forvente, at forbrugerne af egen drift vælger anderledes. Vi har allerede afgifter på tobak og alkohol af samme grund, og ingen kalder dem et forbud.
 
 Den mest udbredte indvending er, at afgiften rammer socialt skævt. En familie med et stramt budget mærker en dyrere kødpakke langt mere end en familie med god økonomi. Indvendingen er berettiget, men den er et argument for at indrette afgiften klogt, ikke for at undlade den. Provenuet kan bruges til at gøre frugt og grønt billigere eller sendes tilbage som en grøn check med samme beløb til hver indbygger. Med checken vil familier med lave indkomster i gennemsnit få flere penge mellem hænderne, end afgiften koster dem.
 
@@ -39,12 +39,12 @@ Vi kan blive ved med at lade, som om klimaregningen ikke eksisterer. Eller vi ka
 @ Argumentet er, at prisen lyver.
 @ men det kan man ikke se på prisskiltet
 
-4 interpret | Hvilken indvending vil Ida afvise på forhånd, når hun nævner afgifterne på tobak og sukker?
+4 interpret | Hvilken indvending vil Ida afvise på forhånd, når hun nævner afgifterne på tobak og alkohol?
 - At afgiften ikke vil ændre folks vaner
 + At en kødafgift i virkeligheden er et forbud
 - At staten bare vil have flere penge
 - At afgiften rammer familier med stramt budget hårdest
-@ Vi har allerede afgifter på tobak og sukker af samme grund, og ingen kalder dem et forbud.
+@ Vi har allerede afgifter på tobak og alkohol af samme grund, og ingen kalder dem et forbud.
 
 5 find | Hvad er ifølge Ida den mest udbredte indvending?
 - At landbruget vil miste arbejdspladser
@@ -68,7 +68,7 @@ Vi kan blive ved med at lade, som om klimaregningen ikke eksisterer. Eller vi ka
 @ Provenuet kan bruges til
 
 8 interpret | Hvordan bruger Ida indvendingen om social skævhed?
-+ Hun giver den ret, men vender den til et argument for en klog afgift.
++ Hun giver den ret, men mener, at pengene fra afgiften kan rette op på det.
 - Hun afviser den som forkert.
 - Hun mener, at den er vigtigere end klimaet.
 - Hun foreslår, at afgiften kun skal gælde de rigeste.
@@ -82,9 +82,9 @@ Vi kan blive ved med at lade, som om klimaregningen ikke eksisterer. Eller vi ka
 @ Andre frygter for landbruget.
 @ Det er en usikker fremtid, der skader erhvervet, ikke en klar plan.
 
-10 text | Hvordan hænger sidste afsnit sammen med påstanden i afsnit 2 om, at "prisen lyver"?
+10 text | Hvordan hænger sidste afsnit sammen med påstanden om, at "prisen lyver"?
 - Det indrømmer, at prisen kun lyver om oksekød.
-- Det gentager indvendingerne fra afsnit 3 og 4.
+- Det gentager indvendingerne om skævhed og landbrug.
 + Det samler op ved at kræve en pris, der er ærlig om klimaet.
 - Det tilføjer et nyt argument om landbruget.
 @ Eller vi kan lade prisen fortælle sandheden

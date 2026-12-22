@@ -1,0 +1,98 @@
+title: Før du køber billet til Kedelhallen
+genre: info
+level: 3
+note: spillestedet Kedelhallen og alle dets regler og priser er opfundet
+---
+Kedelhallen er et spillested med plads til 900. Her er svar på det, vi oftest bliver spurgt om.
+
+## Hvor gammel skal man være?
+
+Til de fleste koncerter er aldersgrænsen 15 år. Er du mellem 12 og 14, kan du komme ind sammen med en, der er fyldt 18, og som bliver, til koncerten er slut. Koncerter, der er mærket "Sen", begynder efter klokken 22 og er kun for dem, der er fyldt 18. Her gælder der ingen undtagelser. Tag altid billed-id med. Et foto af det på telefonen er ikke nok.
+
+## Kan jeg få pengene tilbage?
+
+Nej, ikke fordi du er blevet syg eller har fået andre planer. Bliver koncerten aflyst, får du automatisk hele beløbet, også gebyret. Bliver den flyttet til en anden dag, gælder din billet den nye dag. Passer den ikke, kan du få pengene igen, hvis du skriver til os senest 14 dage efter, at vi har meldt den nye dato ud.
+
+## Må jeg sælge min billet videre?
+
+Ja, men kun gennem vores egen byttebørs på hjemmesiden, og ikke for mere, end du selv gav. Køberen får en ny billet med sit eget navn, og din gamle holder op med at virke. Køb aldrig en billet af en fremmed på sociale medier. Hver uge må vi afvise folk i døren, som har betalt for den samme billet som tre andre.
+
+## Hvad må jeg tage med?
+
+Små tasker er i orden. Tasker, der er større end et A4-ark, skal i garderoben. Den koster 30 kroner. Drikkevarer må du ikke have med, men du kan få gratis vand i baren. Du må gerne filme med telefonen, men ikke med kamera, og aldrig med lys.
+
+## Skal jeg have ørepropper på?
+
+Det bestemmer du selv, men vi anbefaler det. Du kan få et par gratis i garderoben, også selv om du ikke har noget at hænge op. En hyletone i ørerne dagen efter er et tegn på, at det var for højt. Som regel går den væk. En dag gør den det måske ikke.
+---
+1 combine | Oskar er 14 år og vil høre en koncert, der er mærket "Sen", sammen med sin far. Hvad gælder?
+- Han kan komme ind, hvis hans far bliver hele aftenen.
+- Han kan komme ind, hvis han har billed-id med.
++ Han kan ikke komme ind, selv om hans far er med.
+- Han kan ikke komme ind, før koncerten har varet lidt.
+@ kan du komme ind sammen med en, der er fyldt 18
+@ er kun for dem, der er fyldt 18. Her gælder der ingen undtagelser
+
+2 find | Hvornår får man sine penge tilbage uden selv at gøre noget?
+- Når man er blevet syg på dagen
++ Når koncerten slet ikke bliver til noget
+- Når koncerten bliver flyttet til en ny dato
+- Når man har solgt billetten videre
+@ får du automatisk hele beløbet, også gebyret
+
+3 combine | Det er i dag blevet meldt ud, at en koncert flytter fra maj til juni. Nora kan ikke i juni. Hvad er sandt?
++ Hun kan vælge mellem at få pengene igen og at sælge billetten.
+- Hun kan kun sælge billetten, for koncerten er ikke aflyst.
+- Hun kan ikke gøre noget, for hun har fået andre planer.
+- Hun får pengene igen, uanset hvornår hun skriver.
+@ Passer den ikke, kan du få pengene igen
+@ Ja, men kun gennem vores egen byttebørs på hjemmesiden
+
+4 interpret | Hvorfor får køberen en ny billet med sit eget navn?
+- Så spillestedet kan tage et ekstra gebyr
+- Så køberen kan få den samme plads i salen
+- Så sælgeren kan se, hvem der har købt den
++ Så den samme billet ikke kan blive brugt af flere
+@ din gamle holder op med at virke
+
+5 find | Hvad skal man have med i døren for at vise sin alder?
+- Et foto af sit id på telefonen
++ Det rigtige id med billede på
+- En seddel fra sine forældre
+- En kvittering med sit navn
+@ Et foto af det på telefonen er ikke nok.
+
+6 word | Hvad er en "byttebørs" her?
+- Et sted, hvor man kan få en bedre plads
+- En liste over koncerter, der er flyttet
++ Et sted, hvor gæster handler med hinanden
+- En aftale om at dele prisen på en billet
+@ kun gennem vores egen byttebørs på hjemmesiden
+
+7 interpret | Hvad vil teksten sige med "En dag gør den det måske ikke"?
+- At man vænner sig til høj musik med tiden
+- At ørepropper ikke altid virker
+- At nogle koncerter er mindre høje end andre
++ At man kan få en skade, der bliver ved
+@ En dag gør den det måske ikke.
+
+8 find | Hvad koster det at få et par ørepropper?
++ Ingenting, uanset om man har tøj med
+- Ingenting, hvis man også køber plads til sin jakke
+- Det samme som at hænge en jakke op
+- Det samme som gebyret på en billet
+@ Du kan få et par gratis i garderoben, også selv om du ikke har noget at hænge op.
+
+9 find | Hvilken måde at optage på er tilladt?
+- Med kamera, hvis man står bagest
++ Med telefon, når man lader lyset være slukket
+- Med telefon og lys, hvis ingen omkring en klager
+- Med kamera, hvis man har spurgt først
+@ Du må gerne filme med telefonen, men ikke med kamera, og aldrig med lys.
+
+10 text | Hvorfor er overskrifterne skrevet som spørgsmål?
+- For at få læseren til at gætte svarene
+- For at vise, at reglerne kan diskuteres
++ For at læseren hurtigt kan finde sit eget problem
+- For at spillestedet kan lære sine gæster bedre at kende
+@ Her er svar på det, vi oftest bliver spurgt om.

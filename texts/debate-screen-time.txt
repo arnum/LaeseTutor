@@ -8,7 +8,7 @@ Hjemme hos mange af mine venner er der faste regler for skærmtid. To timer om d
 
 For det første siger et antal timer ikke ret meget. To timer, hvor jeg ser videoer om programmering eller snakker med min fætter i Pakistan, er noget helt andet end to timer, hvor jeg scroller uden at tænke. En regel, der kun tæller minutter, behandler det hele ens.
 
-For det andet lærer vi ikke noget af at blive kontrolleret. Om tre-fire år flytter mange af os hjemmefra eller begynder på gymnasiet, og så er der ingen, der slukker routeren. Hvis vi aldrig har øvet os i at mærke, hvornår nok er nok, står vi pludselig alene med problemet.
+For det andet lærer vi ikke noget af at blive kontrolleret. Om nogle år begynder vi på gymnasiet eller flytter hjemmefra, og så er der ingen, der slukker routeren. Hvis vi aldrig har øvet os i at mærke, hvornår nok er nok, står vi pludselig alene med problemet.
 
 Nogle forældre vil sige, at teenagere ikke kan styre sig selv, og at telefonerne er lavet til at holde på os. Det sidste er rigtigt. Men det er netop derfor, vi skal lære at gennemskue det, mens der stadig er voksne omkring os, der kan hjælpe.
 
@@ -16,7 +16,7 @@ Mit forslag er, at familier laver aftaler i stedet for regler. Man kan fx aftale
 ---
 1 find | Hvad er forældrenes grund til at lave regler ifølge Malik?
 - At telefoner er dyre
-+ At de er bange for søvnen og skolearbejdet
++ At de tror, det går ud over søvn og skolearbejde
 - At de selv bruger for meget tid på skærme
 - At skolen har bedt dem om at holde øje med lektierne
 @ De er bekymrede for søvn, lektier og koncentration.
@@ -47,10 +47,10 @@ Mit forslag er, at familier laver aftaler i stedet for regler. Man kan fx aftale
 + Fordi man står alene med det, når man flytter
 - Fordi gymnasiet har strengere regler for telefoner i timerne
 - Fordi man ikke kan sætte routeren op selv
-@ Om tre-fire år flytter mange af os hjemmefra eller begynder på gymnasiet, og så er der ingen, der slukker routeren.
+@ Om nogle år begynder vi på gymnasiet eller flytter hjemmefra, og så er der ingen, der slukker routeren.
 @ står vi pludselig alene med problemet
 
-6 interpret | Hvad mener Malik med, at der "ingen er, der slukker routeren"?
+6 interpret | Hvad mener Malik med, at "så er der ingen, der slukker routeren"?
 - At internettet bliver bedre på gymnasiet
 + At ingen voksne vil styre ens skærmtid længere
 - At man skal betale sit eget internet

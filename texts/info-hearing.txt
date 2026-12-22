@@ -1,0 +1,101 @@
+title: Sig din mening om Nordkajen
+genre: info
+level: 4
+note: Vejbæk Kommune, Nordkajen og alle regler er opfundet; en rigtig høring har sine egne frister
+---
+Vejbæk Kommune vil lave den gamle Nordkaj om. Forslaget er 90 boliger, en café og en plads ved vandet. Skaterbanen, der ligger der i dag, er ikke tegnet ind. Intet er vedtaget endnu, og derfor holder vi en høring fra den 3. til den 31. marts.
+
+## Hvem kan svare?
+
+Alle. Du behøver ikke bo i kommunen, og der er ingen aldersgrænse. En forening kan svare samlet, men så tæller det som ét svar, uanset hvor mange medlemmer den har.
+
+## Sådan gør du
+
+- Skriv på høringssiden eller send et brev til Rådhuset.
+- Skriv dit navn. Svar uden navn bliver læst, men ikke lagt frem for politikerne.
+- Alle svar med navn bliver offentliggjort på siden. Skriv derfor ikke noget om dit helbred eller om andre personer.
+- Du kan rette dit svar, så længe høringen er åben. Bagefter ligger det fast.
+
+## Hvad hjælper det?
+
+En høring er ikke en afstemning. 200 ens svar vejer ikke mere end ét, der peger på noget, vi har overset. Sidste år fik vi 340 svar om at bevare biografen, og den blev lukket. Samme forår skrev en pige på 13, at den planlagte cykelsti ville ende lige ud for en skoleport. Stien blev flyttet.
+
+Skriv gerne, hvad du er imod. Men skriv også, hvad der skulle være der i stedet, og hvorfor. "Bevar banen" fortæller os, hvad du vil have. "Banen er det eneste sted i byen, hvor man kan være ude om aftenen uden at købe noget" fortæller os, hvad byen mister.
+
+## Hvad sker der bagefter?
+
+I april skriver vi et notat, der samler svarene og siger, hvad vi mener om dem. Politikerne får både notatet og svarene med navn, og de stemmer om forslaget den 12. maj. De kan sige ja, nej eller sende det tilbage til os. Ændrer de forslaget væsentligt, holder vi en ny høring.
+---
+1 find | Hvad er forslagets følge for dem, der skater?
+- De får en ny bane ved siden af caféen.
+- De må selv betale, hvis banen skal flyttes et andet sted hen.
++ De mister banen, hvis planen bliver til noget.
+- De mister banen, når høringen er slut.
+@ Skaterbanen, der ligger der i dag, er ikke tegnet ind.
+
+2 combine | Skaterklubben har 60 medlemmer og vil have flest mulige svar med. Hvad skal den gøre?
+- Sende ét svar, som alle 60 har skrevet under på
++ Få medlemmerne til at skrive hver for sig
+- Sende 60 svar uden navne på
+- Få politikerne til at stemme den 12. maj
+@ men så tæller det som ét svar, uanset hvor mange medlemmer den har
+@ Svar uden navn bliver læst, men ikke lagt frem for politikerne.
+
+3 combine | Alma skriver den 10. marts, at hendes nabo er syg og generet af støj. Hvad er klogest, når hun fortryder?
++ At ændre svaret inden den 31. marts
+- At vente, til notatet kommer i april
+- At sende svaret igen uden sit eget navn på
+- At bede om, at svaret bliver holdt hemmeligt
+@ Skriv derfor ikke noget om dit helbred eller om andre personer.
+@ Du kan rette dit svar, så længe høringen er åben.
+
+4 interpret | Hvorfor fortæller kommunen både om biografen og om cykelstien?
+- For at vise, at unge bliver hørt mere end voksne
+- For at vise, at høringer sjældent fører til noget
+- For at vise, at man skal svare hurtigt, hvis man vil høres
++ For at vise, at en god grund kan betyde mere end antallet
+@ Sidste år fik vi 340 svar om at bevare biografen, og den blev lukket.
+
+5 combine | Hvad er der ifølge kommunen i vejen med svaret "Bevar banen"?
+- Det er skrevet i en uhøflig tone.
+- Det handler om noget, der allerede er besluttet.
++ Det mangler en grund, som kommunen kan bruge til noget.
+- Det er for kort til at blive offentliggjort på høringssiden.
+@ Men skriv også, hvad der skulle være der i stedet, og hvorfor.
+@ "Bevar banen" fortæller os, hvad du vil have.
+
+6 word | Hvad betyder det, at noget "vejer" mere her?
+- At det fylder mere på papiret
++ At det får større betydning
+- At det er sværere at læse
+- At det er skrevet af flere
+@ 200 ens svar vejer ikke mere end ét
+
+7 find | Hvem afgør, om planen bliver til noget?
+- Alle, der har svaret i høringen
+- De ansatte, der skriver notatet
++ Politikerne
+- Beboerne i de 90 boliger
+@ de stemmer om forslaget den 12. maj
+
+8 combine | Politikerne vil have 40 boliger i stedet for 90 og beholde banen. Hvad sker der så?
++ Borgerne får lov at udtale sig igen.
+- Kommunen skriver bare et nyt notat om de gamle svar.
+- Forslaget er dermed vedtaget med det samme.
+- Forslaget er dermed droppet for altid.
+@ Forslaget er 90 boliger, en café og en plads ved vandet.
+@ Ændrer de forslaget væsentligt, holder vi en ny høring.
+
+9 interpret | Hvordan er kommunens tone, når den beskriver, hvad en høring kan?
+- Den lover mere, end den kan holde.
+- Den prøver at få folk til at lade være med at skrive.
+- Den undskylder, at biografen lukkede.
++ Den er ærlig om, at mange svar ikke er nok i sig selv.
+@ En høring er ikke en afstemning.
+
+10 text | Hvad er tekstens vigtigste formål?
+- At få læserne til at stemme for forslaget
++ At hjælpe læserne med at skrive et svar, der kan bruges
+- At fortælle læserne, hvad politikerne har besluttet
+- At få læserne til at forsvare skaterbanen
+@ Skriv gerne, hvad du er imod.

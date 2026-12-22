@@ -1,8 +1,8 @@
 title: Beskederne
 genre: story
-level: 4
+level: 3
 ---
-Det var mormor, der havde lært sig at sende talebeskeder. Hun havde aldrig kunnet finde ud af de små bogstaver på skærmen, men en dag i det tidlige forår havde hun opdaget den lille mikrofon, og siden da var der kommet en strøm af dem. Lange, snakkende beskeder om fuglene på foderbrættet, om naboens hund, om en opskrift hun havde fundet i en gammel bog. Jonas lyttede til dem på vej i skole, halvt opmærksom, med lyden skruet ned.
+Det var mormor, der havde lært sig at sende talebeskeder. Hun havde aldrig kunnet finde ud af de små bogstaver på skærmen, men en dag i det tidlige forår havde hun opdaget den lille mikrofon, og siden da var der kommet en strøm af dem. Lange, snakkende beskeder om fuglene på foderbrættet, om naboens hund, om en opskrift, hun havde fundet i en gammel bog. Jonas lyttede til dem på vej i skole, halvt opmærksom, med lyden skruet ned.
 
 Om sommeren begyndte beskederne at ændre sig. Først var det bare små ting. Hun fortalte om den samme opskrift to gange i samme uge. Hun kaldte ham Peter, som var hans fars navn. Hun sluttede en besked midt i en sætning, og den næste dag nævnte hun det ikke.
 
@@ -12,7 +12,7 @@ I oktober blev beskederne kortere. Til sidst kom der kun én om ugen, og den han
 
 Jonas begyndte at gemme beskederne. Han lagde dem i en mappe på telefonen og gav dem navne efter datoen. Han vidste ikke helt, hvorfor han gjorde det. Måske var det, fordi han havde opdaget, at han ikke længere kunne huske, hvordan hendes stemme lød, før den var blevet langsom.
 
-En aften i november sendte han selv en besked. Han havde aldrig gjort det før. Han fortalte om skolen, om en film han havde set, og om at han havde købt en pose solsikkekerner til sit eget vindue. "Der er ikke kommet nogen fugle endnu," sagde han. "Men jeg venter."
+En aften i november sendte han selv en besked. Han havde aldrig gjort det før. Han fortalte om skolen, om en film, han havde set, og om, at han havde købt en pose solsikkekerner til sit eget vindue. "Der er ikke kommet nogen fugle endnu," sagde han. "Men jeg venter."
 
 Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
 ---
@@ -60,7 +60,7 @@ Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
 - Usikker, for beskederne er blevet slettet
 @ Han vidste ikke helt, hvorfor han gjorde det. Måske var det
 
-7 combine | Hvorfor begynder Jonas at gemme beskederne, som han før lyttede til med lyden skruet ned?
+7 combine | Hvorfor begynder Jonas nok at gemme beskederne, som han før lyttede til med lyden skruet ned?
 - Fordi hans mor beder ham om det
 - Fordi han vil vise dem til lægen
 + Fordi han er bange for at glemme hendes stemme
@@ -73,10 +73,10 @@ Svaret kom næste morgen. Det var kort, og hun sagde hans navn rigtigt.
 + At han prøver at dele noget med mormor
 - At han vil hjælpe mormor med at fodre fuglene
 - At han keder sig om aftenen
-@ og om at han havde købt en pose solsikkekerner til sit eget vindue
+@ og om, at han havde købt en pose solsikkekerner til sit eget vindue
 
 9 interpret | Hvad betyder den sidste sætning for historien?
-- At mormor husker bedre, når det er Jonas, der sender beskeder
+- At mormor er blevet rask og snart kan klare sig selv igen
 - At Jonas ikke længere er bange
 + At mormor for en stund var helt til stede over for Jonas
 - At beskederne stopper helt nu

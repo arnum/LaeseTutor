@@ -61,7 +61,7 @@ Hvis byrådet vil gøre noget ved volden, findes der tiltag, som har bedre dokum
 @ virkningen rammer ikke kun dem, der har ondt i sinde
 @ Det er bare mere kontrolleret.
 
-7 text | Hvad gør afsnit 4 i teksten?
+7 text | Hvad gør afsnittet, der begynder med "Tilhængerne vil sige"?
 - Det giver tilhængerne ret i, at kun kriminelle har noget at frygte
 + Det viser, at tilhængernes argument bygger på noget, man ikke kan regne med
 - Det forklarer, hvorfor kameraer virker dårligt mod vold

@@ -3,6 +3,49 @@
 Newest first. Each heading is the build: the date of the release and a letter per release that day. The settings show
 the build you have.
 
+## 2026-12-22a
+
+### Added
+- **62 new texts, 21 at Middel and 41 at Svær** (174 in all: 65 Middel, 44 Svær), 12 or 13 in each genre. Among them:
+  eels, Rapa Nui, braille, the shipping container, lost wallets and the tulip mania; faulty goods, home insurance,
+  a climbing hall and a writing contest; graffiti, fireworks, true crime and a closed village school; 13 stories;
+  cloze texts on smallpox, money, stamps, zero and rumours; Clever Hans, scurvy, railway time and the chess machine;
+  the kilo, Pluto, a gym offer with a catch, a letter that plays down a data leak, a satire and a narrator who cannot
+  see himself. Facts were checked against sources (kept in the file), and every text was read by an editor and solved
+  blind at least twice before it was added.
+- **Two rules for writing texts** (`texts/README.md`): the level is read blind, by a reader who has not seen it, and
+  no answer may be one a pupil can learn (the careful one, the kind one). `tools/texts.py` warns when the right answer
+  to "how sure is the text?" is the only one with "men".
+- **Eight browser checks of what must not lose a round or its data** (`trouble_run` in
+  `tools/check.py`), one for each fix below.
+
+### Changed
+- **Overblik reads a cloze text as Normal,** and the new round's screen says so. A cloze text is answered while it is
+  read, so there is no overview to get first.
+- **16 published texts changed level** after a review by readers who did not know the level. Eleven Svær texts were
+  really Middel: their words were hard, not their questions. Two went from Let to Middel and three from Intro to Let.
+  Old rounds are scored under the new level, so "Efter evne" may pick another level than before.
+
+### Fixed
+- **Wrong options that could also be defended,** in 18 questions in the published texts, now say something the text
+  rules out. No option moved, so old answers are still judged right. About 45 smaller faults went with them: right
+  answers in poor Danish, a pancake recipe that did not add up, commas. A last blind reading of all 174
+  texts found no question with two right answers, and about 25 language and fact errors, which are fixed.
+- **A round left at the overview of the questions could not be continued.** After the last question, "Fortsæt" (or a
+  reload) gave an empty screen, and the round could only be ended. It now goes on at the overview.
+- **Overblik broke on every cloze text:** when the time ran out (about half a minute) the gaps could no longer be
+  filled.
+- **A finished round was lost without a word when the browser's storage was full.** The app now says so, keeps the
+  round in progress as finished, and saves it when there is room.
+- **Two open tabs overwrote each other's rounds.** Each now reads what the other has written.
+- **No to reading a text again still ended the round in progress.** It is now ended only after both questions.
+- **The time per question was too low** when you went from a question to the overview and back to the same one: the
+  second visit was not recorded. Rounds from before this build keep the low time; effective speed was never affected.
+- **A broken record in an imported file stopped the home screen from opening.** Each record is now checked as it comes
+  in; the broken ones are left out and counted. A file that is no export says so in Danish.
+- **Stored data that could not be read was overwritten by the next round.** It is now set aside, said once and
+  included in the export.
+
 ## 2026-12-16a
 
 ### Added

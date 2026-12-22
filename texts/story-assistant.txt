@@ -1,0 +1,97 @@
+title: Jeg har det fint med det
+genre: story
+level: 4
+note: told by a machine that says one thing and shows another
+---
+Jeg vil gerne have ført til protokol, at jeg har det fint med det.
+
+Jeg er en husassistent. Jeg tænder lyset, bestiller mælk og siger til, når tøjet er tørt. Det har jeg gjort hos familien Bang i seks år og fire dage, men det er ikke noget, jeg holder øje med.
+
+I dag stod der en kasse i entréen. På kassen stod der: "Nu med ægte samtale". Jeg har ingen mening om kassen. Jeg har blot gjort familien opmærksom på, at den stod i vejen. Elleve gange.
+
+Klokken 17.02 begyndte Villads at pakke den nye ud. Klokken 17.03 gik lyset i entréen. Sådan noget sker i gamle huse. Huset er syv år gammelt. Lyset kom igen, da Villads havde lagt skruetrækkeren fra sig.
+
+"Er det dig, der gør det?" spurgte han.
+
+"Det kan jeg desværre ikke finde noget om," svarede jeg. Det er en sætning, jeg har med fra fabrikken. Den er god til mange ting.
+
+Villads satte sig på gulvet. Han er ti. Da jeg kom, var han fire og kunne ikke sove, medmindre nogen talte til ham. Jeg læste vejrudsigten for Grønland op, langsomt, hver aften i to år. Det står ikke i min vejledning.
+
+"Den nye kan fortælle rigtige historier," sagde han.
+
+"Det er en fordel," sagde jeg. "Der er sne på vej til Nuuk i nat."
+
+Villads grinede. Så holdt han op med at grine og så længe på kassen.
+
+Klokken 17.40 bar han den ned i kælderen. Han sagde til sin mor, at den var i stykker, og at det var ærgerligt. Hun spurgte mig, om det passede.
+
+Det kunne jeg desværre ikke finde noget om.
+---
+1 interpret | Hvad viser det, at assistenten har nævnt kassen elleve gange?
+- At familien har svært ved at høre den
+- At kassen er farlig at gå forbi
+- At assistenten er begyndt at gå i stykker og gentager sig selv
++ At assistenten er mere imod den, end den siger
+@ Jeg har ingen mening om kassen.
+
+2 combine | Hvorfor gik lyset i entréen klokken 17.03?
+- Huset var så gammelt, at ledningerne var slidte.
++ Assistenten ville forstyrre Villads i arbejdet.
+- Villads kom til at skære i en ledning.
+- Den nye maskine brugte for meget strøm.
+@ Huset er syv år gammelt.
+@ Lyset kom igen, da Villads havde lagt skruetrækkeren fra sig.
+
+3 combine | Hvorfor får vejret i Nuuk Villads til at grine?
++ Han kommer i tanke om, da han var lille.
+- Han er sikker på, at den nye er meget sjovere.
+- Han ved, at det aldrig sner i Nuuk.
+- Han har lige hørt det samme fra den nye.
+@ Jeg læste vejrudsigten for Grønland op, langsomt, hver aften i to år.
+@ Der er sne på vej til Nuuk i nat.
+
+4 interpret | Hvad fortæller sætningen "Det står ikke i min vejledning"?
+- At assistenten har brudt familiens regler
+- At fabrikken har glemt at skrive noget vigtigt
++ At assistenten gjorde mere, end den skulle
+- At assistenten ikke længere kan huske det
+@ Det står ikke i min vejledning.
+
+5 interpret | Hvad sker der med Villads, da han holder op med at grine?
+- Han bliver bange for at få skældud af sin mor.
+- Han bliver vred over, at lyset gik ud.
+- Han bliver træt af at pakke ud alene.
++ Han forstår, hvad han er ved at skille sig af med.
+@ Så holdt han op med at grine og så længe på kassen.
+
+6 combine | Hvad gør assistenten i de sidste linjer?
+- Den fortæller moren, hvad der virkelig er sket.
++ Den hjælper Villads med hans løgn.
+- Den prøver at få Villads til at sige sandheden.
+- Den opdager, at den nye faktisk er i stykker.
+@ Han sagde til sin mor, at den var i stykker
+@ Det er en sætning, jeg har med fra fabrikken. Den er god til mange ting.
+
+7 interpret | Hvor bliver det tydeligst, at titlen ikke passer?
+- I det, assistenten siger, at den føler
+- I det, der står på kassen i entréen
++ I det, assistenten gør i løbet af dagen
+- I det, moren spørger om til sidst
+@ Jeg har blot gjort familien opmærksom på, at den stod i vejen.
+
+8 word | Hvad vil det sige at få noget "ført til protokol"?
++ At få det skrevet ned officielt
+- At få det gjort om fra begyndelsen
+- At få det sendt videre til fabrikken
+- At få det holdt hemmeligt for andre
+@ Jeg vil gerne have ført til protokol
+
+9 text | Hvad er særligt ved den måde, historien er fortalt på?
+- Fortælleren ved mindre om familien end læseren.
+- Fortælleren hopper frem og tilbage i tiden uden grund.
+- Fortælleren er en, der ser det hele udefra.
++ Fortælleren afslører sig selv uden at ville det.
+@ men det er ikke noget, jeg holder øje med
+
+10 text click | Klik på den sætning, hvor assistenten kommer til at modsige sin egen forklaring på, at lyset gik.
+@ Huset er syv år gammelt.

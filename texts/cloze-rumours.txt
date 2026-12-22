@@ -1,0 +1,15 @@
+title: Løgnen løber først
+genre: cloze
+level: 4
+source: https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308  (126,000 stories, bots, novelty)
+source: https://en.wikipedia.org/wiki/Frederic_Bartlett  (1932, omitted or made familiar, canoes became boats)
+---
+Alle kender legen, hvor en sætning bliver hvisket fra øre til øre. Når den kommer ud i den anden ende, er den som regel {{forvandlet|uændret|glemt}}. I 1932 beskrev den britiske psykolog Frederic Bartlett noget lignende. Han lod folk læse en gammel indiansk fortælling, der virkede fremmed på dem, og genfortælle den. For hver gang blev den kortere og mere {{velkendt|mærkelig|detaljeret}}. Kanoer blev til både, og det, folk ikke forstod, blev enten udeladt eller {{lavet om|gentaget|oversat ordret}}, så det passede til deres egen verden.
+
+Vi husker altså ikke som et kamera. Vi {{genskaber|fotograferer|mister}} historien, hver gang vi fortæller den, og vi gør det, uden at vi {{lægger mærke til det|bliver trætte af det|får noget for det}}. Spørger man os, svarer vi, at det var præcis sådan, vi hørte den.
+
+Hvad sker der så, når millioner fortæller videre på samme tid? I 2018 undersøgte forskere omkring 126.000 historier, der var blevet delt på det, der dengang hed Twitter. De falske nåede ud til flere mennesker og gjorde det {{hurtigere|sjældnere|dyrere}} end de sande. Mange ville gætte på, at det var automatiske programmer, der stod bag. Men da forskerne sorterede programmerne fra, var forskellen {{den samme|væk|umulig at måle}}. Det var {{mennesker|maskiner|forskere}}, der foretrak det falske.
+
+Forskernes bud på en forklaring er, at det falske oftere er {{overraskende|kedeligt|velkendt}}. Virkeligheden er begrænset af, hvad der faktisk er sket. Det er løgnen ikke. Den kan formes, så den bliver præcis så forbløffende, som {{fortælleren ønsker|virkeligheden tillader|kilderne viser}}.
+
+Det betyder ikke, at folk vil lyve. Mange deler noget, fordi de selv er blevet grebet af det. Netop derfor er det bedste tidspunkt at tvivle på en historie, når man har allermest lyst til at {{dele|glemme|afvise}} den.

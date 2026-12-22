@@ -6,15 +6,15 @@ source: https://today.duke.edu/2008/03/placeboprice.html  (Waber m.fl. 2008: dyr
 source: https://link.springer.com/doi/10.1007/s004150050560  (de Craen m.fl. 2000: placebo som indsprøjtning virker bedre end som tablet, ved migræne)
 source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3008733  (Kaptchuk m.fl. 2010: åben placebo ved irritabel tyktarm)
 ---
-En placebo er en behandling uden aktivt indhold, fx en sukkerpille, som patienten tror er medicin. Alligevel rapporterer mange, at de får det bedre. Fænomenet kaldes placeboeffekten, og det har i årtier været både en udfordring og en gåde for lægevidenskaben.
+En placebo er en behandling uden aktivt indhold, fx en sukkerpille, som patienten som regel tror er medicin. Alligevel rapporterer mange, at de får det bedre. Fænomenet kaldes placeboeffekten, og det har i årtier været både en udfordring og en gåde for lægevidenskaben.
 
 Udfordringen er praktisk. Når en ny medicin skal afprøves, er det ikke nok at vise, at patienterne får det bedre. Man skal vise, at de får det bedre end patienter, der har fået en placebo. Derfor deles deltagerne i forsøg tilfældigt i to grupper, og hverken patienterne eller lægerne ved, hvem der får hvad. Først når forsøget er slut, bliver koden brudt. Hvis lægerne vidste det, kunne deres forventninger smitte af på patienterne, og så ville sammenligningen ikke længere være retfærdig.
 
-Gåden er, hvordan en pille uden indhold kan påvirke kroppen. En del af forklaringen er, at mange sygdomme svinger af sig selv. Den, der går til lægen på en dårlig dag, vil ofte have det bedre en uge senere, uanset hvad lægen gør. Men forskningen viser også, at forventninger kan have målbare virkninger. Hos patienter med smerter kan en placebo få hjernen til at frigive stoffer, der ligner kroppens egne smertestillende midler.
+Gåden er, hvordan en pille uden indhold kan påvirke kroppen. En del af forklaringen er, at mange sygdomme svinger af sig selv. Den, der går til lægen på en dårlig dag, vil ofte have det bedre en uge senere, uanset hvad lægen gør. Men forskningen viser også, at forventninger kan have målbare virkninger. Hos patienter med smerter kan en placebo få hjernen til at frigive nogle af kroppens egne smertestillende stoffer.
 
 Effekten afhænger desuden af omstændighederne. Dyre piller virker i nogle forsøg bedre end billige, og indsprøjtninger bedre end tabletter, selv når der intet aktivt stof er i nogen af dem. Det tyder på, at det ikke er pillen, der virker, men den betydning, patienten tillægger den.
 
-Det rejser et etisk dilemma. Må en læge give en patient noget, der virker, hvis det kræver, at patienten bliver ført bag lyset? Nogle forskere har undersøgt såkaldte åbne placebo, hvor patienterne får at vide, at pillerne er uden indhold. Overraskende nok oplevede en del af dem alligevel en bedring. Resultaterne er endnu usikre, men de antyder, at selve ritualet omkring behandlingen kan have betydning.
+Det rejser et etisk dilemma. Må en læge give en patient noget, der virker, hvis det kræver, at patienten bliver ført bag lyset? Nogle forskere har undersøgt såkaldte åbne placeboer, hvor patienterne får at vide, at pillerne er uden indhold. Overraskende nok oplevede en del af dem alligevel en bedring. Resultaterne er endnu usikre, men de antyder, at selve ritualet omkring behandlingen kan have betydning.
 ---
 1 find | Hvad er en placebo ifølge teksten?
 - En medicin, der kun virker på smerter
@@ -50,9 +50,9 @@ Det rejser et etisk dilemma. Må en læge give en patient noget, der virker, hvi
 + At lindre smerten med kroppens egen kemi
 - At frigive det aktive stof, der var i pillen
 - At danne nye forventninger til behandlingen
-@ kan en placebo få hjernen til at frigive stoffer, der ligner kroppens egne smertestillende midler
+@ kan en placebo få hjernen til at frigive nogle af kroppens egne smertestillende stoffer
 
-6 combine | Hvad har dyre piller, indsprøjtninger og åbne placebo til fælles ifølge teksten?
+6 combine | Hvad har dyre piller, indsprøjtninger og åbne placeboer til fælles ifølge teksten?
 - I alle tre er der et aktivt stof
 + I alle tre spiller rammen om behandlingen en rolle
 - I alle tre virker behandlingen kun på smerter
@@ -74,10 +74,10 @@ Det rejser et etisk dilemma. Må en læge give en patient noget, der virker, hvi
 - En placebo, der kun gives til patienter med smerter, der ikke går over
 @ hvor patienterne får at vide, at pillerne er uden indhold
 
-9 interpret | Hvad er forfatterens holdning til resultaterne om åbne placebo?
+9 interpret | Hvad er forfatterens holdning til resultaterne om åbne placeboer?
 - Forfatteren mener, de beviser, at placebo er bedre end medicin.
 + Forfatteren finder dem interessante, men endnu ikke sikre.
-- Forfatteren finder dem lovende og mener, at de allerede er sikre.
+- Forfatteren finder dem overraskende, men allerede helt sikre.
 - Forfatteren mener, de løser det etiske dilemma helt.
 @ Resultaterne er endnu usikre, men de antyder
 

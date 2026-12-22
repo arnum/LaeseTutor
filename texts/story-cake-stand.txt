@@ -2,19 +2,19 @@ title: Boden ved indgangen
 genre: story
 level: 2
 ---
-Det var Noahs idé, at klassen skulle sælge kager til skolens forårsmarked for at tjene penge til lejrturen. Han havde stået op foran hele klassen og lovet, at de kunne tjene mindst tre tusind kroner. Alle havde klappet. Nu var det lørdag morgen, og Noah stod alene bag et bord med fire kager, en termokande kaffe og et skilt, der var faldet ned to gange.
+Det var Noahs idé, at klassen skulle sælge kager til skolens forårsmarked for at tjene penge til lejrturen. Han havde stillet sig op foran hele klassen og lovet, at de kunne tjene mindst tre tusind kroner. Alle havde klappet. Nu var det lørdag morgen, og Noah stod alene bag et bord med fire kager, en termokande kaffe og et skilt, der var faldet ned to gange.
 
 "Hvor er alle de andre?" spurgte hans mor, der havde kørt ham derhen.
 
 "De kommer," sagde Noah og så på sin telefon. Ingen havde skrevet.
 
-Den første time solgte han tre stykker kage. Den ene køber var hans egen bedstemor. Ved siden af ham havde 8.B en bod med vafler, og der var kø. Noah lod som om, han ikke lagde mærke til det.
+Den første time solgte han tre stykker kage. Den ene køber var hans egen bedstemor. Ved siden af ham havde 8.B en bod med vafler, og der var kø. Noah lod, som om han ikke lagde mærke til det.
 
 Kl. 11 kom Asta med en bradepande kanelsnegle. Hun sagde ikke undskyld for at komme sent, hun stillede bare sneglene frem og begyndte at råbe priserne ud, som om hun aldrig havde lavet andet. Lidt efter kom Malik og Freja, og så Oliver med en kagekone, der var så skæv, at folk stoppede op for at grine af den. Og så købte de et stykke.
 
 Ved middagstid var der også kø ved deres bod.
 
-Da markedet lukkede, talte de pengene. Det blev 1.840 kr. Ikke tre tusind, men mere end nogen havde regnet med kl. 10.
+Da markedet lukkede, talte de pengene. Det blev 1.840 kr. Ikke tre tusind, men mere, end nogen havde regnet med kl. 10.
 
 "Undskyld, at jeg lovede for meget," sagde Noah.
 
@@ -43,12 +43,12 @@ Noah vidste ikke helt, om det var en ros. Men han besluttede, at det var det.
 - Ingen
 @ Den første time solgte han tre stykker kage.
 
-4 interpret | Hvorfor "lod Noah som om, han ikke lagde mærke til" køen ved 8.B?
+4 interpret | Hvorfor lod Noah, som om han ikke lagde mærke til køen ved 8.B?
 - Fordi han ikke kunne lide vafler
 + Fordi det var pinligt, at der ikke var kø hos ham
 - Fordi han havde travlt med at sælge kaffe
 - Fordi han ikke kunne se den fra sin plads
-@ Noah lod som om, han ikke lagde mærke til det.
+@ Noah lod, som om han ikke lagde mærke til det.
 
 5 find | Hvad havde Asta med?
 - Vafler

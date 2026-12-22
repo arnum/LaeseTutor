@@ -15,7 +15,7 @@ Syreskader udvikler sig langsomt, og man mærker dem sjældent i starten. Senere
 
 Tandlægerne har nogle enkle råd. Drik sure drikke til et måltid frem for at tage små slurke over lang tid. Brug sugerør, så drikken ikke skyller rundt om tænderne. Og vent mindst en halv time med at børste tænder, efter at du har drukket noget surt. Det lyder måske mærkeligt, men lige efter er emaljen blød, og så kan tandbørsten slide mere af den.
 
-Det bedste råd er dog det mest kedelige: Vand er det eneste, tænderne aldrig tager skade af.
+Det bedste råd er dog det mest kedelige: Vand er det eneste, tænderne helt sikkert ikke tager skade af.
 ---
 1 find | Hvorfor kan sukkerfri sodavand også skade tænderne?
 - Fordi den indeholder skjult sukker, som bakterierne lever af
@@ -76,7 +76,7 @@ Det bedste råd er dog det mest kedelige: Vand er det eneste, tænderne aldrig t
 @ lige efter er emaljen blød
 
 9 text click | Klik på den sætning, hvor forfatteren sætter ét råd over alle de andre.
-@ Vand er det eneste, tænderne aldrig tager skade af.
+@ Vand er det eneste, tænderne helt sikkert ikke tager skade af.
 
 10 text | Hvad er tekstens formål?
 - At få læseren til at holde op med at gå til tandlæge

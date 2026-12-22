@@ -1,6 +1,6 @@
 title: Otte arme, der tænker selv
 genre: fact
-level: 4
+level: 3
 source: https://www.scientificamerican.com/article/the-mind-of-an-octopus  (ca. 500 millioner nerveceller, de fleste i armene)
 source: https://www.scientificamerican.com/article/dogs-when-you-count-neurons-have-a-lot-more-than-cats/  (en hunds hjernebark: ca. 430-530 millioner nerveceller)
 note: sammenligningen med en hund gælder hjernebarken, ikke hele hundens nervesystem

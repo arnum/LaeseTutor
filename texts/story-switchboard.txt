@@ -1,0 +1,104 @@
+title: Nummer, tak
+genre: story
+level: 4
+note: a manual telephone exchange in a small Danish town, 1932; town and people invented
+---
+Den, der passede telefoncentralen i Tornby, hørte alt og havde intet hørt. Det var det første, fru Agerbæk lærte Ellen, da hun fik pladsen i foråret 1932. Man satte stikket i, spurgte: "Nummer, tak?" og gik ud af linjen, så snart der blev svaret. Ellen havde skrevet under på det med sin pæneste skrift.
+
+En torsdag aften lidt over ni lyste lampen for savværket. Direktør Falk ville tale med et nummer i Aarhus. Ellen satte stikket i, og der blev svaret. Hun skulle have lukket for lyden. Men hendes far havde stået ved den store sav i nitten år, og direktør Falk ringede aldrig efter klokken seks.
+
+"Den første i måneden," sagde stemmen i Aarhus. "Ikke en dag senere. Og ikke et ord til folkene inden da."
+
+"Flere af dem har lige lånt til nyt tag," sagde Falk.
+
+"Så meget desto bedre grund til at tie."
+
+Ellen lukkede for lyden. Hendes hånd var helt rolig. Det undrede hende.
+
+Da hun kom hjem, sad hendes far ved køkkenbordet med et katalog. Han havde sat en ring om en blå damecykel med lygte.
+
+"Du skal ikke gå den vej i mørke en vinter til," sagde han. "Jeg skriver under i morgen. Vi betaler lidt hver måned."
+
+Ellen så på ringen. Den var tegnet med tømrerblyant, tyk og lidt skæv.
+
+"Den er grim," sagde hun.
+
+"Grim?"
+
+"Jeg vil ikke have den. Jeg kan bedst lide at gå."
+
+Hendes far lukkede kataloget langsomt. Han sagde ikke noget. Han så bare på hende, som man ser på en, man troede, man kendte.
+
+Næste aften lyste lampen for savværket igen. Ellen satte stikket i.
+
+"Nummer, tak?" sagde hun, og hendes stemme lød præcis, som den skulle.
+---
+1 interpret | Hvad betyder det, at man på centralen "hørte alt og havde intet hørt"?
+- At støjen gjorde det svært at høre, hvad folk sagde
++ At man aldrig måtte bruge noget, man kom til at høre
+- At man skulle skrive det vigtigste ned til fru Agerbæk
+- At samtalerne i byen for det meste var ligegyldige
+@ og gik ud af linjen, så snart der blev svaret
+
+2 combine | Hvad er det sandsynligvis, der skal ske den første i måneden?
+- Savværket får en ny direktør fra Aarhus.
+- Arbejderne får penge til at reparere deres tag.
+- Savværket flytter til et større sted i byen.
++ Folkene på savværket bliver sagt op.
+@ Og ikke et ord til folkene inden da.
+@ Flere af dem har lige lånt til nyt tag
+
+3 combine | Hvorfor bliver Ellen på linjen, selv om hun ikke må?
++ Opkaldet er usædvanligt og kan handle om hendes far.
+- Direktør Falk har bedt hende om at lytte med.
+- Hun har glemt, hvad fru Agerbæk har lært hende.
+- Der er ingen, der svarer på nummeret i Aarhus.
+@ Men hendes far havde stået ved den store sav i nitten år
+@ direktør Falk ringede aldrig efter klokken seks
+
+4 combine | Hvorfor siger Ellen, at cyklen er grim?
+- Hun ville hellere have haft en i en anden farve.
+- Hun synes, at hendes far har brugt for lang tid på den.
++ Hun vil forhindre sin far i at få gæld lige nu.
+- Hun er bange for at køre på cykel i mørke.
+@ Jeg skriver under i morgen.
+@ Den første i måneden
+
+5 combine | Hvorfor fortæller Ellen ikke sin far sandheden?
+- Hun er ikke sikker på, at han vil tro hende.
++ Hun har givet sit ord på at holde den slags for sig selv.
+- Hun er vred på ham, fordi han har lånt penge.
+- Hun ved, at han allerede har hørt det på savværket.
+@ Ellen havde skrevet under på det med sin pæneste skrift.
+@ Jeg kan bedst lide at gå.
+
+6 interpret | Hvad viser den måde, faren ser på Ellen på?
+- At han har gættet, hvad hun ved
+- At han er lettet over at spare pengene
+- At han er bange for at miste sit arbejde
++ At han er skuffet og ikke forstår hende
+@ som man ser på en, man troede, man kendte
+
+7 interpret | Hvorfor nævner Falk, at nogle af folkene har lånt til nyt tag?
+- Han er vred over, at de har brugt så mange penge.
++ Han synes, det er synd ikke at advare dem.
+- Han vil have manden i Aarhus til at låne dem flere penge.
+- Han håber, at de vil arbejde mere, når de har gæld.
+@ Flere af dem har lige lånt til nyt tag
+
+8 text | Hvad gør den sidste linje ved historien?
+- Den viser, at Ellen har glemt det, hun hørte.
+- Den viser, at Ellen har fået et bedre arbejde.
++ Den viser, at Ellen skjuler, hvad hun føler.
+- Den viser, at Ellen vil afsløre Falk næste gang.
+@ hendes stemme lød præcis, som den skulle
+
+9 word | Hvad betyder "tie" i "bedre grund til at tie"?
+- Vente lidt
++ Holde mund
+- Binde sig
+- Skynde sig
+@ Så meget desto bedre grund til at tie.
+
+10 find click | Klik på den sætning, hvor faren siger, hvorfor Ellen skal have en cykel.
+@ Du skal ikke gå den vej i mørke en vinter til

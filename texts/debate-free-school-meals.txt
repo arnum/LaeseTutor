@@ -46,7 +46,7 @@ Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og
 
 5 find | Hvad sker der ifølge skribenten med sultne børn?
 - De bliver oftere syge og må blive hjemme fra skole i flere dage.
-+ De får mindre ud af timerne og sidder dårligt stille.
++ De får mindre ud af timerne og har svært ved at sidde stille.
 - De spiser for meget, når de kommer hjem.
 - De bliver bedre til at klare sig selv.
 @ Sultne børn lærer mindre, de bliver hurtigere urolige
@@ -73,7 +73,7 @@ Skolemad handler derfor ikke kun om ernæring. Det handler om lige muligheder og
 @ nogle vælger at gå sultne hellere end at blive udstillet
 @ Når alle spiser det samme, forsvinder den skam.
 
-9 text click | Klik på den sætning, hvor skribenten svarer på kritikernes forslag om at målrette pengene.
+9 text click | Klik på den sætning, hvor skribenten både roser kritikernes forslag og siger, hvad der er galt med det.
 @ Det lyder fornuftigt
 
 10 text | Hvordan er indlægget bygget op?

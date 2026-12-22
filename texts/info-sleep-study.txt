@@ -1,0 +1,101 @@
+title: Vil du være med i et søvnforsøg?
+genre: info
+level: 4
+note: Søvncenter Nord, forsøget og alle vilkår er opfundet
+---
+Søvncenter Nord søger 80 unge mellem 15 og 17 år til et forsøg. Vi vil undersøge, om man sover bedre, når man lægger skærmen væk en time før sengetid. Læs det hele, før du siger ja.
+
+## Hvad skal du gøre?
+
+Forsøget varer fire uger. Du sover hjemme med et armbånd, der måler din søvn, og hver morgen svarer du på tre spørgsmål i en app. I de første to uger lever du, som du plejer. Derefter trækker vi lod. Den ene halvdel lægger skærmen væk en time før sengetid i de sidste to uger. Den anden halvdel fortsætter som før.
+
+Du kan ikke selv vælge gruppe, og du kan ikke bytte. Lodtrækningen er hele pointen: Hvis folk selv valgte, ville de, der i forvejen har styr på deres søvn, måske samle sig i den ene gruppe.
+
+## Du kan ikke være med, hvis
+
+- du tager medicin, der påvirker søvnen.
+- du har natarbejde eller skal rejse til en anden tidszone i perioden.
+- du allerede holder dig fra skærmen i den sidste time. Så har vi ikke noget at ændre.
+
+## Hvad får du ud af det?
+
+Du får 600 kr., når du afleverer armbåndet, også hvis du er stoppet før tid. Vi kan ikke love, at du kommer til at sove bedre. Det er jo det, vi ikke ved. Når forsøget er slut, kan du få dine egne målinger at se, men vi stiller ingen diagnoser.
+
+## Dine rettigheder
+
+Du kan stoppe når som helst uden at sige hvorfor. Fordi du er under 18, skal en forælder skrive under, men det er ikke nok: Siger du selv nej, er det nej.
+
+Vi gemmer dine svar under et nummer og ikke under dit navn. Listen over, hvem der har hvilket nummer, bliver slettet tre måneder efter forsøget. Indtil da kan du få dine oplysninger fjernet. Bagefter kan vi ikke, for så ved heller ikke vi, hvilke der er dine.
+---
+1 find | Hvad gør alle deltagerne i de første to uger?
+- De lægger skærmen væk om aftenen.
++ De følger deres sædvanlige vaner.
+- De venter på at få udleveret et armbånd.
+- De vælger, hvilken gruppe de vil være i.
+@ I de første to uger lever du, som du plejer.
+
+2 interpret | Hvorfor lader forskerne et lod afgøre, hvem der kommer i hvilken gruppe?
+- Så ingen bliver kede af at blive valgt fra
+- Så alle får prøvet en periode uden skærm
+- Så der bliver lige mange drenge og piger
++ Så grupperne ikke er forskellige fra starten
+@ Lodtrækningen er hele pointen
+
+3 combine | Hvem kan være med?
++ Emil på 16, der ser film på sin telefon, til han falder i søvn
+- Sara på 17, der læser i en bog den sidste time hver aften
+- Noah på 15, der skal besøge sin tante i USA midt i forsøget
+- Liv på 18, der gerne vil lære at sove bedre
+@ Søvncenter Nord søger 80 unge mellem 15 og 17 år til et forsøg.
+@ du allerede holder dig fra skærmen i den sidste time
+
+4 combine | Ali stopper efter ti dage og afleverer armbåndet. Hvad gælder?
+- Han skal forklare, hvorfor han stopper, og får så pengene.
+- Han får kun penge for de ti dage, han har været med.
++ Han får det fulde beløb og skylder ingen forklaring.
+- Han får ingen penge, men slipper for at forklare sig.
+@ også hvis du er stoppet før tid
+@ Du kan stoppe når som helst uden at sige hvorfor.
+
+5 find | Majas mor har skrevet under, men Maja har ikke lyst. Hvad gælder?
+- Maja skal være med, for hendes mor har sagt ja.
++ Maja kan lade være, uanset hvad hendes mor siger.
+- Maja skal tale med lægerne, før hun kan sige nej.
+- Maja kan lade være, hvis hun finder en anden i stedet.
+@ Siger du selv nej, er det nej.
+
+6 interpret | Hvorfor kan man ikke få sine oplysninger fjernet et år efter forsøget?
+- De er blevet solgt videre til andre forskere.
+- De er blevet slettet sammen med armbåndets målinger.
+- De tilhører Søvncentret, så snart man har fået sine penge.
++ De kan ikke længere kobles sammen med en bestemt person.
+@ for så ved heller ikke vi, hvilke der er dine
+
+7 interpret | Hvad viser sætningen "Det er jo det, vi ikke ved"?
++ At svaret er åbent, og at det er grunden til forsøget
+- At forskerne er usikre på, om armbåndet virker
+- At forskerne er ligeglade med, om de unge kommer til at sove godt
+- At forskerne har glemt at undersøge noget vigtigt
+@ Vi kan ikke love, at du kommer til at sove bedre.
+
+8 word | Hvad vil det sige, at centret ikke "stiller diagnoser"?
+- At det ikke måler, hvor længe man sover
++ At det ikke afgør, om man har en sygdom
+- At det ikke giver penge til syge deltagere
+- At det ikke stiller spørgsmål om helbredet
+@ men vi stiller ingen diagnoser
+
+9 combine | Hvad ville der gå galt, hvis mange i den anden halvdel også lagde skærmen væk?
+- Forsøget ville komme til at vare længere.
+- Deltagerne ville miste retten til at få deres 600 kr.
++ Forskellen mellem grupperne ville blive udvisket.
+- Armbåndet ville ikke kunne måle søvnen rigtigt.
+@ Vi vil undersøge, om man sover bedre, når man lægger skærmen væk en time før sengetid.
+@ Den anden halvdel fortsætter som før.
+
+10 text | Hvorfor skriver centret så åbent om det, man ikke får ud af at deltage?
+- For at vise, at forskerne ikke tror på, at det virker
+- For at forklare, hvorfor man får penge for at være med
++ For at ingen skal sige ja på et forkert grundlag
+- For at vise, at forsøget er farligt
+@ Læs det hele, før du siger ja.

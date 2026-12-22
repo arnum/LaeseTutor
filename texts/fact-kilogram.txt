@@ -1,0 +1,89 @@
+title: Da kiloet tabte sig, måske
+genre: fact
+level: 4
+source: https://en.wikipedia.org/wiki/International_Prototype_of_the_Kilogram  (1889, tre nøgler, kopierne, ca. 50 mikrogram, at man ikke kan vide, hvem der ændrede sig, 2019)
+source: https://bipm.org/en/history-si/kilogram  (sammenligningerne; median ca. 25 mikrogram for kopierne fra 1889)
+source: https://www.nist.gov/si-redefinition/kilogram-present  (de fleste kopier tungere, man ved ikke, hvem der ændrede sig)
+source: https://www.scientificamerican.com/article/the-race-to-replace-the-kilogram/  (50 mikrogram: en fluevinge)
+---
+I en kælder uden for Paris ligger en lille cylinder af metal i en boks, der kun kan åbnes med tre nøgler. Fra 1889 til 2019 var den kiloet. Det betyder ikke, at den vejede et kilo ligesom så meget andet. Et kilo var det, cylinderen vejede.
+
+Rundt om i verden lå der kopier. Med mange års mellemrum blev de bragt sammen og vejet mod originalen, og i 1900-tallet viste der sig noget mærkeligt. Forskellen voksede. Efter hundrede år var de fleste kopier blevet tungere end originalen, nogle med omkring 50 mikrogram. Det er omtrent, hvad en fluevinge vejer.
+
+Havde originalen tabt sig, eller havde kopierne taget på? Spørgsmålet har ikke noget svar. For at vide det skulle man have haft noget at veje dem op imod, og det eneste, der ikke kunne tage fejl, var cylinderen selv. Hvis den blev lettere, var det efter reglerne resten af verden, der var blevet tungere.
+
+For en bager betød det ingenting. Men flere andre måleenheder hvilede på kiloet, og moderne fysik kræver tal, der ikke flytter sig. Meteren var for længst blevet gjort fri af den metalstang, den engang var. Kiloet var den sidste enhed, der stadig var en ting.
+
+Siden maj 2019 har kiloet været bestemt ud fra Plancks konstant, et tal i naturen, som så vidt man ved er det samme altid og overalt. Det har en pris. Den gamle definition kunne et barn forstå. Den nye kræver en lang forklaring, og den kan ikke lægges på et bord. Til gengæld kan et laboratorium med det rette udstyr nu selv finde frem til et kilo uden at spørge Paris.
+
+Cylinderen ligger der endnu, og den bliver stadig passet på. Men noget er anderledes. Nu kan den veje forkert.
+---
+1 interpret | Hvad menes der med, at cylinderen "var" kiloet?
+- Den vejede tættere på et kilo end alle andre lodder.
++ Den afgjorde selv, hvor tungt et kilo skulle være.
+- Den var det første lod, der blev støbt i metal.
+- Den blev brugt, når varer skulle vejes i Paris.
+@ Et kilo var det, cylinderen vejede.
+
+2 combine | Hvorfor kunne man ikke finde ud af, hvem der havde ændret sig?
+- Kopierne blev vejet for sjældent til, at man kunne følge dem.
+- Forskellen var for lille til, at vægtene kunne vise den.
++ Der fandtes ikke noget, som cylinderen selv kunne vejes op imod.
+- Cylinderen måtte ikke tages ud af boksen i kælderen.
+@ Et kilo var det, cylinderen vejede.
+@ det eneste, der ikke kunne tage fejl, var cylinderen selv
+
+3 interpret | Hvad gør ordet "måske" i titlen?
++ Det viser, at det kan være kopierne, der har ændret sig.
+- Det viser, at der måske slet ikke var nogen forskel.
+- Det viser, at kiloet måske snart får en ny definition.
+- Det viser, at cylinderen måske er forsvundet fra kælderen.
+@ Havde originalen tabt sig, eller havde kopierne taget på?
+
+4 interpret | Hvorfor nævner teksten en bager?
+- For at vise, hvem der først lagde mærke til fejlen
+- For at vise, at bagere har brug for præcise vægte
+- For at vise, at kiloet blev til af hensyn til handel
++ For at vise, at forskellen ikke kan mærkes i hverdagen
+@ For en bager betød det ingenting.
+
+5 combine | Hvorfor var kiloet et større problem for fysikerne end meteren?
++ Det var stadig bundet til en genstand.
+- Det blev brugt langt oftere end meteren.
+- Det var lavet af et dårligere metal end meteren.
+- Det kunne kun måles i Paris og ikke i London.
+@ Meteren var for længst blevet gjort fri af den metalstang, den engang var.
+@ Kiloet var den sidste enhed, der stadig var en ting.
+
+6 combine | Hvad vil teksten vise med, at "resten af verden" var blevet tungere?
+- At man burde have vejet cylinderen noget oftere
+- At kopierne var mere til at stole på end originalen
++ At reglen kunne føre til noget, ingen kan tro på
+- At cylinderen var blevet passet dårligere end kopierne
+@ Et kilo var det, cylinderen vejede.
+@ var det efter reglerne resten af verden
+
+7 interpret | Hvilken af disse oplysninger tager teksten et lille forbehold for?
+- At kiloet fik en ny definition i 2019
+- At kopierne og originalen kom til at veje forskelligt
++ At Plancks konstant aldrig ændrer sig
+- At cylinderen stadig ligger i kælderen
+@ som så vidt man ved er det samme altid og overalt
+
+8 text | Hvad gør afsnittet om den nye definition?
+- Det forsvarer den gamle måde mod den nye.
+- Det forklarer, hvordan man fandt frem til tallet.
+- Det viser, at den nye måde var en fejl.
++ Det stiller en ulempe op mod en fordel.
+@ Det har en pris.
+
+9 combine | Hvorfor kan cylinderen "nu" veje forkert?
+- Den er blevet slidt af at blive vejet så mange gange.
+- Kopierne er efterhånden blevet mere præcise end den.
++ Et kilo bliver ikke længere bestemt af, hvad den vejer.
+- Ingen holder længere øje med den i kælderen.
+@ Siden maj 2019 har kiloet været bestemt ud fra Plancks konstant
+@ Nu kan den veje forkert.
+
+10 text click | Klik på den sætning, der viser, hvad forskere uden for Paris har fået ud af den nye definition.
+@ Til gengæld kan et laboratorium

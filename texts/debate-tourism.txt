@@ -28,7 +28,7 @@ Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster a
 2 interpret | Hvorfor skriver Anders, at han skriver "med en vis skam"?
 + Han er selv en af de turister, han kritiserer.
 - Han skammer sig over at skrive dårligt om Venedig.
-- Han har tjent penge på at anbefale de travle byer.
+- Han har ikke selv brudt sig om sine rejser.
 - Han ved, at mange læsere vil blive sure.
 @ Derfor er det med en vis skam, at jeg skriver dette
 
@@ -40,10 +40,10 @@ Rejser åbner vores øjne. Lad os ikke lukke dem for, hvad vores rejser koster a
 @ omkring 50.000 fastboende i den gamle bydel
 
 4 word | Hvad betyder "kulisse" i teksten?
-+ Noget ægte udenpå, men tomt indeni
++ Noget, der ser ægte ud, men er tomt indeni
 - En by fuld af gamle bygninger
 - En by, der kun har åbent om sommeren
-- En souvenirbutik i en gammel bygning
+- En souvenirbutik i en gammel, smukt restaureret bygning
 @ kun en kulisse, som turisterne går rundt i
 
 5 find | Hvorfor bliver lejligheder lavet om til ferieboliger?

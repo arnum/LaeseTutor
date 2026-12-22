@@ -1,0 +1,20 @@
+title: Når havet går sin vej
+genre: cloze
+level: 3
+source: https://oceanservice.noaa.gov/education/tutorial_tides/tides05_lunarday.html  (two bulges, 50 minutes)
+source: https://oceanservice.noaa.gov/facts/springtide.html  (spring tide)
+note: the two bulges are a simplification; real tides are shaped by the coasts, and the far bulge is not explained
+source: https://en.wikipedia.org/wiki/Wadden_Sea  (10-12 million migrating birds a year)
+source: https://en.wikipedia.org/wiki/Baltic_Sea  (tides matter little there)
+---
+Står man ved Vadehavet en formiddag, kan man se vand, så langt øjet rækker. Kommer man igen seks timer senere, er vandet {{væk|varmt|højere}}, og man kan gå flere kilometer ud på den våde bund. Havet er ikke forsvundet. Det er tidevandet, der har trukket det tilbage.
+
+Forklaringen skal findes et uventet sted: på Månen. Månen trækker i Jorden, ligesom Jorden trækker i Månen. Jordens faste klipper giver sig næsten ikke, men {{vandet|bjergene|vinden}} kan flytte sig. Derfor samler havet sig i en bule på den side, der vender mod Månen. En tilsvarende bule opstår på den {{modsatte|samme|tørre}} side af Jorden.
+
+Jorden drejer rundt om sig selv på et døgn. Undervejs passerer hvert sted på kysten begge buler, og derfor er det de fleste steder højvande {{to|fire|tolv}} gange i døgnet. Mens Jorden drejer, flytter Månen sig også et lille stykke. Kysten skal altså dreje lidt {{længere|kortere|langsommere}} for at indhente den, og højvandet kommer omkring 50 minutter {{senere|tidligere|oftere}} hver dag.
+
+Også Solen trækker i havet, selv om den er langt væk. Når Solen og Månen står på linje, {{hjælper|modarbejder|frastøder}} de hinanden, og forskellen på høj- og lavvande bliver særlig stor. Det kalder man springflod.
+
+Hvor meget man mærker til tidevandet, afhænger af kysten. I en bred bugt, der bliver smallere og smallere, bliver vandet presset sammen og stiger {{meget|aldrig|sjældent}}. I Østersøen, som næsten er lukket inde af land, er forskellen derimod så {{lille|farlig|kendt}}, at de færreste opdager den.
+
+For dyrene i Vadehavet er rytmen afgørende. Når bunden ligger tør, kan millioner af trækfugle {{finde føde|sove|bygge rede}}, for så er orm og muslinger nemme at nå. For mennesker kan tidevandet være {{farligt|nyttigt|ligegyldigt}}. Hvert år må vandrere reddes, fordi de gik for langt ud og glemte, at vandet kom igen.

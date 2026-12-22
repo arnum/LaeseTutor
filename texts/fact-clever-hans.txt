@@ -1,0 +1,94 @@
+title: Hesten, der kunne regne
+genre: fact
+level: 4
+source: https://en.wikipedia.org/wiki/Clever_Hans  (the panel of 13, September 1904; 50 of 56 and 2 of 35; Pfungst could not hold back his own cues; no admission charged; von Osten never persuaded)
+source: https://gutenberg.org/files/33936/33936-h/33936-h.htm  (Pfungst's own book: the questioner's head and body, the tests where he played the horse)
+note: Hans wore the blinders in both the 35 and the 56 trials (Pfungst, p. 42)
+note: "løftede de hovedet": the signal was a slight lift of the head; the body followed after (Pfungst, p. 47)
+---
+I sommeren 1904 samlede der sig hver dag en flok mennesker i en gård i Berlin. De kom for at se Hans. Hans var en hest, og han kunne regne. Spurgte man ham, hvad fem plus tre var, slog han otte gange i jorden med hoven. Hans ejer, den pensionerede lærer Wilhelm von Osten, havde undervist ham i årevis, som var han et skolebarn. Han tog ingen penge for forestillingen.
+
+Var det svindel? Et udvalg på 13 mand undersøgte sagen og nåede i september frem til, at der ikke var noget fusk. Det havde de ret i. Men mange læste mere ud af svaret, end der stod.
+
+Den unge psykolog Oskar Pfungst stillede et andet spørgsmål. Han ville ikke vide, om nogen snød, men hvad Hans havde brug for, når han skulle svare. Så han ændrede én ting ad gangen. Kendte den, der spurgte, ikke selv svaret, gik det galt for Hans. Fik han skyklapper på, så han ikke kunne se spørgeren, svarede han rigtigt i 2 af 35 forsøg. Trådte spørgeren frem, så Hans kunne se ham trods skyklapperne, var det 50 af 56.
+
+Hans kiggede altså på mennesker. Når de havde stillet spørgsmålet, bøjede de sig en anelse frem for at se på hoven. I det øjeblik det rigtige antal slag var nået, løftede de hovedet en smule, ofte mindre end en millimeter. Så holdt han inde. Ingen af dem vidste, at de gjorde det. Ikke engang Pfungst selv kunne lade være, efter at han havde opdaget det.
+
+Von Osten godtog aldrig forklaringen.
+
+Hans har siden fået en plads i forskningens historie. Når man i dag afprøver ny medicin, sørger man helst for, at hverken patienten eller lægen ved, hvem der får den rigtige pille. Man er ikke bange for, at lægen lyver. Man er bange for, at han løfter hovedet.
+
+Hans kunne ikke regne. Men dum var han ikke.
+---
+1 combine | Hvad var der galt med den måde, mange forstod udvalgets svar på?
+- De troede, at udvalget havde anklaget ejeren.
++ De troede, at når ingen snød, måtte hesten kunne regne.
+- De troede, at udvalget selv havde været med til at snyde.
+- De troede, at spørgsmålene til hesten havde været for lette.
+@ nåede i september frem til, at der ikke var noget fusk
+@ Men mange læste mere ud af svaret, end der stod.
+
+2 interpret | Hvorfor nævner teksten, at von Osten ikke tog penge?
+- For at vise, at han var en rig mand
+- For at vise, at det var svært at få folk til at komme
++ For at vise, at han næppe var ude på at narre nogen
+- For at vise, at han var træt af at undervise
+@ Han tog ingen penge for forestillingen.
+
+3 combine | Hvordan adskilte Pfungsts undersøgelse sig fra udvalgets?
++ Han ledte efter det, der fik hesten til at svare rigtigt.
+- Han ledte efter den person, der gav hesten tegn med vilje.
+- Han brugte flere mennesker og længere tid på opgaven.
+- Han gav hesten sværere regnestykker, end den var vant til.
+@ Var det svindel?
+@ hvad Hans havde brug for, når han skulle svare
+
+4 find | Hvad skete der, når spørgeren ikke selv kendte resultatet?
+- Hesten nægtede at slå i jorden.
++ Hesten svarede forkert.
+- Hesten kiggede på en anden i gården.
+- Hesten svarede rigtigt i 50 af 56 forsøg.
+@ Kendte den, der spurgte, ikke selv svaret, gik det galt for Hans.
+
+5 combine | Hvad viser forskellen mellem de to tal, 2 af 35 og 50 af 56?
+- At hesten blev bedre til at regne med tiden
+- At hesten blev bange, når den ikke kunne se
+- At hesten kun ville svare sin egen ejer
++ At hesten fik svaret fra den, den så på
+@ svarede han rigtigt i 2 af 35 forsøg
+@ løftede de hovedet en smule
+
+6 interpret | Hvad understreger det, at "ikke engang Pfungst selv" kunne lade være?
+- At han ikke havde forstået, hvad der foregik
+- At han i al hemmelighed gerne ville hjælpe hesten
++ At bevægelsen ikke kan styres med viljen
+- At han ikke var omhyggelig nok til at lave den slags forsøg
+@ Ikke engang Pfungst selv kunne lade være, efter at han havde opdaget det.
+
+7 interpret | Hvad menes der med, at lægen "løfter hovedet"?
++ At han uden at ville det afslører, hvad han ved
+- At han bliver stolt, når medicinen virker
+- At han med vilje giver patienten et tegn om pillen
+- At han holder op med at følge reglerne
+@ Man er bange for, at han løfter hovedet.
+
+8 word | Hvad betyder "holdt han inde" her?
+- Han gemte sig.
+- Han fortsatte.
+- Han blev i gården.
++ Han stoppede.
+@ Så holdt han inde.
+
+9 interpret | Hvordan skal man forstå tekstens sidste sætning?
+- Hans lærte senere at regne alligevel.
++ Hans var usædvanlig god til at aflæse mennesker.
+- Hans havde hele tiden narret folk for sjov.
+- Hans var klogere end de forskere, der undersøgte ham.
+@ Men dum var han ikke.
+
+10 text | Hvilken rolle spiller afsnittet om medicin i teksten?
+- Det giver et eksempel på, at læger ofte snyder.
+- Det viser, at Pfungsts forklaring stadig er omstridt.
++ Det viser, hvad man har lært af historien om hesten.
+- Det forklarer, hvorfor von Osten ikke var overbevist.
+@ Hans har siden fået en plads i forskningens historie.

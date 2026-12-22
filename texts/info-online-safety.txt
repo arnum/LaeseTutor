@@ -57,10 +57,10 @@ Er du blevet hacket, så skift din adgangskode med det samme, og fortæl det til
 @ Selv hvis nogen kender din adgangskode, kan de så ikke komme ind.
 
 5 find | Hvad skal man tjekke, når man lægger billeder op?
-- Om der er andre med på billedet
+- Om man er logget ind på en ny enhed
 + Om ens placering bliver vist
 - Om billedet kan deles videre
-- Om alle kan se billedet
+- Om ens adgangskode er lang nok
 @ om din placering bliver vist
 
 6 interpret | Hvorfor nævner teksten en lærer eller en fremtidig arbejdsgiver?

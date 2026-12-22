@@ -64,15 +64,19 @@ const REC = {
     if (this.running()) this.ev("lost");
     return this.cur;
   },
+  // Ends the round and moves it from "current" to the rounds. With no room for it there, it stays in "current" and the
+  // next close tries again: so a finished round stays finished, and a round is never kept twice.
   close(done) {
     this.ev("end");
     const r = this.cur;
-    r.done = done;
+    r.done = r.done || done;
     r.end = Date.now();
-    const rounds = store.get("rounds", []);
+    const rounds = store.get("rounds", []).filter((x) => x.id !== r.id);
     rounds.push(r);
-    store.set("rounds", rounds);
-    store.del("current");
+    const saved = store.set("rounds", rounds);
+    store.del("current"); // after the round is saved; if it was not, this copy may have taken the room it needs
+    if (!saved && !store.set("rounds", rounds) && store.set("current", r))
+      alert("Der er ikke plads i browseren til at gemme runden i din statistik. Eksportér dine data under Indstillinger nu, så du har en kopi.");
     this.cur = null;
     return r;
   },

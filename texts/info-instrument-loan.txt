@@ -1,0 +1,103 @@
+title: Lån et instrument i Musikbanken
+genre: info
+level: 4
+note: Musikbanken, its prices and rules are invented
+---
+Musikbanken låner instrumenter ud til børn og unge mellem 8 og 18 år, som går til undervisning i kommunen. Du låner for et skoleår ad gangen, fra august til juni.
+
+## Hvad koster det?
+
+Et halvt år koster 150 kr. For strygere og messingblæsere er prisen 250 kr. Låner to søskende på samme tid, betaler den ene kun det halve af sin pris. Når du henter instrumentet, lægger du 500 kr. i depositum.
+
+## Mens du har det
+
+Du må tage det med overalt, også i bus og tog. Du må ikke låne det ud, heller ikke til en bror eller søster. Strenge, blade og andet, der bliver slidt op, betaler du selv.
+
+## Hvis der sker en skade
+
+Sig det til os inden tre dage. Så betaler du højst 500 kr., uanset hvad reparationen koster. Siger du det senere, eller opdager vi det selv, når du afleverer, betaler du det hele. En revne, man gør noget ved i dag, er en revne. Om et halvt år er den et nyt instrument. Prøv aldrig selv at lime.
+
+## Hvis du vil beholde det
+
+Du kan forny dit lån to gange, før det bliver tilbudt til nye. Efter tre år kommer du på venteliste ligesom alle andre.
+
+## Hvis du holder op
+
+Så aflever det med det samme, også selv om det er midt i året. Du får ikke pengene for resten af halvåret tilbage.
+
+Vi ved godt, at det er mange regler. Men vi har 140 instrumenter, og lige nu er der 60 på venteliste. Et klaver, der ikke bliver spillet på, er et møbel. En violin, der ikke bliver spillet på, er en, et andet barn venter på.
+---
+1 combine | Noah taber sin trompet mandag og ringer til Musikbanken tirsdag. Reparationen koster 1.200 kr. Hvad skal han selv betale?
+- Ingenting
+- 250 kr.
++ 500 kr.
+- 1.200 kr.
+@ Sig det til os inden tre dage.
+@ Så betaler du højst 500 kr., uanset hvad reparationen koster.
+
+2 combine | Liva ser en revne i sin cello i marts, men siger det først, da hun afleverer den i juni. Reparationen koster 800 kr. Hvad skal hun betale for den?
+- 250 kr.
+- 300 kr.
+- 500 kr.
++ 800 kr.
+@ Sig det til os inden tre dage.
+@ eller opdager vi det selv, når du afleverer, betaler du det hele
+
+3 combine | To søskende låner en violin og en trompet i et halvt år. Hvad betaler de tilsammen, ud over depositum?
+- 225 kr.
+- 300 kr.
++ 375 kr.
+- 500 kr.
+@ For strygere og messingblæsere er prisen 250 kr.
+@ betaler den ene kun det halve af sin pris
+
+4 interpret | Hvad er meningen med, at en revne om et halvt år er "et nyt instrument"?
+- At instrumentet kan nå at blive repareret inden da
++ At skaden kan vokse, til instrumentet er ødelagt
+- At man får et andet instrument, hvis man venter
+- At gamle instrumenter lyder bedre med tiden
+@ Om et halvt år er den et nyt instrument.
+
+5 combine | Asta har haft sin cello i tre år. Nu vil hendes lillebror gerne spille på den. Hvad skal der til?
+- Han kan overtage den, fordi de er søskende.
++ Han skal vente, til det bliver hans tur på listen.
+- Han kan få den til halv pris, hvis Asta betaler.
+- Han kan bruge den, hvis Asta fornyer sit lån igen.
+@ heller ikke til en bror eller søster
+@ Efter tre år kommer du på venteliste ligesom alle andre.
+
+6 interpret | Hvilken af disse regler bliver ikke begrundet i teksten?
+- At man skal aflevere, når man holder op
++ At man ikke må give det videre til sin bror
+- At man skal melde en skade hurtigt
+- At man ikke kan beholde instrumentet for altid
+@ Du må ikke låne det ud, heller ikke til en bror eller søster.
+
+7 interpret | Hvorfor sammenligner teksten med et klaver?
+- For at sige, at klaverer er for store til at låne ud
+- For at sige, at et klaver er lettere at passe på
++ For at sige, at det er værre, når en violin ligger stille
+- For at sige, at flere børn burde lære at spille klaver
+@ Et klaver, der ikke bliver spillet på, er et møbel.
+
+8 interpret | Hvad bliver man egentlig straffet for, når man skal betale det hele?
++ At man ikke sagde det i tide
+- At man selv var skyld i skaden
+- At skaden var dyr at reparere
+- At man selv prøvede at lime
+@ Siger du det senere
+
+9 combine | Emil holder op med at spille i oktober og får ingen penge tilbage. Hvorfor skal han alligevel aflevere sin violin?
+- Fordi han ellers skal betale for hele året
+- Fordi violinen skal repareres hvert halve år
+- Fordi han kun må låne den, til han fylder 18
++ Fordi der står andre og mangler den
+@ Så aflever det med det samme, også selv om det er midt i året.
+@ lige nu er der 60 på venteliste
+
+10 text | Hvilken indvending regner det sidste afsnit med fra læseren?
+- At det er for dyrt at låne et instrument
+- At ventelisten er alt for lang
++ At der er for meget at holde styr på
+- At instrumenterne er for gamle
+@ Vi ved godt, at det er mange regler.

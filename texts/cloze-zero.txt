@@ -1,0 +1,16 @@
+title: Tallet for ingenting
+genre: cloze
+level: 4
+source: https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/  (Babylonians, Brahmagupta, resistance in Europe)
+source: https://researchonline.lse.ac.uk/id/eprint/27613  (Florence 1299)
+note: the forgery explanation is often repeated but not documented; the text says so
+---
+Prøv at skrive tallet to hundrede og fem med romertal. Det bliver CCV. Der er ikke noget tegn for, at der mangler tiere, for det er der ikke {{brug for|plads til|råd til}}. Romerne lagde for det meste bare tegnene sammen. De byggede veje og vandledninger uden nogensinde at skrive {{et nul|et tal|en regning}}.
+
+I vores talsystem er det pladsen, der afgør, hvad et ciffer er værd. Et femtal kan betyde fem, halvtreds eller fem hundrede, alt efter {{hvor det står|hvem der skriver det|hvor stort det er}}. Det gør det let at regne på papir, men det skaber også et problem: Hvad gør man, når en plads er {{tom|optaget|for stor}}? Babylonierne lod i begyndelsen bare et hul stå åbent. Det gav {{misforståelser|bedre overblik|større tal}}, for et lille hul er svært at skelne fra intet hul. Senere satte de et tegn, men det var kun en pladsholder. Ingen fandt på at regne med det.
+
+Det skridt blev taget i Indien. I år 628 skrev matematikeren Brahmagupta regler for, hvad der sker, når man lægger nul til et tal eller ganger med det. Nul var ikke længere bare {{et mellemrum|en regel|en stor mængde}}, men et tal som alle andre. Det lyder {{indlysende|umuligt|farligt}} i dag, men tænk over det: Man skulle først acceptere, at ingenting kan være noget, man kan {{regne med|se på|give væk}}.
+
+Gennem arabiske lærde nåede tallene til Europa, hvor de ikke blev {{modtaget med åbne arme|gjort til genstand for mistanke|mødt med modstand}}. I byen Firenze forbød man i 1299 pengevekslere at bruge dem i deres regnskaber. Man ved ikke med sikkerhed hvorfor. En forklaring, der ofte bliver nævnt, er, at tallene var for lette at {{forfalske|huske|læse}}: Et nul kan med en enkelt streg blive til et sekstal eller et nital.
+
+I dag er hver eneste besked, du sender, skrevet med nuller og ettaller. Det tegn, som ingen savnede, og som nogle forbød, er blevet {{umuligt at undvære|sjældent at se|let at forbyde}}.

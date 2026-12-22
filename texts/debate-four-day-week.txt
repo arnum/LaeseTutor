@@ -1,6 +1,6 @@
 title: Fire dage er ikke nok
 genre: debate
-level: 2
+level: 3
 source: https://www.rand.org/pubs/research_reports/RRA373-1.html  (RAND 2021: firedagesuge, høj tilfredshed, eleverne gik fagligt mindre frem end med fem dage)
 source: https://www.edweek.org/leadership/the-4-day-school-week-what-research-shows-about-the-alternative-schedule/2026/04  (forskningen er blandet)
 source: https://newsroom.iza.org/en/archive/research/how-four-day-school-weeks-affect-student-achievement  (Thompson, Oregon: lavere resultater end med fem dage, især for lavindkomstelever i læsning)
@@ -10,7 +10,7 @@ Af Henrik Vestergaard, skoleleder
 
 Forslaget om en firedages skoleuge dukker op med jævne mellemrum, og det lyder jo forjættende. En ekstra fridag hver uge, mere tid til familien, til fritidsjob og til at slappe af. Flere elever har spurgt mig, hvorfor vi ikke bare gør det. Jeg forstår godt spørgsmålet, men efter at have tænkt det grundigt igennem er mit svar nej.
 
-Det første problem er tiden. Eleverne skal stadig lære det samme. Hvis den samme mængde undervisning skal klemmes ind på fire dage, bliver hver skoledag længere. Og de lange skoledage er netop det, mange elever klager over i forvejen. Forskning i læring peger på, at små portioner fordelt over tid giver mere, end store portioner på én gang. Den femte dag er altså ikke spildt, den hjælper med at fastholde det, man har lært.
+Det første problem er tiden. Eleverne skal stadig lære det samme. Hvis den samme mængde undervisning skal klemmes ind på fire dage, bliver hver skoledag længere. Og de lange skoledage er netop det, mange elever klager over i forvejen. Forskning i læring peger på, at små portioner fordelt over tid giver mere end store portioner på én gang. Den femte dag er altså ikke spildt, den hjælper med at fastholde det, man har lært.
 
 Det andet problem er de elever, der har mest brug for skolen. For nogle er skolen det sted, hvor de får et ordentligt måltid, en voksen, der lytter, og ro til at lave lektier. For dem er en ekstra fridag ikke en gave. Den kan være en dag alene foran en skærm eller i et hjem med problemer.
 
@@ -52,11 +52,11 @@ Jeg er enig i, at skoledagen skal blive bedre. Mere bevægelse, mere variation o
 - Lange skoledage giver bedre resultater, hvis der er pauser.
 - Elever lærer mest, når de har en fridag midt i ugen.
 - Trivsel betyder mere for læring end antallet af timer.
-@ Forskning i læring peger på, at små portioner fordelt over tid giver mere, end store portioner på én gang.
+@ Forskning i læring peger på, at små portioner fordelt over tid giver mere end store portioner på én gang.
 
 6 combine | Hvorfor er en ekstra fridag ikke en gave for nogle elever?
 + De får mad, en voksen og ro i skolen.
-- De mister timer, de har brug for til de svære fag.
+- De har allerede ro til lektier derhjemme.
 - De skal passe søskende, når der ikke er skole.
 - De har for langt til et fritidsjob.
 @ For nogle er skolen det sted, hvor de får et ordentligt måltid, en voksen, der lytter, og ro til at lave lektier.

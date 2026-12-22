@@ -1,0 +1,18 @@
+title: Sygdommen, der blev udryddet
+genre: cloze
+level: 3
+source: https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination  (Jenner 1796, the boy of eight, 1967, 1980)
+source: https://www.cdc.gov/smallpox/about/history.html  (three in ten died, scars, eradication)
+source: https://www.nationalacademies.org/read/11240/chapter/3  (contacts vaccinated, only humans carry it)
+---
+Kopper var i århundreder en af de mest frygtede sygdomme i verden. Omkring hver tredje, der blev syg, døde, og de, der {{overlevede|smittede|hjalp}}, fik ofte dybe ar i ansigtet. Der fandtes ingen medicin, som kunne kurere sygdommen.
+
+Man vidste dog én ting: Den, der havde haft kopper én gang, fik dem ikke igen. Edward Jenner, der var læge på landet i England, havde desuden hørt, at kvinder, der malkede køer, sjældent fik kopper. De blev i stedet smittet med kokopper, en {{mild|alvorlig|dødelig}} sygdom, der kun gav nogle få blærer på hænderne.
+
+I 1796 gjorde Jenner et forsøg, som ingen ville få lov til i dag. Han tog væske fra en blære på en malkepiges hånd og gned den ind i en lille rift på armen af en otteårig dreng. Drengen fik lidt feber og kom sig hurtigt. Nogle uger senere kom den farlige del: Jenner udsatte ham for {{ægte kopper|kokopper|syge køer}}. Der skete {{ingenting|en ulykke|en forværring}}. Drengens krop havde lært at forsvare sig.
+
+Metoden fik navnet vaccination efter det latinske ord for {{ko|dreng|læge}}, og den bredte sig hurtigt. Alligevel var der stadig millioner af syge langt op i 1900-tallet, for vaccinen nåede ikke ud til {{alle|de rige|lægerne}}.
+
+I 1967 gik verdens lande sammen om en sidste indsats. Man opdagede, at det ikke var nødvendigt at vaccinere hver eneste indbygger. Når nogen blev syg, fandt man i stedet alle, som den syge havde {{mødt|undgået|glemt}}, og vaccinerede dem. På den måde kunne smitten ikke {{sprede sig|forsvinde|opdages}}.
+
+I 1980 kunne man erklære verden fri for kopper. Det lykkedes blandt andet, fordi sygdommen kun fandtes hos mennesker. Havde den også levet i {{dyr|byer|koldt vejr}}, kunne den være vendt tilbage når som helst. Derfor er det {{sværere|lettere|billigere}} at udrydde en sygdom som influenza, der også findes hos fugle og svin.

@@ -1,6 +1,6 @@
 title: Skatten på havets bund
 genre: fact
-level: 4
+level: 3
 source: https://www.pew.org/en/research-and-analysis/fact-sheets/2025/06/why-deep-seabed-mining-needs-a-moratorium  (manganknolde i Clarion-Clipperton-zonen; ISA; krav om pause)
 source: https://en.wikipedia.org/wiki/International_Seabed_Authority  (ISA er et selvstændigt organ under FN's havretskonvention)
 note: 'FN-organisation' er en forenkling; ISA hører under FN's havretskonvention

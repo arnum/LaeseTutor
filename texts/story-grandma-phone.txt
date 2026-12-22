@@ -12,7 +12,7 @@ Jeg viste hende, hvordan man låste den op. Hun trykkede for hårdt. Så for bl�
 
 – Jeg er for gammel til det her, sagde hun.
 
-– Nej, du er ej, sagde jeg. Det tog også mig lang tid at lære det.
+– Nej, det er du ikke, sagde jeg. Det tog også mig lang tid at lære det.
 
 Det var ikke helt sandt. Jeg havde lært det på en eftermiddag. Men det var heller ikke helt løgn. Jeg kunne huske, hvordan mormor havde lært mig at strikke, da jeg var otte. Jeg havde tabt masker hele tiden, og hun havde aldrig været utålmodig. Hun havde bare sagt: "Igen." Så nu sagde jeg det samme.
 
@@ -77,7 +77,7 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 
 8 interpret | Hvorfor er der små fejl i mormors besked?
 + Hun er ikke vant til at skrive på den.
-- Hun havde ikke sine briller på, da hun skrev.
+- Fortælleren havde skrevet beskeden for hende.
 - Hun skrev hurtigt, fordi hun var glad.
 - Telefonen rettede ordene forkert.
 @ tak for idag min skat. igen i morgen?
@@ -85,8 +85,8 @@ Jeg sad længe og kiggede på det billede. Det var det fineste, jeg havde fået 
 9 interpret | Hvorfor er beskeden det fineste, fortælleren har fået hele ugen?
 + Fordi mormor har lært det og gerne vil ses igen
 - Fordi billedet af katten er sjovt
-- Fordi mormor skriver "min skat" til fortælleren
-- Fordi det er første gang, mormor har sendt en besked
+- Fordi mormor nu skriver helt uden fejl
+- Fordi fortælleren nu slipper for at hjælpe mormor
 
 10 text | Hvad handler fortællingen om?
 + To generationer, der lærer hinanden noget

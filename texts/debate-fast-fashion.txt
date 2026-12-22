@@ -1,6 +1,6 @@
 title: Tøj er ikke en engangsvare
 genre: debate
-level: 2
+level: 3
 source: https://www.worldwildlife.org/stories/the-impact-of-a-cotton-t-shirt  (ca. 2.700 liter vand til bomulden i én T-shirt)
 note: 'langt mere tøj end vores bedsteforældre', forurening fra farvning og lave lønninger: almen viden, ikke slået op
 ---
@@ -8,7 +8,7 @@ Af Sara Mikkelsen, 17 år
 
 Jeg har en veninde, der aldrig tager det samme tøj på til fester. Hun er ikke rig. Hun køber bare billigt: en top til 59 kroner, et par bukser til 99. Når festen er overstået, ryger tøjet bagerst i skabet eller direkte i skraldespanden. Hun er ikke den eneste. Hun er normalen.
 
-Vi køber langt mere tøj end vores bedsteforældre gjorde, og vi bruger det i kortere tid. Men billigt tøj er kun billigt for os. Prisen bliver betalt et andet sted. Det tager tusindvis af liter vand at dyrke bomulden til én T-shirt. Farvningen forurener floder i de lande, hvor tøjet bliver syet. Og syerskerne får ofte en løn, man ikke kan leve af.
+Vi køber langt mere tøj, end vores bedsteforældre gjorde, og vi bruger det i kortere tid. Men billigt tøj er kun billigt for os. Prisen bliver betalt et andet sted. Det tager tusindvis af liter vand at dyrke bomulden til én T-shirt. Farvningen forurener floder i de lande, hvor tøjet bliver syet. Og syerskerne får ofte en løn, man ikke kan leve af.
 
 Nogle vil sige, at det er tøjfirmaernes ansvar og ikke mit. Det er rigtigt, at firmaerne skal stilles til ansvar. Men firmaerne producerer det, vi køber. Så længe vi køber, fortsætter de.
 
@@ -25,14 +25,14 @@ Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hv
 
 2 word | Hvad mener Sara med, at veninden er "normalen"?
 + At mange gør som hende
-- At hun ikke køber mere end andre unge
-- At hun ikke er rig, men almindelig
+- At hun køber mindre end andre unge
+- At hun bestemmer, hvad der er moderne
 - At hun har en sund holdning til tøj
 @ Hun er ikke den eneste. Hun er normalen.
 
 3 combine | Hvem betaler ifølge Sara den rigtige pris for billigt tøj?
-+ Naturen og syerskerne, hvor tøjet laves
-- Tøjfirmaerne, som tjener mindre på hvert stykke
++ Miljøet og de ansatte, der syr tøjet sammen
+- Tøjfirmaerne, som giver syerskerne en god løn
 - De unge, som må købe nyt tøj hele tiden
 - Butikkerne, der må smide det usolgte tøj ud
 @ Farvningen forurener floder i de lande, hvor tøjet bliver syet.
@@ -40,14 +40,14 @@ Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hv
 
 4 find | Hvad bruges der tusindvis af liter vand til?
 - At farve stoffet til én T-shirt
-+ At gro råvaren til en enkelt T-shirt
++ At få råvaren til en enkelt T-shirt til at vokse
 - At vaske én T-shirt i et år
 - At sy og farve en top
 @ Det tager tusindvis af liter vand at dyrke bomulden til én T-shirt.
 
 5 combine | Hvordan svarer Sara på, at det er firmaernes ansvar?
 + Hun er enig, men siger, at firmaerne laver det, vi køber.
-- Hun er uenig: det er alene købernes ansvar.
+- Hun er uenig: Det er alene købernes ansvar.
 - Hun er enig og vil have politikerne til at gribe ind.
 - Hun siger, at både firmaer og syersker har ansvaret.
 @ Det er rigtigt, at firmaerne skal stilles til ansvar.
@@ -85,4 +85,4 @@ Næste gang du står med en top til 59 kroner i hånden, så spørg dig selv: Hv
 + Eksempel, argumenter, modargument, forslag og opfordring
 - Fakta om tøj, Saras egne oplevelser og en konklusion
 - Et modargument, Saras svar og en historie om byttemarkedet
-- En historie om veninden og hvad Sara lærte af den
+- En historie om veninden, og hvad Sara lærte af den

@@ -25,7 +25,7 @@ De sad ved køkkenbordet med brevet imellem sig. Ingen af dem rakte ud efter det
 ---
 1 find | Hvor fandt Selma brevet?
 - I en sæk med affald
-+ I en dugskuffe
++ I en skuffe med duge
 - I mormors dagbog
 - I en kasse på loftet
 @ Brevet lå i den nederste skuffe i mormors kommode
@@ -38,8 +38,8 @@ De sad ved køkkenbordet med brevet imellem sig. Ingen af dem rakte ud efter det
 @ Det var hendes pigenavn.
 @ Den var aldrig blevet åbnet.
 
-3 interpret | Hvad fortæller det om mor, at hendes stemme "var blevet tynd"?
-- At hun har talt så meget, at hun er ved at blive hæs
+3 interpret | Hvad fortæller det om, hvordan mor har det, at hendes stemme "var blevet tynd"?
+- At hun glæder sig til at få solgt mormors lejlighed
 + At de to dage i lejligheden har slidt hende op
 - At hun er vred på Selma
 - At hun ikke kan lide mormors ting

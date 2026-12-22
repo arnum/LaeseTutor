@@ -1,0 +1,87 @@
+title: Den tabte tegnebog
+genre: fact
+level: 4
+source: https://pubmed.ncbi.nlm.nih.gov/31221770  (Cohn et al. 2019: 355 cities, 40 countries, over 17,000 wallets; nobody predicted the result)
+source: https://www.scientificamerican.com/article/missing-wallets-with-more-cash-are-more-likely-to-be-returned/  (14 % in one country, 76 % in another)
+source: https://npr.org/2019/06/20/734141432/what-dropping-17-000-wallets-around-the-globe-can-teach-us-about-honesty  (the amounts, the key)
+note: the amounts, 13.45 and 94.15 dollars, are converted to kroner and rounded
+---
+Forestil dig, at du finder en tegnebog på gaden. Der er en adresse i, men ingen ser dig. Er det mere fristende at beholde den, hvis der ligger mange penge i? De fleste vil svare ja. De fleste økonomer ville også have gjort det for nogle år siden. Jo større gevinsten er, desto flere falder i, lyder tanken.
+
+En gruppe forskere satte sig for at prøve det af i stor skala. I 355 byer i 40 lande gik deres hjælpere ind på hoteller, banker, museer og posthuse og afleverede en tegnebog til den, der stod ved skranken. "Den lå ude på gaden," sagde de. "Jeg har travlt. Vil du tage dig af den?" Så gik de. Over 17.000 tegnebøger blev afleveret på den måde. Alle indeholdt et navn, en mailadresse og en indkøbsliste, og i de fleste lå der også en nøgle. I nogle var der ingen penge. I andre var der, hvad der svarer til knap hundrede kroner.
+
+Resultatet kom i 2019 og overraskede også forskerne. I næsten alle landene var der flere, der skrev til ejeren, når der var penge i tegnebogen, end når der ikke var. I tre lande prøvede man med et større beløb, over 600 kroner, og så steg tallet endnu mere.
+
+Hvorfor? Forskerne peger på to ting. Den ene er omsorg: Ejeren har brug for sine ting. Det passer med, at flere meldte sig, når der lå en nøgle i, end når der ikke gjorde, for den er kun noget værd for ejeren. Den anden handler om os selv. At glemme en tom tegnebog i en skuffe føles ikke som tyveri. Det gør det, hvis der ligger penge i, og de færreste har lyst til at se en tyv i spejlet.
+
+Før man bliver alt for glad på menneskehedens vegne, er der dog et par forbehold. Den, der fik tegnebogen, stod på sit arbejde, og en fremmed havde set ham eller hende tage imod den. Ingen ved, hvad der sker på en øde sti. Og landene lå langt fra hinanden: I ét land skrev omkring tre ud af fire tilbage, i et andet kun omkring en ud af syv.
+
+Alligevel er det værd at lægge mærke til, hvor forkert vi gættede. Vi troede ikke, at vi selv ville beholde pengene. Vi troede, at de andre ville.
+---
+1 text | Hvad gør første afsnit?
+- Det fortæller om en hændelse, der gav forskerne idéen.
+- Det forklarer, hvordan forsøget blev udført.
++ Det fremlægger en antagelse, som siden vakler.
+- Det slår fast, hvad forskerne nåede frem til.
+@ Jo større gevinsten er, desto flere falder i, lyder tanken.
+
+2 find | Hvad ændrede forskerne for at teste tanken i første afsnit?
+- Hvem ejeren angiveligt var
++ Hvor mange penge der var i
+- Hvor tegnebogen var blevet fundet
+- Hvor travlt hjælperen havde
+@ I nogle var der ingen penge.
+
+3 combine | Hvordan passer resultatet med økonomernes forventning?
++ Det viser det modsatte af, hvad de havde regnet med.
+- Det bekræfter den, men kun når beløbet er stort.
+- Det bekræfter den i de lande, hvor folk er fattige.
+- Det siger ikke noget om den, for beløbene var for små.
+@ Jo større gevinsten er, desto flere falder i, lyder tanken.
+@ var der flere, der skrev til ejeren, når der var penge i tegnebogen
+
+4 interpret | Hvorfor er nøglen vigtig for forskernes forklaring?
+- Den gør tegnebogen tungere og sværere at overse.
+- Den viser, at tegnebogen er blevet stjålet.
+- Den gør det muligt at finde ejerens adresse.
++ Den kan ikke friste, men den kan vække medfølelse.
+@ for den er kun noget værd for ejeren
+
+5 interpret | Hvad menes der med "at se en tyv i spejlet"?
+- At blive genkendt af en, der har set det
++ At måtte tænke dårligt om sig selv
+- At opdage, at man selv er blevet bestjålet
+- At ligne en, der har gjort noget forkert
+@ de færreste har lyst til at se en tyv i spejlet
+
+6 combine | Hvorfor kan man ikke uden videre bruge resultatet om en, der finder en tegnebog alene i skoven?
+- Der er sjældent nogen, der taber en tegnebog i skoven.
+- Tegnebogen ville være uden navn og mailadresse.
++ Deltagerne i forsøget vidste, at nogen havde set dem.
+- Folk på landet er mere ærlige end folk i byer.
+@ en fremmed havde set ham eller hende tage imod den
+@ Ingen ved, hvad der sker på en øde sti.
+
+7 word | Hvad er "forbehold" her?
+- Regler, som forskerne skulle følge
+- Forklaringer på, hvorfor folk er ærlige
+- Fejl, som gør hele resultatet ubrugeligt
++ Grunde til at være varsom med resultatet
+@ er der dog et par forbehold
+
+8 interpret | Hvor sikker er forklaringen på, at penge gør folk mere ærlige?
++ Forskerne har et bud, som noget i forsøget støtter.
+- Forskerne har bevist den ved at spørge deltagerne.
+- Forskerne har opgivet at finde nogen forklaring.
+- Forskerne er uenige om, hvilken der er rigtig.
+@ Forskerne peger på to ting.
+
+9 interpret | Hvad er forfatterens pointe til sidst?
+- At vi er mere uærlige, end vi selv tror
++ At vi tror dårligere om andre, end der er grund til
+- At vi bør være meget bedre til at passe på vores egne ting
+- At vi ikke kan stole på, hvad forskere gætter på
+@ Vi troede ikke, at vi selv ville beholde pengene.
+
+10 text click | Klik på den sætning, hvor teksten skifter fra at forklare resultatet til at begrænse det.
+@ Før man bliver alt for glad på menneskehedens vegne

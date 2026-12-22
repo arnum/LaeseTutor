@@ -18,7 +18,7 @@ Jeg løber an. Venstre hjørne, lavt. Men i det sidste skridt tvivler jeg, og fo
 
 Bolden flyver mod højre. Målmanden har kastet sig til venstre.
 
-Den rammer indersiden af stolpen, og et sekund, der varer en evighed, ved ingen, hvor den vil gå hen. Så ruller den ind over stregen.
+Den rammer indersiden af stolpen, og et sekund, der varer en evighed, ved ingen, hvor den vil gå hen. Så ruller den ind over stregen. Vi er stadig med.
 
 Larmen fra tribunen er som en bølge. Holdkammeraterne kaster sig over mig. Men jeg kigger kun efter én person. Far står stadig med hænderne foran munden. Først nu ser jeg, at han græder.
 
@@ -73,7 +73,7 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 - Målmanden nåede bolden, men den gled ud af hænderne på ham.
 - Bolden ramte stolpen og sprang ind i ryggen på målmanden.
 @ Bolden flyver mod højre. Målmanden har kastet sig til venstre.
-@ Så ruller den ind over stregen.
+@ Så ruller den ind over stregen. Vi er stadig med.
 
 8 word | Hvad betyder "en anelse"?
 + En lille smule
@@ -85,8 +85,8 @@ Jeg scorede. Men jeg ved, at det var held. Og et eller andet sted tror jeg, at h
 9 interpret | Hvad betyder det, at det er "lige meget" for faren, om målet var held?
 + Han er mest glad for sit barn, ikke for resultatet.
 - Han ved ikke, at fortælleren havde planlagt et andet hjørne.
-- Han er mest glad for, at holdet gik videre.
-- Han synes, held hører med til fodbold.
+- Han har for længst mistet interessen for kampen.
+- Han har slet ikke set, hvordan bolden gik ind.
 @ og at det er lige meget for ham
 
 10 text click | Klik på den sætning, der viser, at tiden føles anderledes for fortælleren end for uret.

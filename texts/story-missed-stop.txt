@@ -18,7 +18,7 @@ Sofie tog telefonen frem. Fire procent strøm. Hun tænkte på sin mor, der havd
 
 Hun skrev hurtigt til sin mor: Faldt i søvn i bussen. Kommer lidt senere. Er okay. Så gik skærmen sort.
 
-De sad i stilhed. Chaufføren fortalte, at hans datter også havde spillet håndbold, og at hun engang var faldet i søvn på netop denne rute. "Hun endte et sted langt værre end her," sagde han og smilede for første gang.
+De sad i stilhed. Chaufføren fortalte, at hans datter også havde spillet håndbold, og at hun engang var faldet i søvn på netop denne rute. "Hun vågnede først inde i garagen," sagde han og smilede for første gang.
 
 Da bussen endelig holdt ved hendes stoppested, stod hendes mor allerede på fortovet med armene over kors. Sofie gjorde sig klar til at blive skældt ud. Men moren sagde ingenting. Hun krammede hende bare lidt for længe.
 ---
@@ -61,7 +61,7 @@ Da bussen endelig holdt ved hendes stoppested, stod hendes mor allerede på fort
 6 interpret | Hvorfor fortæller chaufføren om sin datter?
 - For at skælde Sofie ud
 + For at vise, at det kan ske for alle
-- For at få tiden til at gå hurtigere
+- For at få Sofie til at ringe til hende
 - For at forklare, hvorfor han kører bussen
 @ hun engang var faldet i søvn på netop denne rute
 

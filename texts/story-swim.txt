@@ -1,0 +1,100 @@
+title: Tre meter
+genre: story
+level: 3
+---
+"Du kan bare sige, du har glemt badebukserne," sagde Jonas i bussen. "Det gør Emil altid."
+
+Men Viktor havde badebukserne på under tøjet. Det havde han haft siden klokken seks.
+
+Svømmehallen lugtede af klor og våde håndklæder. De andre løb, selv om man ikke måtte løbe. Læreren, der hed Henriette, råbte navne op, og Viktor stillede sig bagest, som han plejede. Alle vidste, at han kunne svømme. Han havde vundet over Jonas i crawl i foråret. Det var ikke det.
+
+Det var tremetervippen. I sidste uge havde han stået deroppe så længe, at Henriette til sidst var kravlet op og havde fulgt ham ned ad stigen igen, trin for trin, med en hånd på hans ryg. Ingen havde grinet. Det havde næsten været værre.
+
+"Er der nogen, der vil springe?" spurgte Henriette nu og så på alle andre end ham.
+
+Viktor gik derhen. Stigen var kold. Der var ni trin. Det havde han ikke lagt mærke til sidst.
+
+Oppefra var bassinet meget lille, og Jonas var en prik med hænderne i siden. Viktor gik ud til kanten og så ned. Det skulle han ikke have gjort. Hans knæ begyndte at ryste, præcis som sidst, og han hørte sig selv trække vejret.
+
+"Tag dig god tid," råbte Jonas. Og så, lidt lavere, men vand bærer lyd: "Jeg tør heller ikke."
+
+Viktor så ned på ham. Jonas, der sprang fra taget på cykelskuret. Jonas, som altid var den første til alting. Jonas, der hver tirsdag havde haft så travlt med at fortælle, hvad andre fandt på at sige for at slippe.
+
+Viktor rystede stadig. Han ventede på, at det skulle holde op. Det gjorde det ikke. Så gik det op for ham, at det måske heller ikke behøvede at holde op først.
+
+Da han kom op til overfladen, havde han vand i næsen, og hans ører susede. Jonas stod ved kanten.
+
+"Hvordan var det?" spurgte han.
+
+"Forfærdeligt," sagde Viktor og hev sig op. "Kom."
+---
+1 interpret | Hvad viser det, at Viktor har haft badebukserne på siden klokken seks?
+- At han har haft travlt med at komme af sted
++ At han allerede har besluttet at være med
+- At han glæder sig til at svømme om kap
+- At han vil drille Jonas i bussen
+@ Det havde han haft siden klokken seks.
+
+2 combine | Hvorfor mener Viktor, at det næsten var værre, at ingen grinede?
+- Han troede, at de ikke havde set, at han stod deroppe.
+- Han ville gerne have haft, at de syntes, han var sjov.
++ Han kunne mærke, at de havde ondt af ham.
+- Han vidste, at de ville grine af ham senere.
+@ med en hånd på hans ryg
+@ Ingen havde grinet. Det havde næsten været værre.
+
+3 interpret | Hvorfor ser Henriette "på alle andre end ham", da hun spørger?
++ Hun vil ikke lægge pres på ham.
+- Hun er irriteret over sidste uge.
+- Hun har glemt, at han er der.
+- Hun tror, at han er blevet syg.
+@ spurgte Henriette nu og så på alle andre end ham
+
+4 word | Hvad betyder "vand bærer lyd" her?
+- At det larmer, når man springer i vandet
+- At man ikke kan høre noget under vandet
+- At vandet gør Jonas' stemme utydelig
++ At man kan høre noget, selv om det bliver sagt lavt
+@ men vand bærer lyd
+
+5 combine | Hvad går op for Viktor om Jonas' forslag i bussen?
+- At Jonas ville have ham til at blive hjemme
++ At Jonas selv var bange og prøvede at skjule det
+- At Jonas havde lovet Emil ikke at sige noget
+- At Jonas prøvede at gøre ham bange
+@ "Du kan bare sige, du har glemt badebukserne," sagde Jonas i bussen.
+@ "Jeg tør heller ikke."
+
+6 interpret | Hvad er det, der "måske heller ikke behøvede at holde op først"?
+- Larmen
+- Ventetiden
++ Angsten
+- Kulden
+@ Han ventede på, at det skulle holde op.
+
+7 interpret | Hvad sker der, efter at Viktor har stået og rystet på vippen, uden at det bliver fortalt direkte?
+- Viktor går ned ad stigen igen.
+- Henriette følger Viktor ned.
+- Jonas skubber Viktor i vandet.
++ Viktor springer fra vippen.
+@ Da han kom op til overfladen
+
+8 interpret | Hvad betyder Viktors sidste ord, "Kom"?
+- Han vil have Jonas med hjem med det samme.
++ Han vil have Jonas til at prøve det samme.
+- Han vil have Jonas til at hjælpe ham op.
+- Han vil have Jonas til at sige undskyld.
+@ "Forfærdeligt," sagde Viktor og hev sig op. "Kom."
+
+9 find | Hvad ved vi om Viktor som svømmer?
++ Han er hurtigere end Jonas.
+- Han er begyndt til svømning i år.
+- Han er bange for dybt vand.
+- Han er den dårligste i klassen.
+@ Han havde vundet over Jonas i crawl i foråret.
+
+10 text | Hvad handler historien mest om?
+- At man skal lytte til sin lærer
+- At venner ofte er dårlige til at holde på hemmeligheder
++ At mod er at gøre noget, selv om man er bange
+- At øvelse gør, at man ikke er bange mere

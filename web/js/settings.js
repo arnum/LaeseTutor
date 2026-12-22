@@ -107,8 +107,8 @@ function settingsOpen() {
     const f = e.target.files[0];
     if (!f) return;
     try {
-      const n = dataImport(JSON.parse(await f.text()));
-      $("#msg").textContent = `Importeret: ${n.rounds || 0} nye runder, ${n.drills || 0} nye søg-øvelser.`;
+      const n = dataImport(dataParse(await f.text()));
+      $("#msg").textContent = `Importeret: ${n.rounds || 0} nye runder, ${n.drills || 0} nye søg-øvelser.${n.bad ? ` ${n.bad} ødelagte er sprunget over.` : ""}`;
     } catch (err) {
       $("#msg").textContent = err.message;
     }

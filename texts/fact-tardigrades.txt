@@ -21,7 +21,7 @@ I 2007 sendte forskere tørrede bjørnedyr med en satellit ud i rummet. Her var 
 
 Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskytter deres celler, kan man måske en dag bruge det til at opbevare medicin uden køleskab.
 ---
-1 find | Hvor lange er bjørnedyr sjældent mere end?
+1 find | Hvilken længde når bjørnedyr sjældent over?
 - En millimeter
 + En halv millimeter
 - En tiendedel millimeter
@@ -29,20 +29,20 @@ Forskerne håber at lære af bjørnedyrene. Hvis man forstår, hvordan de beskyt
 @ sjældent mere end en halv millimeter lange
 
 2 find | Hvilke steder nævner teksten, hvor bjørnedyr lever?
-+ I havet, på land og på isen ved Sydpolen
++ I havet, på land og i isen ved Sydpolen
 - I mos, i jord og i ferskvand
 - På tage, i træer og i ørkenen
 - I havet, i søer og i varme kilder
 @ i mos, i havet, på bjerge og i isen på Antarktis
 
 3 find | Hvorfor hedder dyret bjørnedyr?
-+ Det ser ud som en bitte bjørn.
++ Det ser ud som en bitte lille bjørn.
 - Det går i hi ligesom en bjørn, når det bliver koldt.
 - Det er lige så stærkt som en bjørn i forhold til sin størrelse.
 - Det lever de samme kolde steder som isbjørne.
 @ så de minder lidt om en lille bjørn. Deraf navnet.
 
-4 find order | Sæt det, der sker, når mosset tørrer ud, i rækkefølge.
+4 find order | Sæt det, der sker med bjørnedyret, i den rækkefølge, teksten beskriver det.
 = Bjørnedyret trækker benene ind.
 = Det ruller sig sammen til en tønde.
 = Det mister næsten alt sit vand.

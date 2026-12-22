@@ -48,14 +48,14 @@ function route() {
 function newRound() {
   const S = settings();
   const cur = store.get("current");
-  if (cur) {
-    if (!confirm("Du har en runde i gang. Afbryde den og starte en ny?")) return;
-    REC.resume();
-    REC.close(false);
-  }
+  if (cur && !confirm("Du har en runde i gang. Afbryde den og starte en ny?")) return;
   if (!TX.unread(S.filter).length && TX.unread().length) {
     if (!confirm("Der er ingen ulæste tekster, der passer til dit valg. Læse en tekst igen? Den tæller ikke med i målingen."))
       return;
+  }
+  if (cur) {
+    REC.resume();
+    REC.close(false);
   }
   PACE = null;
   if (!roundNew(S.variant)) alert("Der er ingen tekster, der passer til dit valg.");
@@ -138,6 +138,7 @@ function setupOpen() {
       .map(([k, v]) => row("variant", k, v.name, v.about, null, S.variant))
       .join("")}</div>
     ${S.variant === "pacer" || S.variant === "skim" ? paceSlider(S.variant, S) : ""}
+    ${S.variant === "skim" ? `<p class="sub">Lukkede tekster læses som Normal.</p>` : ""}
   </section>
   <section class="card">
     <h2>Niveau</h2>

@@ -1,0 +1,102 @@
+title: Ord for ord
+genre: story
+level: 4
+---
+Lægen hed Birgitte og talte langsomt, som om det var Samira, der var syg.
+
+"Kan du spørge din mor, hvor længe hun har haft ondt?"
+
+Samira spurgte. Hendes mor svarede længe. Hun fortalte om trapperne på hotellet, hvor hun gjorde rent, om nætterne, hvor hun sad op i køkkenet, og om en tante, der havde haft det på samme måde, før hun døde. Hun holdt øjnene på sine hænder imens.
+
+"To uger," sagde Samira.
+
+Lægen kiggede fra den ene til den anden. "Det var mange ord for to uger."
+
+Samira mærkede varmen stige op i ansigtet. Hun var tolv. Hun havde oversat breve fra boligforeningen og et skænderi med en parkeringsvagt. Hun havde siddet til sin egen skole-hjem-samtale og fået at vide, at hun var dygtig, men snakkede for meget. Hun havde kun oversat det første. Det var let nok. Man tog det, der skulle bruges, og lod resten ligge.
+
+"Hun siger, at hun er træt," sagde Samira.
+
+Hendes mor lagde en hånd på hendes arm og sagde noget lavt. Sig det med tante Huda.
+
+Samira så ud ad vinduet. Der stod en mand på parkeringspladsen og skrabede is af sin bil. Hun kunne godt ordet for det, der var sket med tante Huda. Hun kunne det på begge sprog. Hun havde bare aldrig sagt det højt på nogen af dem.
+
+"Samira," sagde lægen, og nu talte hun ikke langsomt mere. "Næste gang bestiller jeg en tolk. En voksen. Det burde jeg have gjort i dag. Det her er ikke din opgave."
+
+Det var meningen, at det skulle være en lettelse. I stedet føltes det, som om nogen havde taget noget ud af hænderne på hende, noget tungt, som hun havde båret så længe, at hun ikke vidste, hvad hun skulle gøre med armene.
+
+"Hvad siger hun?" spurgte hendes mor.
+
+Samira tænkte sig om. Så oversatte hun det hele, ord for ord.
+---
+1 combine | Hvorfor siger lægen: "Det var mange ord for to uger"?
+- Hun synes, at moren taler for meget.
++ Hun har opdaget, at Samira udelader noget.
+- Hun synes, at to uger er meget kort tid.
+- Hun kan forstå lidt af det sprog, moren taler.
+@ Hendes mor svarede længe.
+@ "To uger," sagde Samira.
+
+2 interpret | Hvad viser Samiras oplevelse med skole-hjem-samtalen?
++ At hun er vant til selv at vælge, hvad de voksne får at vide
+- At hun er flov over, at hendes mor endnu ikke har lært at tale dansk
+- At hun ikke forstod alt det, som læreren sagde om hende
+- At hun klarer sig dårligere i skolen, end hendes mor tror
+@ Hun havde kun oversat det første
+
+3 combine | Hvad er det, Samira ikke kan få sig selv til at sige, da hendes mor lægger en hånd på hendes arm?
+- At hendes mor sover dårligt og er træt
+- At hendes mor har for hårdt et arbejde
+- At hun ikke kender det rigtige ord på dansk
++ At hendes mor er bange for at dø som tanten
+@ om en tante, der havde haft det på samme måde, før hun døde
+@ Sig det med tante Huda.
+
+4 interpret | Hvorfor fortæller historien om manden på parkeringspladsen?
+- For at vise, at Samira kender ham
+- For at vise, at de snart skal hjem i bilen
++ For at vise, at Samira prøver at undgå noget svært
+- For at vise, at Samira keder sig, mens de voksne taler
+@ Samira så ud ad vinduet.
+
+5 interpret | Hvad betyder det, at lægen holder op med at tale langsomt?
+- Hun er vred på Samira, fordi hun ikke oversatte det hele.
++ Hun taler nu til Samira selv, fordi hun er bekymret for hende.
+- Hun vil have Samira til at oversætte hurtigere.
+- Hun har opdaget, at moren godt kan forstå dansk.
+@ sagde lægen, og nu talte hun ikke langsomt mere
+
+6 find | Hvad fortryder lægen?
+- At hun spurgte moren så grundigt ud
+- At hun ikke selv har lært noget af det sprog, moren taler
+- At hun bad Samira tale højere
++ At hun ikke havde fået fat i en anden til at oversætte
+@ Det burde jeg have gjort i dag.
+
+7 interpret | Hvad er det tunge, som Samira har båret på?
++ Ansvaret for at oversætte for sin familie
+- Skammen over sine karakterer
+- Sorgen over at være flyttet fra et andet land
+- Vreden over, at hendes mor er blevet syg
+@ som om nogen havde taget noget ud af hænderne på hende, noget tungt
+
+8 combine | Hvad er anderledes ved det, Samira gør i den sidste sætning?
+- Hun taler for første gang sit modersmål.
+- Hun siger det til lægen i stedet for til sin mor.
++ Hun lader være med at vælge noget fra.
+- Hun finder selv på noget, lægen ikke har sagt.
+@ Man tog det, der skulle bruges, og lod resten ligge.
+@ Så oversatte hun det hele, ord for ord.
+
+9 word | Hvad betyder "lettelse" her?
+- Noget, der er nemt at udføre
++ En rar følelse af at slippe for noget
+- Noget, der ikke vejer ret meget
+- En undskyldning fra en voksen
+@ Det var meningen, at det skulle være en lettelse.
+
+10 text | Hvordan passer titlen til historien?
+- Den viser, at Samira er langsom til at oversætte.
+- Den viser, at lægen skriver alt ned.
+- Den viser, hvor mange ord moren bruger.
++ Den viser det, Samira først gør til sidst.
+@ Så oversatte hun det hele, ord for ord.

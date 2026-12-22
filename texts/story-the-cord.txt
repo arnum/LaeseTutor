@@ -1,0 +1,113 @@
+title: Snoren
+genre: story
+level: 4
+---
+Snoren var 40 centimeter lang og havde en løkke i hver ende. Den ene sad om min hånd, den anden om Karens.
+
+"Du siger bare, hvad der kommer," sagde hun. "Kantsten, rødder, hunde. Resten klarer jeg."
+
+Jeg havde meldt mig, fordi idrætslæreren spurgte, og fordi ingen andre rakte hånden op. Karen var 52 og havde ikke kunnet se, siden hun var 30. Jeg havde forestillet mig, at vi skulle gå.
+
+Den første aften løb hun fra mig. Det vil sige, det kunne hun jo ikke. Men jeg hang i snoren som en hund, der ikke ville med, og da vi nåede søen, kunne jeg ikke sige kantsten. Hun drejede ansigtet mod min vejrtrækning.
+
+"Vi kan godt gå lidt," sagde hun.
+
+"Jeg er ikke træt."
+
+"Nej," sagde Karen. "Men det er jeg." Hun var ikke engang forpustet.
+
+I marts var jeg blevet bedre. Jeg sagde "op" og "ned" og "smalt", og somme tider sagde jeg, at der var is på søen, eller at en mand fodrede ænder, selvom et skilt sagde, at man ikke måtte. Det havde hun ikke bedt om. Men hun løb lidt langsommere, når jeg gjorde det, og en gang spurgte hun, hvilken farve ænderne havde.
+
+Så var det, jeg så Oliver og de andre på bænken ved broen. Jeg havde ikke fortalt dem om snoren. Jeg havde sagt, at jeg løb. Jeg kiggede på dem, og jeg skyndte mig at kigge væk, og jeg nåede at tænke, at hun jo ikke kunne se, at jeg gjorde det.
+
+Hun snublede over en rod og faldt, så lang hun var.
+
+Der blev meget stille på bænken. Karen sad i gruset og børstede sine hænder af mod hinanden. Der var blod på det ene knæ. Jeg sagde undskyld, og jeg sagde det igen.
+
+"Hvem var det?" sagde hun.
+
+"En rod. Jeg skulle have ..."
+
+"Nej. Hvem var det, du kendte?"
+
+Jeg kiggede op mod bænken. Oliver havde rejst sig.
+
+"Nogle fra klassen," sagde jeg.
+
+Karen rakte hånden op i luften, den med løkken. "Så sig, hvad der kommer," sagde hun.
+
+Jeg trak hende op. "Bænk," sagde jeg højt. "Fire mennesker. En af dem hedder Oliver."
+---
+1 find | Hvorfor blev fortælleren Karens makker?
+- Fortælleren var den bedste løber i klassen.
+- Fortælleren kendte Karen i forvejen.
+- Fortælleren ville gerne imponere Oliver.
++ Fortælleren var den eneste, der sagde ja.
+@ fordi ingen andre rakte hånden op
+
+2 combine | Hvad er overraskende for fortælleren den første aften?
++ At det er Karen, der er den stærkeste løber
+- At Karen ikke selv kan mærke, hvor vejen går
+- At snoren er alt for kort til to mennesker
+- At Karen hurtigt bliver træt og må gå
+@ Jeg havde forestillet mig, at vi skulle gå.
+@ jeg hang i snoren som en hund, der ikke ville med
+
+3 combine | Hvorfor siger Karen, at hun er træt?
+- Hun har løbet længere, end hun plejer.
+- Hun vil gerne snart hjem fra søen.
++ Hun vil skåne fortælleren for at tabe ansigt.
+- Hun vil have fortælleren til at løbe hjem alene.
+@ "Jeg er ikke træt."
+@ Hun var ikke engang forpustet.
+
+4 combine | Hvad viser det, at Karen løber langsommere, når hun hører om isen og ænderne?
+- At hun bliver bange for at falde i søen
++ At hun nyder at få mere at vide end det nødvendige
+- At hun er irriteret over, at fortælleren snakker så meget
+- At hun ikke kan løbe og lytte på samme tid
+@ "Du siger bare, hvad der kommer," sagde hun. "Kantsten, rødder, hunde. Resten klarer jeg."
+@ Men hun løb lidt langsommere, når jeg gjorde det, og en gang spurgte hun, hvilken farve ænderne havde.
+
+5 interpret | Hvad er det, fortælleren tænker, at Karen ikke kan se?
+- At der ligger en rod midt på stien
+- At Oliver og de andre sidder på bænken
+- At de er kommet forbi broen ved søen
++ At fortælleren prøver at undgå de andres blik
+@ hun jo ikke kunne se, at jeg gjorde det
+
+6 combine | Hvorfor falder Karen?
+- Hun løb en del hurtigere, end de havde aftalt.
+- Snoren gik i stykker, da de nåede broen.
++ Fortælleren glemte sin opgave et øjeblik.
+- Nogen på bænken kaldte på fortælleren.
+@ Jeg kiggede på dem, og jeg skyndte mig at kigge væk
+@ Hun snublede over en rod og faldt, så lang hun var.
+
+7 interpret | Hvad afslører Karens spørgsmål "Hvem var det, du kendte?"
++ At hun har gættet den rigtige grund til faldet
+- At hun gerne vil klage til idrætslæreren
+- At hun tror, at en af dem skubbede hende
+- At hun selv har genkendt en stemme på bænken
+@ "Nej. Hvem var det, du kendte?"
+
+8 interpret | Sidst i historien beder Karen igen om at få at vide, hvad der kommer. Hvad mener hun denne gang?
+- At fortælleren skal advare hende bedre mod rødder
++ At fortælleren skal turde nævne dem på bænken
+- At fortælleren skal fortælle, hvor de skal løbe hen
+- At fortælleren skal bede de andre om at gå
+@ "Så sig, hvad der kommer," sagde hun.
+
+9 interpret | Hvad har ændret sig hos fortælleren i de sidste linjer?
+- Fortælleren er blevet vred på Oliver.
+- Fortælleren vil holde op med at løbe.
+- Fortælleren er blevet bedre til at holde øje med rødder.
++ Fortælleren skjuler ikke længere Karen for de andre.
+@ "Bænk," sagde jeg højt.
+
+10 text | Hvad kommer snoren til at stå for i historien?
+- At Karen er afhængig, og at fortælleren er fri
+- At de to hellere ville have løbet hver for sig hele tiden
++ At de to har brug for hinanden, på hver sin måde
+- At fortælleren er blevet tvunget til at hjælpe
+@ Den ene sad om min hånd, den anden om Karens.

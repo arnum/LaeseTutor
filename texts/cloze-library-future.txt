@@ -9,7 +9,7 @@ Forklaringen er, at bibliotekerne har ændret sig. De er ikke længere kun et st
 
 Det sidste er vigtigere, end man skulle tro. I mange byer er der næsten ingen steder, hvor man kan opholde sig uden at købe noget. Caféer og butikker vil have kunder, men biblioteket er {{åbent|lukket|dyrt}} for alle. Det gælder både studerende, der mangler ro, ældre, der føler sig ensomme, og familier, der har brug for et sted at være på en regnvejrsdag.
 
-Flere biblioteker er også blevet såkaldte "åbne biblioteker". Det betyder, at man kan låse sig ind med sit sundhedskort tidligt om morgenen og sent om aftenen, når der ikke er nogen {{ansatte|lånere|bøger}} på arbejde. Det gør det {{lettere|sværere|dyrere}} for folk, der arbejder i dagtimerne.
+Flere biblioteker er også blevet såkaldte "åbne biblioteker". Det betyder, at man kan låse sig ind med sit sundhedskort tidligt om morgenen og sent om aftenen, når personalet har {{fri|travlt|møde}}. Det gør det {{lettere|sværere|dyrere}} for folk, der arbejder i dagtimerne.
 
 Men bøgerne er ikke forsvundet. Udlånet af papirbøger er faldet, men det er langt fra {{stoppet|steget|begyndt}}. Især børnebøger og romaner bliver stadig lånt i stort tal. Samtidig låner flere e-bøger og lydbøger via bibliotekets app.
 

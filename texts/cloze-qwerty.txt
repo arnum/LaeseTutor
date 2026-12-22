@@ -1,0 +1,16 @@
+title: Bogstaverne, der blev siddende
+genre: cloze
+level: 4
+source: https://en.wikipedia.org/wiki/QWERTY  (Sholes, 1870'erne; ikke lavet for at bremse skriverne; Yasuoka)
+source: https://en.wikipedia.org/wiki/Dvorak_keyboard_layout  (1930'erne; Dvoraks egne forsøg; Strongs forsøg i 1956 uden fordel)
+source: https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/139379/1/42_161.pdf  (Yasuoka & Yasuoka 2011: ikke lavet for at bremse)
+note: the 1956 test is itself disputed: its author disliked Dvorak
+note: why nobody changed is an interpretation; the text says "måske"
+---
+Se på et tastatur. Øverst til venstre står der QWERTY, og bogstaverne ligger hverken i alfabetisk orden eller sådan, at de mest brugte er lettest at nå. Rækkefølgen er fra 1870'erne, da amerikaneren Christopher Sholes og hans kolleger lavede den første skrivemaskine, der for alvor blev en forretning.
+
+Mange kender forklaringen: Maskinen satte sig fast, når man skrev for {{hurtigt|længe|sjældent}}, og derfor blev bogstaverne flyttet rundt, så folk blev {{langsommere|bedre|gladere}}. Det er en god historie, men den {{holder næppe|er bevist|er helt ny}}. Forskere, der har set på de tidlige maskiner, finder ikke tegn på, at nogen ville {{bremse|hjælpe|lytte til}} skriverne. Nogle bogstaver, der ofte følges ad på engelsk, som T og H, ligger til hver sin hånd, så hænderne kan skiftes til at slå. Det gør det {{lettere|sværere|kedeligere}} at skrive hurtigt.
+
+I 1930'erne kom August Dvorak med et tastatur, hvor de mest brugte bogstaver lå lige under fingrene. Forsøg viste, at det var langt {{bedre|dårligere|dyrere}} end det gamle. Der var bare det ved det, at forsøgene var {{hans egne|meget store|grundige}}. Da en anden prøvede efter i 1950'erne, var fordelen {{væk|endnu større|bevist}}.
+
+Så måske skiftede vi ikke, fordi der ikke var så meget at {{vinde|tabe|lære}}. Men der er også en anden grund. Kontorerne købte de maskiner, folk kunne skrive på, og folk øvede sig på de maskiner, {{kontorerne havde|Dvorak byggede|ingen ville købe}}. Den, der ville skifte, skulle altså få {{alle andre|sig selv|Dvorak}} til det samtidig. En løsning, der er alle steder, behøver ikke være den {{bedste|ældste|mest brugte}}.

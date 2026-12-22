@@ -1,0 +1,102 @@
+title: Kollegiet Fyrtårnet: Venteliste og regler
+genre: info
+level: 4
+note: kollegiet Fyrtårnet og alle dets regler, priser og frister er opfundet
+---
+Fyrtårnet har 120 værelser til unge under uddannelse. Der er altid flere, der vil bo her, end der er plads til. Her står, hvordan vi vælger.
+
+## På ventelisten
+
+Du kan skrive dig op, fra du er fyldt 15 år, men du kan først få et værelse, når du er fyldt 18 og er i gang med en uddannelse. Den 1. i hver måned skal du logge ind og bekræfte, at du stadig er interesseret. Glemmer du det én gang, beholder du din plads. Glemmer du det to gange i træk, bliver du slettet og må begynde forfra.
+
+## Hvem får værelset?
+
+Når et værelse bliver ledigt, får den, der har stået længst på listen, tilbuddet. Der er to undtagelser. Hvert fjerde værelse går til en, der har mere end halvanden times transport til sin uddannelse. Og har du mistet din bolig uden selv at være skyld i det, kan du søge om at komme foran. Den slags sager afgør beboerrådet, og det siger oftere nej end ja.
+
+## Når du får et tilbud
+
+Du har tre døgn til at svare. Du må sige nej til ét tilbud uden at miste din plads. Siger du nej til det næste, rykker du ned bagest på listen. Svarer du ikke, tæller det som et nej.
+
+## Husleje
+
+Et værelse koster 3.400 kr. om måneden, og varme er med. Strøm betaler du selv. Før du flytter ind, betaler du et depositum på tre måneders husleje. Det får du tilbage, når du flytter, minus det, det koster at sætte værelset i stand.
+
+## At bo her
+
+På hver gang deler tolv mennesker ét køkken. Man laver mad til hinanden på skift, og man gør rent på skift. Det står i kontrakten, men det er ikke derfor, det fungerer. Vi har ingen vicevært, der går rundt og holder øje. Er der støj, så bank på hos naboen, før du skriver til os. Har du brug for ro hver aften, er Fyrtårnet måske ikke det rigtige sted for dig, og det er bedre at vide det nu.
+
+Når din uddannelse er slut, har du seks måneder til at finde noget andet.
+---
+1 combine | Mathilde er 17 år og går i gymnasiet. Hvad gælder for hende?
+- Hun kan skrive sig op nu og få et værelse med det samme.
++ Hun kan skrive sig op nu, men skal vente på et værelse.
+- Hun må først skrive sig op, når hun er fyldt 18.
+- Hun må først skrive sig op, når hun er færdig med gymnasiet.
+@ Du kan skrive dig op, fra du er fyldt 15 år
+@ når du er fyldt 18 og er i gang med en uddannelse
+
+2 combine | Ali glemte at logge ind i marts, huskede det i april og glemte det igen i maj. Hvad sker der?
++ Han beholder sin plads.
+- Han rykker ned bagest.
+- Han bliver slettet i maj.
+- Han får en advarsel.
+@ Glemmer du det én gang, beholder du din plads.
+@ Glemmer du det to gange i træk, bliver du slettet
+
+3 combine | Clara har sagt nej til ét tilbud. Nu får hun et nyt, men er på ferie og svarer ikke. Hvad betyder det?
+- Hun får tre døgn mere til at tænke sig om.
+- Hun bliver slettet og skal skrive sig op igen.
+- Hun beholder den plads, hun havde på listen.
++ Hun mister sin plads og står nu sidst i køen.
+@ Siger du nej til det næste, rykker du ned bagest på listen.
+@ Svarer du ikke, tæller det som et nej.
+
+4 interpret | Hvad kan man slutte om en, der har mistet sin bolig og søger om at komme foran?
+- Personen får som regel det næste ledige værelse.
+- Personen skal bevise, at transporttiden er lang.
++ Personen har en chance, men bør også søge andre steder.
+- Personen skal stå lige så længe på listen som alle andre.
+@ det siger oftere nej end ja
+
+5 combine | Hvor meget skal man betale i depositum?
+- 3.400 kr.
+- 6.800 kr.
++ 10.200 kr.
+- 13.600 kr.
+@ Et værelse koster 3.400 kr. om måneden
+@ betaler du et depositum på tre måneders husleje
+
+6 word | Hvad betyder det at "sætte værelset i stand"?
+- At låse det og aflevere nøglen
+- At indrette det med nye møbler
+- At finde en ny beboer til det
++ At reparere og male det
+@ minus det, det koster at sætte værelset i stand
+
+7 interpret | Hvad vil teksten sige med "det er ikke derfor, det fungerer"?
+- At kontrakten er skrevet forkert
++ At beboerne gør det, fordi de selv vil
+- At reglerne ikke bliver overholdt
+- At rengøringen ikke fungerer særlig godt
+@ Det står i kontrakten, men det er ikke derfor, det fungerer.
+
+8 find | Hvad skal man gøre først, hvis naboen larmer?
++ Tale med vedkommende selv
+- Skrive til kollegiets kontor
+- Bede beboerrådet om hjælp
+- Finde en vicevært på gangen
+@ så bank på hos naboen, før du skriver til os
+
+9 interpret | Hvorfor skriver kollegiet, at det måske ikke er det rigtige sted for alle?
+- For at gøre ventelisten kortere, end den er i dag
+- For at advare om, at bygningen er dårligt isoleret
+- For at undgå at få skylden, når naboer larmer
++ For at folk, der vil være i fred, vælger fra i tide
+@ det er bedre at vide det nu
+
+10 text | Hvilken af disse oplysninger er en vurdering og ikke en regel?
+- At man skal svare inden for tre døgn
+- At man selv skal betale for sin strøm
++ At stedet ikke passer til alle
+- At man skal flytte senest et halvt år efter uddannelsen
+@ er Fyrtårnet måske ikke det rigtige sted for dig

@@ -1,0 +1,91 @@
+title: Kuren, der blev glemt
+genre: fact
+level: 4
+source: https://idlewords.com/2010/03/scott_and_scurvy.htm  (the switch to limes around 1860, a quarter of the strength, steam ships, Nares 1875, the tainted meat theory, the guinea pigs, 1932)
+source: https://en.wikipedia.org/wiki/Scurvy  (Lind's views, boiling destroyed the vitamin, Holst and Frølich 1907)
+source: https://api.parliament.uk/historic-hansard/commons/1877/jun/18/navy-report-of-the-arctic-committee  (1875: most of the sick were on the sledges, without the juice)
+source: https://daily.jstor.org/clinical-trial-scurvy  (Lind's trial of 1747: twelve sailors, six treatments)
+note: 1875: most of the sick had been on sledge trips without the juice; some took it daily on the ships and fell ill too (idlewords)
+note: sources give 1795 or 1799 for the navy's order; the text says "sidst i 1700-tallet"
+---
+Skørbug begynder med træthed. Så bløder gummerne, tænderne løsner sig, og gamle sår springer op igen. På de lange sejladser i 1700-tallet kunne sygdommen tage flere søfolk, end fjenden gjorde.
+
+I 1747 gav skibslægen James Lind 12 syge søfolk seks forskellige slags behandling, to mand til hver. De to, der fik appelsiner og citroner, var næsten raske efter en uge. Man skulle tro, at sagen dermed var klaret. Men Lind selv mente, at sygdommen havde mange årsager, og han anbefalede at koge saften ind, så den kunne holde sig. Det ødelagde en stor del af netop det, der virkede.
+
+Først sidst i 1700-tallet begyndte den engelske flåde at dele citronsaft ud, og skørbugen forsvandt næsten fra skibene. Ingen vidste hvorfor. Man vidste kun, at det hjalp.
+
+Omkring 1860 skiftede flåden citronerne ud med limefrugter. Dem kunne man købe fra Englands egne kolonier, og sur frugt var vel sur frugt. Det var det ikke. Frisk limesaft virker kun cirka en fjerdedel så godt mod skørbug. Men ingen opdagede fejlen, for skibene sejlede nu med damp. Turene var blevet så korte, at søfolkene sjældent nåede at blive syge.
+
+Det gjorde de til gengæld på en ekspedition til Arktis i 1875. Mange blev alvorligt syge, også nogle af dem, der drak deres limesaft hver dag. Nu kunne man have undersøgt saften. I stedet begyndte flere og flere læger at tvivle på, at frugt overhovedet var kuren. En ny teori sagde, at skørbug kom af fordærvet kød på dåse. Den lød moderne, og den var forkert.
+
+Løsningen kom ved et tilfælde. I 1907 gav to norske forskere marsvin en ensidig kost for at studere en helt anden sygdom. Dyrene fik noget, der lignede skørbug, og nu kunne man endelig lave forsøg. I 1932 havde man fundet stoffet: C-vitamin.
+
+Man siger, at viden bliver ved med at vokse. Flåden havde kuren i over et halvt århundrede. Den manglede bare forklaringen, og så skulle der kun ét fornuftigt indkøb til, før kuren var væk.
+---
+1 find | Hvad gjorde Lind, som kom til at skade hans egen opdagelse?
+- Han prøvede for mange behandlinger på én gang.
+- Han lod kun to af de syge få frugt.
++ Han foreslog en metode, der gjorde saften meget svagere.
+- Han lod være med at fortælle nogen, hvad han havde set.
+@ han anbefalede at koge saften ind, så den kunne holde sig
+
+2 combine | Hvorfor virkede det rimeligt at skifte til lime?
++ Man kendte ikke det stof, der gjorde forskellen.
+- Man havde målt, at de to frugter var lige stærke.
+- Man havde ikke længere brug for at beskytte søfolkene.
+- Man havde fundet ud af, at citroner ikke hjalp.
+@ Ingen vidste hvorfor. Man vidste kun, at det hjalp.
+@ sur frugt var vel sur frugt
+
+3 find | Hvorfor varede det så længe, før nogen opdagede, at limesaften var for svag?
+- Søfolkene holdt op med at drikke den ombord.
++ Søfolkene var ikke længe nok væk til at mangle noget.
+- Søfolkene fik i stedet frisk frugt på dampskibene.
+- Søfolkene klagede, men ingen læger ville høre på dem.
+@ Turene var blevet så korte
+
+4 interpret | Hvad mener forfatteren om lægernes reaktion efter 1875?
+- De handlede for hurtigt, da de forbød limesaften.
+- De gjorde det eneste rigtige ud fra den viden, de havde.
+- De burde have undersøgt kødet noget grundigere.
++ De drog den forkerte slutning af det, der var sket.
+@ Nu kunne man have undersøgt saften.
+
+5 word | Hvad betyder "ensidig" kost her?
+- Kost, som er fordærvet
+- Kost, som kun gives én gang om dagen
++ Kost, som mangler variation
+- Kost, som forskerne selv har valgt
+@ gav to norske forskere marsvin en ensidig kost
+
+6 interpret | Hvorfor kalder teksten løsningen "et tilfælde"?
+- Fordi marsvinene fik en helt ukendt sygdom
++ Fordi forskerne egentlig ledte efter noget andet
+- Fordi forskerne ikke forstod, hvad de havde set
+- Fordi ingen havde prøvet at finde årsagen før
+@ for at studere en helt anden sygdom
+
+7 combine | Hvad har Linds forsøg og flådens citronsaft til fælles?
+- De viste, at sygdommen kom af dårligt kød.
+- De overbeviste straks flåden om, hvad der virkede.
+- De viste, at sygdommen kun havde én årsag.
++ De virkede, uden at nogen kunne sige hvorfor.
+@ Men Lind selv mente, at sygdommen havde mange årsager
+@ Ingen vidste hvorfor.
+
+8 interpret | Hvilket indkøb hentydes der til i den sidste sætning?
++ Limefrugterne fra kolonierne
+- Citronerne til flåden
+- Marsvinene til de norske forskere
+- Dåserne med kød til Arktis
+@ så skulle der kun ét fornuftigt indkøb til, før kuren var væk
+
+9 text | Hvilken påstand bruger teksten historien til at sætte spørgsmålstegn ved?
+- At søfolk i gamle dage levede farligt
+- At et forsøg skal gentages, før man tror på det
++ At det, man én gang har lært, ikke går tabt igen
+- At nye teorier som regel er dårligere end gamle
+@ Man siger, at viden bliver ved med at vokse.
+
+10 text click | Klik på den sætning, hvor forfatteren fælder dom over den nye teori.
+@ Den lød moderne, og den var forkert.

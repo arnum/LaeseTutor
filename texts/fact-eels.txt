@@ -1,0 +1,91 @@
+title: Fisken, ingen har set yngle
+genre: fact
+level: 3
+source: https://www.nature.com/articles/s41598-022-19248-8  (adult eels tracked to the Sargasso Sea; no eggs or spawning seen)
+source: https://www.whoi.edu/oceanus/feature/a-slithery-ocean-mystery/  (Schmidt, the larvae, the Sargasso Sea, Aristotle)
+source: https://orbit.dtu.dk/en/publications/joint-eifaacicesgfcm-working-group-on-eels-wgeel/  (glass eel numbers at 1-7 % of the 1960-1979 level)
+source: https://en.wikipedia.org/wiki/European_eel  (eyes, gut, stops eating, dies after spawning, 5-20 years in fresh water)
+---
+I mere end to tusind år var ålen en gåde. Man fangede den i åer og søer over hele Europa, men ingen havde set en ål med modne æg i maven eller fundet dens spæde unger. Den græske tænker Aristoteles mente, at ål ganske enkelt opstod af mudder.
+
+## En dansker med et net
+
+I 1904 fangede den danske havforsker Johannes Schmidt en lille, gennemsigtig ålelarve i Atlanterhavet, langt fra den nærmeste å. Fundet satte gang i en jagt, der kom til at vare i næsten tyve år. Schmidt gik ud fra, at larverne vokser, mens de driver med strømmen. Derfor sejlede han frem og tilbage over havet og målte dem én for én. Jo længere mod vest han kom, desto mindre blev de, og de allermindste fandt han i Sargassohavet, et område i den vestlige del af Atlanten.
+
+## En rejse uden mad
+
+I dag mener forskerne, at ålen begynder sit liv i Sargassohavet og driver med havstrømmene mod Europa. Her vokser den op i søer, åer og fjorde, ofte i ti år eller mere. Så sker der noget mærkværdigt. Øjnene bliver større, maven svinder ind, og ålen holder op med at spise. Foran den ligger en svømmetur på flere tusind kilometer, som den klarer på det fedt, den har samlet. Når den har gydt, dør den, mener man.
+
+I 2022 kunne forskere for første gang følge voksne ål med sendere helt frem til Sargassohavet. Men ingen har endnu set dem gyde dér eller fundet et æg i naturen.
+
+## Færre og færre
+
+Siden 1980'erne er antallet af små ål, der når Europas kyster, faldet med over 90 procent. Dæmninger, fiskeri, forurening og sygdomme får alle en del af skylden, men hvor meget hver af dem betyder, ved man ikke. Det er svært at redde et dyr, når man ikke kender den vigtigste del af dets liv.
+---
+1 find | Hvorfor var ålen en gåde i gamle dage?
+- Man kunne kun fange den ganske få steder i Europa.
+- Man troede, at den levede hele sit liv i havet.
++ Man anede ikke, hvordan den formerede sig.
+- Man kunne ikke forklare, hvorfor den forsvandt fra åerne.
+@ ingen havde set en ål med modne æg i maven eller fundet dens spæde unger
+
+2 combine | Hvorfor var det vigtigt for Schmidt at måle larverne?
++ Størrelsen kunne vise, hvor langt de var fra fødestedet.
+- Størrelsen kunne vise, om de var ål eller en anden fisk.
+- Størrelsen kunne vise, hvilken å de var på vej hen til.
+- Størrelsen kunne vise, om de havde fået føde nok undervejs.
+@ Schmidt gik ud fra, at larverne vokser, mens de driver med strømmen.
+@ Jo længere mod vest han kom, desto mindre blev de
+
+3 word | Hvad betyder "gydt" her?
+- Spist sig mæt
+- Fundet en å
+- Mistet synet
++ Lagt æg
+@ Når den har gydt, dør den, mener man.
+
+4 combine | Hvorfor er det bemærkelsesværdigt, at ålen holder op med at spise netop på det tidspunkt?
+- Den er lige kommet frem til et sted med meget føde.
++ Den skal til at bruge flere kræfter end nogensinde før.
+- Den er endnu ikke færdig med at vokse op i søen.
+- Den har brug for mad for at få større øjne og mave.
+@ ålen holder op med at spise
+@ Foran den ligger en svømmetur på flere tusind kilometer
+
+5 find | Hvad viste undersøgelsen fra 2022?
+- At ålen lægger sine æg på bunden af Sargassohavet
+- At larverne driver fra Sargassohavet til Europa
++ At voksne ål når frem til det sted, Schmidt fandt
+- At der er færre voksne ål i havet end i 1980'erne
+@ følge voksne ål med sendere helt frem til Sargassohavet
+
+6 interpret | Hvad er teksten mest sikker på?
+- At ålen lægger sine æg i Sargassohavet
+- At ålen dør, når den har lagt sine æg
+- At fiskeri skader ålen mere end sygdomme
++ At der kommer langt færre små ål til Europa end før
+@ antallet af små ål, der når Europas kyster, faldet med over 90 procent
+
+7 find | Hvad ved man ikke om ålens tilbagegang?
+- Om den er stor eller lille
++ Hvilken årsag der vejer tungest
+- Hvornår den begyndte
+- Om mennesker har del i den
+@ hvor meget hver af dem betyder, ved man ikke
+
+8 word | Hvad betyder "svinder ind"?
++ Bliver mindre
+- Bliver hårdere
+- Fyldes op
+- Gør ondt
+@ maven svinder ind
+
+9 interpret | Hvad mener forfatteren med "den vigtigste del af dets liv"?
+- De år, hvor ålen vokser op i søer og åer
+- Den tid, hvor larverne driver mod Europa
++ Det, der sker, når ålen får afkom
+- Det øjeblik, hvor ålen holder op med at spise
+@ når man ikke kender den vigtigste del af dets liv
+
+10 text click | Klik på den sætning, der giver et eksempel på en forkert forklaring fra gamle dage.
+@ Den græske tænker Aristoteles mente, at ål ganske enkelt opstod af mudder.

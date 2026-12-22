@@ -1,0 +1,105 @@
+title: Når det nye går i stykker
+genre: info
+level: 3
+source: https://taenk.dk/raadgivning/rettigheder/fortrydelsesret-paa-nettet-her-er-dine-rettigheder  (14 days online, tell the shop)
+source: https://taenk.dk/raadgivning-og-rettigheder/reklamationsret-10-vigtige-regler  (two years, two months, the shop may repair or replace)
+source: https://taenk.dk/raadgivning/reklamationsret-og-garanti/reklamation-hvem-skal-bevise-hvad  (who must prove what, the first year)
+note: simplified: money back requires a fault that is not minor; the bank statement must show the right amount (Tænk)
+---
+Har du købt noget, som ikke virker, eller som du har fortrudt? Så gælder der forskellige regler. Her er de vigtigste, når du som privatperson handler i en dansk butik eller på en dansk hjemmeside.
+
+## Du har fortrudt
+
+Køber du på nettet, har du som regel 14 dages fortrydelsesret fra den dag, du får varen. Du behøver ikke give en grund, men du skal give butikken klar besked. Det er ikke nok bare at sende pakken tilbage. Du må gerne prøve varen, som du ville gøre i en butik, men har du brugt den mere end det, kan du få færre penge tilbage.
+
+Køber du i en fysisk butik, har du ingen ret til at fortryde. Mange butikker bytter alligevel, men det er noget, de selv har valgt, og derfor bestemmer de også vilkårene.
+
+## Varen fejler noget
+
+Er der en fejl ved varen, har du reklamationsret i to år, uanset hvor du har købt den. Den gælder også varer på udsalg. Den gælder ikke, hvis du selv har tabt varen på gulvet, eller hvis den blot er slidt, som man må forvente.
+
+Viser fejlen sig inden for det første år, skal butikken som hovedregel gå ud fra, at den var der fra begyndelsen. Mener butikken noget andet, er det butikken, der skal bevise det. Efter det første år kan det være dig, der skal vise, at fejlen ikke er din skyld.
+
+Sig til, så snart du opdager fejlen. Gør du det inden for to måneder, er du altid i god tid.
+
+## Hvad kan du kræve?
+
+Butikken skal først have lov til at reparere varen eller give dig en ny. Det må ikke koste dig noget, heller ikke porto. Lykkes det ikke inden for rimelig tid, kan du få pengene tilbage eller et afslag i prisen.
+
+## Husk kvitteringen
+
+Du skal kunne vise, hvor og hvornår du har købt varen. En kvittering er nemmest, men en linje på dit kontoudtog kan også bruges.
+---
+1 combine | Noah har købt en trøje i en butik i går. Den fejler intet, men han har fortrudt. Hvad gælder?
+- Han kan levere den tilbage inden for 14 dage.
++ Han kan kun bytte den, hvis butikken tillader det.
+- Han kan få pengene igen, hvis han ikke har brugt den.
+- Han kan få et afslag i prisen, hvis han beholder den.
+@ Køber du i en fysisk butik, har du ingen ret til at fortryde.
+@ det er noget, de selv har valgt
+
+2 find | Hvad skal man gøre, når man fortryder et køb på nettet?
+- Forklare butikken, hvad der er galt med varen
+- Vente, til butikken har svaret, før man pakker varen
+- Sende pakken tilbage uden at skrive noget
++ Fortælle butikken, at man ikke vil have varen
+@ du skal give butikken klar besked
+
+3 word | Hvad betyder "vilkårene" her?
++ De regler, der gælder for at bytte
+- De varer, butikken sælger
+- De penge, man får igen
+- De dage, butikken har åbent
+@ derfor bestemmer de også vilkårene
+
+4 combine | Ida køber et ur på udsalg. Efter otte måneder går det i stå, uden at hun har tabt det. Butikken siger, at hun selv har ødelagt det. Hvad gælder?
+- Hun kan intet gøre, for uret var på udsalg.
+- Hun skal bevise, at hun ikke har ødelagt det.
++ Butikken skal bevise, at hun har ødelagt det.
+- Butikken skal straks give hende pengene tilbage.
+@ Den gælder også varer på udsalg.
+@ Viser fejlen sig inden for det første år
+@ er det butikken, der skal bevise det
+
+5 find | Hvornår gælder reklamationsretten ikke?
+- Når varen er købt på nettet
++ Når køberen selv er skyld i skaden
+- Når varen har kostet mindre end normalt
+- Når køberen ikke har kvitteringen mere
+@ Den gælder ikke, hvis du selv har tabt varen på gulvet
+
+6 find | Hvad må butikken gøre, før kunden kan kræve sine penge tilbage?
+- Tage betaling for at sende varen til reparation
+- Bede kunden vælge en anden og dyrere vare
+- Give et afslag i prisen på den næste vare
++ Prøve at ordne varen eller skifte den ud
+@ Butikken skal først have lov til at reparere varen eller give dig en ny.
+
+7 word | Hvad er "et afslag i prisen"?
+- Et nej til at betale
++ En lavere pris
+- Et gebyr for reparationen
+- En regning, der deles op
+@ kan du få pengene tilbage eller et afslag i prisen
+
+8 interpret | Hvorfor er det vigtigt, om fejlen viser sig før eller efter det første år?
+- Fordi reklamationsretten hører op efter et år
+- Fordi butikken kun reparerer varer, der er under et år gamle
++ Fordi det afgør, hvem der skal bevise noget
+- Fordi varer altid er slidte efter et år
+@ Efter det første år kan det være dig, der skal vise, at fejlen ikke er din skyld.
+
+9 combine | Sara opdager en fejl ved sin nye cykel og har smidt kvitteringen ud. Hvad er det bedste råd til hende?
++ Sig det hurtigt til butikken, og vis kontoudtoget.
+- Få først cyklen repareret, og send så regningen.
+- Bed butikken om en ny kvittering inden for 14 dage.
+- Vent, til du har fundet et andet bevis end kvitteringen.
+@ Sig til, så snart du opdager fejlen.
+@ en linje på dit kontoudtog kan også bruges
+
+10 text | Hvordan er teksten bygget op?
+- Fra de ældste regler til de nyeste
+- Fra det dyreste køb til det billigste
++ Efter, hvad køberens problem er
+- Efter, hvad butikkerne helst vil svare
+@ Har du købt noget, som ikke virker, eller som du har fortrudt? Så gælder der forskellige regler.

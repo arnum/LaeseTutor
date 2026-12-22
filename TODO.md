@@ -4,9 +4,9 @@ Open work only. Each item says what is missing today and what it should become. 
 [TUNING.md](TUNING.md).
 
 ## Texts
-- **More texts at the test's level and above.** There are 112: 22 Intro, 45 Let, 31 Middel (the test's level) and
-  14 Svær, after two reviews moved texts whose questions asked less than their label. Only Middel and Svær are real
-  practice, so at a round a day they last about six weeks. The next batches: Middel first, then Svær, written to
+- **More texts at the test's level and above.** There are 174: 19 Intro, 46 Let, 65 Middel (the test's level) and
+  44 Svær, after three reviews moved texts whose questions asked less than their label. Only Middel and Svær are real
+  practice, so at a round a day they last about fifteen weeks. The next batches: Middel first, then Svær, written to
   the rules in texts/README.md (questions set the level), and each new text solved blind (a reader without the key
   answers it, options shuffled) before it is published. Every Intro topic has been reused once; new topics from here.
 - **Levels are set by judgement, not measured.** The review set each level from what its questions ask, but no one

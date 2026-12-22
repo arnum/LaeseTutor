@@ -1,0 +1,86 @@
+title: Afskaf frikvarteret!
+genre: debate
+level: 4
+note: satire: the writer means the opposite of what the text proposes; 1,5 timer x 200 dage x 10 år = 3.000 timer
+---
+Af Kirsten Toft, klummeskribent
+
+Vores skoler har et spild, som ingen taler om. Hver dag går op mod halvanden time med ingenting. Det kaldes frikvarter.
+
+Jeg har regnet på det. Halvanden time om dagen i 200 dage bliver over ti år til 3.000 timer. På den tid kunne et barn lære kinesisk, klaver og bogholderi. I stedet lærer det at sjippe.
+
+For at være retfærdig satte jeg mig en dag på en bænk i en skolegård for at se, hvad der foregår. På tyve minutter talte jeg fire skænderier, som blev løst uden en voksen, et nyt venskab og en leg, hvor ni børn blev ved med at lave reglerne om, til alle ni kunne være med. Intet af det bliver målt. Intet af det står i en plan. Jeg måtte konkludere, at det er uden værdi.
+
+En lærer fortalte mig, at børnene er bedre til at koncentrere sig bagefter. Det er muligt. Men så kan man jo spørge, om de ikke bare kunne koncentrere sig hele tiden. Det gør jeg selv, når man ser bort fra mine to kaffepauser, turen rundt om søen og det kvarter ved vinduet, hvor jeg som regel får mine idéer.
+
+Man skal ikke gå for hurtigt frem. Derfor foreslår jeg en overgangsordning. Vi beholder frikvarteret, men giver det et formål. Der skal være mål for fangeleg, en prøve i gemmeleg og karakterer for venskab. Når børnene så ikke længere gider at gå ud, har problemet løst sig selv.
+
+Jeg ser frem til at høre, hvad ministeren siger. Imens går jeg en tur om søen.
+---
+1 interpret | Hvad er skribentens egentlige mening?
+- Skoledagen bør være kortere, så børnene får mere fri.
+- Frikvarteret bør bruges til at lære sprog og musik.
++ Det er vigtigt, at børn har tid, som ingen styrer.
+- Børn bør selv bestemme, hvad de lærer i skolen.
+
+2 combine | Hvad ser skribenten fra bænken, at børnene faktisk øver sig i?
++ At finde ud af det med hinanden
+- At blive hurtigere til at sjippe
+- At følge de regler, de voksne har lavet
+- At holde sig vågne til næste time
+@ fire skænderier, som blev løst uden en voksen
+@ til alle ni kunne være med
+
+3 interpret | Hvad er virkningen af ordene "Jeg måtte konkludere, at det er uden værdi"?
+- De viser, at skribenten blev skuffet over børnene.
+- De viser, at tyve minutter er for kort tid.
+- De viser, at skribenten gerne vil have flere voksne ud.
++ De viser, hvor dumt det er kun at regne med tal.
+@ Intet af det bliver målt.
+
+4 combine | Hvad afslører skribentens egen dag om forslaget?
+- At voksne arbejder længere, end børn går i skole
+- At skribenten burde have mere at lave
++ At man også tænker, når man holder pause
+- At en gåtur er sundere end kaffe
+@ om de ikke bare kunne koncentrere sig hele tiden
+@ det kvarter ved vinduet, hvor jeg som regel får mine idéer
+
+5 combine | Hvad mangler der i regnestykket med de 3.000 timer?
+- At der er flere end 200 skoledage på et år
++ At pauserne gør timerne efter dem bedre
+- At børn også kan lære kinesisk derhjemme
+- At nogle børn helst bliver inde i frikvarteret
+@ Halvanden time om dagen i 200 dage bliver over ti år til 3.000 timer.
+@ at børnene er bedre til at koncentrere sig bagefter
+
+6 interpret | Hvorfor ville børnene med tiden ikke gide at gå ud?
++ Fordi legen var blevet til endnu et fag
+- Fordi frikvarteret var blevet for kort
+- Fordi de hellere ville lære at spille klaver
+- Fordi de voksne ikke længere løste skænderierne
+@ Der skal være mål for fangeleg, en prøve i gemmeleg og karakterer for venskab.
+
+7 text | Hvordan får teksten sin mening frem?
+- Ved at lade en lærer og en minister diskutere
+- Ved at fortælle om skribentens egen skoletid
++ Ved at foreslå noget, læseren skal finde urimeligt
+- Ved at give begge sider lige meget plads
+@ Vi beholder frikvarteret, men giver det et formål.
+
+8 word | Hvad er en "overgangsordning"?
+- En regel, der gælder for ældre elever
++ En løsning, der kun er tænkt for en tid
+- En plan, der skal gøre alle tilfredse
+- En aftale, der ikke kan laves om
+@ Derfor foreslår jeg en overgangsordning.
+
+9 interpret | Hvem gør teksten mest grin med?
+- Børn, der hellere vil lege end lære noget
+- Lærere, der ikke kan få ro i timerne
+- Forældre, der blander sig i skolens regler
++ Folk, der synes, at al tid skal give et resultat
+@ Vores skoler har et spild, som ingen taler om.
+
+10 text click | Klik på den sætning, hvor skribenten svarer læreren med et forslag, der skal lyde ligetil.
+@ Men så kan man jo spørge

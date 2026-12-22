@@ -1,6 +1,6 @@
 title: Svømmeklubbens regler for medlemskab
 genre: info
-level: 4
+level: 3
 ---
 Disse regler gælder for alle medlemmer af svømmeklubben fra 1. januar. Ved at melde dig ind accepterer du reglerne. Er du under 18 år, er det dine forældre, der accepterer dem på dine vegne.
 
@@ -79,9 +79,9 @@ Deltagelse i stævner er frivillig, men kræver trænerens godkendelse. Startgeb
 @ Ønsker du selv at skifte hold, skal du tale med din træner, før du kontakter kontoret.
 
 8 interpret | Simon tager for første gang et billede i omklædningsrummet. Hvad kan der ifølge reglerne ske?
-- Han bliver udelukket fra klubben med det samme
+- Han bliver altid udelukket, også når det er første gang
 - Han mister sit kontingent, men må blive i klubben
-+ Han kan få en advarsel; udelukkelse kræver gentagelse eller et groft tilfælde
++ Han kan nøjes med en advarsel, hvis det ikke er alvorligt
 - Han slipper med en mundtlig besked, fordi det er første gang
 @ Overtrædelser kan føre til en advarsel og i gentagne eller grove tilfælde til udelukkelse fra klubben.
 

@@ -1,12 +1,13 @@
 title: Det, der ender i spanden
 genre: cloze
 level: 3
+note: the school in Aarhus and its numbers are invented; that much canteen food is never served is general knowledge, not looked up
 ---
 Hver dag smider en almindelig skolekantine kilovis af mad ud. Noget af det er rester fra tallerkenerne, men en overraskende stor del er mad, der aldrig er blevet {{serveret|lavet|vejet}}. Den blev lavet i for store mængder, fordi køkkenet ikke vidste, hvor mange der ville komme.
 
 For køkkenpersonalet er det et svært regnestykke. Laver de for lidt, risikerer de, at eleverne går {{sultne|mætte|glade}} fra disken. Laver de for meget, ender overskuddet i affaldsspanden. Da de fleste helst vil undgå klager, bliver der som regel lavet for meget, og spildet bliver en fast {{udgift|indtægt|gave}} for skolen.
 
-En kantine på en skole i Aarhus besluttede at gøre noget ved problemet. I en måned vejede personalet alt det, der blev smidt ud, og skrev det op på en tavle ved udgangen. Tallene var {{ubehagelige|opmuntrende|ligegyldige}} at se på, men de gav eleverne et billede af, hvor meget det drejede sig om.
+En kantine på en skole i Aarhus besluttede at gøre noget ved problemet. I en måned vejede personalet alt det, der blev smidt ud, og skrev det op på en tavle ved udgangen. Tallene var {{ubehagelige|opmuntrende|morsomme}} at se på, men de gav eleverne et billede af, hvor meget det drejede sig om.
 
 Derefter blev der indført en række {{ændringer|forbud|fester}}. Eleverne kunne bestille deres mad dagen før via en app, så køkkenet vidste, hvor meget der skulle laves. Tallerkenerne blev mindre, og det blev tilladt at hente en ekstra portion, hvis man stadig var {{sulten|mæt|træt}}. Rester fra dagen før blev brugt i nye retter, fx i supper og sandwich.
 

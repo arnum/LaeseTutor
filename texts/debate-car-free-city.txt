@@ -20,9 +20,9 @@ Byer forandrer sig hele tiden. Spørgsmålet er ikke, om vores bymidte skal ænd
 ---
 1 find | Hvad er Sofies holdning?
 + Byens centrum skal lukkes for biler.
-- Gaderne i bymidten skal være gågader om dagen.
+- Kun handelsgaderne i bymidten skal være gågader.
 - Alle biler skal forbydes.
-- Der skal være færre parkeringspladser i bymidten.
+- Der skal være flere parkeringspladser i bymidten.
 @ Bymidten i vores by skal være bilfri.
 
 2 interpret | Hvorfor begynder Sofie med at bede læseren forestille sig to gader?
@@ -77,9 +77,9 @@ Byer forandrer sig hele tiden. Spørgsmålet er ikke, om vores bymidte skal ænd
 
 9 word | Hvad betyder "oplagt" i "gør det mere oplagt at gå eller cykle"?
 + Naturligt
-- Sikkert
+- Dyrt
 - Hurtigt
-- Sundt
+- Farligt
 @ gør det også mere oplagt at gå eller cykle
 
 10 text click | Klik på den sætning, hvor Sofie siger, at hun ikke vil forbyde biler, men noget andet.

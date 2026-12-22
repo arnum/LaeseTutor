@@ -1,8 +1,9 @@
 title: Planternes køkken
 genre: cloze
 level: 3
+note: school biology, not looked up
 ---
-Alt liv på jorden har brug for energi, og næsten al energi kommer i sidste ende fra solen. Men dyr og mennesker kan ikke selv {{udnytte|opbevare|spejle}} sollyset. Det kan grønne planter, alger og nogle bakterier. De laver deres egen næring gennem en proces, der hedder fotosyntese. Ordet kommer fra græsk og betyder noget i retning af "at sætte sammen med {{lys|vand|luft}}" – det samme "foto" som i fotografi.
+Alt liv på jorden har brug for energi, og næsten al energi kommer i sidste ende fra solen. Men dyr og mennesker kan ikke selv {{udnytte|undvære|spejle}} sollyset. Det kan grønne planter, alger og nogle bakterier. De laver deres egen næring gennem en proces, der hedder fotosyntese. Ordet kommer fra græsk og betyder noget i retning af "at sætte sammen med {{lys|vand|luft}}" – det samme "foto" som i fotografi.
 
 Fotosyntesen foregår især i bladene. Her findes små grønne korn, der hedder grønkorn. De indeholder et farvestof, klorofyl, som kan {{opfange|sprede|skabe}} lyset fra solen. Det er klorofyllet, der giver planterne deres grønne farve.
 

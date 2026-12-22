@@ -1,0 +1,91 @@
+title: Giv mig kassedamen tilbage
+genre: debate
+level: 3
+note: skribenten, supermarkedet og samtalen med chefen er opfundet
+source: https://theconversation.com/feeling-lonely-too-many-of-us-do-heres-what-our-supermarkets-can-do-to-help-211126  (the chat checkout in the Netherlands)
+---
+Af Hans Erik Juhl, pensionist
+
+I tirsdags købte jeg rugbrød, leverpostej og en pakke kaffe, og jeg talte ikke med et eneste menneske. Jeg kørte varerne hen over ruden, og en stemme bad mig lægge dem i posen. Det havde jeg gjort. Hun bad mig igen.
+
+Inden nogen kalder mig en sur gammel mand: Jeg kan godt finde ud af det. Jeg har arbejdet med computere i 31 år. Det er ikke teknikken, jeg har noget imod. Det er regnestykket.
+
+Da butikken fik de nye kasser, sagde chefen, at det ville give de ansatte mere tid til kunderne. Der var fem ansatte om eftermiddagen dengang. Nu er der to. Den ene fylder hylder op, og den anden løber mellem kasserne og hjælper os, der gør det arbejde, hun før fik løn for. Varerne er ikke blevet billigere. Det har jeg holdt øje med.
+
+Jeg ved godt, at mange er glade for det. Mit barnebarn på 17 siger, at det går hurtigere, og at han slipper for at småsnakke. Det er netop det sidste, der bekymrer mig. Vi har fjernet småsnakken i banken, på biblioteket og på stationen, og hver gang var det kun et par sætninger, vi mistede. "Koldt i dag." "Ja, men solen er da fremme." Det lyder ikke af meget. Men jeg kender mindst tre i min opgang, for hvem det er dagens eneste samtale.
+
+Jeg forlanger ikke, at maskinerne skal på lossepladsen. Den, der har travlt, må gerne have sin rude og sin stemme. Jeg beder bare om, at der altid er én kasse åben med et menneske bag. Kald den den langsomme kasse, hvis I vil. En supermarkedskæde i Holland har gjort noget lignende og kalder den snakkekassen, og den blev så populær, at der nu er mange af dem.
+
+Jeg skal nok stille mig bagest i køen. Jeg har god tid, og der er som regel en at tale med.
+---
+1 interpret | Hvad vil skribenten vise med stemmen, der gentager sig selv?
++ At maskinen ikke forstår, hvad der foregår
+- At han har svært ved at høre, hvad den siger
+- At han havde glemt at lægge varerne i posen
+- At de ansatte ikke gider at gentage noget
+@ Det havde jeg gjort. Hun bad mig igen.
+
+2 find | Hvorfor nævner skribenten sine 31 år med computere?
+- For at vise, at han har savnet at tale med folk
+- For at vise, at maskinerne var bedre før i tiden
++ For at vise, at han er vant til skærme og maskiner
+- For at vise, at han kunne reparere kasserne selv
+@ Det er ikke teknikken, jeg har noget imod.
+
+3 combine | Hvad er der galt med det, chefen lovede?
+- Kunderne ønskede slet ikke mere hjælp.
++ Der blev færre ansatte i stedet for mere tid.
+- Varerne blev billigere, men hjælpen blev dårligere.
+- De ansatte ville ikke lære at bruge kasserne.
+@ sagde chefen, at det ville give de ansatte mere tid til kunderne
+@ Nu er der to.
+
+4 interpret | Hvem mener skribenten udfører de ansattes gamle arbejde?
+- Chefen
+- Hans barnebarn
+- Den ansatte ved hylderne
++ Kunderne selv
+@ hjælper os, der gør det arbejde, hun før fik løn for
+
+5 interpret | Hvorfor citerer skribenten samtalen om vejret?
++ For at vise, at noget lille kan betyde meget
+- For at vise, at folk taler for meget om vejret
+- For at vise, at småsnak er spild af tid
+- For at vise, hvor koldt der er på stationen
+@ Det lyder ikke af meget.
+
+6 combine | Hvordan bruger skribenten sit barnebarns ord?
+- Han bruger dem til at vise, at unge er dovne.
+- Han bruger dem til at vise, at han selv har taget fejl.
+- Han tager det, drengen klager over, og giver ham ret.
++ Han tager det, drengen er glad for, og ser det som et tab.
+@ at han slipper for at småsnakke
+@ for hvem det er dagens eneste samtale
+
+7 word | Hvad betyder "forlanger" her?
+- Forventer
+- Håber
++ Kræver
+- Foreslår
+@ Jeg forlanger ikke, at maskinerne skal på lossepladsen.
+
+8 find | Hvad er skribentens forslag?
+- At maskinerne kun må bruges, når der er travlt
++ At man altid skal kunne vælge en bemandet kasse
+- At butikken skal ansætte fem om eftermiddagen igen
+- At unge skal hjælpe de ældre ved maskinerne
+@ at der altid er én kasse åben med et menneske bag
+
+9 interpret | Hvad er pointen med de to sidste sætninger?
+- Han vil klage til de andre, mens han venter.
+- Han synes, at køen er blevet for lang.
+- Han er ligeglad med, om forslaget bliver til noget.
++ Han ser selve ventetiden som noget godt.
+@ Jeg har god tid, og der er som regel en at tale med.
+
+10 text | Hvad bruger skribenten eksemplet fra Holland til?
+- At vise, at Danmark var det første land med idéen
+- At vise, at maskiner er blevet forbudt andre steder
++ At vise, at hans forslag kan lade sig gøre
+- At vise, at han har rejst meget i sit liv
+@ En supermarkedskæde i Holland har gjort noget lignende

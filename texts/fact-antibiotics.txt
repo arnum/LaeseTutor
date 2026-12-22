@@ -27,7 +27,7 @@ Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler
 + At bakterierne omkring en skimmelsvamp var døde
 - At svampen var vokset ind over bakterierne og havde dækket dem
 - At bakterierne havde spist skimmelsvampen, mens han var væk
-- At bakterierne kun voksede de steder, hvor der ikke var svamp
+- At bakterierne voksede bedst helt tæt på skimmelsvampen
 @ Rundt om svampen var bakterierne døde.
 
 2 word | Hvad betyder det, at svampen "udskilte" et stof?
@@ -59,10 +59,10 @@ Verdenssundhedsorganisationen WHO regner resistens for en af de største trusler
 - Hurtige til at formere sig
 @ modstandsdygtige, eller resistente
 
-6 find order | Sæt trinnene i den rækkefølge, resistens opstår.
+6 find order | Hvordan opstår resistens? Sæt trinnene i den rækkefølge, teksten beskriver dem.
 = Man behandler en infektion med antibiotika.
 = De fleste bakterier dør.
-= Nogle få bakterier tåler medicinen og overlever.
+= Kun nogle få bakterier, som tåler medicinen, er i live.
 = De overlevende bakterier formerer sig.
 = Medicinen virker ikke længere.
 @ Når man behandler en infektion med antibiotika, dør de fleste bakterier.

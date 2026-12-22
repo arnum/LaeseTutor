@@ -1,0 +1,13 @@
+title: Hvorfor flyder isen?
+genre: cloze
+level: 3
+source: https://wtamu.edu/~cbaird/sq/2013/12/05/why-does-ice-form-on-the-top-of-a-lake/  (ice on top, four degrees at the bottom)
+source: https://usgs.gov/media/images/ninety-percent-iceberg-below-waterline  (nine tenths of an iceberg under water)
+---
+Lægger du en isterning i et glas vand, bliver den liggende øverst. Det har du set så mange gange, at du næppe har {{undret dig|ærgret dig|skyndt dig}} over det. Men egentlig er det mærkeligt. De fleste stoffer fylder mindre, når de går fra flydende til fast, og derfor synker den faste del til {{bunds|tops|siden}}. Med vand er det omvendt.
+
+Når vand bliver til is, stiller de små dele, vandet består af, sig op i et mønster med {{plads imellem|mindre afstand|en stærk farve}}. Derfor fylder isen omkring en tiendedel {{mere|mindre|sjældnere}} end det vand, den blev til. Det er også grunden til, at en glasflaske med vand kan {{springe|tø|flyde}}, hvis man glemmer den i fryseren.
+
+For livet i en sø betyder det alt. Om vinteren lægger isen sig som et låg på overfladen og {{beskytter|vejer|farver}} vandet nedenunder mod den kolde luft. Ved bunden bliver temperaturen på omkring fire grader, og der kan fisk og smådyr {{overleve|fryse|sove ude}} til foråret. Var is tungere end vand, ville den synke. Så ville søen fryse fra {{bunden og op|toppen og ned|midten og ud}}, og til sidst ville der måske ikke være noget flydende vand tilbage.
+
+Et isbjerg følger de samme regler. Kun omkring en tiendedel stikker op, mens resten er {{skjult|smeltet|knust}} under vandet. Det har givet os et udtryk: Når vi siger, at noget kun er toppen af isbjerget, mener vi, at problemet er {{større|koldere|nyere}}, end det ser ud til.

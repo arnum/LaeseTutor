@@ -1,0 +1,16 @@
+title: Da klokken blev den samme
+genre: cloze
+level: 4
+source: https://en.wikipedia.org/wiki/Railway_time  (GWR November 1840, Bristol ten to eleven minutes behind, the second minute hand, September 1852, the act of 1880)
+source: https://danmarkshistorien.lex.dk/'Gudhjemtid'._Indf%C3%B8relsen_af_universaltid,_1._januar_1894  (the clocks 9 min 41 s forward; the meridian just east of Gudhjem)
+note: solen står over København ca. 10 minutter efter den danske normaltids middag i gennemsnit; det svinger over året, og derfor "som regel"
+---
+I begyndelsen af 1800-tallet havde hver by sin egen tid. Klokken var tolv, når solen stod højest, og det sker ikke {{samtidig|hver dag|af sig selv}} overalt. I Bristol skete det godt ti minutter senere end i London. Det generede ikke nogen, for turen mellem de to byer tog mange timer med hestevogn. Kom man fra London, stillede man bare sit ur {{ti minutter tilbage|ti minutter frem|en time tilbage}}, når man var fremme.
+
+Så kom toget. En køreplan kan ikke bruges til noget, hvis stationerne er uenige om, {{hvad klokken er|hvor toget skal hen|hvem der må køre med}}. I 1840 besluttede jernbaneselskabet, at Londons tid skulle gælde på alle stationer på strækningen mellem de to byer. Den, der gik hjemmefra efter byens ur i Bristol, risikerede altså at {{komme for sent|vente for længe|stå af for tidligt}}.
+
+De fleste byer tog efterhånden Londons tid til sig, men ikke alle ville. I Bristol fik et stort ur på en facade to minutvisere, en til byens egen tid og en til {{jernbanens|solens|kirkens}}. På den måde slap man for at {{vælge|se på uret|tage toget}}. Det varede til 1852. Da {{gav byen sig|sejrede byen|lukkede stationen}}, og den lokale tid blev afskaffet. Først i 1880 blev det lov, at hele Storbritannien skulle have samme tid. Loven {{bekræftede altså en vane|indførte altså noget helt nyt|afskaffede altså jernbanens tid}}.
+
+Også i Danmark måtte urene rette ind. Natten til den 1. januar 1894 blev de stillet knap ti minutter {{frem|tilbage|for langsomt}}. Siden har den danske normaltid fulgt solen et sted lige øst for Gudhjem på Bornholm. Når klokken slår tolv i København en vinterdag, er solen derfor som regel stadig {{på vej op|på vej ned|under horisonten}}.
+
+Engang rettede man uret efter solen. Nu er det omvendt: Solen kan stå, hvor den vil, og vi spiser frokost, når {{uret siger det|solen står højest|vi bliver sultne}}.

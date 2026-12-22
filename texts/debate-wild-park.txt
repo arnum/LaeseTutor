@@ -1,0 +1,87 @@
+title: Hvem er bange for en væltet bøg?
+genre: debate
+level: 4
+note: Møllebyens park og tallene for den er opfundet
+source: https://dce2.au.dk/pub/SR470.pdf  (dead wood as a habitat for red-listed species in Denmark)
+---
+Af Jeppe Tang, biolog
+
+I stormen i februar væltede den store bøg i Mølleparken. Næste morgen stod kommunens folk klar med motorsave, og efter to dage var der kun en skive tilbage i græsset. Pænt og nydeligt. Jeg var nok den eneste, der sørgede over oprydningen og ikke over træet.
+
+For et dødt træ er ikke et dødt sted. Svampe går i gang med veddet, biller lægger æg i det, spætter henter billerne, og i de forladte huller flytter mejser og flagermus ind. Mange af de arter, der er sjældne i Danmark, lever netop i gammelt og døende træ. Dem kører vi på forbrændingen.
+
+Hvorfor gør vi det? Jeg tror ikke, det handler om sikkerhed, for bøgen lå midt på en plæne. Jeg tror, det handler om, hvad vi synes, en park skal ligne. Vi har lært, at natur er smuk, når den er grøn og klippet. Noget, der rådner, ligner forsømmelse. Kommunen fjernede ikke en fare. Den fjernede en klage, før den kom.
+
+For en ordens skyld: Det er ikke parkfolkenes skyld, og parken er ikke min. Den er også til for dem, der spiller bold, skubber en barnevogn eller vil sidde på en bænk uden at få myrer i kaffen. En park, hvor alt fik lov at vokse vildt, ville jeg selv holde af, men jeg tvivler på, at ret mange ville komme der.
+
+Så jeg beder ikke om en skov. Jeg beder om et hjørne. Lad det næste træ, der falder, ligge i den ende, hvor der alligevel ikke er en sti, og sæt et skilt op, der fortæller, hvem der bor i det. Jeg gætter på, at børnene finder derhen først.
+
+Om nogle år vil nogen måske spørge, hvorfor der ikke er flere hjørner. Det må de gerne. Men man skal begynde et sted, og man må gerne begynde med at lade være med at gøre noget.
+---
+1 interpret | Hvad ligger der i ordene "Pænt og nydeligt"?
+- Skribenten roser folkene for deres hurtige arbejde.
+- Skribenten er lettet over, at faren er drevet over.
++ Skribenten synes, at oprydningen var en fejl.
+- Skribenten synes, at de burde have fjernet det hele.
+@ Pænt og nydeligt.
+
+2 combine | Hvorfor er det oprydningen og ikke træets fald, der gør skribenten ked af det?
+- Træet havde stået der, siden han var barn.
+- Træet kunne være solgt som brænde, så byen havde tjent penge på det.
+- Oprydningen kostede byen flere penge, end den havde råd til.
++ Oprydningen fjernede et sted, som mange arter kunne have brugt.
+@ sørgede over oprydningen og ikke over træet
+@ For et dødt træ er ikke et dødt sted.
+
+3 find | Hvorfor tror skribenten ikke, at træet blev fjernet af hensyn til folks sikkerhed?
++ Det lå et sted, hvor det ikke kunne skade nogen.
+- Det var for råddent til at kunne vælte igen.
+- Det blev først fjernet længe efter stormen.
+- Det havde kommunen selv sagt til ham.
+@ for bøgen lå midt på en plæne
+
+4 interpret | Hvor sikker er skribenten på, hvorfor kommunen ryddede op?
+- Han ved det, fordi han har spurgt folkene.
++ Han fremlægger det som sin egen forklaring.
+- Han siger, at det er umuligt at svare på.
+- Han henviser til, at undersøgelser har vist det.
+@ Jeg tror, det handler om, hvad vi synes, en park skal ligne.
+
+5 interpret | Hvad betyder det, at kommunen "fjernede en klage, før den kom"?
+- Den slettede de klager, borgerne havde sendt.
+- Den fik klager over, at oprydningen gik for langsomt.
++ Den regnede med, at nogen ville blive utilfredse.
+- Den ville undgå, at skribenten skrev i avisen.
+@ Den fjernede en klage, før den kom.
+
+6 word | Hvad er "forsømmelse"?
+- At noget er blevet for gammelt
+- At nogen har ødelagt noget for andre med vilje
+- At noget er dyrt at holde ved lige
++ At nogen ikke har passet deres arbejde
+@ Noget, der rådner, ligner forsømmelse.
+
+7 text | Hvilken rolle spiller afsnittet, der begynder med "For en ordens skyld"?
++ Skribenten viser forståelse for dem, der bruger parken anderledes.
+- Skribenten kommer med sit endelige forslag til kommunen.
+- Skribenten giver parkens folk skylden for problemet.
+- Skribenten fortæller, hvorfor han ikke selv kommer i parken.
+@ Den er også til for dem, der spiller bold
+
+8 combine | Hvorfor beder skribenten kun om et hjørne?
+- Han mener, at de sjældne arter ikke behøver mere plads.
+- Han tror, at kommunen ikke har råd til mere.
++ Han vil ikke tage parken fra de andre, der holder af den.
+- Han synes selv, at en vild park er grim at se på.
+@ jeg tvivler på, at ret mange ville komme der
+@ Så jeg beder ikke om en skov. Jeg beder om et hjørne.
+
+9 interpret | Hvad håber skribenten, at hjørnet fører til på længere sigt?
+- At folk holder op med at klage over parken
++ At folk selv får lyst til mere vild natur
+- At børnene lærer at rydde op efter sig
+- At kommunen sparer penge på motorsave
+@ Om nogle år vil nogen måske spørge, hvorfor der ikke er flere hjørner.
+
+10 text click | Klik på den sætning, hvor skribenten siger, hvad kommunen helt konkret skal gøre.
+@ Lad det næste træ, der falder, ligge i den ende

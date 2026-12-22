@@ -68,7 +68,7 @@ Lommeregneren gjorde ikke eleverne dårligere til matematik, fordi skolen lærte
 
 8 combine | Hvorfor sammenligner forfatteren med lommeregneren?
 + For at vise, at skolen før har lært eleverne at bruge et nyt værktøj
-- For at vise, at lærerne også dengang tog fejl af et forbud
+- For at vise, at lærerne også dengang tog fejl, da de ville have et forbud
 - For at vise, at eleverne til sidst glemte at regne selv
 - For at vise, at nye værktøjer altid bliver forbudt først
 @ Da lommeregneren kom ind i skolerne i 1970'erne, var mange lærere bekymrede.
@@ -83,6 +83,6 @@ Lommeregneren gjorde ikke eleverne dårligere til matematik, fordi skolen lærte
 
 10 text | Hvordan er teksten bygget op?
 + Et eksempel, to løsninger, der afvises, og et forslag
-- Fordele og ulemper ved kunstig intelligens, og en konklusion
+- Fordele og ulemper ved kunstig intelligens og en konklusion
 - En beskrivelse af problemet og et krav om et forbud
-- Forfatterens oplevelser som censor og hvad hun lærte
+- Forfatterens oplevelser som censor, og hvad hun lærte

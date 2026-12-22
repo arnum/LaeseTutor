@@ -364,6 +364,12 @@ def parse(path):
     if len(odd) > ODD_MAX:
         warns.append(f"the right option alone avoids the text's words in {len(odd)} questions "
                      f"({', '.join(map(str, odd))}); at most {ODD_MAX}: say one wrong option in other words too")
+    # "how sure is it?" with one careful answer ("... men ...") gives itself away
+    sure = [i + 1 for i, q in enumerate(qs) if q["kind"] == "mc" and re.search(r"(?i)hvor sikker|holdning til", q["q"])
+            and [k for k, o in enumerate(q["opts"]) if re.search(r"\bmen\b", o)] == [q["ok"]]]
+    if sure:
+        warns.append(f"the right option is the only one with 'men' in question(s) {', '.join(map(str, sure))} on how "
+                     "sure the text is: give a wrong option the same form")
     # the exam asks some combining in every text
     ncomb = sum(1 for q in qs if q["cat"] == "combine")
     if meta.get("genre") != "cloze" and ncomb < COMBINE_MIN:

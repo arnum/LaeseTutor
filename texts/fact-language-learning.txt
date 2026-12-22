@@ -10,7 +10,7 @@ Intet barn går til sprogundervisning, før det lærer at tale. Alligevel kan de
 
 ## Født til at lytte
 
-Allerede i maven kan et foster høre sin mors stemme, og nyfødte foretrækker deres mors sprog frem for fremmede sprog. I de første måneder kan babyer skelne mellem næsten alle de lyde, der findes i verdens sprog. Men omkring ét års alderen sker der noget: Barnet bliver bedre til lydene i sit eget sprog og dårligere til dem, det ikke hører. En dansk baby mister for eksempel en del af evnen til at høre forskel på lyde, som kun findes i kinesisk.
+Allerede i maven kan et foster høre sin mors stemme, og nyfødte foretrækker deres mors sprog frem for fremmede sprog. I de første måneder kan babyer skelne mellem næsten alle de lyde, der findes i verdens sprog. Men omkring etårsalderen sker der noget: Barnet bliver bedre til lydene i sit eget sprog og dårligere til dem, det ikke hører. En dansk baby mister for eksempel en del af evnen til at høre forskel på lyde, som kun findes i kinesisk.
 
 ## Samtalen er nøglen
 
@@ -29,7 +29,7 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 - Over fem tusind
 @ forstå over tusind ord
 
-2 find | Hvad sker der med babyers evne til at høre sproglyde omkring ét års alderen?
+2 find | Hvad sker der med babyers evne til at høre sproglyde omkring etårsalderen?
 + De bliver bedre til eget sprog og dårligere til andre.
 - De begynder at kunne høre lyde fra alle verdens sprog.
 - De bliver lige gode til lydene i alle de sprog, de hører.
@@ -51,7 +51,7 @@ Mange forældre har været bange for, at det forvirrer et barn at lære to sprog
 @ Når babyerne så den samme voksne på en skærm, lærte de næsten ingenting.
 
 5 combine | Hvad konkluderer forskerne ud fra forsøget?
-+ At babyer lærer af nogen, der svarer igen, ikke af en optagelse
++ At babyer lærer af nogen, der reagerer på dem, ikke af en optagelse
 - At babyer lærer bedst, når de hører mange sprog på én gang
 - At kinesiske lyde er de sværeste for amerikanske babyer
 - At sprog skal læres i barnets første leveår

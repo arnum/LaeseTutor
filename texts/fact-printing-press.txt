@@ -11,7 +11,7 @@ I middelalderen var en bog en sjælden og kostbar ting. Hver eneste bog skulle s
 
 ## Gutenbergs idé
 
-Omkring år 1450 fandt guldsmeden Johannes Gutenberg i den tyske by Mainz på en ny måde at trykke bøger på. Kineserne havde allerede trykt med udskårne træblokke i flere hundrede år, og i Kina og Korea kendte man også løse typer, men i Europa var Gutenbergs idé ny: løse typer, små bogstaver støbt i metal, som kunne sættes sammen til ord og linjer og bruges igen og igen. Han kombinerede typerne med en presse, der lignede dem, man brugte til at presse vindruer, og med en særlig blæk, der satte sig godt på metal.
+Omkring år 1450 fandt guldsmeden Johannes Gutenberg i den tyske by Mainz på en ny måde at trykke bøger på. Kineserne havde allerede trykt med udskårne træblokke i flere hundrede år, og i Kina og Korea kendte man også løse typer, men i Europa var Gutenbergs idé ny: løse typer, små bogstaver støbt i metal, som kunne sættes sammen til ord og linjer og bruges igen og igen. Han kombinerede typerne med en presse, der lignede dem, man brugte til at presse vindruer, og med en særlig slags blæk, der satte sig godt på metal.
 
 Hans mest berømte værk er Gutenbergbiblen. Han trykte omkring 180 eksemplarer, og nogle af dem findes stadig.
 
@@ -30,7 +30,7 @@ Mange historikere sammenligner bogtrykket med internettet: Begge opfindelser æn
 - Lærde ved universiteterne
 @ ofte af munke i klostrene
 
-2 combine | Hvorfor ejede de fleste mennesker ingen bøger i middelalderen?
+2 combine | Hvorfor ejede de fleste mennesker i middelalderen ifølge teksten ingen bøger?
 + Bøger blev skrevet i hånden og var meget dyre.
 - Kirken ville ikke have, at almindelige mennesker læste.
 - Der fandtes kun bøger på latin, som få forstod.
